@@ -1,0 +1,1037 @@
+{
+ "gerado_em": "2026-12-14T15:51:29.175108+00:00",
+ "amostra": false,
+ "fontes": [
+  "Agência Câmara",
+  "Agência Senado",
+  "Conjur",
+  "JOTA",
+  "Migalhas",
+  "Migalhas de Peso",
+  "Ministério da Fazenda",
+  "Receita Federal"
+ ],
+ "pautas": [
+  {
+   "id": "3c9372596b",
+   "tipo": "noticia",
+   "titulo": "Texto aprovado da PEC do ajuste fiscal permite doação de empresas a campanhas eleitorais",
+   "resumo": "Inclusão do tema na proposta gerou debate entre parlamentares",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-14T15:51:29.160069+00:00",
+   "atualizada": "2026-12-14T15:51:29.160069+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Agência Câmara",
+     "categoria": "oficial",
+     "titulo": "Texto aprovado da PEC do ajuste fiscal permite doação de empresas a campanhas eleitorais",
+     "url": "https://www.camara.leg.br/noticias/1328940-texto-aprovado-da-pec-do-ajuste-fiscal-permite-doacao-de-empresas-a-campanhas-eleitorais",
+     "data": "2026-12-14T15:51:29.160069+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e927101059",
+   "tipo": "noticia",
+   "titulo": "Receita Federal divulga comunicado sobre Cashback Desconto da Contribuição sobre Bens e Serviços (CBS)",
+   "resumo": "Documento divulga orientações operacionais para implementação da devolução personalizada da CBS, na modalidade Cashback Desconto, pelos prestadores de serviços de fornecimento domiciliar de energia elétrica, abastecimento de água, esgotamento sanitário, gás canalizado e telecomunicações",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-12-14T15:50:48.143663+00:00",
+   "atualizada": "2026-12-14T15:50:48.143663+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Receita Federal divulga comunicado sobre Cashback Desconto da Contribuição sobre Bens e Serviços (CBS)",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-comunicado-sobre-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs",
+     "data": "2026-12-14T15:50:48.143663+00:00"
+    }
+   ]
+  },
+  {
+   "id": "889130bbbf",
+   "tipo": "noticia",
+   "titulo": "Ministério da Fazenda e Banco Mundial avançam no desenho de leilões de até R$ 18,3 bilhões em créditos fiscais para hidrogênio de baixo carbono",
+   "resumo": "O próximo marco concreto será a elaboração do edital do leilão e de seus elementos, que estarão sob Consulta Pública no primeiro semestre de 2027",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-14T15:50:48.143663+00:00",
+   "atualizada": "2026-12-14T15:50:48.143663+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Ministério da Fazenda e Banco Mundial avançam no desenho de leilões de até R$ 18,3 bilhões em créditos fiscais para hidrogênio de baixo carbono",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-e-banco-mundial-avancam-no-desenho-de-leiloes-de-ate-r-18-3-bilhoes-em-creditos-fiscais-para-hidrogenio-de-baixo-carbono",
+     "data": "2026-12-14T15:50:48.143663+00:00"
+    }
+   ]
+  },
+  {
+   "id": "616599cb80",
+   "tipo": "noticia",
+   "titulo": "Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
+   "resumo": "Ato Conjunto reúne em um único normativo as regras relativas a 18 documentos fiscais eletrônicos, preserva as bases do trabalho de adaptação já realizado pelas empresas e amplia a segurança jurídica para a implementação da Reforma Tributária do Consumo",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-12-14T15:50:48.143663+00:00",
+   "atualizada": "2026-12-14T15:50:48.143663+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
+     "data": "2026-12-14T15:50:48.143663+00:00"
+    }
+   ]
+  },
+  {
+   "id": "eeb749aa4b",
+   "tipo": "noticia",
+   "titulo": "Liberadas novas APIs para Apuração de CBS",
+   "resumo": "Soluções para consulta de dados e emissão de DARF relativas a apuração de CBS já podem ser acessadas",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-12-14T15:50:48.143663+00:00",
+   "atualizada": "2026-12-14T15:50:48.143663+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Liberadas novas APIs para Apuração de CBS",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-libera-novas-apis-para-consulta-de-dados-e-emissao-de-darf-relativas-a-apuracao-da-cbs",
+     "data": "2026-12-14T15:50:48.143663+00:00"
+    }
+   ]
+  },
+  {
+   "id": "73fa0443ce",
+   "tipo": "noticia",
+   "titulo": "Receita Federal, BID e USP lançam obra sobre Sigilo Fiscal e Transparência",
+   "resumo": "Publicação, dividida em dois volumes, está disponível na internet para ser baixada gratuitamente",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-14T15:50:48.143663+00:00",
+   "atualizada": "2026-12-14T15:50:48.143663+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Receita Federal, BID e USP lançam obra sobre Sigilo Fiscal e Transparência",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-bid-e-usp-lancam-obra-sobre-sigilo-fiscal-e-transparencia",
+     "data": "2026-12-14T15:50:48.143663+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d7c3a27d42",
+   "tipo": "noticia",
+   "titulo": "Ministério da Fazenda discute como a Transformação Ecológica contribui para a sustentabilidade das contas públicas",
+   "resumo": "Mesa técnica reunirá especialistas em Brasília, nesta quinta (10/12), para discutir a mobilização de novos recursos, o aperfeiçoamento dos instrumentos já existentes e a contribuição da Transformação Ecológica para o equilíbrio fiscal",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-14T15:50:48.143663+00:00",
+   "atualizada": "2026-12-14T15:50:48.143663+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Ministério da Fazenda discute como a Transformação Ecológica contribui para a sustentabilidade das contas públicas",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-discute-como-a-transformacao-ecologica-contribui-para-a-sustentabilidade-das-contas-publicas",
+     "data": "2026-12-14T15:50:48.143663+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f48b48d6cd",
+   "tipo": "noticia",
+   "titulo": "Painel Receita conquista 1º lugar no 31º Prêmio Tesouro Nacional",
+   "resumo": "Solução da Receita Federal que transforma dados declarados em inteligência de negócios para as empresas venceu a categoria Soluções em Gestão Fiscal",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-14T15:50:48.143663+00:00",
+   "atualizada": "2026-12-14T15:50:48.143663+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Painel Receita conquista 1º lugar no 31º Prêmio Tesouro Nacional",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/painel-receita-conquista-1o-lugar-no-31o-premio-tesouro-nacional",
+     "data": "2026-12-14T15:50:48.143663+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3fb70a72e1",
+   "tipo": "noticia",
+   "titulo": "Receita Federal prorroga até domingo consulta pública sobre a regulamentação da tributação das altas rendas e dos lucros e dividendos",
+   "resumo": "As contribuições poderão ser encaminhadas até domingo (13/12)",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-14T15:50:48.143663+00:00",
+   "atualizada": "2026-12-14T15:50:48.143663+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Receita Federal prorroga até domingo consulta pública sobre a regulamentação da tributação das altas rendas e dos lucros e dividendos",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-ate-domingo-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos",
+     "data": "2026-12-14T15:50:48.143663+00:00"
+    }
+   ]
+  },
+  {
+   "id": "03e6bcdc76",
+   "tipo": "noticia",
+   "titulo": "Receita prorroga consulta pública sobre produtos da Zona Franca para definição das alíquotas do IPI",
+   "resumo": "Prazo inicial de 9 de dezembro foi estendido para 14 de dezembro, segunda-feira próxima",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-14T15:50:48.143663+00:00",
+   "atualizada": "2026-12-14T15:50:48.143663+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Receita prorroga consulta pública sobre produtos da Zona Franca para definição das alíquotas do IPI",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-prorroga-consulta-publica-sobre-produtos-da-zona-franca-para-definicao-das-aliquotas-do-ipi",
+     "data": "2026-12-14T15:50:48.143663+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4c0c4363c3",
+   "tipo": "noticia",
+   "titulo": "Receita Federal amplia opções de negociação e simplifica procedimentos da transação tributária",
+   "resumo": "Novas medidas trazem mais flexibilidade para quitar débitos e regularizar a situação fiscal, ampliam o alcance da negociação e fortalecem a segurança dos acordos",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-14T15:50:48.143663+00:00",
+   "atualizada": "2026-12-14T15:50:48.143663+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Receita Federal amplia opções de negociação e simplifica procedimentos da transação tributária",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-opcoes-de-negociacao-e-simplifica-procedimentos-da-transacao-tributaria",
+     "data": "2026-12-14T15:50:48.143663+00:00"
+    }
+   ]
+  },
+  {
+   "id": "01a27fd4f4",
+   "tipo": "noticia",
+   "titulo": "Receita Federal reúne influenciadores digitais para esclarecer a Reforma Tributária",
+   "resumo": "Em Brasília, o secretário Robinson Barreirinhas e o assessor do ministro da Fazenda João Nobre apresentaram a criadores de conteúdo os efeitos esperados da Reforma, como cashback de cerca de R$ 10 bilhões para a população de baixa renda, simplificação de cadastros e desoneração da indústria",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-12-14T15:50:48.143663+00:00",
+   "atualizada": "2026-12-14T15:50:48.143663+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Receita Federal reúne influenciadores digitais para esclarecer a Reforma Tributária",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-reune-influenciadores-digitais-para-esclarecer-a-reforma-tributaria",
+     "data": "2026-12-14T15:50:48.143663+00:00"
+    }
+   ]
+  },
+  {
+   "id": "930f1119cc",
+   "tipo": "noticia",
+   "titulo": "Receita Federal padroniza procedimentos para habilitação a regimes especiais e benefícios fiscais",
+   "resumo": "A nova regra foi introduzida na semana passada pela Instrução Normativa RFB nº 2.352/2026",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-14T15:50:48.143663+00:00",
+   "atualizada": "2026-12-14T15:50:48.143663+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Receita Federal padroniza procedimentos para habilitação a regimes especiais e benefícios fiscais",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-padroniza-procedimentos-para-habilitacao-a-regimes-especiais-e-beneficios-fiscais",
+     "data": "2026-12-14T15:50:48.143663+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fd58ae2e0b",
+   "tipo": "noticia",
+   "titulo": "Nota fiscal de serviço nacional passa a ter novo modelo com regras da reforma tributária",
+   "resumo": "A partir desta segunda-feira, 7/12, a NFS-e inclui aluguéis e condomínios. Calculadora oficial faz a conta dos novos tributos",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-12-14T15:50:48.143663+00:00",
+   "atualizada": "2026-12-14T15:50:48.143663+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Nota fiscal de serviço nacional passa a ter novo modelo com regras da reforma tributária",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-passa-a-ter-novo-modelo-com-regras-da-reforma-tributaria",
+     "data": "2026-12-14T15:50:48.143663+00:00"
+    }
+   ]
+  },
+  {
+   "id": "385e359dd5",
+   "tipo": "noticia",
+   "titulo": "Receita Federal formaliza contratação da FGV para realização do concurso da Carreira Tributária e Aduaneira",
+   "resumo": "Contrato prevê a organização do concurso público com 146 vagas para auditor fiscal e analista tributário; próxima etapa será a elaboração do edital e o planejamento das fases do concurso",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-14T15:50:48.143663+00:00",
+   "atualizada": "2026-12-14T15:50:48.143663+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Receita Federal formaliza contratação da FGV para realização do concurso da Carreira Tributária e Aduaneira",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-formaliza-contratacao-da-fgv-para-realizacao-do-concurso-da-carreira-tributaria-e-aduaneira",
+     "data": "2026-12-14T15:50:48.143663+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f01e389f75",
+   "tipo": "noticia",
+   "titulo": "Nova etapa de plano fiscal equilibra contas e amplia investimentos sem cortar direitos",
+   "resumo": "Medidas combinam combate a fraudes e privilégios, redução de desperdícios e corte de 30% nas emendas parlamentares e no custeio administrativo em caso de aumento da dívida pública. Parte dos recursos liberados será destinada a investimentos para ampliar a produção e gerar empregos de qualidade",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-14T15:50:48.143663+00:00",
+   "atualizada": "2026-12-14T15:50:48.143663+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Nova etapa de plano fiscal equilibra contas e amplia investimentos sem cortar direitos",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nova-etapa-de-plano-fiscal-equilibra-contas-e-amplia-investimentos-sem-cortar-direitos",
+     "data": "2026-12-14T15:50:48.143663+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2cfa82fe9d",
+   "tipo": "noticia",
+   "titulo": "Receita orienta contribuintes sobre direitos de sustentação oral ou retirada de pauta de processos em julgamento",
+   "resumo": "Solicitação poderá ser feita apenas nos processos incluídos em sessões realizadas entre 20 de dezembro e 20 de janeiro",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-14T15:50:48.143663+00:00",
+   "atualizada": "2026-12-14T15:50:48.143663+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Receita orienta contribuintes sobre direitos de sustentação oral ou retirada de pauta de processos em julgamento",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-orienta-contribuintes-sobre-direitos-de-sustentacao-oral-ou-retirada-de-pauta-de-processos-em-julgamento",
+     "data": "2026-12-14T15:50:48.143663+00:00"
+    }
+   ]
+  },
+  {
+   "id": "eb4fc6f57e",
+   "tipo": "noticia",
+   "titulo": "Receita Federal atualiza o Perguntas e Respostas do Adicional da Contribuição Social sobre o Lucro Líquido",
+   "resumo": "Nova versão da publicação incorpora esclarecimentos sobre a aplicação da Lei nº 15.079, de 2024, e da Instrução Normativa RFB nº 2.228, de 2024.",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [
+    "Lei 15.079"
+   ],
+   "data": "2026-12-14T15:50:48.143663+00:00",
+   "atualizada": "2026-12-14T15:50:48.143663+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Receita Federal atualiza o Perguntas e Respostas do Adicional da Contribuição Social sobre o Lucro Líquido",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-atualiza-o-perguntas-e-respostas-do-adicional-da-contribuicao-social-sobre-o-lucro-liquido",
+     "data": "2026-12-14T15:50:48.143663+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0e2ebaf94d",
+   "tipo": "noticia",
+   "titulo": "Ambiente de produção (Beta) da DeRE passou a receber nesta sexta-feira (4/12) os eventos mensais",
+   "resumo": "Os contribuintes já podem transmitir, desde as 9h, os eventos relativos a novembro de 2026, com entrega até 15 de dezembro",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-12-14T15:50:48.143663+00:00",
+   "atualizada": "2026-12-14T15:50:48.143663+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Ambiente de produção (Beta) da DeRE passou a receber nesta sexta-feira (4/12) os eventos mensais",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/ambiente-de-producao-beta-da-dere-passou-a-receber-nesta-sexta-feira-4-12-os-eventos-mensais",
+     "data": "2026-12-14T15:50:48.143663+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2d949b97b0",
+   "tipo": "noticia",
+   "titulo": "Kafka e a PEC 26/2026: quando a vítima passa a responder pelo erro do Estado",
+   "resumo": "Os limites constitucionais do ajuste fiscal e a metamorfose da proteção previdenciária brasileira",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [
+    "PEC 26/2026"
+   ],
+   "data": "2026-12-14T15:00:33+00:00",
+   "atualizada": "2026-12-14T15:00:33+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Kafka e a PEC 26/2026: quando a vítima passa a responder pelo erro do Estado",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/kafka-e-a-pec-26-2026-quando-a-vitima-passa-a-responder-pelo-erro-do-estado",
+     "data": "2026-12-14T15:00:33+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7fdbe64180",
+   "tipo": "noticia",
+   "titulo": "Ação no STF cita noventena e pede adiamento da cobrança da CBS para março",
+   "resumo": "Confederação Nacional de Serviços argumenta que prazo legal de 90 dias desde fixação da alíquota, na semana passada, não pode ser descumprido",
+   "editoria": "STF",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-12-14T12:00:00+00:00",
+   "atualizada": "2026-12-14T12:00:00+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Ação no STF cita noventena e pede adiamento da cobrança da CBS para março",
+     "url": "https://conjur.com.br/2026-dez-14/acao-no-stf-cita-noventena-e-pede-adiamento-da-cobranca-da-cbs-para-marco/",
+     "data": "2026-12-14T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3486d17fdd",
+   "tipo": "noticia",
+   "titulo": "Taxação de big techs tem furos técnicos sobre quem e quanto será tributado",
+   "resumo": "Especialistas ouvidos pela Conjur analisaram pontos do projeto de lei 6155/26, que prevê a criação de uma Cide-Digital",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [
+    "Lei 6.155/2026"
+   ],
+   "data": "2026-12-14T12:00:00+00:00",
+   "atualizada": "2026-12-14T12:00:00+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Taxação de big techs tem furos técnicos sobre quem e quanto será tributado",
+     "url": "https://conjur.com.br/2026-dez-14/taxacao-de-big-techs-tem-furos-tecnicos-sobre-quem-e-quanto-sera-tributado/",
+     "data": "2026-12-14T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8d10b1aeb3",
+   "tipo": "noticia",
+   "titulo": "Carf mantém cobrança bilionária de CSLL por estornos de superveniências de forma unânime",
+   "resumo": "Itaú não incluiu valores referentes a contratos de arrendamento mercantil na base de cálculo da contribuição",
+   "editoria": "Contencioso administrativo",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-14T09:47:46+00:00",
+   "atualizada": "2026-12-14T09:47:46+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Carf mantém cobrança bilionária de CSLL por estornos de superveniências de forma unânime",
+     "url": "https://www.jota.info/tributos/carf-mantem-cobranca-bilionaria-de-csll-por-estornos-de-superveniencias-de-forma-unanime",
+     "data": "2026-12-14T09:47:46+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a4d7dac257",
+   "tipo": "noticia",
+   "titulo": "14.dez.2026 STF dispensa identificação para consultar salários no MP Por unanimidade, ministros afastaram exigência do CNMP por considerar que ela dificultava o acesso à informação e poderia inibir a fiscalização dos gastos públicos.",
+   "resumo": "Por unanimidade, ministros afastaram exigência do CNMP por considerar que ela dificultava o acesso à informação e poderia inibir a fiscalização dos gastos públicos.",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-14T09:30:37-03:00",
+   "atualizada": "2026-12-14T09:30:37-03:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "14.dez.2026 STF dispensa identificação para consultar salários no MP Por unanimidade, ministros afastaram exigência do CNMP por considerar que ela dificultava o acesso à informação e poderia inibir a fiscalização dos gastos públicos.",
+     "url": "https://www.migalhas.com.br/quentes/470437/stf-dispensa-identificacao-para-consultar-salarios-no-mp",
+     "data": "2026-12-14T09:30:37-03:00"
+    }
+   ]
+  },
+  {
+   "id": "d55020c958",
+   "tipo": "noticia",
+   "titulo": "Cide-Digital: um retrocesso na política tributária brasileira?",
+   "resumo": "Nova contribuição tributa receita bruta, ignora prejuízo das empresas e abre brecha para retaliação dos EUA",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-14T08:20:58+00:00",
+   "atualizada": "2026-12-14T08:20:58+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Cide-Digital: um retrocesso na política tributária brasileira?",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/cide-digital-um-retrocesso-na-politica-tributaria-brasileira",
+     "data": "2026-12-14T08:20:58+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5330b0c6aa",
+   "tipo": "noticia",
+   "titulo": "Saúde digital e regionalização: caminhos para reduzir desigualdades no SUS do RS",
+   "resumo": "Dados mostram telessaúde presente, porém dispersa, nos municípios gaúchos",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-14T08:15:12+00:00",
+   "atualizada": "2026-12-14T08:15:12+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Saúde digital e regionalização: caminhos para reduzir desigualdades no SUS do RS",
+     "url": "https://www.jota.info/opiniao-e-analise/colunas/techsus/saude-digital-e-regionalizacao-caminhos-para-reduzir-desigualdades-no-sus-do-rs",
+     "data": "2026-12-14T08:15:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d6668fd8a6",
+   "tipo": "noticia",
+   "titulo": "Reforma tributária: menos pressa, mais sensatez",
+   "resumo": "A poucos dias da cobrança da CBS, alíquota indefinida expõe correria do governo e risco à segurança jurídica",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-12-14T08:10:43+00:00",
+   "atualizada": "2026-12-14T08:10:43+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Reforma tributária: menos pressa, mais sensatez",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/reforma-tributaria-menos-pressa-mais-sensatez",
+     "data": "2026-12-14T08:10:43+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1fe138e0be",
+   "tipo": "noticia",
+   "titulo": "Redata: um avanço para a infraestrutura digital e os próximos desafios",
+   "resumo": "Regulamentação, ICMS e tarifas de importação são as próximas etapas para destravar o potencial do regime",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-14T08:00:34+00:00",
+   "atualizada": "2026-12-14T08:00:34+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Redata: um avanço para a infraestrutura digital e os próximos desafios",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/redata-um-avanco-para-a-infraestrutura-digital-e-os-proximos-desafios",
+     "data": "2026-12-14T08:00:34+00:00"
+    }
+   ]
+  },
+  {
+   "id": "70034fef93",
+   "tipo": "noticia",
+   "titulo": "Reforma tributária: fúria arrecadatória e legitimidade democrática",
+   "resumo": "Poder Público continua a promover alterações normativas destinadas à implantação de uma das mais profundas reformas tributárias",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-12-13T12:00:00+00:00",
+   "atualizada": "2026-12-13T12:00:00+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Reforma tributária: fúria arrecadatória e legitimidade democrática",
+     "url": "https://conjur.com.br/2026-dez-13/reforma-tributaria-entre-a-furia-arrecadatoria-e-a-legitimidade-democratica/",
+     "data": "2026-12-13T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "96e92f06a5",
+   "tipo": "noticia",
+   "titulo": "Juízes e desembargadores ainda não sabem quem vai julgar os novos impostos",
+   "resumo": "Juízes e desembargadores ainda não sabem quem vai os novos impostos",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-13T12:00:00+00:00",
+   "atualizada": "2026-12-13T12:00:00+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Juízes e desembargadores ainda não sabem quem vai julgar os novos impostos",
+     "url": "https://conjur.com.br/2026-dez-13/2003305/",
+     "data": "2026-12-13T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "97dab14fa7",
+   "tipo": "noticia",
+   "titulo": "Cide-Digital entre taxa, imposto e contribuição",
+   "resumo": "Senado aprovou a Proposta de Emenda à Constituição do ajuste fiscal e o Projeto de Lei 6.155/2026, que institui a Cide-Digital",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [
+    "Lei 6.155/2026"
+   ],
+   "data": "2026-12-13T12:00:00+00:00",
+   "atualizada": "2026-12-13T12:00:00+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Cide-Digital entre taxa, imposto e contribuição",
+     "url": "https://conjur.com.br/2026-dez-13/cide-digital-entre-taxa-imposto-e-contribuicao/",
+     "data": "2026-12-13T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "aa88b9d918",
+   "tipo": "noticia",
+   "titulo": "Não cabe crédito de PIS e Cofins em insumos de alíquota zero, afirma STJ",
+   "resumo": "Não é possível aproveitar créditos de PIS e Cofins na aquisição de insumos sujeitos à aliquota zero, segundo o STJ",
+   "editoria": "STJ",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-11T12:00:00+00:00",
+   "atualizada": "2026-12-13T10:20:40+00:00",
+   "n_fontes": 2,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Não cabe crédito de PIS e Cofins em insumos de alíquota zero, afirma STJ",
+     "url": "https://conjur.com.br/2026-dez-11/nao-cabe-credito-de-pis-e-cofins-em-insumos-de-aliquota-zero-diz-stj/",
+     "data": "2026-12-11T12:00:00+00:00"
+    },
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "STJ nega crédito de PIS/Cofins por insumos comprados com alíquota zero",
+     "url": "https://www.jota.info/tributos/stj-nega-credito-de-pis-cofins-por-insumos-comprados-com-aliquota-zero",
+     "data": "2026-12-13T10:20:40+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e05da45b7d",
+   "tipo": "noticia",
+   "titulo": "Uma República de controles ornamentais?",
+   "resumo": "O paradoxo institucional de confiar ao fiscalizado a modulação dos poderes do fiscalizador",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-13T08:10:53+00:00",
+   "atualizada": "2026-12-13T08:10:53+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Uma República de controles ornamentais?",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/uma-republica-de-controles-ornamentais",
+     "data": "2026-12-13T08:10:53+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a6a4c326e3",
+   "tipo": "noticia",
+   "titulo": "Tema 816 do STF: da razão determinante ao ISS da construção civil",
+   "resumo": "Exigência de produção própria e comercialização destacada como condição para dedução dos materiais confunde insumo com mercadoria revendida",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "Tema 816"
+   ],
+   "data": "2026-12-12T12:00:00+00:00",
+   "atualizada": "2026-12-12T12:00:00+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Tema 816 do STF: da razão determinante ao ISS da construção civil",
+     "url": "https://conjur.com.br/2026-dez-12/tema-816-do-stf-da-razao-determinante-ao-iss-da-construcao-civil/",
+     "data": "2026-12-12T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "88071a2733",
+   "tipo": "noticia",
+   "titulo": "Dino propõe ampliar regra fiscal para atos dos demais poderes e órgãos públicos",
+   "resumo": "Ministro defende que regra alcance atos administrativos normativos editados pelo Legislativo e Judiciário e por órgãos autônomos",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-12T12:00:00+00:00",
+   "atualizada": "2026-12-12T12:00:00+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Dino propõe ampliar regra fiscal para atos dos demais poderes e órgãos públicos",
+     "url": "https://conjur.com.br/2026-dez-12/dino-propoe-ampliar-regra-fiscal-para-atos-dos-demais-poderes-e-orgaos-publicos/",
+     "data": "2026-12-12T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "edb36fe2a6",
+   "tipo": "noticia",
+   "titulo": "A um mês da cobrança da CBS, competência judicial da reforma tributária segue indefinida",
+   "resumo": "A um mês da cobrança da CBS, ainda não há uma definição sobre como será estruturado o contencioso judicial da reforma tributária do consumo",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-12-12T12:00:00+00:00",
+   "atualizada": "2026-12-12T12:00:00+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "A um mês da cobrança da CBS, competência judicial da reforma tributária segue indefinida",
+     "url": "https://conjur.com.br/2026-dez-12/a-um-mes-da-cobranca-da-cbs-competencia-judicial-da-reforma-tributaria-segue-indefinida/",
+     "data": "2026-12-12T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9d0425c9d7",
+   "tipo": "noticia",
+   "titulo": "Tributação médica em 2026: avanços e novos entraves na equiparação hospitalar",
+   "resumo": "Em um ano marcado pela implementação da reforma, com diversas regras novas, a tributação das clínicas médicas também foi alvo de mudanças",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-12T12:00:00+00:00",
+   "atualizada": "2026-12-12T12:00:00+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Tributação médica em 2026: avanços e novos entraves na equiparação hospitalar",
+     "url": "https://conjur.com.br/2026-dez-12/tributacao-medica-em-2026-avancos-e-novos-entraves-na-equiparacao-hospitalar/",
+     "data": "2026-12-12T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a76915a55c",
+   "tipo": "artigo",
+   "titulo": "Contratos à prova de futuro: Reforma tributária, IA, cibersegurança e novas jornadas",
+   "resumo": "Por Denise de Araujo Berzin Reupke. Cláusulas de revisão e gestão de riscos ajudam empresas a preservar o equilíbrio econômico e a continuidade das relações comerciais.",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-12-11T17:45:32-03:00",
+   "atualizada": "2026-12-11T17:45:32-03:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Contratos à prova de futuro: Reforma tributária, IA, cibersegurança e novas jornadas",
+     "url": "https://www.migalhas.com.br/depeso/470373/contratos-a-prova-de-futuro-reforma-tributaria-ia-e-ciberseguranca",
+     "data": "2026-12-11T17:45:32-03:00"
+    }
+   ]
+  },
+  {
+   "id": "9c005c72e7",
+   "tipo": "artigo",
+   "titulo": "O projeto que falta ao mercado imobiliário",
+   "resumo": "Por Maurício Bellucci, Franco Pasquali. A reforma tributária muda a equação econômica do mercado imobiliário, com efeitos que podem chegar ao bolso de quem compra ou aluga um imóvel.",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-12-11T17:25:39-03:00",
+   "atualizada": "2026-12-11T17:25:39-03:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "O projeto que falta ao mercado imobiliário",
+     "url": "https://www.migalhas.com.br/depeso/470366/o-projeto-que-falta-ao-mercado-imobiliario",
+     "data": "2026-12-11T17:25:39-03:00"
+    }
+   ]
+  },
+  {
+   "id": "fefe074fa7",
+   "tipo": "noticia",
+   "titulo": "Ata notarial no lugar da perícia: inovação probatória no contencioso do IPTU",
+   "resumo": "Prefeitura altera cadastro do imóvel, e o contribuinte, para desfazer o erro, precisa vencer a presunção de legitimidade do ato",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-11T12:00:00+00:00",
+   "atualizada": "2026-12-11T12:00:00+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Ata notarial no lugar da perícia: inovação probatória no contencioso do IPTU",
+     "url": "https://conjur.com.br/2026-dez-11/ata-notarial-no-lugar-da-pericia-uma-inovacao-probatoria-no-contencioso-do-iptu/",
+     "data": "2026-12-11T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "08f62bf494",
+   "tipo": "noticia",
+   "titulo": "Verbas comerciais, Tema 1.412 do STJ e a CBS a partir de 2027",
+   "resumo": "As verbas comerciais pagas por fornecedores a seus clientes estarão sujeitas à CBS e, na sequência, ao IBS?",
+   "editoria": "STJ",
+   "reforma": true,
+   "citacoes": [
+    "Tema 1.412"
+   ],
+   "data": "2026-12-11T12:00:00+00:00",
+   "atualizada": "2026-12-11T12:00:00+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Verbas comerciais, Tema 1.412 do STJ e a CBS a partir de 2027",
+     "url": "https://conjur.com.br/2026-dez-11/verbas-comerciais-tema-1-412-do-stj-e-a-cbs-a-partir-de-2027/",
+     "data": "2026-12-11T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9dbfcee366",
+   "tipo": "noticia",
+   "titulo": "Cirurgias odontológicas são hospitalares para fins de tributação, diz STJ",
+   "resumo": "Para 1ª Seção do STJ, procedimentos em clínicas são serviços hospitalares, de modo a permitir a redução das alíquotas de IRPJ e CSLL.",
+   "editoria": "STJ",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-11T12:00:00+00:00",
+   "atualizada": "2026-12-11T12:00:00+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Cirurgias odontológicas são hospitalares para fins de tributação, diz STJ",
+     "url": "https://conjur.com.br/2026-dez-11/cirurgias-odontologicas-sao-hospitalares-para-fins-de-tributacao-diz-stj/",
+     "data": "2026-12-11T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ca1cf47beb",
+   "tipo": "noticia",
+   "titulo": "Questionável limitação da compensação cruzada da CBS pretendida pela Receita",
+   "resumo": "Para compensação do CBS, Receita Federal tem dado indícios de que apenas saldos credores de PIS e Cofins poderão ser utilizados",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-12-11T12:00:00+00:00",
+   "atualizada": "2026-12-11T12:00:00+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Questionável limitação da compensação cruzada da CBS pretendida pela Receita",
+     "url": "https://conjur.com.br/2026-dez-11/questionavel-limitacao-da-compensacao-cruzada-da-cbs-pretendida-pela-receita/",
+     "data": "2026-12-11T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "638004655b",
+   "tipo": "noticia",
+   "titulo": "Reforma tributária e agronegócio: omissões que restam, ADI 8.053 e PLP 337/26",
+   "resumo": "A poucos dias do início da cobrança integral da CBS, a reforma tributária do consumo ainda não está pronta para o agronegócio",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "ADI 8.053",
+    "PLP 337/2026"
+   ],
+   "data": "2026-12-11T12:00:00+00:00",
+   "atualizada": "2026-12-11T12:00:00+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Reforma tributária e agronegócio: omissões que restam, ADI 8.053 e PLP 337/26",
+     "url": "https://conjur.com.br/2026-dez-11/reforma-tributaria-e-agronegocio-as-omissoes-que-restam-a-adi-8053-e-o-plp-337-2026/",
+     "data": "2026-12-11T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e9c94fe040",
+   "tipo": "noticia",
+   "titulo": "Receita Federal viabiliza destinação de mais de 7 mil itens para ações sociais da UFPE em parceria com a Seap",
+   "resumo": "A Receita Federal e a Secretaria de Administração Penitenciária e Ressocialização de Pernambuco (Seap/PE) realizaram ontem (9) a destinação de mais de 7 mil itens à Universidade Federal de Pernambuco (UFPE), por meio do projeto Receita Cidadã e do programa Novos Passos.",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-10T19:10:40+00:00",
+   "atualizada": "2026-12-10T19:10:40+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Receita Federal",
+     "categoria": "oficial",
+     "titulo": "Receita Federal viabiliza destinação de mais de 7 mil itens para ações sociais da UFPE em parceria com a Seap",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-viabiliza-destinacao-de-mais-de-7-mil-itens-para-acoes-sociais-da-ufpe-em-parceria-com-a-seap",
+     "data": "2026-12-10T19:10:40+00:00"
+    }
+   ]
+  }
+ ],
+ "historico": [
+  {
+   "id": "08398f1e2c",
+   "tipo": "noticia",
+   "titulo": "Receita Federal disponibilizará a versão web da DITR 2026",
+   "resumo": "Serviço permite preencher, transmitir, retificar e consultar a Declaração do Imposto sobre a Propriedade Territorial Rural de forma on-line.",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-07-22T16:51:56+00:00",
+   "atualizada": "2026-07-22T16:51:56+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Receita Federal",
+     "categoria": "oficial",
+     "titulo": "Receita Federal disponibilizará a versão web da DITR 2026",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-disponibilizara-a-versao-web-da-ditr-2026",
+     "data": "2026-07-22T16:51:56+00:00"
+    }
+   ]
+  },
+  {
+   "id": "246d24ac1d",
+   "tipo": "noticia",
+   "titulo": "Receita Federal informa parada programada do Sistema de Leilão Eletrônico",
+   "resumo": "Serviço ficará indisponível no dia 23 de julho de 2026, das 6h às 16h, para implantação do CNPJ Alfanumérico",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-07-20T19:54:16+00:00",
+   "atualizada": "2026-07-20T19:54:16+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Receita Federal",
+     "categoria": "oficial",
+     "titulo": "Receita Federal informa parada programada do Sistema de Leilão Eletrônico",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-informa-parada-programada-do-sistema-de-leilao-eletronico",
+     "data": "2026-07-20T19:54:16+00:00"
+    }
+   ]
+  }
+ ],
+ "dossies": [
+  {
+   "chave": "lei 6155",
+   "rotulo": "Lei 6.155/2026",
+   "pautas": [
+    "97dab14fa7",
+    "3486d17fdd"
+   ]
+  }
+ ]
+}

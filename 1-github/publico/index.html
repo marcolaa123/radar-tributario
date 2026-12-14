@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar Tributário</title>
+<meta name="claude:search" content="Portal de notícias de Direito Tributário com visual de escritório de advocacia: faixa azul-marinho no topo, cartões em três colunas com etiqueta, data, título em serifa e o link Leia na íntegra. Junta matérias de vários sites sobre o mesmo fato em uma pauta, com as fontes listadas, e liga pautas da mesma norma em dossiês. Tem menu lateral com ícones, busca e filtros por editoria e fonte.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,700&display=swap">
+<style>
+/* VOICE sóbrio, institucional, de escritório de advocacia
+   IDEA a área "Conhecimento Jurídico" de um grande escritório, aplicada a notícias agregadas
+   PICTURE faixa marinho com o título + pauta em destaque; cartões com painel tipográfico no lugar da foto
+   COLOUR branco, marinho #093145, ardósia #3D6579, cinza #D2D8DA, vinho #9A2618, coral #CE5949 no rodapé
+   TYPE Source Serif 4 (no lugar da Capitolium) + Figtree (no lugar da Proxima Nova)
+   LAYOUT container 1110px; 3 colunas acima de 1180px, 2 até 768px, 1 abaixo; menu em gaveta à direita */
+:root{color-scheme:light;--nav:#093145;--txt:#3D6579;--cin:#D2D8DA;--cla:#F4F6F7;--vin:#9A2618;--cor:#CE5949;--serif:"Source Serif 4",Georgia,serif;--sans:Figtree,"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:#fff}
+body{font:16px/1.6 var(--sans);color:var(--txt);overflow-x:clip}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--cor);outline-offset:3px}
+.container{max-width:1110px;margin:0 auto;padding:0 30px}
+@media(max-width:767px){.container{padding:0 20px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header.topo{position:fixed;inset:0 0 auto;z-index:30;padding:24px 0;transition:background .2s,padding .2s}
+header.topo.sol{background:rgba(255,255,255,.85);backdrop-filter:blur(6px);padding:16px 0;box-shadow:0 1px 0 var(--cin)}
+.topo .container{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.marca{font:700 24px/1 var(--serif);color:#fff;letter-spacing:-.01em;display:flex;align-items:baseline;gap:8px;transition:color .2s}
+.marca small{font:600 12px var(--sans);opacity:.8}
+.sol .marca{color:var(--nav)}
+.acoes{display:flex;align-items:center;gap:32px}
+.ico-btn{background:none;border:0;padding:8px;margin:-8px;cursor:pointer;color:#fff;display:flex;transition:color .2s}
+.sol .ico-btn{color:var(--nav)}
+.burger{display:block;width:33px}
+.burger i{display:block;height:3px;border-radius:3px;background:var(--cla);margin-bottom:7px;transition:background .2s}
+.burger i:nth-child(1){width:33px}.burger i:nth-child(2){width:19px;margin-left:14px}.burger i:nth-child(3){width:28px;margin-left:5px;margin-bottom:0}
+.sol .burger i{background:#2E5061}
+</style>
+<header class="topo" id="topo"><div class="container">
+  <a href="#inicio" class="marca">Radar Tributário <small>notícias</small></a>
+  <div class="acoes">
+    <button class="ico-btn" id="abrirBusca" aria-label="Buscar"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 6 6"/></svg></button>
+    <button class="ico-btn burger" id="abrirMenu" aria-label="Abrir menu"><i></i><i></i><i></i></button>
+  </div>
+</div></header>
+
+<style>
+.hero{background:var(--nav);color:#fff;padding:170px 0 64px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 46px,rgba(255,255,255,.035) 46px 47px);pointer-events:none}
+.hero .container{position:relative;z-index:1}
+.hero h1{font:400 40px/1.25 var(--serif);margin:0 0 24px;color:#fff}
+.hero p{font-size:20px;line-height:1.5;margin:0 0 28px;max-width:640px}
+.hero .amostra{font-size:14px;opacity:.75;margin:0}
+.abas{display:flex;gap:28px;margin-top:40px;border-top:1px solid rgba(255,255,255,.18);padding-top:18px;overflow-x:auto;scrollbar-width:none}
+.abas button{flex:none;background:none;border:0;padding:6px 0;color:#C9D4D9;cursor:pointer;font-size:16px;border-bottom:2px solid transparent}
+.abas button:hover{color:#fff}
+.abas button[aria-pressed=true]{color:#fff;font-weight:700;border-bottom-color:var(--cor)}
+@media(max-width:767px){.hero{padding:120px 0 40px}.hero h1{font-size:32px}.hero p{font-size:18px}}
+</style>
+<section class="hero" id="inicio"><div class="container">
+  <h1>Notícias Tributárias</h1>
+  <p>Reforma tributária, STF, STJ, CARF e legislação, reunidos de várias fontes. Quando mais de um site dá o mesmo fato, ele aparece uma vez só, com todas as fontes.</p>
+  <p class="amostra" id="amostraTxt" hidden>Protótipo com 20 matérias reais (março a 10/12/2026). Os resumos foram escritos para a demonstração e cada título leva à matéria original.</p>
+  <nav class="abas" id="abas" aria-label="Editorias"></nav>
+</div></section>
+
+<style>
+.filtros{padding:48px 0 0}
+.filtros .linha{display:grid;grid-template-columns:minmax(0,1fr) repeat(2,minmax(0,220px));gap:28px;align-items:end}
+.busca{position:relative}
+.busca input{width:100%;height:50px;border:0;background:var(--cla);padding:0 28px 0 54px;font-size:16px;color:var(--nav)}
+.busca input::placeholder{color:#7F98A4}
+.busca svg{position:absolute;left:22px;top:15px;color:var(--nav)}
+.sel{appearance:none;-webkit-appearance:none;width:100%;height:39px;border:0;border-bottom:1px solid var(--nav);background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' fill='none' stroke='%239A2618' stroke-width='2'%3E%3Cpath d='m1 1 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 4px top 8px;padding:0 28px 16px 12px;font-size:16px;color:var(--nav);cursor:pointer;border-radius:0}
+.marcar{display:flex;gap:10px;align-items:center;margin-top:20px;font-size:15px;color:var(--nav);cursor:pointer;width:max-content}
+.marcar input{width:18px;height:18px;accent-color:var(--nav)}
+@media(max-width:900px){.filtros .linha{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.busca{grid-column:1/-1}}
+@media(max-width:480px){.filtros .linha{grid-template-columns:minmax(0,1fr);gap:18px}}
+</style>
+<section class="filtros" id="filtros"><div class="container">
+  <div class="linha">
+    <label class="busca"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 6 6"/></svg>
+      <input type="search" id="busca" placeholder="Buscar por tema, norma ou processo: ITBI, Tema 1.348, devedor contumaz…" aria-label="Buscar"></label>
+    <select class="sel" id="fonte" aria-label="Fonte"><option value="">Todas as fontes</option></select>
+    <select class="sel" id="tipo" aria-label="Tipo"><option value="">Notícias e artigos</option><option value="noticia">Só notícias</option><option value="artigo">Só artigos</option></select>
+  </div>
+  <label class="marcar"><input type="checkbox" id="multi"> Só fatos noticiados por 2 ou mais fontes</label>
+</div></section>
+
+<style>
+.secao{padding:56px 0 0}
+.secao h2{font:400 36px/1.25 var(--serif);color:var(--nav);margin:0 0 36px}
+.destaque{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;padding-bottom:56px;border-bottom:1px solid var(--cin)}
+.destaque .painel{align-self:start;min-height:400px;background:var(--nav);color:#fff;padding:32px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.destaque .painel::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 30px,rgba(255,255,255,.04) 30px 31px)}
+.destaque .painel>*{position:relative;z-index:1}
+.destaque .painel .cit{font:700 clamp(28px,3.4vw,40px)/1.1 var(--serif)}
+.destaque .painel .nf{font-size:15px;display:flex;flex-direction:column;gap:6px}
+.destaque .painel .nf b{font:400 64px/1 var(--serif)}
+.destaque h3{font:700 clamp(26px,2.8vw,32px)/1.2 var(--serif);color:var(--nav);margin:22px 0 16px}
+.destaque h3 a:hover{text-decoration:underline;text-decoration-thickness:1px}
+.destaque p.res{margin:0 0 20px;line-height:1.5}
+.cob{list-style:none;margin:0 0 24px;padding:0;border-top:1px solid var(--cin)}
+.cob li{display:grid;grid-template-columns:9em minmax(0,1fr) auto;gap:14px;padding:10px 0;border-bottom:1px solid var(--cin);font-size:15px;line-height:1.4;align-items:baseline}
+.cob b{color:var(--nav);font-weight:700}
+.cob a{color:var(--nav)}.cob a:hover{text-decoration:underline}
+.cob time{font-size:14px;white-space:nowrap}
+.cob .cat{display:block;font-size:12px;font-weight:400;color:var(--txt)}
+@media(max-width:900px){.destaque{grid-template-columns:minmax(0,1fr)}.destaque .painel{min-height:220px;position:static}}
+@media(max-width:600px){.cob li{grid-template-columns:minmax(0,1fr) auto}.cob b{grid-column:1/-1}}
+</style>
+<section class="secao" id="secDestaque"><div class="container">
+  <h2>Em destaque</h2>
+  <div class="destaque" id="destaque"></div>
+</div></section>
+
+<style>
+.grade{display:flex;flex-wrap:wrap;margin:0 -20px}
+.card{width:33.333%;padding:0 20px 68px;margin-bottom:68px;border-bottom:1px solid var(--cin);position:relative;display:flex;flex-direction:column}
+.card .dentro{padding-right:40px;display:flex;flex-direction:column;flex:1}
+@media(max-width:1180px){.card{width:50%}}
+@media(max-width:767px){.card{width:100%;padding-bottom:44px;margin-bottom:44px}.card .dentro{padding-right:0}}
+.cab{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tag{display:inline-flex;align-items:center;height:30px;padding:0 12px;background:var(--txt);color:#fff;font-size:14px;font-weight:600;white-space:nowrap}
+.tag.rt{background:var(--nav)}
+.tag.art{background:transparent;color:var(--txt);box-shadow:inset 0 0 0 1px var(--cin)}
+.cab time{font-size:14px;white-space:nowrap}
+.miolo{height:192px;background:var(--cin);margin-bottom:24px;padding:20px 22px;display:flex;flex-direction:column;justify-content:space-between;color:var(--nav);position:relative;overflow:hidden}
+.miolo::before{content:"";position:absolute;right:-30px;bottom:-30px;width:150px;height:150px;border:1px solid rgba(9,49,69,.16);border-radius:50%}
+.miolo::after{content:"";position:absolute;right:10px;bottom:10px;width:70px;height:70px;border:1px solid rgba(9,49,69,.16);border-radius:50%}
+.miolo .cit{font:700 26px/1.12 var(--serif);position:relative;z-index:1}
+.miolo .ed{font:400 22px/1.2 var(--serif);opacity:.85}
+.miolo .pe{display:flex;justify-content:space-between;gap:10px;position:relative;z-index:1;font-size:14px;font-weight:600}
+.miolo .rf{background:var(--nav);color:#fff;padding:2px 8px;font-size:12px;white-space:nowrap}
+.card h3{font:700 22px/1.25 var(--serif);color:var(--nav);margin:0 0 16px}
+.card h3 a:hover{text-decoration:underline;text-decoration-thickness:1px}
+.card p{margin:0 0 20px;line-height:1.5}
+.fontes{font-size:14px;margin:auto 0 18px;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center}
+.fontes .lnk{background:none;border:0;padding:4px 0;color:var(--vin);font-weight:700;cursor:pointer;font-size:14px}
+.fontes .lnk:hover{text-decoration:underline}
+.seta{display:inline-flex;align-items:center;height:40px;padding:0 24px 0 64px;position:relative;font-size:14px;font-weight:700;line-height:1;color:var(--nav);align-self:flex-start;transition:padding .3s}
+.seta::before{content:"";position:absolute;left:0;top:50%;width:44px;height:1px;background:var(--nav);transition:width .3s}
+.seta::after{content:"";position:absolute;left:38px;top:calc(50% - 4px);width:7px;height:7px;border-top:1px solid var(--nav);border-right:1px solid var(--nav);transform:rotate(45deg);transition:left .3s}
+.seta:hover{padding-left:76px}.seta:hover::before{width:56px}.seta:hover::after{left:50px}
+.vermais{display:flex;justify-content:center;margin:-20px 0 20px}
+.vermais button{background:none;border:0;font-size:18px;font-weight:700;color:var(--vin);cursor:pointer;padding:12px 8px;display:flex;align-items:center;gap:10px}
+.vermais button:hover{text-decoration:underline}
+.vazio{padding:20px 0 60px;font-size:18px;color:var(--nav)}
+.vazio button{margin-left:8px;background:none;border:0;color:var(--vin);font-weight:700;cursor:pointer;font-size:18px}
+</style>
+<section class="secao" id="secNoticias"><div class="container">
+  <h2 id="tituloLista">Últimas notícias</h2>
+  <div class="grade" id="grade"></div>
+  <div class="vermais" id="vermais" hidden><button id="btnMais">Ver mais <svg width="14" height="9" fill="none" stroke="currentColor" stroke-width="2"><path d="m1 1 6 6 6-6"/></svg></button></div>
+</div></section>
+
+<style>
+.doss{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:28px;padding-bottom:72px}
+.dos{border-top:3px solid var(--nav);padding-top:20px;display:flex;flex-direction:column}
+.dos .tipo{font-size:14px;font-weight:600}
+.dos h3{font:700 26px/1.15 var(--serif);color:var(--nav);margin:6px 0 4px}
+.dos .per{font-size:14px;margin-bottom:14px}
+.dos ol{margin:0 0 18px;padding:0;list-style:none;border-left:1px solid var(--cin)}
+.dos li{position:relative;padding:0 0 12px 18px;font-size:15px;line-height:1.4;color:var(--nav)}
+.dos li::before{content:"";position:absolute;left:-4px;top:7px;width:7px;height:7px;border-radius:50%;background:var(--vin)}
+.dos li time{display:block;font-size:13px;color:var(--txt)}
+.dos button.seta{background:none;border:0;cursor:pointer;margin-top:auto}
+</style>
+<section class="secao" id="secDossies"><div class="container">
+  <h2>Dossiês</h2>
+  <div class="doss" id="doss"></div>
+</div></section>
+
+<style>
+footer{background:var(--nav);color:#fff;padding:68px 0 36px}
+.rod1{display:flex;align-items:center;gap:60px;margin-bottom:36px;flex-wrap:wrap}
+.rod1 .marca{color:#fff}
+.social{display:flex;gap:40px;list-style:none;margin:0;padding:0}
+.social a{color:#fff;display:flex;opacity:.9}.social a:hover{opacity:1}
+.rod2{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-bottom:36px;font-size:14px;line-height:1.5}
+.rod2 strong{display:block;margin-bottom:6px}
+.rod2 p{margin:0}
+.rod3{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12px;border-top:1px solid rgba(255,255,255,.14);padding-top:20px}
+.rod3 a{color:var(--cor)}.rod3 a:hover{text-decoration:underline}
+.rod3 nav{display:flex;gap:28px}
+@media(max-width:900px){.rod2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.rod2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer><div class="container">
+  <div class="rod1">
+    <span class="marca">Radar Tributário</span>
+    <ul class="social">
+      <li><a href="#" aria-label="E-mail"><svg width="24" height="18" viewBox="0 0 24 18" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="1" y="1" width="22" height="16" rx="1"/><path d="m1 2 11 8 11-8"/></svg></a></li>
+      <li><a href="#" aria-label="LinkedIn"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2.1 1.4-2.1 2.8V21h-4z"/></svg></a></li>
+      <li><a href="#" aria-label="YouTube"><svg width="26" height="18" viewBox="0 0 26 18" fill="currentColor"><path d="M25.4 2.8A3.2 3.2 0 0 0 23.2.5C21.2 0 13 0 13 0S4.8 0 2.8.5A3.2 3.2 0 0 0 .6 2.8C0 4.8 0 9 0 9s0 4.2.6 6.2a3.2 3.2 0 0 0 2.2 2.3C4.8 18 13 18 13 18s8.2 0 10.2-.5a3.2 3.2 0 0 0 2.2-2.3C26 13.2 26 9 26 9s0-4.2-.6-6.2ZM10.4 12.8V5.2L17.2 9Z"/></svg></a></li>
+    </ul>
+  </div>
+  <div class="rod2">
+    <div><strong>Editorias</strong><p>Reforma tributária<br>STF e STJ<br>Contencioso administrativo<br>Legislativo<br>Normas e Fisco</p></div>
+    <div><strong>Fontes acompanhadas</strong><p id="listaFontes"></p></div>
+    <div><strong>Atualização</strong><p id="atual"></p></div>
+    <div><strong>Sobre o conteúdo</strong><p>Aqui ficam só título, resumo curto e link. A matéria completa, inclusive a exclusiva para assinantes, continua no site que a publicou.</p></div>
+  </div>
+  <div class="rod3">
+    <p style="margin:0">Radar Tributário · projeto pessoal de acompanhamento de notícias.</p>
+    <nav><a href="#">Política de privacidade</a><a href="#">Sobre as fontes</a></nav>
+  </div>
+</div></footer>
+
+<style>
+.veu{position:fixed;inset:0;background:rgba(9,49,69,.4);z-index:40;opacity:0;pointer-events:none;transition:opacity .3s}
+.veu.on{opacity:1;pointer-events:auto}
+.gaveta{position:fixed;top:0;right:0;bottom:0;width:min(620px,100%);background:#fff;z-index:50;padding:120px 110px 50px;overflow-y:auto;transform:translateX(100%);transition:transform .4s ease-in-out;box-shadow:-1px 0 0 var(--cin)}
+.gaveta.on{transform:none}
+.fechar{position:absolute;top:28px;right:32px;background:none;border:0;padding:10px;cursor:pointer;color:var(--nav)}
+.menu{list-style:none;margin:0;padding:0}
+.menu>li{margin-bottom:28px}
+.menu a,.menu button.item{display:flex;align-items:center;gap:20px;color:var(--nav);font-size:16px;background:none;border:0;padding:0;cursor:pointer;width:100%;text-align:left}
+.menu a:hover,.menu button.item:hover,.menu .ativo>.item{color:var(--vin)}
+.menu .ativo>.item{font-weight:700}
+.menu svg.i{flex:none;width:24px;height:24px;color:var(--nav)}
+.menu .chev{margin-left:-8px;transition:transform .2s}
+.menu .aberto .chev{transform:rotate(180deg)}
+.menu ul{list-style:none;margin:14px 0 0 44px;padding:0;display:none}
+.menu .aberto ul{display:block}
+.menu ul li{margin:12px 0}
+.menu ul a{color:var(--nav)}
+.gaveta h3{font:400 32px/1.2 var(--serif);color:var(--nav);margin:0 0 6px}
+.gaveta .sub{font-size:15px;margin:0 0 28px}
+.gaveta .lin{list-style:none;margin:0;padding:0 0 0 22px;border-left:1px solid var(--cin)}
+.gaveta .lin li{position:relative;padding:0 0 24px}
+.gaveta .lin li::before{content:"";position:absolute;left:-27px;top:6px;width:9px;height:9px;border-radius:50%;background:#fff;border:1px solid var(--vin)}
+.gaveta .lin time,.gaveta .lin small{display:block;font-size:14px}
+.gaveta .lin a{font:700 19px/1.3 var(--serif);color:var(--nav);display:block;margin:2px 0}
+.gaveta .lin a:hover{text-decoration:underline}
+@media(max-width:767px){.gaveta{padding:100px 28px 40px}.fechar{right:16px;top:20px}}
+</style>
+<div class="veu" id="veu"></div>
+<aside class="gaveta" id="gMenu" aria-label="Menu" aria-hidden="true">
+  <button class="fechar" data-fechar aria-label="Fechar"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 2l18 18M20 2 2 20"/></svg></button>
+  <ul class="menu" id="menu"></ul>
+</aside>
+<aside class="gaveta" id="gPainel" aria-label="Detalhes" aria-hidden="true">
+  <button class="fechar" data-fechar aria-label="Fechar"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 2l18 18M20 2 2 20"/></svg></button>
+  <div id="painelConteudo"></div>
+</aside>
+
+<script id="dados" type="application/json">{"gerado_em": "2026-12-14T15:51:29.175108+00:00", "amostra": false, "fontes": ["Agência Câmara", "Agência Senado", "Conjur", "JOTA", "Migalhas", "Migalhas de Peso", "Ministério da Fazenda", "Receita Federal"], "pautas": [{"id": "3c9372596b", "tipo": "noticia", "titulo": "Texto aprovado da PEC do ajuste fiscal permite doação de empresas a campanhas eleitorais", "resumo": "Inclusão do tema na proposta gerou debate entre parlamentares", "editoria": "Legislativo", "reforma": false, "citacoes": [], "data": "2026-12-14T15:51:29.160069+00:00", "atualizada": "2026-12-14T15:51:29.160069+00:00", "n_fontes": 1, "itens": [{"fonte": "Agência Câmara", "categoria": "oficial", "titulo": "Texto aprovado da PEC do ajuste fiscal permite doação de empresas a campanhas eleitorais", "url": "https://www.camara.leg.br/noticias/1328940-texto-aprovado-da-pec-do-ajuste-fiscal-permite-doacao-de-empresas-a-campanhas-eleitorais", "data": "2026-12-14T15:51:29.160069+00:00"}]}, {"id": "e927101059", "tipo": "noticia", "titulo": "Receita Federal divulga comunicado sobre Cashback Desconto da Contribuição sobre Bens e Serviços (CBS)", "resumo": "Documento divulga orientações operacionais para implementação da devolução personalizada da CBS, na modalidade Cashback Desconto, pelos prestadores de serviços de fornecimento domiciliar de energia elétrica, abastecimento de água, esgotamento sanitário, gás canalizado e telecomunicações", "editoria": "Normas e Fisco", "reforma": true, "citacoes": [], "data": "2026-12-14T15:50:48.143663+00:00", "atualizada": "2026-12-14T15:50:48.143663+00:00", "n_fontes": 1, "itens": [{"fonte": "Ministério da Fazenda", "categoria": "oficial", "titulo": "Receita Federal divulga comunicado sobre Cashback Desconto da Contribuição sobre Bens e Serviços (CBS)", "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-comunicado-sobre-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs", "data": "2026-12-14T15:50:48.143663+00:00"}]}, {"id": "889130bbbf", "tipo": "noticia", "titulo": "Ministério da Fazenda e Banco Mundial avançam no desenho de leilões de até R$ 18,3 bilhões em créditos fiscais para hidrogênio de baixo carbono", "resumo": "O próximo marco concreto será a elaboração do edital do leilão e de seus elementos, que estarão sob Consulta Pública no primeiro semestre de 2027", "editoria": "Mercado e setores", "reforma": false, "citacoes": [], "data": "2026-12-14T15:50:48.143663+00:00", "atualizada": "2026-12-14T15:50:48.143663+00:00", "n_fontes": 1, "itens": [{"fonte": "Ministério da Fazenda", "categoria": "oficial", "titulo": "Ministério da Fazenda e Banco Mundial avançam no desenho de leilões de até R$ 18,3 bilhões em créditos fiscais para hidrogênio de baixo carbono", "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-e-banco-mundial-avancam-no-desenho-de-leiloes-de-ate-r-18-3-bilhoes-em-creditos-fiscais-para-hidrogenio-de-baixo-carbono", "data": "2026-12-14T15:50:48.143663+00:00"}]}, {"id": "616599cb80", "tipo": "noticia", "titulo": "Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos", "resumo": "Ato Conjunto reúne em um único normativo as regras relativas a 18 documentos fiscais eletrônicos, preserva as bases do trabalho de adaptação já realizado pelas empresas e amplia a segurança jurídica para a implementação da Reforma Tributária do Consumo", "editoria": "Normas e Fisco", "reforma": true, "citacoes": [], "data": "2026-12-14T15:50:48.143663+00:00", "atualizada": "2026-12-14T15:50:48.143663+00:00", "n_fontes": 1, "itens": [{"fonte": "Ministério da Fazenda", "categoria": "oficial", "titulo": "Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos", "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos", "data": "2026-12-14T15:50:48.143663+00:00"}]}, {"id": "eeb749aa4b", "tipo": "noticia", "titulo": "Liberadas novas APIs para Apuração de CBS", "resumo": "Soluções para consulta de dados e emissão de DARF relativas a apuração de CBS já podem ser acessadas", "editoria": "Mercado e setores", "reforma": true, "citacoes": [], "data": "2026-12-14T15:50:48.143663+00:00", "atualizada": "2026-12-14T15:50:48.143663+00:00", "n_fontes": 1, "itens": [{"fonte": "Ministério da Fazenda", "categoria": "oficial", "titulo": "Liberadas novas APIs para Apuração de CBS", "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-libera-novas-apis-para-consulta-de-dados-e-emissao-de-darf-relativas-a-apuracao-da-cbs", "data": "2026-12-14T15:50:48.143663+00:00"}]}, {"id": "73fa0443ce", "tipo": "noticia", "titulo": "Receita Federal, BID e USP lançam obra sobre Sigilo Fiscal e Transparência", "resumo": "Publicação, dividida em dois volumes, está disponível na internet para ser baixada gratuitamente", "editoria": "Normas e Fisco", "reforma": false, "citacoes": [], "data": "2026-12-14T15:50:48.143663+00:00", "atualizada": "2026-12-14T15:50:48.143663+00:00", "n_fontes": 1, "itens": [{"fonte": "Ministério da Fazenda", "categoria": "oficial", "titulo": "Receita Federal, BID e USP lançam obra sobre Sigilo Fiscal e Transparência", "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-bid-e-usp-lancam-obra-sobre-sigilo-fiscal-e-transparencia", "data": "2026-12-14T15:50:48.143663+00:00"}]}, {"id": "d7c3a27d42", "tipo": "noticia", "titulo": "Ministério da Fazenda discute como a Transformação Ecológica contribui para a sustentabilidade das contas públicas", "resumo": "Mesa técnica reunirá especialistas em Brasília, nesta quinta (10/12), para discutir a mobilização de novos recursos, o aperfeiçoamento dos instrumentos já existentes e a contribuição da Transformação Ecológica para o equilíbrio fiscal", "editoria": "Mercado e setores", "reforma": false, "citacoes": [], "data": "2026-12-14T15:50:48.143663+00:00", "atualizada": "2026-12-14T15:50:48.143663+00:00", "n_fontes": 1, "itens": [{"fonte": "Ministério da Fazenda", "categoria": "oficial", "titulo": "Ministério da Fazenda discute como a Transformação Ecológica contribui para a sustentabilidade das contas públicas", "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-discute-como-a-transformacao-ecologica-contribui-para-a-sustentabilidade-das-contas-publicas", "data": "2026-12-14T15:50:48.143663+00:00"}]}, {"id": "f48b48d6cd", "tipo": "noticia", "titulo": "Painel Receita conquista 1º lugar no 31º Prêmio Tesouro Nacional", "resumo": "Solução da Receita Federal que transforma dados declarados em inteligência de negócios para as empresas venceu a categoria Soluções em Gestão Fiscal", "editoria": "Normas e Fisco", "reforma": false, "citacoes": [], "data": "2026-12-14T15:50:48.143663+00:00", "atualizada": "2026-12-14T15:50:48.143663+00:00", "n_fontes": 1, "itens": [{"fonte": "Ministério da Fazenda", "categoria": "oficial", "titulo": "Painel Receita conquista 1º lugar no 31º Prêmio Tesouro Nacional", "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/painel-receita-conquista-1o-lugar-no-31o-premio-tesouro-nacional", "data": "2026-12-14T15:50:48.143663+00:00"}]}, {"id": "3fb70a72e1", "tipo": "noticia", "titulo": "Receita Federal prorroga até domingo consulta pública sobre a regulamentação da tributação das altas rendas e dos lucros e dividendos", "resumo": "As contribuições poderão ser encaminhadas até domingo (13/12)", "editoria": "Normas e Fisco", "reforma": false, "citacoes": [], "data": "2026-12-14T15:50:48.143663+00:00", "atualizada": "2026-12-14T15:50:48.143663+00:00", "n_fontes": 1, "itens": [{"fonte": "Ministério da Fazenda", "categoria": "oficial", "titulo": "Receita Federal prorroga até domingo consulta pública sobre a regulamentação da tributação das altas rendas e dos lucros e dividendos", "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-ate-domingo-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos", "data": "2026-12-14T15:50:48.143663+00:00"}]}, {"id": "03e6bcdc76", "tipo": "noticia", "titulo": "Receita prorroga consulta pública sobre produtos da Zona Franca para definição das alíquotas do IPI", "resumo": "Prazo inicial de 9 de dezembro foi estendido para 14 de dezembro, segunda-feira próxima", "editoria": "Mercado e setores", "reforma": false, "citacoes": [], "data": "2026-12-14T15:50:48.143663+00:00", "atualizada": "2026-12-14T15:50:48.143663+00:00", "n_fontes": 1, "itens": [{"fonte": "Ministério da Fazenda", "categoria": "oficial", "titulo": "Receita prorroga consulta pública sobre produtos da Zona Franca para definição das alíquotas do IPI", "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-prorroga-consulta-publica-sobre-produtos-da-zona-franca-para-definicao-das-aliquotas-do-ipi", "data": "2026-12-14T15:50:48.143663+00:00"}]}, {"id": "4c0c4363c3", "tipo": "noticia", "titulo": "Receita Federal amplia opções de negociação e simplifica procedimentos da transação tributária", "resumo": "Novas medidas trazem mais flexibilidade para quitar débitos e regularizar a situação fiscal, ampliam o alcance da negociação e fortalecem a segurança dos acordos", "editoria": "Normas e Fisco", "reforma": false, "citacoes": [], "data": "2026-12-14T15:50:48.143663+00:00", "atualizada": "2026-12-14T15:50:48.143663+00:00", "n_fontes": 1, "itens": [{"fonte": "Ministério da Fazenda", "categoria": "oficial", "titulo": "Receita Federal amplia opções de negociação e simplifica procedimentos da transação tributária", "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-opcoes-de-negociacao-e-simplifica-procedimentos-da-transacao-tributaria", "data": "2026-12-14T15:50:48.143663+00:00"}]}, {"id": "01a27fd4f4", "tipo": "noticia", "titulo": "Receita Federal reúne influenciadores digitais para esclarecer a Reforma Tributária", "resumo": "Em Brasília, o secretário Robinson Barreirinhas e o assessor do ministro da Fazenda João Nobre apresentaram a criadores de conteúdo os efeitos esperados da Reforma, como cashback de cerca de R$ 10 bilhões para a população de baixa renda, simplificação de cadastros e desoneração da indústria", "editoria": "Normas e Fisco", "reforma": true, "citacoes": [], "data": "2026-12-14T15:50:48.143663+00:00", "atualizada": "2026-12-14T15:50:48.143663+00:00", "n_fontes": 1, "itens": [{"fonte": "Ministério da Fazenda", "categoria": "oficial", "titulo": "Receita Federal reúne influenciadores digitais para esclarecer a Reforma Tributária", "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-reune-influenciadores-digitais-para-esclarecer-a-reforma-tributaria", "data": "2026-12-14T15:50:48.143663+00:00"}]}, {"id": "930f1119cc", "tipo": "noticia", "titulo": "Receita Federal padroniza procedimentos para habilitação a regimes especiais e benefícios fiscais", "resumo": "A nova regra foi introduzida na semana passada pela Instrução Normativa RFB nº 2.352/2026", "editoria": "Normas e Fisco", "reforma": false, "citacoes": [], "data": "2026-12-14T15:50:48.143663+00:00", "atualizada": "2026-12-14T15:50:48.143663+00:00", "n_fontes": 1, "itens": [{"fonte": "Ministério da Fazenda", "categoria": "oficial", "titulo": "Receita Federal padroniza procedimentos para habilitação a regimes especiais e benefícios fiscais", "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-padroniza-procedimentos-para-habilitacao-a-regimes-especiais-e-beneficios-fiscais", "data": "2026-12-14T15:50:48.143663+00:00"}]}, {"id": "fd58ae2e0b", "tipo": "noticia", "titulo": "Nota fiscal de serviço nacional passa a ter novo modelo com regras da reforma tributária", "resumo": "A partir desta segunda-feira, 7/12, a NFS-e inclui aluguéis e condomínios. Calculadora oficial faz a conta dos novos tributos", "editoria": "Mercado e setores", "reforma": true, "citacoes": [], "data": "2026-12-14T15:50:48.143663+00:00", "atualizada": "2026-12-14T15:50:48.143663+00:00", "n_fontes": 1, "itens": [{"fonte": "Ministério da Fazenda", "categoria": "oficial", "titulo": "Nota fiscal de serviço nacional passa a ter novo modelo com regras da reforma tributária", "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-passa-a-ter-novo-modelo-com-regras-da-reforma-tributaria", "data": "2026-12-14T15:50:48.143663+00:00"}]}, {"id": "385e359dd5", "tipo": "noticia", "titulo": "Receita Federal formaliza contratação da FGV para realização do concurso da Carreira Tributária e Aduaneira", "resumo": "Contrato prevê a organização do concurso público com 146 vagas para auditor fiscal e analista tributário; próxima etapa será a elaboração do edital e o planejamento das fases do concurso", "editoria": "Normas e Fisco", "reforma": false, "citacoes": [], "data": "2026-12-14T15:50:48.143663+00:00", "atualizada": "2026-12-14T15:50:48.143663+00:00", "n_fontes": 1, "itens": [{"fonte": "Ministério da Fazenda", "categoria": "oficial", "titulo": "Receita Federal formaliza contratação da FGV para realização do concurso da Carreira Tributária e Aduaneira", "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-formaliza-contratacao-da-fgv-para-realizacao-do-concurso-da-carreira-tributaria-e-aduaneira", "data": "2026-12-14T15:50:48.143663+00:00"}]}, {"id": "f01e389f75", "tipo": "noticia", "titulo": "Nova etapa de plano fiscal equilibra contas e amplia investimentos sem cortar direitos", "resumo": "Medidas combinam combate a fraudes e privilégios, redução de desperdícios e corte de 30% nas emendas parlamentares e no custeio administrativo em caso de aumento da dívida pública. Parte dos recursos liberados será destinada a investimentos para ampliar a produção e gerar empregos de qualidade", "editoria": "Mercado e setores", "reforma": false, "citacoes": [], "data": "2026-12-14T15:50:48.143663+00:00", "atualizada": "2026-12-14T15:50:48.143663+00:00", "n_fontes": 1, "itens": [{"fonte": "Ministério da Fazenda", "categoria": "oficial", "titulo": "Nova etapa de plano fiscal equilibra contas e amplia investimentos sem cortar direitos", "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nova-etapa-de-plano-fiscal-equilibra-contas-e-amplia-investimentos-sem-cortar-direitos", "data": "2026-12-14T15:50:48.143663+00:00"}]}, {"id": "2cfa82fe9d", "tipo": "noticia", "titulo": "Receita orienta contribuintes sobre direitos de sustentação oral ou retirada de pauta de processos em julgamento", "resumo": "Solicitação poderá ser feita apenas nos processos incluídos em sessões realizadas entre 20 de dezembro e 20 de janeiro", "editoria": "Mercado e setores", "reforma": false, "citacoes": [], "data": "2026-12-14T15:50:48.143663+00:00", "atualizada": "2026-12-14T15:50:48.143663+00:00", "n_fontes": 1, "itens": [{"fonte": "Ministério da Fazenda", "categoria": "oficial", "titulo": "Receita orienta contribuintes sobre direitos de sustentação oral ou retirada de pauta de processos em julgamento", "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-orienta-contribuintes-sobre-direitos-de-sustentacao-oral-ou-retirada-de-pauta-de-processos-em-julgamento", "data": "2026-12-14T15:50:48.143663+00:00"}]}, {"id": "eb4fc6f57e", "tipo": "noticia", "titulo": "Receita Federal atualiza o Perguntas e Respostas do Adicional da Contribuição Social sobre o Lucro Líquido", "resumo": "Nova versão da publicação incorpora esclarecimentos sobre a aplicação da Lei nº 15.079, de 2024, e da Instrução Normativa RFB nº 2.228, de 2024.", "editoria": "Normas e Fisco", "reforma": false, "citacoes": ["Lei 15.079"], "data": "2026-12-14T15:50:48.143663+00:00", "atualizada": "2026-12-14T15:50:48.143663+00:00", "n_fontes": 1, "itens": [{"fonte": "Ministério da Fazenda", "categoria": "oficial", "titulo": "Receita Federal atualiza o Perguntas e Respostas do Adicional da Contribuição Social sobre o Lucro Líquido", "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-atualiza-o-perguntas-e-respostas-do-adicional-da-contribuicao-social-sobre-o-lucro-liquido", "data": "2026-12-14T15:50:48.143663+00:00"}]}, {"id": "0e2ebaf94d", "tipo": "noticia", "titulo": "Ambiente de produção (Beta) da DeRE passou a receber nesta sexta-feira (4/12) os eventos mensais", "resumo": "Os contribuintes já podem transmitir, desde as 9h, os eventos relativos a novembro de 2026, com entrega até 15 de dezembro", "editoria": "Mercado e setores", "reforma": true, "citacoes": [], "data": "2026-12-14T15:50:48.143663+00:00", "atualizada": "2026-12-14T15:50:48.143663+00:00", "n_fontes": 1, "itens": [{"fonte": "Ministério da Fazenda", "categoria": "oficial", "titulo": "Ambiente de produção (Beta) da DeRE passou a receber nesta sexta-feira (4/12) os eventos mensais", "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/ambiente-de-producao-beta-da-dere-passou-a-receber-nesta-sexta-feira-4-12-os-eventos-mensais", "data": "2026-12-14T15:50:48.143663+00:00"}]}, {"id": "2d949b97b0", "tipo": "noticia", "titulo": "Kafka e a PEC 26/2026: quando a vítima passa a responder pelo erro do Estado", "resumo": "Os limites constitucionais do ajuste fiscal e a metamorfose da proteção previdenciária brasileira", "editoria": "Legislativo", "reforma": false, "citacoes": ["PEC 26/2026"], "data": "2026-12-14T15:00:33+00:00", "atualizada": "2026-12-14T15:00:33+00:00", "n_fontes": 1, "itens": [{"fonte": "JOTA", "categoria": "imprensa", "titulo": "Kafka e a PEC 26/2026: quando a vítima passa a responder pelo erro do Estado", "url": "https://www.jota.info/opiniao-e-analise/artigos/kafka-e-a-pec-26-2026-quando-a-vitima-passa-a-responder-pelo-erro-do-estado", "data": "2026-12-14T15:00:33+00:00"}]}, {"id": "7fdbe64180", "tipo": "noticia", "titulo": "Ação no STF cita noventena e pede adiamento da cobrança da CBS para março", "resumo": "Confederação Nacional de Serviços argumenta que prazo legal de 90 dias desde fixação da alíquota, na semana passada, não pode ser descumprido", "editoria": "STF", "reforma": true, "citacoes": [], "data": "2026-12-14T12:00:00+00:00", "atualizada": "2026-12-14T12:00:00+00:00", "n_fontes": 1, "itens": [{"fonte": "Conjur", "categoria": "imprensa", "titulo": "Ação no STF cita noventena e pede adiamento da cobrança da CBS para março", "url": "https://conjur.com.br/2026-dez-14/acao-no-stf-cita-noventena-e-pede-adiamento-da-cobranca-da-cbs-para-marco/", "data": "2026-12-14T12:00:00+00:00"}]}, {"id": "3486d17fdd", "tipo": "noticia", "titulo": "Taxação de big techs tem furos técnicos sobre quem e quanto será tributado", "resumo": "Especialistas ouvidos pela Conjur analisaram pontos do projeto de lei 6155/26, que prevê a criação de uma Cide-Digital", "editoria": "Legislativo", "reforma": false, "citacoes": ["Lei 6.155/2026"], "data": "2026-12-14T12:00:00+00:00", "atualizada": "2026-12-14T12:00:00+00:00", "n_fontes": 1, "itens": [{"fonte": "Conjur", "categoria": "imprensa", "titulo": "Taxação de big techs tem furos técnicos sobre quem e quanto será tributado", "url": "https://conjur.com.br/2026-dez-14/taxacao-de-big-techs-tem-furos-tecnicos-sobre-quem-e-quanto-sera-tributado/", "data": "2026-12-14T12:00:00+00:00"}]}, {"id": "8d10b1aeb3", "tipo": "noticia", "titulo": "Carf mantém cobrança bilionária de CSLL por estornos de superveniências de forma unânime", "resumo": "Itaú não incluiu valores referentes a contratos de arrendamento mercantil na base de cálculo da contribuição", "editoria": "Contencioso administrativo", "reforma": false, "citacoes": [], "data": "2026-12-14T09:47:46+00:00", "atualizada": "2026-12-14T09:47:46+00:00", "n_fontes": 1, "itens": [{"fonte": "JOTA", "categoria": "imprensa", "titulo": "Carf mantém cobrança bilionária de CSLL por estornos de superveniências de forma unânime", "url": "https://www.jota.info/tributos/carf-mantem-cobranca-bilionaria-de-csll-por-estornos-de-superveniencias-de-forma-unanime", "data": "2026-12-14T09:47:46+00:00"}]}, {"id": "a4d7dac257", "tipo": "noticia", "titulo": "14.dez.2026 STF dispensa identificação para consultar salários no MP Por unanimidade, ministros afastaram exigência do CNMP por considerar que ela dificultava o acesso à informação e poderia inibir a fiscalização dos gastos públicos.", "resumo": "Por unanimidade, ministros afastaram exigência do CNMP por considerar que ela dificultava o acesso à informação e poderia inibir a fiscalização dos gastos públicos.", "editoria": "STF", "reforma": false, "citacoes": [], "data": "2026-12-14T09:30:37-03:00", "atualizada": "2026-12-14T09:30:37-03:00", "n_fontes": 1, "itens": [{"fonte": "Migalhas", "categoria": "imprensa", "titulo": "14.dez.2026 STF dispensa identificação para consultar salários no MP Por unanimidade, ministros afastaram exigência do CNMP por considerar que ela dificultava o acesso à informação e poderia inibir a fiscalização dos gastos públicos.", "url": "https://www.migalhas.com.br/quentes/470437/stf-dispensa-identificacao-para-consultar-salarios-no-mp", "data": "2026-12-14T09:30:37-03:00"}]}, {"id": "d55020c958", "tipo": "noticia", "titulo": "Cide-Digital: um retrocesso na política tributária brasileira?", "resumo": "Nova contribuição tributa receita bruta, ignora prejuízo das empresas e abre brecha para retaliação dos EUA", "editoria": "Mercado e setores", "reforma": false, "citacoes": [], "data": "2026-12-14T08:20:58+00:00", "atualizada": "2026-12-14T08:20:58+00:00", "n_fontes": 1, "itens": [{"fonte": "JOTA", "categoria": "imprensa", "titulo": "Cide-Digital: um retrocesso na política tributária brasileira?", "url": "https://www.jota.info/opiniao-e-analise/artigos/cide-digital-um-retrocesso-na-politica-tributaria-brasileira", "data": "2026-12-14T08:20:58+00:00"}]}, {"id": "5330b0c6aa", "tipo": "noticia", "titulo": "Saúde digital e regionalização: caminhos para reduzir desigualdades no SUS do RS", "resumo": "Dados mostram telessaúde presente, porém dispersa, nos municípios gaúchos", "editoria": "Mercado e setores", "reforma": false, "citacoes": [], "data": "2026-12-14T08:15:12+00:00", "atualizada": "2026-12-14T08:15:12+00:00", "n_fontes": 1, "itens": [{"fonte": "JOTA", "categoria": "imprensa", "titulo": "Saúde digital e regionalização: caminhos para reduzir desigualdades no SUS do RS", "url": "https://www.jota.info/opiniao-e-analise/colunas/techsus/saude-digital-e-regionalizacao-caminhos-para-reduzir-desigualdades-no-sus-do-rs", "data": "2026-12-14T08:15:12+00:00"}]}, {"id": "d6668fd8a6", "tipo": "noticia", "titulo": "Reforma tributária: menos pressa, mais sensatez", "resumo": "A poucos dias da cobrança da CBS, alíquota indefinida expõe correria do governo e risco à segurança jurídica", "editoria": "Mercado e setores", "reforma": true, "citacoes": [], "data": "2026-12-14T08:10:43+00:00", "atualizada": "2026-12-14T08:10:43+00:00", "n_fontes": 1, "itens": [{"fonte": "JOTA", "categoria": "imprensa", "titulo": "Reforma tributária: menos pressa, mais sensatez", "url": "https://www.jota.info/opiniao-e-analise/artigos/reforma-tributaria-menos-pressa-mais-sensatez", "data": "2026-12-14T08:10:43+00:00"}]}, {"id": "1fe138e0be", "tipo": "noticia", "titulo": "Redata: um avanço para a infraestrutura digital e os próximos desafios", "resumo": "Regulamentação, ICMS e tarifas de importação são as próximas etapas para destravar o potencial do regime", "editoria": "Mercado e setores", "reforma": false, "citacoes": [], "data": "2026-12-14T08:00:34+00:00", "atualizada": "2026-12-14T08:00:34+00:00", "n_fontes": 1, "itens": [{"fonte": "JOTA", "categoria": "imprensa", "titulo": "Redata: um avanço para a infraestrutura digital e os próximos desafios", "url": "https://www.jota.info/opiniao-e-analise/artigos/redata-um-avanco-para-a-infraestrutura-digital-e-os-proximos-desafios", "data": "2026-12-14T08:00:34+00:00"}]}, {"id": "70034fef93", "tipo": "noticia", "titulo": "Reforma tributária: fúria arrecadatória e legitimidade democrática", "resumo": "Poder Público continua a promover alterações normativas destinadas à implantação de uma das mais profundas reformas tributárias", "editoria": "Mercado e setores", "reforma": true, "citacoes": [], "data": "2026-12-13T12:00:00+00:00", "atualizada": "2026-12-13T12:00:00+00:00", "n_fontes": 1, "itens": [{"fonte": "Conjur", "categoria": "imprensa", "titulo": "Reforma tributária: fúria arrecadatória e legitimidade democrática", "url": "https://conjur.com.br/2026-dez-13/reforma-tributaria-entre-a-furia-arrecadatoria-e-a-legitimidade-democratica/", "data": "2026-12-13T12:00:00+00:00"}]}, {"id": "96e92f06a5", "tipo": "noticia", "titulo": "Juízes e desembargadores ainda não sabem quem vai julgar os novos impostos", "resumo": "Juízes e desembargadores ainda não sabem quem vai os novos impostos", "editoria": "Mercado e setores", "reforma": false, "citacoes": [], "data": "2026-12-13T12:00:00+00:00", "atualizada": "2026-12-13T12:00:00+00:00", "n_fontes": 1, "itens": [{"fonte": "Conjur", "categoria": "imprensa", "titulo": "Juízes e desembargadores ainda não sabem quem vai julgar os novos impostos", "url": "https://conjur.com.br/2026-dez-13/2003305/", "data": "2026-12-13T12:00:00+00:00"}]}, {"id": "97dab14fa7", "tipo": "noticia", "titulo": "Cide-Digital entre taxa, imposto e contribuição", "resumo": "Senado aprovou a Proposta de Emenda à Constituição do ajuste fiscal e o Projeto de Lei 6.155/2026, que institui a Cide-Digital", "editoria": "Legislativo", "reforma": false, "citacoes": ["Lei 6.155/2026"], "data": "2026-12-13T12:00:00+00:00", "atualizada": "2026-12-13T12:00:00+00:00", "n_fontes": 1, "itens": [{"fonte": "Conjur", "categoria": "imprensa", "titulo": "Cide-Digital entre taxa, imposto e contribuição", "url": "https://conjur.com.br/2026-dez-13/cide-digital-entre-taxa-imposto-e-contribuicao/", "data": "2026-12-13T12:00:00+00:00"}]}, {"id": "aa88b9d918", "tipo": "noticia", "titulo": "Não cabe crédito de PIS e Cofins em insumos de alíquota zero, afirma STJ", "resumo": "Não é possível aproveitar créditos de PIS e Cofins na aquisição de insumos sujeitos à aliquota zero, segundo o STJ", "editoria": "STJ", "reforma": false, "citacoes": [], "data": "2026-12-11T12:00:00+00:00", "atualizada": "2026-12-13T10:20:40+00:00", "n_fontes": 2, "itens": [{"fonte": "Conjur", "categoria": "imprensa", "titulo": "Não cabe crédito de PIS e Cofins em insumos de alíquota zero, afirma STJ", "url": "https://conjur.com.br/2026-dez-11/nao-cabe-credito-de-pis-e-cofins-em-insumos-de-aliquota-zero-diz-stj/", "data": "2026-12-11T12:00:00+00:00"}, {"fonte": "JOTA", "categoria": "imprensa", "titulo": "STJ nega crédito de PIS/Cofins por insumos comprados com alíquota zero", "url": "https://www.jota.info/tributos/stj-nega-credito-de-pis-cofins-por-insumos-comprados-com-aliquota-zero", "data": "2026-12-13T10:20:40+00:00"}]}, {"id": "e05da45b7d", "tipo": "noticia", "titulo": "Uma República de controles ornamentais?", "resumo": "O paradoxo institucional de confiar ao fiscalizado a modulação dos poderes do fiscalizador", "editoria": "Mercado e setores", "reforma": false, "citacoes": [], "data": "2026-12-13T08:10:53+00:00", "atualizada": "2026-12-13T08:10:53+00:00", "n_fontes": 1, "itens": [{"fonte": "JOTA", "categoria": "imprensa", "titulo": "Uma República de controles ornamentais?", "url": "https://www.jota.info/opiniao-e-analise/artigos/uma-republica-de-controles-ornamentais", "data": "2026-12-13T08:10:53+00:00"}]}, {"id": "a6a4c326e3", "tipo": "noticia", "titulo": "Tema 816 do STF: da razão determinante ao ISS da construção civil", "resumo": "Exigência de produção própria e comercialização destacada como condição para dedução dos materiais confunde insumo com mercadoria revendida", "editoria": "STF", "reforma": false, "citacoes": ["Tema 816"], "data": "2026-12-12T12:00:00+00:00", "atualizada": "2026-12-12T12:00:00+00:00", "n_fontes": 1, "itens": [{"fonte": "Conjur", "categoria": "imprensa", "titulo": "Tema 816 do STF: da razão determinante ao ISS da construção civil", "url": "https://conjur.com.br/2026-dez-12/tema-816-do-stf-da-razao-determinante-ao-iss-da-construcao-civil/", "data": "2026-12-12T12:00:00+00:00"}]}, {"id": "88071a2733", "tipo": "noticia", "titulo": "Dino propõe ampliar regra fiscal para atos dos demais poderes e órgãos públicos", "resumo": "Ministro defende que regra alcance atos administrativos normativos editados pelo Legislativo e Judiciário e por órgãos autônomos", "editoria": "Mercado e setores", "reforma": false, "citacoes": [], "data": "2026-12-12T12:00:00+00:00", "atualizada": "2026-12-12T12:00:00+00:00", "n_fontes": 1, "itens": [{"fonte": "Conjur", "categoria": "imprensa", "titulo": "Dino propõe ampliar regra fiscal para atos dos demais poderes e órgãos públicos", "url": "https://conjur.com.br/2026-dez-12/dino-propoe-ampliar-regra-fiscal-para-atos-dos-demais-poderes-e-orgaos-publicos/", "data": "2026-12-12T12:00:00+00:00"}]}, {"id": "edb36fe2a6", "tipo": "noticia", "titulo": "A um mês da cobrança da CBS, competência judicial da reforma tributária segue indefinida", "resumo": "A um mês da cobrança da CBS, ainda não há uma definição sobre como será estruturado o contencioso judicial da reforma tributária do consumo", "editoria": "Mercado e setores", "reforma": true, "citacoes": [], "data": "2026-12-12T12:00:00+00:00", "atualizada": "2026-12-12T12:00:00+00:00", "n_fontes": 1, "itens": [{"fonte": "Conjur", "categoria": "imprensa", "titulo": "A um mês da cobrança da CBS, competência judicial da reforma tributária segue indefinida", "url": "https://conjur.com.br/2026-dez-12/a-um-mes-da-cobranca-da-cbs-competencia-judicial-da-reforma-tributaria-segue-indefinida/", "data": "2026-12-12T12:00:00+00:00"}]}, {"id": "9d0425c9d7", "tipo": "noticia", "titulo": "Tributação médica em 2026: avanços e novos entraves na equiparação hospitalar", "resumo": "Em um ano marcado pela implementação da reforma, com diversas regras novas, a tributação das clínicas médicas também foi alvo de mudanças", "editoria": "Mercado e setores", "reforma": false, "citacoes": [], "data": "2026-12-12T12:00:00+00:00", "atualizada": "2026-12-12T12:00:00+00:00", "n_fontes": 1, "itens": [{"fonte": "Conjur", "categoria": "imprensa", "titulo": "Tributação médica em 2026: avanços e novos entraves na equiparação hospitalar", "url": "https://conjur.com.br/2026-dez-12/tributacao-medica-em-2026-avancos-e-novos-entraves-na-equiparacao-hospitalar/", "data": "2026-12-12T12:00:00+00:00"}]}, {"id": "a76915a55c", "tipo": "artigo", "titulo": "Contratos à prova de futuro: Reforma tributária, IA, cibersegurança e novas jornadas", "resumo": "Por Denise de Araujo Berzin Reupke. Cláusulas de revisão e gestão de riscos ajudam empresas a preservar o equilíbrio econômico e a continuidade das relações comerciais.", "editoria": "Mercado e setores", "reforma": true, "citacoes": [], "data": "2026-12-11T17:45:32-03:00", "atualizada": "2026-12-11T17:45:32-03:00", "n_fontes": 1, "itens": [{"fonte": "Migalhas de Peso", "categoria": "analise", "titulo": "Contratos à prova de futuro: Reforma tributária, IA, cibersegurança e novas jornadas", "url": "https://www.migalhas.com.br/depeso/470373/contratos-a-prova-de-futuro-reforma-tributaria-ia-e-ciberseguranca", "data": "2026-12-11T17:45:32-03:00"}]}, {"id": "9c005c72e7", "tipo": "artigo", "titulo": "O projeto que falta ao mercado imobiliário", "resumo": "Por Maurício Bellucci, Franco Pasquali. A reforma tributária muda a equação econômica do mercado imobiliário, com efeitos que podem chegar ao bolso de quem compra ou aluga um imóvel.", "editoria": "Mercado e setores", "reforma": true, "citacoes": [], "data": "2026-12-11T17:25:39-03:00", "atualizada": "2026-12-11T17:25:39-03:00", "n_fontes": 1, "itens": [{"fonte": "Migalhas de Peso", "categoria": "analise", "titulo": "O projeto que falta ao mercado imobiliário", "url": "https://www.migalhas.com.br/depeso/470366/o-projeto-que-falta-ao-mercado-imobiliario", "data": "2026-12-11T17:25:39-03:00"}]}, {"id": "fefe074fa7", "tipo": "noticia", "titulo": "Ata notarial no lugar da perícia: inovação probatória no contencioso do IPTU", "resumo": "Prefeitura altera cadastro do imóvel, e o contribuinte, para desfazer o erro, precisa vencer a presunção de legitimidade do ato", "editoria": "Mercado e setores", "reforma": false, "citacoes": [], "data": "2026-12-11T12:00:00+00:00", "atualizada": "2026-12-11T12:00:00+00:00", "n_fontes": 1, "itens": [{"fonte": "Conjur", "categoria": "imprensa", "titulo": "Ata notarial no lugar da perícia: inovação probatória no contencioso do IPTU", "url": "https://conjur.com.br/2026-dez-11/ata-notarial-no-lugar-da-pericia-uma-inovacao-probatoria-no-contencioso-do-iptu/", "data": "2026-12-11T12:00:00+00:00"}]}, {"id": "08f62bf494", "tipo": "noticia", "titulo": "Verbas comerciais, Tema 1.412 do STJ e a CBS a partir de 2027", "resumo": "As verbas comerciais pagas por fornecedores a seus clientes estarão sujeitas à CBS e, na sequência, ao IBS?", "editoria": "STJ", "reforma": true, "citacoes": ["Tema 1.412"], "data": "2026-12-11T12:00:00+00:00", "atualizada": "2026-12-11T12:00:00+00:00", "n_fontes": 1, "itens": [{"fonte": "Conjur", "categoria": "imprensa", "titulo": "Verbas comerciais, Tema 1.412 do STJ e a CBS a partir de 2027", "url": "https://conjur.com.br/2026-dez-11/verbas-comerciais-tema-1-412-do-stj-e-a-cbs-a-partir-de-2027/", "data": "2026-12-11T12:00:00+00:00"}]}, {"id": "9dbfcee366", "tipo": "noticia", "titulo": "Cirurgias odontológicas são hospitalares para fins de tributação, diz STJ", "resumo": "Para 1ª Seção do STJ, procedimentos em clínicas são serviços hospitalares, de modo a permitir a redução das alíquotas de IRPJ e CSLL.", "editoria": "STJ", "reforma": false, "citacoes": [], "data": "2026-12-11T12:00:00+00:00", "atualizada": "2026-12-11T12:00:00+00:00", "n_fontes": 1, "itens": [{"fonte": "Conjur", "categoria": "imprensa", "titulo": "Cirurgias odontológicas são hospitalares para fins de tributação, diz STJ", "url": "https://conjur.com.br/2026-dez-11/cirurgias-odontologicas-sao-hospitalares-para-fins-de-tributacao-diz-stj/", "data": "2026-12-11T12:00:00+00:00"}]}, {"id": "ca1cf47beb", "tipo": "noticia", "titulo": "Questionável limitação da compensação cruzada da CBS pretendida pela Receita", "resumo": "Para compensação do CBS, Receita Federal tem dado indícios de que apenas saldos credores de PIS e Cofins poderão ser utilizados", "editoria": "Normas e Fisco", "reforma": true, "citacoes": [], "data": "2026-12-11T12:00:00+00:00", "atualizada": "2026-12-11T12:00:00+00:00", "n_fontes": 1, "itens": [{"fonte": "Conjur", "categoria": "imprensa", "titulo": "Questionável limitação da compensação cruzada da CBS pretendida pela Receita", "url": "https://conjur.com.br/2026-dez-11/questionavel-limitacao-da-compensacao-cruzada-da-cbs-pretendida-pela-receita/", "data": "2026-12-11T12:00:00+00:00"}]}, {"id": "638004655b", "tipo": "noticia", "titulo": "Reforma tributária e agronegócio: omissões que restam, ADI 8.053 e PLP 337/26", "resumo": "A poucos dias do início da cobrança integral da CBS, a reforma tributária do consumo ainda não está pronta para o agronegócio", "editoria": "Legislativo", "reforma": true, "citacoes": ["ADI 8.053", "PLP 337/2026"], "data": "2026-12-11T12:00:00+00:00", "atualizada": "2026-12-11T12:00:00+00:00", "n_fontes": 1, "itens": [{"fonte": "Conjur", "categoria": "imprensa", "titulo": "Reforma tributária e agronegócio: omissões que restam, ADI 8.053 e PLP 337/26", "url": "https://conjur.com.br/2026-dez-11/reforma-tributaria-e-agronegocio-as-omissoes-que-restam-a-adi-8053-e-o-plp-337-2026/", "data": "2026-12-11T12:00:00+00:00"}]}, {"id": "e9c94fe040", "tipo": "noticia", "titulo": "Receita Federal viabiliza destinação de mais de 7 mil itens para ações sociais da UFPE em parceria com a Seap", "resumo": "A Receita Federal e a Secretaria de Administração Penitenciária e Ressocialização de Pernambuco (Seap/PE) realizaram ontem (9) a destinação de mais de 7 mil itens à Universidade Federal de Pernambuco (UFPE), por meio do projeto Receita Cidadã e do programa Novos Passos.", "editoria": "Normas e Fisco", "reforma": false, "citacoes": [], "data": "2026-12-10T19:10:40+00:00", "atualizada": "2026-12-10T19:10:40+00:00", "n_fontes": 1, "itens": [{"fonte": "Receita Federal", "categoria": "oficial", "titulo": "Receita Federal viabiliza destinação de mais de 7 mil itens para ações sociais da UFPE em parceria com a Seap", "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-viabiliza-destinacao-de-mais-de-7-mil-itens-para-acoes-sociais-da-ufpe-em-parceria-com-a-seap", "data": "2026-12-10T19:10:40+00:00"}]}], "historico": [{"id": "08398f1e2c", "tipo": "noticia", "titulo": "Receita Federal disponibilizará a versão web da DITR 2026", "resumo": "Serviço permite preencher, transmitir, retificar e consultar a Declaração do Imposto sobre a Propriedade Territorial Rural de forma on-line.", "editoria": "Normas e Fisco", "reforma": false, "citacoes": [], "data": "2026-07-22T16:51:56+00:00", "atualizada": "2026-07-22T16:51:56+00:00", "n_fontes": 1, "itens": [{"fonte": "Receita Federal", "categoria": "oficial", "titulo": "Receita Federal disponibilizará a versão web da DITR 2026", "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-disponibilizara-a-versao-web-da-ditr-2026", "data": "2026-07-22T16:51:56+00:00"}]}, {"id": "246d24ac1d", "tipo": "noticia", "titulo": "Receita Federal informa parada programada do Sistema de Leilão Eletrônico", "resumo": "Serviço ficará indisponível no dia 23 de julho de 2026, das 6h às 16h, para implantação do CNPJ Alfanumérico", "editoria": "Normas e Fisco", "reforma": false, "citacoes": [], "data": "2026-07-20T19:54:16+00:00", "atualizada": "2026-07-20T19:54:16+00:00", "n_fontes": 1, "itens": [{"fonte": "Receita Federal", "categoria": "oficial", "titulo": "Receita Federal informa parada programada do Sistema de Leilão Eletrônico", "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-informa-parada-programada-do-sistema-de-leilao-eletronico", "data": "2026-07-20T19:54:16+00:00"}]}], "dossies": [{"chave": "lei 6155", "rotulo": "Lei 6.155/2026", "pautas": ["97dab14fa7", "3486d17fdd"]}]}</script>
+<script>
+function iniciar(D){
+const ED = ['STF','STJ','Contencioso administrativo','Legislativo','Normas e Fisco','Mercado e setores'];
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const dt = s => new Date(s);
+const tz = {timeZone:'America/Sao_Paulo'};
+const data = d => d.toLocaleDateString('pt-BR',{...tz,day:'2-digit',month:'2-digit',year:'numeric'});
+const curta = d => d.toLocaleDateString('pt-BR',{...tz,day:'2-digit',month:'2-digit'});
+const todas = [...D.pautas, ...(D.historico||[])];
+const porId = Object.fromEntries(todas.map(p => [p.id, p]));
+const fontesDe = p => [...new Set(p.itens.map(i => i.fonte))];
+const link = p => (p.itens.find(i => i.titulo === p.titulo) || p.itens[0]).url;
+const dossiesDe = p => D.dossies.filter(x => x.pautas.includes(p.id));
+const citPrincipal = p => p.citacoes.find(c => /Decreto|MP|Resolu|Tema|ADI|Portaria|Ato|PEC|PLP|RE|REsp/.test(c)) || p.citacoes[0] || '';
+const ref = D.pautas.length ? new Date(Math.max(...D.pautas.map(p => +dt(p.atualizada)))) : new Date();
+document.getElementById('amostraTxt').hidden = !D.amostra;
+const nfTxt = n => n + (n > 1 ? ' fontes' : ' fonte');
+
+/* ---------- menu lateral ---------- */
+const IC = {
+  casa:'<path d="M3 11 12 3l9 8v10H3z"/><path d="M9 21v-6h6v6"/>',
+  jornal:'<rect x="3" y="4" width="18" height="16" rx="1"/><path d="M7 8h10M7 12h10M7 16h6"/>',
+  balanca:'<path d="M12 3v18M7 21h10M4 7h16"/><path d="m6 7-3 7h6zM18 7l-3 7h6z"/>',
+  predio:'<rect x="5" y="3" width="14" height="18"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M10 21v-4h4v4"/>',
+  livro:'<path d="M4 4h6a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4zM20 4h-6a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h6z"/>',
+  pasta:'<path d="M3 6h7l2 2h9v11H3z"/>',
+  play:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/>',
+  info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/>'
+};
+const svg = k => `<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round">${IC[k]}</svg>`;
+const chev = '<svg class="chev" width="14" height="9" fill="none" stroke="currentColor" stroke-width="2"><path d="m1 1 6 6 6-6"/></svg>';
+const MENU = [
+  {t:'Início', i:'casa', a:'#inicio'},
+  {t:'Notícias', i:'jornal', sub:['Reforma tributária',...ED].map(e => ({t:e, ed:e})), ativo:true},
+  {t:'Jurisprudência', i:'balanca', sub:[{t:'STF',ed:'STF'},{t:'STJ',ed:'STJ'},{t:'CARF e tribunais administrativos',ed:'Contencioso administrativo'}]},
+  {t:'Legislação e normas', i:'predio', ed:'Normas e Fisco'},
+  {t:'Artigos e análises', i:'livro', tipo:'artigo'},
+  {t:'Dossiês', i:'pasta', a:'#secDossies'},
+  {t:'Vídeos', i:'play', a:'#', nota:'em breve'},
+  {t:'Sobre as fontes', i:'info', a:'#listaFontes'}
+];
+document.getElementById('menu').innerHTML = MENU.map((m,k) => m.sub
+  ? `<li class="${m.ativo?'ativo aberto':''}" data-k="${k}"><button class="item" data-sub="${k}" aria-expanded="${!!m.ativo}">${svg(m.i)}<span>${esc(m.t)}</span>${chev}</button><ul>${m.sub.map(s => `<li><a href="#secNoticias" data-ed="${esc(s.ed)}">${esc(s.t)}</a></li>`).join('')}</ul></li>`
+  : `<li><a href="${m.a||'#secNoticias'}" ${m.ed?`data-ed="${esc(m.ed)}"`:''} ${m.tipo?`data-tipo="${m.tipo}"`:''}>${svg(m.i)}<span>${esc(m.t)}${m.nota?` <small style="color:var(--txt)">(${m.nota})</small>`:''}</span></a></li>`).join('');
+
+const veu = document.getElementById('veu'), gMenu = document.getElementById('gMenu'), gPainel = document.getElementById('gPainel');
+function abrir(g){ [gMenu,gPainel].forEach(x => { x.classList.toggle('on', x===g); x.setAttribute('aria-hidden', x!==g); }); veu.classList.add('on'); g.querySelector('[data-fechar]').focus(); }
+function fechar(){ [gMenu,gPainel].forEach(x => { x.classList.remove('on'); x.setAttribute('aria-hidden','true'); }); veu.classList.remove('on'); }
+
+/* ---------- cabeçalho ---------- */
+const topo = document.getElementById('topo');
+const rolar = () => topo.classList.toggle('sol', scrollY > 40);
+addEventListener('scroll', rolar, {passive:true}); rolar();
+
+/* ---------- destaque ---------- */
+const semana = D.pautas.filter(p => ref - dt(p.atualizada) < 8*864e5 && p.tipo === 'noticia');
+const L = [...semana].sort((a,b) => b.n_fontes - a.n_fontes || dt(b.atualizada) - dt(a.atualizada))[0];
+const tagsHtml = p => p.tipo==='artigo' ? `<span class="tag art">Artigo · ${esc(p.editoria)}</span>` : `<span class="tag">${esc(p.editoria)}</span>`;
+const tagsLead = p => `<span class="tags">${tagsHtml(p)}${p.reforma?'<span class="tag rt">Reforma tributária</span>':''}</span>`;
+if (L) document.getElementById('destaque').innerHTML = `
+  <div class="painel"><span class="cit">${esc(citPrincipal(L) || L.editoria)}</span>
+    <span class="nf"><b>${L.n_fontes}</b>${L.n_fontes>1?'fontes noticiaram este fato':'fonte'} entre ${curta(dt(L.data))} e ${curta(dt(L.atualizada))}</span></div>
+  <div>
+    <div class="cab">${tagsLead(L)}<time>${data(dt(L.atualizada))}</time></div>
+    <h3><a href="${esc(link(L))}" target="_blank" rel="noopener">${esc(L.titulo)}</a></h3>
+    <p class="res">${esc(L.resumo)}</p>
+    <ul class="cob">${L.itens.map(i => `<li><b>${esc(i.fonte)}${i.categoria!=='imprensa'?`<span class="cat">${i.categoria==='oficial'?'fonte oficial':'análise'}</span>`:''}</b><a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.titulo)}</a><time>${curta(dt(i.data))}</time></li>`).join('')}</ul>
+    <a class="seta" href="${esc(link(L))}" target="_blank" rel="noopener">Leia na íntegra</a>
+  </div>`;
+else document.getElementById('secDestaque').hidden = true;
+
+/* ---------- filtros e lista ---------- */
+const st = {ed:'Todas', q:'', fonte:'', tipo:'', multi:false, n:6};
+try { const s = JSON.parse(localStorage.getItem('radar2')||'{}'); Object.assign(st, {fonte:s.fonte||'', tipo:s.tipo||'', multi:!!s.multi}); } catch(e){}
+const ABAS = ['Todas','Reforma tributária',...ED];
+const abas = document.getElementById('abas');
+abas.innerHTML = ABAS.map(a => `<button data-ed="${esc(a)}">${esc(a)}</button>`).join('');
+const fSel = document.getElementById('fonte'), tSel = document.getElementById('tipo'), mChk = document.getElementById('multi'), busca = document.getElementById('busca');
+[...new Set(D.pautas.flatMap(fontesDe))].sort().forEach(f => fSel.add(new Option(f, f)));
+fSel.value = st.fonte; tSel.value = st.tipo; mChk.checked = st.multi;
+const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/\./g,'');
+function passa(p){
+  if (L && p.id === L.id && st.ed === 'Todas' && !st.q && !st.fonte && !st.tipo && !st.multi) return false;
+  if (st.ed === 'Reforma tributária' && !p.reforma) return false;
+  if (!['Todas','Reforma tributária'].includes(st.ed) && p.editoria !== st.ed) return false;
+  if (st.fonte && !fontesDe(p).includes(st.fonte)) return false;
+  if (st.tipo && p.tipo !== st.tipo) return false;
+  if (st.multi && p.n_fontes < 2) return false;
+  if (st.q){ const t = norm([p.titulo,p.resumo,p.citacoes.join(' '),...p.itens.map(i=>i.titulo+' '+i.fonte)].join(' '));
+    if (!norm(st.q).split(/\s+/).every(w => t.includes(w))) return false; }
+  return true;
+}
+function card(p){
+  const fs = fontesDe(p), cit = citPrincipal(p);
+  return `<article class="card"><div class="dentro">
+    <div class="cab">${tagsHtml(p)}<time>${data(dt(p.atualizada))}</time></div>
+    <div class="miolo">${cit ? `<span class="cit">${esc(cit)}</span>` : `<span class="ed">${esc(p.editoria)}</span>`}<span class="pe"><span class="nf">${nfTxt(p.n_fontes)}</span>${p.reforma?'<span class="rf">Reforma tributária</span>':''}</span></div>
+    <h3><a href="${esc(link(p))}" target="_blank" rel="noopener">${esc(p.titulo)}</a></h3>
+    <p>${esc(p.resumo)}</p>
+    <div class="fontes"><span>${esc(fs.slice(0,2).join(' · '))}${fs.length>2?' +'+(fs.length-2):''}</span>${p.itens.length>1||dossiesDe(p).length?`<button class="lnk" data-pauta="${p.id}">${p.itens.length>1?'Ver as '+p.itens.length+' matérias':'Ver dossiê'}</button>`:''}</div>
+    <a class="seta" href="${esc(link(p))}" target="_blank" rel="noopener">Leia na íntegra</a>
+  </div></article>`;
+}
+function render(){
+  abas.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.ed === st.ed));
+  try { localStorage.setItem('radar2', JSON.stringify({fonte:st.fonte,tipo:st.tipo,multi:st.multi})); } catch(e){}
+  document.getElementById('tituloLista').textContent = st.ed === 'Todas' ? (st.tipo==='artigo'?'Artigos e análises':'Últimas notícias') : st.ed;
+  const ps = D.pautas.filter(passa).sort((a,b) => dt(b.atualizada) - dt(a.atualizada));
+  const g = document.getElementById('grade');
+  g.innerHTML = ps.length ? ps.slice(0, st.n).map(card).join('') : !D.pautas.length ? `<p class="vazio">Ainda não há notícias coletadas. A coleta automática roda a cada 2 horas.</p>` : `<p class="vazio">Nenhuma notícia com esses filtros.<button id="limpar">Limpar filtros</button></p>`;
+  document.getElementById('vermais').hidden = ps.length <= st.n;
+}
+function limpar(){ Object.assign(st,{ed:'Todas',q:'',fonte:'',tipo:'',multi:false,n:6}); busca.value=''; fSel.value=''; tSel.value=''; mChk.checked=false; render(); }
+
+/* ---------- dossiês ---------- */
+const intervalo = ps => `${data(dt(ps[0].data))} a ${data(dt(ps[ps.length-1].atualizada))}`;
+document.getElementById('doss').innerHTML = D.dossies.map(x => { const ps = x.pautas.map(i => porId[i]).filter(Boolean).sort((a,b) => dt(a.data)-dt(b.data));
+  return `<article class="dos"><span class="tipo">Dossiê · ${ps.length} pautas</span><h3>${esc(x.rotulo)}</h3><span class="per">${intervalo(ps)}</span>
+    <ol>${ps.slice(-3).map(p => `<li><time>${data(dt(p.data))}</time>${esc(p.titulo)}</li>`).join('')}</ol>
+    <button class="seta" data-dos="${esc(x.chave)}">Ver linha do tempo</button></article>`; }).join('');
+if (!D.dossies.length) document.getElementById('secDossies').hidden = true;
+
+/* ---------- painel lateral: fontes de uma pauta / dossiê ---------- */
+const pc = document.getElementById('painelConteudo');
+function painelPauta(p){
+  const ds = dossiesDe(p);
+  pc.innerHTML = `<div class="cab" style="margin-bottom:18px">${tagsLead(p)}</div><h3>${esc(p.titulo)}</h3><p class="sub">${nfTxt(p.n_fontes)} · ${intervalo([p])}</p>
+    <ul class="lin">${p.itens.map(i => `<li><time>${data(dt(i.data))}</time><a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.titulo)}</a><small>${esc(i.fonte)}${i.categoria==='analise'?' · análise':i.categoria==='oficial'?' · fonte oficial':''}</small></li>`).join('')}</ul>
+    ${ds.map(x => `<button class="seta" style="background:none;border:0;cursor:pointer" data-dos="${esc(x.chave)}">Dossiê ${esc(x.rotulo)}</button>`).join('')}`;
+  abrir(gPainel);
+}
+function painelDossie(ch){
+  const x = D.dossies.find(d => d.chave === ch); if (!x) return;
+  const ps = x.pautas.map(i => porId[i]).filter(Boolean).sort((a,b) => dt(a.data)-dt(b.data));
+  pc.innerHTML = `<span class="tag" style="margin-bottom:18px">Dossiê</span><h3>${esc(x.rotulo)}</h3><p class="sub">${ps.length} pautas · ${intervalo(ps)}</p>
+    <ul class="lin">${ps.map(p => `<li><time>${data(dt(p.data))}</time><a href="${esc(link(p))}" target="_blank" rel="noopener">${esc(p.titulo)}</a><small>${esc(p.editoria)} · ${esc(fontesDe(p).join(', '))}</small></li>`).join('')}</ul>`;
+  abrir(gPainel);
+}
+
+/* ---------- eventos ---------- */
+document.addEventListener('click', e => {
+  const t = e.target.closest('[data-ed],[data-tipo],[data-sub],[data-pauta],[data-dos],[data-fechar],#limpar,#btnMais,#abrirMenu,#abrirBusca,#veu');
+  if (!t) return;
+  if (t.id === 'abrirMenu') return abrir(gMenu);
+  if (t.id === 'abrirBusca'){ document.getElementById('filtros').scrollIntoView({behavior:'smooth'}); setTimeout(() => busca.focus(), 400); return; }
+  if (t.id === 'veu' || t.dataset.fechar !== undefined) return fechar();
+  if (t.dataset.sub){ const li = t.parentElement, ab = !li.classList.contains('aberto'); li.classList.toggle('aberto', ab); t.setAttribute('aria-expanded', ab); return; }
+  if (t.dataset.pauta) return painelPauta(porId[t.dataset.pauta]);
+  if (t.dataset.dos) return painelDossie(t.dataset.dos);
+  if (t.id === 'limpar') return limpar();
+  if (t.id === 'btnMais'){ st.n += 6; return render(); }
+  if (t.dataset.ed || t.dataset.tipo){ st.ed = t.dataset.ed || 'Todas'; st.tipo = t.dataset.tipo || (t.dataset.ed ? st.tipo : ''); tSel.value = st.tipo; st.n = 6; render();
+    if (gMenu.classList.contains('on')){ e.preventDefault(); fechar(); document.getElementById('secNoticias').scrollIntoView({behavior:'smooth'}); } }
+});
+document.addEventListener('keydown', e => { if (e.key === 'Escape') fechar(); });
+busca.addEventListener('input', () => { st.q = busca.value.trim(); st.n = 6; render(); });
+fSel.addEventListener('change', () => { st.fonte = fSel.value; st.n = 6; render(); });
+tSel.addEventListener('change', () => { st.tipo = tSel.value; st.n = 6; render(); });
+mChk.addEventListener('change', () => { st.multi = mChk.checked; st.n = 6; render(); });
+
+document.getElementById('listaFontes').innerHTML = [...new Set(todas.flatMap(fontesDe))].sort().map(esc).join('<br>');
+document.getElementById('atual').innerHTML = `Atualizado em ${data(dt(D.gerado_em))}<br>${D.pautas.length} pautas no site<br>Coleta automática a cada 2 horas`;
+render();
+}
+{
+  const t = document.getElementById('dados').textContent.trim();
+  if (t.startsWith('{')) iniciar(JSON.parse(t));
+  else fetch('noticias.json').then(r => r.json()).then(iniciar)
+    .catch(() => { document.getElementById('grade').textContent = 'Não foi possível carregar noticias.json.'; });
+}
+</script>
+</body>
+</html>
