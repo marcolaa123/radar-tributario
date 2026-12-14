@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+defaults:
+  run:
+    working-directory: 1-github
+
 jobs:
   atualizar:
     runs-on: ubuntu-latest
