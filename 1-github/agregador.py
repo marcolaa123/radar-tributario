@@ -25,6 +25,14 @@ from pathlib import Path
 from urllib.parse import urljoin
 
 from fontes import FONTES, PALAVRAS_TRIBUTARIAS, PALAVRAS_EXCLUIR
+try:
+    from fontes import YOUTUBE
+except ImportError:
+    YOUTUBE = []
+try:
+    from fontes import REVISTAS
+except ImportError:
+    REVISTAS = []
 
 BASE = Path(__file__).resolve().parent
 BANCO = BASE / "noticias.db"
@@ -230,7 +238,7 @@ def guardar(db, fonte, itens):
             continue
         if fonte.get("so_secao") and not any(sec in it["url"] for sec in fonte["so_secao"]):
             continue
-        if not eh_tributaria(it["titulo"] + " " + it["resumo"]):
+        if fonte.get("filtrar", True) and not eh_tributaria(it["titulo"] + " " + it["resumo"]):
             continue
         data = (it["data"] or agora).isoformat()
         cur = db.execute("INSERT OR IGNORE INTO itens VALUES (?,?,?,?,?,?,?,?)",
@@ -253,6 +261,170 @@ def coletar_tudo(db, so_testar=False):
                 print(f"{f['nome']:<22} {len(itens):>3} lidas, {guardar(db, f, itens):>3} novas tributárias")
         except Exception as e:
             print(f"FALHA {f['nome']:<21} {type(e).__name__}: {str(e)[:90]}")
+    for c in YOUTUBE:
+        f = {"nome": c["nome"], "categoria": "video", "peso": 1, "filtrar": c.get("filtrar", True)}
+        try:
+            itens = coletar_youtube(sessao, db, c)
+            if so_testar:
+                print(f"OK   {c['nome']:<22} {len(itens):>3} vídeos no feed")
+            else:
+                print(f"{c['nome']:<22} {len(itens):>3} vídeos, {guardar(db, f, itens):>3} novos")
+        except Exception as e:
+            print(f"FALHA {c['nome']:<21} {type(e).__name__}: {str(e)[:90]}")
+    for rev in REVISTAS:
+        try:
+            n, apagados = coletar_revista(sessao, db, rev, so_testar)
+            print(f"{rev['sigla']:<22} {n:>3} artigos lidos" + (f", {apagados} removidos" if apagados else ""))
+        except Exception as e:
+            print(f"FALHA {rev['sigla']:<21} {type(e).__name__}: {str(e)[:90]}")
+
+# --------------------------------------------------------- revistas (OAI-PMH)
+NS = {"oai": "http://www.openarchives.org/OAI/2.0/", "dc": "http://purl.org/dc/elements/1.1/",
+      "oai_dc": "http://www.openarchives.org/OAI/2.0/oai_dc/"}
+XML_LANG = "{http://www.w3.org/XML/1998/namespace}lang"
+RE_NAO_ARTIGO = re.compile(r"^(carta d[oa]s? editor|expediente|sum[aá]rio|editorial|errata)", re.I)
+
+def _pt(elems):
+    """Entre versões em várias línguas, prefere a em português."""
+    textos = [(e.get(XML_LANG) or "", (e.text or "").strip()) for e in elems if (e.text or "").strip()]
+    for lang, t in textos:
+        if lang.lower().startswith("pt"):
+            return t
+    return textos[0][1] if textos else ""
+
+def ler_oai(conteudo, base_artigo):
+    """Lê uma página de ListRecords. Devolve (artigos, urls_apagadas, resumptionToken)."""
+    import xml.etree.ElementTree as ET
+    raiz = ET.fromstring(conteudo)
+    erro = raiz.find("oai:error", NS)
+    if erro is not None:
+        if erro.get("code") == "noRecordsMatch":
+            return [], [], None
+        raise ValueError(f"OAI: {erro.get('code')} {erro.text}")
+    artigos, apagados = [], []
+    for rec in raiz.iterfind(".//oai:record", NS):
+        cab = rec.find("oai:header", NS)
+        ident = cab.findtext("oai:identifier", "", NS)
+        num = ident.rsplit("/", 1)[-1]
+        if cab.get("status") == "deleted":
+            apagados.append(base_artigo + num)
+            continue
+        dc = rec.find(".//oai_dc:dc", NS)
+        if dc is None:
+            continue
+        titulo = _pt(dc.findall("dc:title", NS))
+        if not titulo or RE_NAO_ARTIGO.search(titulo):
+            continue
+        url = next((e.text.strip() for e in dc.findall("dc:identifier", NS)
+                    if e.text and "/article/view/" in e.text), base_artigo + num)
+        fonte = _pt(dc.findall("dc:source", NS))              # "Revista ...; v. 63 (2026); 25-51"
+        partes = [x.strip() for x in fonte.split(";")]
+        palavras = []
+        for e in dc.findall("dc:subject", NS):
+            if (e.get(XML_LANG) or "pt").lower().startswith("pt"):
+                palavras += [x.strip() for x in re.split(r"[;,]", e.text or "") if x.strip()]
+        artigos.append({
+            "url": url, "titulo": titulo,
+            "autores": [e.text.strip() for e in dc.findall("dc:creator", NS) if e.text and e.text.strip()],
+            "resumo": limpar_html(_pt(dc.findall("dc:description", NS))),
+            "palavras": list(dict.fromkeys(palavras))[:10],
+            "data": (dc.findtext("dc:date", "", NS) or "")[:10],
+            "edicao": partes[1] if len(partes) > 1 else "",
+            "paginas": partes[2] if len(partes) > 2 else "",
+        })
+    tok = raiz.find(".//oai:resumptionToken", NS)
+    token = tok.text.strip() if tok is not None and tok.text and tok.text.strip() else None
+    return artigos, apagados, token
+
+def abrir_tabelas_artigos(db):
+    db.execute("""CREATE TABLE IF NOT EXISTS artigos(url TEXT PRIMARY KEY, revista TEXT, titulo TEXT,
+        autores TEXT, resumo TEXT, palavras TEXT, data TEXT, edicao TEXT, paginas TEXT, colhido_em TEXT)""")
+    db.execute("CREATE TABLE IF NOT EXISTS colheitas(revista TEXT PRIMARY KEY, ultima TEXT)")
+
+def guardar_artigos(db, sigla, artigos, apagados):
+    agora = datetime.now(timezone.utc).isoformat()
+    for a in artigos:
+        db.execute("INSERT OR REPLACE INTO artigos VALUES (?,?,?,?,?,?,?,?,?,?)",
+                   (a["url"], sigla, a["titulo"], json.dumps(a["autores"], ensure_ascii=False), a["resumo"],
+                    json.dumps(a["palavras"], ensure_ascii=False), a["data"], a["edicao"], a["paginas"], agora))
+    for u in apagados:
+        db.execute("DELETE FROM artigos WHERE url=?", (u,))
+    db.commit()
+
+def coletar_revista(sessao, db, rev, so_testar=False):
+    """Colheita OAI-PMH. Na 1ª vez traz o acervo todo; depois, só o que mudou desde a última colheita."""
+    abrir_tabelas_artigos(db)
+    base = rev["oai"].rsplit("/oai", 1)[0] + "/article/view/"
+    linha = db.execute("SELECT ultima FROM colheitas WHERE revista=?", (rev["sigla"],)).fetchone()
+    params = {"verb": "ListRecords", "metadataPrefix": "oai_dc"}
+    if linha:
+        params["from"] = linha[0]
+    hoje = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    total = apag = 0
+    while True:
+        r = sessao.get(rev["oai"], params=params, headers=UA, timeout=60)
+        r.raise_for_status()
+        artigos, apagados, token = ler_oai(r.content, base)
+        total += len(artigos); apag += len(apagados)
+        if so_testar:
+            return total, apag
+        guardar_artigos(db, rev["sigla"], artigos, apagados)
+        if not token:
+            break
+        params = {"verb": "ListRecords", "resumptionToken": token}
+        time.sleep(1)
+    db.execute("INSERT OR REPLACE INTO colheitas VALUES (?,?)", (rev["sigla"], hoje))
+    db.commit()
+    return total, apag
+
+def gerar_artigos(db):
+    abrir_tabelas_artigos(db)
+    cols = ["url", "revista", "titulo", "autores", "resumo", "palavras", "data", "edicao", "paginas"]
+    saida = []
+    for linha in db.execute(f"SELECT {','.join(cols)} FROM artigos ORDER BY data DESC, url DESC"):
+        a = dict(zip(cols, linha))
+        a["autores"] = json.loads(a["autores"] or "[]")
+        a["palavras"] = json.loads(a["palavras"] or "[]")
+        res = a["resumo"] or ""
+        a["resumo"] = res if len(res) <= 300 else res[:300].rsplit(" ", 1)[0] + "…"
+        cit = citacoes(a["titulo"] + " " + res + " " + " ".join(a["palavras"]))
+        a["chaves"], a["citacoes"] = sorted(cit), sorted(cit.values())
+        a["id"] = hashlib.sha1(a["url"].encode()).hexdigest()[:10]
+        saida.append(a)
+    return saida
+
+# ------------------------------------------------------------------ YouTube
+YT = {**UA, "Accept-Language": "pt-BR,pt;q=0.9", "Cookie": "CONSENT=YES+1; SOCS=CAI"}
+
+def id_do_canal(sessao, db, handle):
+    """Descobre o ID (UC...) a partir do @ e guarda no banco para não perguntar de novo."""
+    db.execute("CREATE TABLE IF NOT EXISTS canais(handle TEXT PRIMARY KEY, channel_id TEXT)")
+    linha = db.execute("SELECT channel_id FROM canais WHERE handle=?", (handle,)).fetchone()
+    if linha:
+        return linha[0]
+    html = sessao.get(f"https://www.youtube.com/@{handle}", headers=YT, timeout=25).text
+    for padrao in (r'"externalId":"(UC[\w-]{22})"', r'<link rel="canonical" href="https://www\.youtube\.com/channel/(UC[\w-]{22})"',
+                   r'"browseId":"(UC[\w-]{22})"'):
+        m = re.search(padrao, html)
+        if m:
+            db.execute("INSERT OR REPLACE INTO canais VALUES (?,?)", (handle, m.group(1)))
+            db.commit()
+            return m.group(1)
+    raise ValueError(f"não achei o ID do canal @{handle}")
+
+def coletar_youtube(sessao, db, canal):
+    import feedparser
+    cid = id_do_canal(sessao, db, canal["handle"])
+    r = sessao.get(f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}", headers=YT, timeout=25)
+    r.raise_for_status()
+    saida = []
+    for e in feedparser.parse(r.content).entries:
+        quando = e.get("published_parsed")
+        desc = e.get("media_description") or e.get("summary") or ""
+        saida.append({"url": e.get("link", ""), "titulo": limpar_html(e.get("title", "")),
+                      "resumo": limpar_html(desc)[:600],
+                      "data": datetime(*quando[:6], tzinfo=timezone.utc) if quando else None})
+    return saida
 
 # ------------------------------------------------------------- agrupamento
 
@@ -307,16 +479,17 @@ def agrupar(itens):
 
 def montar_pauta(grupo):
     grupo.sort(key=lambda x: x["_dt"])
-    noticias = [x for x in grupo if x["categoria"] != "analise"]
-    # título da pauta: fonte de maior peso entre as notícias; empate -> a mais antiga
-    base = max(noticias or grupo, key=lambda x: (x["peso"], -x["_dt"].timestamp()))
+    noticias = [x for x in grupo if x["categoria"] not in ("analise", "video")]
+    textos = [x for x in grupo if x["categoria"] != "video"]
+    # título da pauta: fonte de maior peso entre as notícias; depois análises; vídeo só se não houver texto
+    base = max(noticias or textos or grupo, key=lambda x: (x["peso"], -x["_dt"].timestamp()))
     texto = " ".join(x["titulo"] + " " + x["resumo"] for x in grupo)
     cit = {}
     for x in grupo:
         cit.update(x["_cit"])
     return {
         "id": hashlib.sha1(grupo[0]["url"].encode()).hexdigest()[:10],
-        "tipo": "noticia" if noticias else "artigo",
+        "tipo": "noticia" if noticias else ("artigo" if textos else "video"),
         "titulo": base["titulo"],
         "resumo": (base["resumo"] or next((x["resumo"] for x in grupo if x["resumo"]), ""))[:320],
         "editoria": editoria(texto),
@@ -360,11 +533,15 @@ def gerar_json(db, saida, dias=DIAS_NO_SITE, amostra=False):
              "dossies": dossies}
     Path(saida).parent.mkdir(parents=True, exist_ok=True)
     Path(saida).write_text(json.dumps(dados, ensure_ascii=False, indent=1), encoding="utf-8")
+    artigos = gerar_artigos(db)
+    Path(saida).with_name("artigos.json").write_text(json.dumps(artigos, ensure_ascii=False), encoding="utf-8")
+    print(f"{len(artigos)} artigos -> {Path(saida).with_name('artigos.json')}")
     modelo = BASE / "site" / "modelo.html"
     if modelo.exists():                       # página estática pronta, com os dados dentro
         embutido = json.dumps(dados, ensure_ascii=False).replace("</", "<\\/")
+        emb_art = json.dumps(artigos, ensure_ascii=False).replace("</", "<\\/")
         pagina = Path(saida).with_name("index.html")
-        pagina.write_text(modelo.read_text(encoding="utf-8").replace("__DADOS__", embutido), encoding="utf-8")
+        pagina.write_text(modelo.read_text(encoding="utf-8").replace("__DADOS__", embutido).replace("__ARTIGOS__", emb_art), encoding="utf-8")
         print(f"página: {pagina}")
     print(f"{len(itens)} matérias -> {len(pautas)} pautas ({len(visiveis)} no site), {len(dossies)} dossiês -> {saida}")
 
@@ -375,6 +552,7 @@ def main():
     ap.add_argument("--testar-fontes", action="store_true")
     ap.add_argument("--so-gerar", action="store_true")
     ap.add_argument("--importar")
+    ap.add_argument("--importar-artigos")
     ap.add_argument("--dias", type=int, default=DIAS_NO_SITE)
     ap.add_argument("--saida", default=str(BASE / "publico" / "noticias.json"))
     a = ap.parse_args()
@@ -389,6 +567,10 @@ def main():
             por_fonte[(it["fonte"], it.get("categoria", "imprensa"), it.get("peso", 3))].append(it)
         for (nome, cat, peso), itens in por_fonte.items():
             guardar(db, {"nome": nome, "categoria": cat, "peso": peso}, itens)
+        if a.importar_artigos:
+            abrir_tabelas_artigos(db)
+            for sigla, lista in json.loads(Path(a.importar_artigos).read_text(encoding="utf-8")).items():
+                guardar_artigos(db, sigla, lista, [])
     elif not a.so_gerar:
         coletar_tudo(db)
     gerar_json(db, a.saida, a.dias, amostra=bool(a.importar))

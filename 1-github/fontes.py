@@ -101,3 +101,31 @@ PALAVRAS_TRIBUTARIAS = [
 
 # Palavras que derrubam falsos positivos ("fiscal" de contrato, "fiscalização" sanitária etc.)
 PALAVRAS_EXCLUIR = ["fiscal de contrato", "fiscalizacao sanitaria", "conselho fiscal da"]
+
+# ---------- canais do YouTube ----------
+# handle = o @ do canal, sem o @.
+# filtrar = True: só entram vídeos com assunto tributário (canais de temas variados).
+#           False: entram todos (canais 100% tributários).
+YOUTUBE = [
+    {"nome": "IBET",                        "handle": "IBETBRASIL",                   "filtrar": False},
+    {"nome": "IBDT",                        "handle": "IBDTvideo",                    "filtrar": False},
+    {"nome": "ABAT",                        "handle": "associacaobrasileiradeadvo909", "filtrar": False},
+    {"nome": "Ágora Fiscal",                "handle": "agorafiscal",                  "filtrar": False},
+    {"nome": "AGET Goiás",                  "handle": "AGETGO",                       "filtrar": False},
+    {"nome": "Flávia Holanda Gaeta",        "handle": "gaetaflavia",                  "filtrar": False},
+    {"nome": "Prof. Gabriel Quintanilha",   "handle": "ProfessorGabrielQuintanilha",  "filtrar": False},
+    {"nome": "Auditor Jefferson Valentin",  "handle": "jefferson.valentin",           "filtrar": False},
+    {"nome": "JOTA (vídeos)",               "handle": "jotalive",                     "filtrar": True},
+    {"nome": "IDP",                         "handle": "sejaidp",                      "filtrar": True},
+    {"nome": "Aprendendo Contabilidade",    "handle": "AprendendoContabilidade",      "filtrar": True},
+    {"nome": "Plano Estoico",               "handle": "PlanoEstoico",                 "filtrar": True},
+]
+
+# ---------- revistas (artigos) ----------
+# oai = endereço do canal OAI-PMH do OJS (padrão: .../index.php/SIGLA/oai)
+REVISTAS = [
+    {"sigla": "RDTA", "nome": "Revista Direito Tributário Atual",
+     "oai": "https://revista.ibdt.org.br/index.php/RDTA/oai"},
+    {"sigla": "RDTI-Atual", "nome": "Revista de Direito Tributário Internacional Atual",
+     "oai": "https://revista.ibdt.org.br/index.php/RDTIAtual/oai"},
+]

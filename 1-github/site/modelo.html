@@ -16,6 +16,7 @@
    LAYOUT container 1110px; 3 colunas acima de 1180px, 2 até 768px, 1 abaixo; menu em gaveta à direita */
 :root{color-scheme:light;--nav:#093145;--txt:#3D6579;--cin:#D2D8DA;--cla:#F4F6F7;--vin:#9A2618;--cor:#CE5949;--serif:"Source Serif 4",Georgia,serif;--sans:Figtree,"Helvetica Neue",Arial,sans-serif}
 *{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
 html,body{margin:0;background:#fff}
 body{font:16px/1.6 var(--sans);color:var(--txt);overflow-x:clip}
 a{color:inherit;text-decoration:none}
@@ -42,9 +43,15 @@ header.topo.sol{background:rgba(255,255,255,.85);backdrop-filter:blur(6px);paddi
 .burger i{display:block;height:3px;border-radius:3px;background:var(--cla);margin-bottom:7px;transition:background .2s}
 .burger i:nth-child(1){width:33px}.burger i:nth-child(2){width:19px;margin-left:14px}.burger i:nth-child(3){width:28px;margin-left:5px;margin-bottom:0}
 .sol .burger i{background:#2E5061}
+.vistas{display:flex;gap:36px;margin-left:auto;margin-right:20px}
+.vistas a{color:#fff;font-size:16px;padding:6px 0;border-bottom:2px solid transparent;transition:color .2s}
+.sol .vistas a{color:var(--nav)}
+.vistas a.on{border-bottom-color:var(--cor);font-weight:700}
+@media(max-width:900px){.vistas{display:none}}
 </style>
 <header class="topo" id="topo"><div class="container">
-  <a href="#inicio" class="marca">Radar Tributário <small>notícias</small></a>
+  <a href="#inicio" class="marca">Radar Tributário <small id="marcaSub">notícias</small></a>
+  <nav class="vistas" aria-label="Guias"><a href="#inicio" data-v="noticias">Notícias</a><a href="#artigos" data-v="artigos">Artigos</a><a href="#secVideos" data-v="videos">Vídeos</a></nav>
   <div class="acoes">
     <button class="ico-btn" id="abrirBusca" aria-label="Buscar"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 6 6"/></svg></button>
     <button class="ico-btn burger" id="abrirMenu" aria-label="Abrir menu"><i></i><i></i><i></i></button>
@@ -65,9 +72,9 @@ header.topo.sol{background:rgba(255,255,255,.85);backdrop-filter:blur(6px);paddi
 @media(max-width:767px){.hero{padding:120px 0 40px}.hero h1{font-size:32px}.hero p{font-size:18px}}
 </style>
 <section class="hero" id="inicio"><div class="container">
-  <h1>Notícias Tributárias</h1>
-  <p>Reforma tributária, STF, STJ, CARF e legislação, reunidos de várias fontes. Quando mais de um site dá o mesmo fato, ele aparece uma vez só, com todas as fontes.</p>
-  <p class="amostra" id="amostraTxt" hidden>Protótipo com 20 matérias reais (março a 10/12/2026). Os resumos foram escritos para a demonstração e cada título leva à matéria original.</p>
+  <h1 id="heroTit">Notícias Tributárias</h1>
+  <p id="heroTxt">Reforma tributária, STF, STJ, CARF e legislação, reunidos de várias fontes. Quando mais de um site dá o mesmo fato, ele aparece uma vez só, com todas as fontes.</p>
+  <p class="amostra" id="amostraTxt" hidden>Protótipo com 20 matérias reais (março a 10/12/2026). Os resumos foram escritos para a demonstração e cada título leva à matéria original. Os 3 vídeos são exemplos fictícios e levam ao canal. Os artigos são das edições atuais da RDTA e da RDTI-Atual.</p>
   <nav class="abas" id="abas" aria-label="Editorias"></nav>
 </div></section>
 
@@ -84,12 +91,12 @@ header.topo.sol{background:rgba(255,255,255,.85);backdrop-filter:blur(6px);paddi
 @media(max-width:900px){.filtros .linha{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.busca{grid-column:1/-1}}
 @media(max-width:480px){.filtros .linha{grid-template-columns:minmax(0,1fr);gap:18px}}
 </style>
-<section class="filtros" id="filtros"><div class="container">
+<section class="filtros v-not" id="filtros"><div class="container">
   <div class="linha">
     <label class="busca"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 6 6"/></svg>
       <input type="search" id="busca" placeholder="Buscar por tema, norma ou processo: ITBI, Tema 1.348, devedor contumaz…" aria-label="Buscar"></label>
     <select class="sel" id="fonte" aria-label="Fonte"><option value="">Todas as fontes</option></select>
-    <select class="sel" id="tipo" aria-label="Tipo"><option value="">Notícias e artigos</option><option value="noticia">Só notícias</option><option value="artigo">Só artigos</option></select>
+    <select class="sel" id="tipo" aria-label="Tipo"><option value="">Notícias e artigos</option><option value="noticia">Só notícias</option><option value="artigo">Só artigos</option><option value="video">Só vídeos</option></select>
   </div>
   <label class="marcar"><input type="checkbox" id="multi"> Só fatos noticiados por 2 ou mais fontes</label>
 </div></section>
@@ -116,7 +123,7 @@ header.topo.sol{background:rgba(255,255,255,.85);backdrop-filter:blur(6px);paddi
 @media(max-width:900px){.destaque{grid-template-columns:minmax(0,1fr)}.destaque .painel{min-height:220px;position:static}}
 @media(max-width:600px){.cob li{grid-template-columns:minmax(0,1fr) auto}.cob b{grid-column:1/-1}}
 </style>
-<section class="secao" id="secDestaque"><div class="container">
+<section class="secao v-not" id="secDestaque"><div class="container">
   <h2>Em destaque</h2>
   <div class="destaque" id="destaque"></div>
 </div></section>
@@ -156,10 +163,36 @@ header.topo.sol{background:rgba(255,255,255,.85);backdrop-filter:blur(6px);paddi
 .vazio{padding:20px 0 60px;font-size:18px;color:var(--nav)}
 .vazio button{margin-left:8px;background:none;border:0;color:var(--vin);font-weight:700;cursor:pointer;font-size:18px}
 </style>
-<section class="secao" id="secNoticias"><div class="container">
+<section class="secao v-not" id="secNoticias"><div class="container">
   <h2 id="tituloLista">Últimas notícias</h2>
   <div class="grade" id="grade"></div>
   <div class="vermais" id="vermais" hidden><button id="btnMais">Ver mais <svg width="14" height="9" fill="none" stroke="currentColor" stroke-width="2"><path d="m1 1 6 6 6-6"/></svg></button></div>
+</div></section>
+
+<style>
+.vgrade{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;padding-bottom:20px}
+@media(max-width:1180px){.vgrade{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:767px){.vgrade{grid-template-columns:minmax(0,1fr);gap:36px}}
+.vid{display:flex;flex-direction:column;border-bottom:1px solid var(--cin);padding-bottom:32px}
+.thumb{position:relative;aspect-ratio:16/9;background:var(--nav);margin-bottom:16px;overflow:hidden;display:block}
+.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.thumb .alt{position:absolute;inset:0;padding:18px 20px;color:#fff;font:700 20px/1.2 var(--serif);display:flex;align-items:flex-end;background:repeating-linear-gradient(115deg,transparent 0 30px,rgba(255,255,255,.05) 30px 31px)}
+.thumb .play{position:absolute;left:50%;top:50%;width:62px;height:44px;margin:-22px 0 0 -31px;background:rgba(9,49,69,.85);border-radius:10px;display:flex;align-items:center;justify-content:center;transition:background .2s}
+.thumb .play::after{content:"";border-left:16px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px}
+.thumb:hover .play{background:var(--vin)}
+.vid .cab{margin-bottom:10px}
+.vid h3{font:700 20px/1.3 var(--serif);color:var(--nav);margin:0 0 12px}
+.vid h3 a:hover{text-decoration:underline;text-decoration-thickness:1px}
+.vid .rel{font-size:14px;margin:0 0 12px}
+.vid .rel button{background:none;border:0;padding:0;color:var(--vin);font-weight:700;cursor:pointer;font-size:14px;text-align:left}
+.vid .rel button:hover{text-decoration:underline}
+.vid .seta{margin-top:auto}
+.tag.yt{background:var(--vin)}
+</style>
+<section class="secao v-not" id="secVideos"><div class="container">
+  <h2>Vídeos</h2>
+  <div class="vgrade" id="vgrade"></div>
+  <div class="vermais" id="vmais" hidden style="margin-top:28px"><button id="btnVmais">Ver mais vídeos <svg width="14" height="9" fill="none" stroke="currentColor" stroke-width="2"><path d="m1 1 6 6 6-6"/></svg></button></div>
 </div></section>
 
 <style>
@@ -174,7 +207,34 @@ header.topo.sol{background:rgba(255,255,255,.85);backdrop-filter:blur(6px);paddi
 .dos li time{display:block;font-size:13px;color:var(--txt)}
 .dos button.seta{background:none;border:0;cursor:pointer;margin-top:auto}
 </style>
-<section class="secao" id="secDossies"><div class="container">
+<style>
+.art-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+.art-top h2{margin:0}
+.art-top p{margin:0;font-size:15px}
+#artigos .filtros{padding:0 0 48px}
+.miolo.rev{background:var(--nav);color:#fff}
+.miolo.rev::before,.miolo.rev::after{border-color:rgba(255,255,255,.16)}
+.miolo.rev .sig{font:700 34px/1 var(--serif);position:relative;z-index:1}
+.miolo.rev .ed{font:400 18px/1.3 var(--sans);opacity:1;position:relative;z-index:1}
+.card .autores{color:var(--nav);font-weight:600;font-size:15px;margin:-6px 0 14px}
+.kws{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 18px}
+.kw{border:1px solid var(--cin);background:#fff;padding:3px 10px;font-size:13px;color:var(--txt);cursor:pointer}
+.kw:hover{border-color:var(--nav);color:var(--nav)}
+.gaveta h4{font:400 22px/1.2 var(--serif);color:var(--nav);margin:12px 0 14px}
+</style>
+<section class="secao v-art" id="artigos" hidden><div class="container">
+  <div class="art-top"><h2>Artigos</h2><p id="artCont">Carregando o acervo…</p></div>
+  <div class="filtros"><div class="linha">
+    <label class="busca"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 6 6"/></svg>
+      <input type="search" id="artBusca" placeholder="Buscar por título, autor, palavra-chave ou resumo…" aria-label="Buscar artigos"></label>
+    <select class="sel" id="artRev" aria-label="Revista"><option value="">Todas as revistas</option></select>
+    <select class="sel" id="artAno" aria-label="Ano"><option value="">Todos os anos</option></select>
+  </div></div>
+  <div class="grade" id="artGrade"></div>
+  <div class="vermais" id="artMais" hidden><button id="btnArtMais">Ver mais artigos <svg width="14" height="9" fill="none" stroke="currentColor" stroke-width="2"><path d="m1 1 6 6 6-6"/></svg></button></div>
+</div></section>
+
+<section class="secao v-not" id="secDossies"><div class="container">
   <h2>Dossiês</h2>
   <div class="doss" id="doss"></div>
 </div></section>
@@ -254,6 +314,7 @@ footer{background:var(--nav);color:#fff;padding:68px 0 36px}
 </aside>
 
 <script id="dados" type="application/json">__DADOS__</script>
+<script id="artigosDados" type="application/json">__ARTIGOS__</script>
 <script>
 function iniciar(D){
 const ED = ['STF','STJ','Contencioso administrativo','Legislativo','Normas e Fisco','Mercado e setores'];
@@ -286,13 +347,13 @@ const IC = {
 const svg = k => `<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round">${IC[k]}</svg>`;
 const chev = '<svg class="chev" width="14" height="9" fill="none" stroke="currentColor" stroke-width="2"><path d="m1 1 6 6 6-6"/></svg>';
 const MENU = [
-  {t:'Início', i:'casa', a:'#inicio'},
-  {t:'Notícias', i:'jornal', sub:['Reforma tributária',...ED].map(e => ({t:e, ed:e})), ativo:true},
+  {t:'Notícias (início)', i:'casa', a:'#inicio'},
+  {t:'Editorias', i:'jornal', sub:['Reforma tributária',...ED].map(e => ({t:e, ed:e})), ativo:true},
   {t:'Jurisprudência', i:'balanca', sub:[{t:'STF',ed:'STF'},{t:'STJ',ed:'STJ'},{t:'CARF e tribunais administrativos',ed:'Contencioso administrativo'}]},
   {t:'Legislação e normas', i:'predio', ed:'Normas e Fisco'},
-  {t:'Artigos e análises', i:'livro', tipo:'artigo'},
+  {t:'Artigos das revistas', i:'livro', a:'#artigos'},
   {t:'Dossiês', i:'pasta', a:'#secDossies'},
-  {t:'Vídeos', i:'play', a:'#', nota:'em breve'},
+  {t:'Vídeos', i:'play', a:'#secVideos'},
   {t:'Sobre as fontes', i:'info', a:'#listaFontes'}
 ];
 document.getElementById('menu').innerHTML = MENU.map((m,k) => m.sub
@@ -311,7 +372,9 @@ addEventListener('scroll', rolar, {passive:true}); rolar();
 /* ---------- destaque ---------- */
 const semana = D.pautas.filter(p => ref - dt(p.atualizada) < 8*864e5 && p.tipo === 'noticia');
 const L = [...semana].sort((a,b) => b.n_fontes - a.n_fontes || dt(b.atualizada) - dt(a.atualizada))[0];
-const tagsHtml = p => p.tipo==='artigo' ? `<span class="tag art">Artigo · ${esc(p.editoria)}</span>` : `<span class="tag">${esc(p.editoria)}</span>`;
+const tagsHtml = p => p.tipo==='artigo' ? `<span class="tag art">Artigo · ${esc(p.editoria)}</span>` : p.tipo==='video' ? `<span class="tag yt">Vídeo · ${esc(p.editoria)}</span>` : `<span class="tag">${esc(p.editoria)}</span>`;
+const ytId = u => (String(u).match(/[?&]v=([\w-]{11})/) || [])[1];
+const videosDe = p => p.itens.filter(i => i.categoria === 'video');
 const tagsLead = p => `<span class="tags">${tagsHtml(p)}${p.reforma?'<span class="tag rt">Reforma tributária</span>':''}</span>`;
 if (L) document.getElementById('destaque').innerHTML = `
   <div class="painel"><span class="cit">${esc(citPrincipal(L) || L.editoria)}</span>
@@ -320,7 +383,7 @@ if (L) document.getElementById('destaque').innerHTML = `
     <div class="cab">${tagsLead(L)}<time>${data(dt(L.atualizada))}</time></div>
     <h3><a href="${esc(link(L))}" target="_blank" rel="noopener">${esc(L.titulo)}</a></h3>
     <p class="res">${esc(L.resumo)}</p>
-    <ul class="cob">${L.itens.map(i => `<li><b>${esc(i.fonte)}${i.categoria!=='imprensa'?`<span class="cat">${i.categoria==='oficial'?'fonte oficial':'análise'}</span>`:''}</b><a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.titulo)}</a><time>${curta(dt(i.data))}</time></li>`).join('')}</ul>
+    <ul class="cob">${L.itens.map(i => `<li><b>${esc(i.fonte)}${i.categoria!=='imprensa'?`<span class="cat">${i.categoria==='oficial'?'fonte oficial':i.categoria==='video'?'vídeo':'análise'}</span>`:''}</b><a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.titulo)}</a><time>${curta(dt(i.data))}</time></li>`).join('')}</ul>
     <a class="seta" href="${esc(link(L))}" target="_blank" rel="noopener">Leia na íntegra</a>
   </div>`;
 else document.getElementById('secDestaque').hidden = true;
@@ -340,7 +403,7 @@ function passa(p){
   if (st.ed === 'Reforma tributária' && !p.reforma) return false;
   if (!['Todas','Reforma tributária'].includes(st.ed) && p.editoria !== st.ed) return false;
   if (st.fonte && !fontesDe(p).includes(st.fonte)) return false;
-  if (st.tipo && p.tipo !== st.tipo) return false;
+  if (st.tipo ? p.tipo !== st.tipo : p.tipo === 'video') return false;
   if (st.multi && p.n_fontes < 2) return false;
   if (st.q){ const t = norm([p.titulo,p.resumo,p.citacoes.join(' '),...p.itens.map(i=>i.titulo+' '+i.fonte)].join(' '));
     if (!norm(st.q).split(/\s+/).every(w => t.includes(w))) return false; }
@@ -353,20 +416,36 @@ function card(p){
     <div class="miolo">${cit ? `<span class="cit">${esc(cit)}</span>` : `<span class="ed">${esc(p.editoria)}</span>`}<span class="pe"><span class="nf">${nfTxt(p.n_fontes)}</span>${p.reforma?'<span class="rf">Reforma tributária</span>':''}</span></div>
     <h3><a href="${esc(link(p))}" target="_blank" rel="noopener">${esc(p.titulo)}</a></h3>
     <p>${esc(p.resumo)}</p>
-    <div class="fontes"><span>${esc(fs.slice(0,2).join(' · '))}${fs.length>2?' +'+(fs.length-2):''}</span>${p.itens.length>1||dossiesDe(p).length?`<button class="lnk" data-pauta="${p.id}">${p.itens.length>1?'Ver as '+p.itens.length+' matérias':'Ver dossiê'}</button>`:''}</div>
+    <div class="fontes"><span>${esc(fs.slice(0,2).join(' · '))}${fs.length>2?' +'+(fs.length-2):''}</span>${p.tipo!=='video'&&videosDe(p).length?`<a class="lnk" style="color:var(--vin);font-weight:700" href="${esc(videosDe(p)[0].url)}" target="_blank" rel="noopener">▶ Em vídeo</a>`:''}${p.itens.length>1||dossiesDe(p).length?`<button class="lnk" data-pauta="${p.id}">${p.itens.length>1?'Ver as '+p.itens.length+' matérias':'Ver dossiê'}</button>`:''}</div>
     <a class="seta" href="${esc(link(p))}" target="_blank" rel="noopener">Leia na íntegra</a>
   </div></article>`;
 }
 function render(){
   abas.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.ed === st.ed));
   try { localStorage.setItem('radar2', JSON.stringify({fonte:st.fonte,tipo:st.tipo,multi:st.multi})); } catch(e){}
-  document.getElementById('tituloLista').textContent = st.ed === 'Todas' ? (st.tipo==='artigo'?'Artigos e análises':'Últimas notícias') : st.ed;
+  document.getElementById('tituloLista').textContent = st.ed === 'Todas' ? (st.tipo==='artigo'?'Artigos e análises':st.tipo==='video'?'Vídeos por assunto':'Últimas notícias') : st.ed;
   const ps = D.pautas.filter(passa).sort((a,b) => dt(b.atualizada) - dt(a.atualizada));
   const g = document.getElementById('grade');
   g.innerHTML = ps.length ? ps.slice(0, st.n).map(card).join('') : !D.pautas.length ? `<p class="vazio">Ainda não há notícias coletadas. A coleta automática roda a cada 2 horas.</p>` : `<p class="vazio">Nenhuma notícia com esses filtros.<button id="limpar">Limpar filtros</button></p>`;
   document.getElementById('vermais').hidden = ps.length <= st.n;
 }
 function limpar(){ Object.assign(st,{ed:'Todas',q:'',fonte:'',tipo:'',multi:false,n:6}); busca.value=''; fSel.value=''; tSel.value=''; mChk.checked=false; render(); }
+
+/* ---------- vídeos ---------- */
+const VIDS = D.pautas.flatMap(p => videosDe(p).map(v => ({...v, pauta:p}))).sort((a,b) => dt(b.data) - dt(a.data));
+let nv = 6;
+function renderVideos(){
+  document.getElementById('secVideos').hidden = !VIDS.length;
+  document.getElementById('vgrade').innerHTML = VIDS.slice(0, nv).map(v => { const id = ytId(v.url), p = v.pauta, temNoticia = p.tipo !== 'video';
+    return `<article class="vid">
+      <a class="thumb" href="${esc(v.url)}" target="_blank" rel="noopener" aria-label="Assistir: ${esc(v.titulo)}"><span class="alt">${esc(v.fonte)}</span>${id?`<img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">`:''}<span class="play"></span></a>
+      <div class="cab"><span class="tag yt">${esc(v.fonte)}</span><time>${data(dt(v.data))}</time></div>
+      <h3><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.titulo)}</a></h3>
+      ${temNoticia?`<p class="rel">Notícia relacionada: <button data-pauta="${p.id}">${esc(p.titulo)}</button></p>`:''}
+      <a class="seta" href="${esc(v.url)}" target="_blank" rel="noopener">Assistir no YouTube</a></article>`; }).join('');
+  document.getElementById('vmais').hidden = VIDS.length <= nv;
+}
+renderVideos();
 
 /* ---------- dossiês ---------- */
 const intervalo = ps => `${data(dt(ps[0].data))} a ${data(dt(ps[ps.length-1].atualizada))}`;
@@ -381,7 +460,7 @@ const pc = document.getElementById('painelConteudo');
 function painelPauta(p){
   const ds = dossiesDe(p);
   pc.innerHTML = `<div class="cab" style="margin-bottom:18px">${tagsLead(p)}</div><h3>${esc(p.titulo)}</h3><p class="sub">${nfTxt(p.n_fontes)} · ${intervalo([p])}</p>
-    <ul class="lin">${p.itens.map(i => `<li><time>${data(dt(i.data))}</time><a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.titulo)}</a><small>${esc(i.fonte)}${i.categoria==='analise'?' · análise':i.categoria==='oficial'?' · fonte oficial':''}</small></li>`).join('')}</ul>
+    <ul class="lin">${p.itens.map(i => `<li><time>${data(dt(i.data))}</time><a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.titulo)}</a><small>${esc(i.fonte)}${i.categoria==='analise'?' · análise':i.categoria==='oficial'?' · fonte oficial':i.categoria==='video'?' · vídeo no YouTube':''}</small></li>`).join('')}</ul>
     ${ds.map(x => `<button class="seta" style="background:none;border:0;cursor:pointer" data-dos="${esc(x.chave)}">Dossiê ${esc(x.rotulo)}</button>`).join('')}`;
   abrir(gPainel);
 }
@@ -389,15 +468,73 @@ function painelDossie(ch){
   const x = D.dossies.find(d => d.chave === ch); if (!x) return;
   const ps = x.pautas.map(i => porId[i]).filter(Boolean).sort((a,b) => dt(a.data)-dt(b.data));
   pc.innerHTML = `<span class="tag" style="margin-bottom:18px">Dossiê</span><h3>${esc(x.rotulo)}</h3><p class="sub">${ps.length} pautas · ${intervalo(ps)}</p>
-    <ul class="lin">${ps.map(p => `<li><time>${data(dt(p.data))}</time><a href="${esc(link(p))}" target="_blank" rel="noopener">${esc(p.titulo)}</a><small>${esc(p.editoria)} · ${esc(fontesDe(p).join(', '))}</small></li>`).join('')}</ul>`;
+    <ul class="lin">${ps.map(p => `<li><time>${data(dt(p.data))}</time><a href="${esc(link(p))}" target="_blank" rel="noopener">${esc(p.titulo)}</a><small>${esc(p.editoria)} · ${esc(fontesDe(p).join(', '))}</small></li>`).join('')}</ul><div id="doutrina"></div>`;
   abrir(gPainel);
+  carregarArtigos().then(arts => { const rel = arts.filter(a => (a.chaves||[]).includes(ch)); const el = document.getElementById('doutrina');
+    if (el && rel.length) el.innerHTML = `<h4>Doutrina relacionada</h4><ul class="lin">${rel.map(a => `<li><time>${esc(a.revista)} · ${esc(a.edicao)}</time><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.titulo)}</a><small>${esc(a.autores.map(autor).join(', '))}</small></li>`).join('')}</ul>`; });
 }
+
+/* ---------- artigos ---------- */
+const AE = document.getElementById('artigosDados').textContent.trim();
+let ART = AE.startsWith('[') ? JSON.parse(AE) : null, artPromessa = null;
+function carregarArtigos(){
+  if (ART) return Promise.resolve(ART);
+  return artPromessa = artPromessa || fetch('artigos.json').then(r => r.json()).then(a => ART = a).catch(() => ART = []);
+}
+const autor = a => { const [sob, nome] = String(a).split(/,\s*/); return nome ? nome + ' ' + sob : sob; };
+const sa = {q:'', rev:'', ano:'', n:9};
+const artBusca = document.getElementById('artBusca'), artRev = document.getElementById('artRev'), artAno = document.getElementById('artAno');
+let selPronto = false;
+function cardArtigo(a){
+  return `<article class="card"><div class="dentro">
+    <div class="cab"><span class="tag">Doutrina</span><time>${a.data ? data(new Date(a.data + 'T12:00:00')) : ''}</time></div>
+    <div class="miolo rev"><span class="sig">${esc(a.revista)}</span><span class="ed">${esc(a.edicao)}${a.paginas ? ' · pp. ' + esc(a.paginas) : ''}</span></div>
+    <h3><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.titulo)}</a></h3>
+    ${a.autores.length ? `<p class="autores">${esc(a.autores.map(autor).join(', '))}</p>` : ''}
+    ${a.resumo ? `<p>${esc(a.resumo)}</p>` : ''}
+    ${a.palavras.length ? `<div class="kws">${a.palavras.slice(0,5).map(k => `<button class="kw" data-kw="${esc(k)}">${esc(k)}</button>`).join('')}</div>` : ''}
+    <a class="seta" href="${esc(a.url)}" target="_blank" rel="noopener">Ler na revista</a>
+  </div></article>`;
+}
+function renderArtigos(){
+  const arts = ART || [];
+  if (!selPronto && arts.length){
+    [...new Set(arts.map(a => a.revista))].forEach(r => artRev.add(new Option(r, r)));
+    [...new Set(arts.map(a => (a.data||'').slice(0,4)).filter(Boolean))].sort().reverse().forEach(y => artAno.add(new Option(y, y)));
+    selPronto = true;
+  }
+  const q = norm(sa.q).split(/\s+/).filter(Boolean);
+  const fs = arts.filter(a => (!sa.rev || a.revista === sa.rev) && (!sa.ano || (a.data||'').startsWith(sa.ano)) &&
+    (!q.length || (t => q.every(w => t.includes(w)))(norm([a.titulo, a.resumo, a.autores.map(autor).join(' '), a.palavras.join(' '), a.citacoes.join(' ')].join(' ')))));
+  document.getElementById('artCont').textContent = arts.length ? `${fs.length} de ${arts.length} artigos · ${[...new Set(arts.map(a => a.revista))].join(' e ')}` : 'Nenhum artigo coletado ainda.';
+  document.getElementById('artGrade').innerHTML = fs.length ? fs.slice(0, sa.n).map(cardArtigo).join('') : (arts.length ? `<p class="vazio">Nenhum artigo com esses filtros.<button id="limparArt">Limpar filtros</button></p>` : '');
+  document.getElementById('artMais').hidden = fs.length <= sa.n;
+}
+artBusca.addEventListener('input', () => { sa.q = artBusca.value.trim(); sa.n = 9; renderArtigos(); });
+artRev.addEventListener('change', () => { sa.rev = artRev.value; sa.n = 9; renderArtigos(); });
+artAno.addEventListener('change', () => { sa.ano = artAno.value; sa.n = 9; renderArtigos(); });
+
+/* ---------- guias: notícias x artigos ---------- */
+const heroTit = document.getElementById('heroTit'), heroTxt = document.getElementById('heroTxt'), txtNot = heroTxt.textContent;
+function vista(){
+  const art = location.hash === '#artigos';
+  document.querySelectorAll('.v-not').forEach(e => e.hidden = art || (e.id === 'secDestaque' && !L) || (e.id === 'secVideos' && !VIDS.length) || (e.id === 'secDossies' && !D.dossies.length));
+  document.getElementById('artigos').hidden = !art;
+  abas.hidden = art;
+  heroTit.textContent = art ? 'Artigos e Doutrina' : 'Notícias Tributárias';
+  heroTxt.textContent = art ? 'Artigos científicos das revistas do IBDT, a Revista Direito Tributário Atual (RDTA) e a Revista de Direito Tributário Internacional Atual (RDTI-Atual), com busca por tema, autor e palavra-chave. Cada artigo leva à página da revista, onde está o texto completo.' : txtNot;
+  document.getElementById('marcaSub').textContent = art ? 'artigos' : 'notícias';
+  document.querySelectorAll('.vistas a').forEach(a => a.classList.toggle('on', a.dataset.v === (art ? 'artigos' : location.hash === '#secVideos' ? 'videos' : 'noticias')));
+  if (art){ scrollTo(0, 0); carregarArtigos().then(renderArtigos); }
+}
+addEventListener('hashchange', vista);
 
 /* ---------- eventos ---------- */
 document.addEventListener('click', e => {
-  const t = e.target.closest('[data-ed],[data-tipo],[data-sub],[data-pauta],[data-dos],[data-fechar],#limpar,#btnMais,#abrirMenu,#abrirBusca,#veu');
+  const t = e.target.closest('[data-ed],[data-tipo],[data-sub],[data-pauta],[data-dos],[data-fechar],[data-kw],#limpar,#limparArt,#btnMais,#btnVmais,#btnArtMais,#gMenu a[href^="#"],#abrirMenu,#abrirBusca,#veu');
   if (!t) return;
   if (t.id === 'abrirMenu') return abrir(gMenu);
+  if (t.matches('#gMenu a[href^="#"]') && !t.dataset.ed && !t.dataset.tipo) return fechar();
   if (t.id === 'abrirBusca'){ document.getElementById('filtros').scrollIntoView({behavior:'smooth'}); setTimeout(() => busca.focus(), 400); return; }
   if (t.id === 'veu' || t.dataset.fechar !== undefined) return fechar();
   if (t.dataset.sub){ const li = t.parentElement, ab = !li.classList.contains('aberto'); li.classList.toggle('aberto', ab); t.setAttribute('aria-expanded', ab); return; }
@@ -405,6 +542,11 @@ document.addEventListener('click', e => {
   if (t.dataset.dos) return painelDossie(t.dataset.dos);
   if (t.id === 'limpar') return limpar();
   if (t.id === 'btnMais'){ st.n += 6; return render(); }
+  if (t.id === 'btnVmais'){ nv += 6; return renderVideos(); }
+  if (t.id === 'btnArtMais'){ sa.n += 9; return renderArtigos(); }
+  if (t.id === 'limparArt'){ Object.assign(sa,{q:'',rev:'',ano:'',n:9}); artBusca.value=''; artRev.value=''; artAno.value=''; return renderArtigos(); }
+  if (t.dataset.kw){ sa.q = t.dataset.kw; artBusca.value = sa.q; sa.n = 9; renderArtigos(); return document.getElementById('artigos').scrollIntoView({behavior:'smooth'}); }
+  if ((t.dataset.ed || t.dataset.tipo) && location.hash === '#artigos') history.replaceState(null, '', '#inicio'), vista();
   if (t.dataset.ed || t.dataset.tipo){ st.ed = t.dataset.ed || 'Todas'; st.tipo = t.dataset.tipo || (t.dataset.ed ? st.tipo : ''); tSel.value = st.tipo; st.n = 6; render();
     if (gMenu.classList.contains('on')){ e.preventDefault(); fechar(); document.getElementById('secNoticias').scrollIntoView({behavior:'smooth'}); } }
 });
@@ -415,6 +557,7 @@ tSel.addEventListener('change', () => { st.tipo = tSel.value; st.n = 6; render()
 mChk.addEventListener('change', () => { st.multi = mChk.checked; st.n = 6; render(); });
 
 document.getElementById('listaFontes').innerHTML = [...new Set(todas.flatMap(fontesDe))].sort().map(esc).join('<br>');
+vista();
 document.getElementById('atual').innerHTML = `Atualizado em ${data(dt(D.gerado_em))}<br>${D.pautas.length} pautas no site<br>Coleta automática a cada 2 horas`;
 render();
 }
