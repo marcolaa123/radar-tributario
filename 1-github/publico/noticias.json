@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-14T15:51:29.175108+00:00",
+ "gerado_em": "2026-12-14T16:26:22.863988+00:00",
  "amostra": false,
  "fontes": [
   "Agência Câmara",
@@ -13,17 +13,24 @@
  ],
  "pautas": [
   {
-   "id": "3c9372596b",
+   "id": "2c3edb3386",
    "tipo": "noticia",
-   "titulo": "Texto aprovado da PEC do ajuste fiscal permite doação de empresas a campanhas eleitorais",
-   "resumo": "Inclusão do tema na proposta gerou debate entre parlamentares",
+   "titulo": "Câmara aprova PEC do ajuste fiscal; texto vai à promulgação",
+   "resumo": "A Câmara dos Deputados aprovou nesta sexta-feira (11) a  Proposta de Emenda à Constituição 26/2026  (PEC do ajuste fiscal). O texto será promulgado também nesta sexta-feira, às 17h.",
    "editoria": "Legislativo",
    "reforma": false,
    "citacoes": [],
-   "data": "2026-12-14T15:51:29.160069+00:00",
+   "data": "2026-12-11T12:00:00+00:00",
    "atualizada": "2026-12-14T15:51:29.160069+00:00",
-   "n_fontes": 1,
+   "n_fontes": 2,
    "itens": [
+    {
+     "fonte": "Agência Senado",
+     "categoria": "oficial",
+     "titulo": "Câmara aprova PEC do ajuste fiscal; texto vai à promulgação",
+     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/camara-aprova-pec-do-ajuste-fiscal-texto-vai-a-promulgacao",
+     "data": "2026-12-11T12:00:00+00:00"
+    },
     {
      "fonte": "Agência Câmara",
      "categoria": "oficial",
@@ -414,7 +421,7 @@
    ]
   },
   {
-   "id": "2d949b97b0",
+   "id": "574e63b82c",
    "tipo": "noticia",
    "titulo": "Kafka e a PEC 26/2026: quando a vítima passa a responder pelo erro do Estado",
    "resumo": "Os limites constitucionais do ajuste fiscal e a metamorfose da proteção previdenciária brasileira",
@@ -423,10 +430,17 @@
    "citacoes": [
     "PEC 26/2026"
    ],
-   "data": "2026-12-14T15:00:33+00:00",
+   "data": "2026-12-11T19:29:14+00:00",
    "atualizada": "2026-12-14T15:00:33+00:00",
-   "n_fontes": 1,
+   "n_fontes": 2,
    "itens": [
+    {
+     "fonte": "Flávia Holanda Gaeta",
+     "categoria": "video",
+     "titulo": "PEC 26 HISTÓRIA",
+     "url": "https://www.youtube.com/shorts/Y9sKh862q5A",
+     "data": "2026-12-11T19:29:14+00:00"
+    },
     {
      "fonte": "JOTA",
      "categoria": "imprensa",
@@ -481,6 +495,115 @@
    ]
   },
   {
+   "id": "a6a9282aa3",
+   "tipo": "video",
+   "titulo": "O Imposto Seletivo na Reforma Tributária: incidência e fato gerador (parte 3)",
+   "resumo": "Dentre as mudanças tributárias promovidas pela Emenda Constitucional n.º 132/2023, regulamentada pela Lei Complementar n.º 214/2025 e complementada pela Medida Provisória n.º 1.399/2026, está o Imposto Seletivo, que se configura como um novo tributo na realidade brasileira. Link do artigo: https://agorafiscal.com.br/o-",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [
+    "EC 132/2023",
+    "LC 214/2025",
+    "MP 1.399/2026"
+   ],
+   "data": "2026-11-30T10:00:17+00:00",
+   "atualizada": "2026-12-14T10:00:39+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "O Imposto Seletivo na Reforma Tributária: incidência e fato gerador (parte 3)",
+     "url": "https://www.youtube.com/watch?v=iC_w6HHAbAc",
+     "data": "2026-11-30T10:00:17+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: só incide sobre o que a Lei Complementar 214/2025 lista",
+     "url": "https://www.youtube.com/shorts/g6wOmla091U",
+     "data": "2026-12-01T20:00:02+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: sobre quais bens e serviços ele incide, segundo a Lei Complementar 214",
+     "url": "https://www.youtube.com/shorts/fK69j4yK-aE",
+     "data": "2026-12-03T20:00:33+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: onde ele não incide (energia, telecomunicações e redução de 60%)",
+     "url": "https://www.youtube.com/shorts/i0x27L6505M",
+     "data": "2026-12-04T20:00:32+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo e os bens com redução de 100%: uma questão em aberto",
+     "url": "https://www.youtube.com/shorts/2RDMYuwYUhM",
+     "data": "2026-12-05T20:00:04+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo e a exportação: venda à comercial exportadora e o limite de 1% na extração",
+     "url": "https://www.youtube.com/shorts/xderIG_gkIA",
+     "data": "2026-12-06T20:00:31+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "O Imposto Seletivo na Reforma Tributária: base de cálculo e alíquotas (parte 4)",
+     "url": "https://www.youtube.com/watch?v=fwTKPtg50h0",
+     "data": "2026-12-07T10:00:25+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: qual é a base de cálculo, segundo a Lei Complementar 214",
+     "url": "https://www.youtube.com/shorts/hg0aZBuuDOY",
+     "data": "2026-12-08T20:00:38+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: o que não entra na base de cálculo (CBS, IBS, descontos, ICMS e ISS)",
+     "url": "https://www.youtube.com/shorts/YQpszEydlqA",
+     "data": "2026-12-10T20:00:32+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: as alíquotas por produto e pela NCM, na Medida Provisória 1.399/2026",
+     "url": "https://www.youtube.com/shorts/GS2DXEZFqBw",
+     "data": "2026-12-11T20:00:12+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: alíquotas de zero a 66,7%, dos refrigerantes aos cigarros",
+     "url": "https://www.youtube.com/shorts/wOT_ksecjEs",
+     "data": "2026-12-12T20:00:08+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: a base de cálculo na LC 214/2025 e as alíquotas na MP 1.399/2026",
+     "url": "https://www.youtube.com/shorts/QyQQ5ztZzpk",
+     "data": "2026-12-13T20:00:13+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "O Imposto Seletivo na Reforma Tributária: contribuintes, responsáveis e apuração (parte 5)",
+     "url": "https://www.youtube.com/watch?v=RmPIQ8zs6FY",
+     "data": "2026-12-14T10:00:39+00:00"
+    }
+   ]
+  },
+  {
    "id": "8d10b1aeb3",
    "tipo": "noticia",
    "titulo": "Carf mantém cobrança bilionária de CSLL por estornos de superveniências de forma unânime",
@@ -519,6 +642,27 @@
      "titulo": "14.dez.2026 STF dispensa identificação para consultar salários no MP Por unanimidade, ministros afastaram exigência do CNMP por considerar que ela dificultava o acesso à informação e poderia inibir a fiscalização dos gastos públicos.",
      "url": "https://www.migalhas.com.br/quentes/470437/stf-dispensa-identificacao-para-consultar-salarios-no-mp",
      "data": "2026-12-14T09:30:37-03:00"
+    }
+   ]
+  },
+  {
+   "id": "51865b2d4b",
+   "tipo": "video",
+   "titulo": "A CBS vai ser adiada pelo STF? O que as ações pedem #shorts",
+   "resumo": "Duas ações no STF pedem a noventena (90 dias) para a cobrança da CBS. Nenhuma liminar foi decidida, a alíquota de 2027 está fixada em 10,5% e a CBS está prevista para 1º de janeiro de 2027. Veja o que as ações pedem e por que não vale parar a adaptação. Siga @auditor.jeffersonvalentin no Instagram. #ReformaTributária #",
+   "editoria": "STF",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-12-14T09:00:18+00:00",
+   "atualizada": "2026-12-14T09:00:18+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Auditor Jefferson Valentin",
+     "categoria": "video",
+     "titulo": "A CBS vai ser adiada pelo STF? O que as ações pedem #shorts",
+     "url": "https://www.youtube.com/shorts/1VoKuTmH-uw",
+     "data": "2026-12-14T09:00:18+00:00"
     }
    ]
   },
@@ -607,6 +751,80 @@
    ]
   },
   {
+   "id": "12f259dae9",
+   "tipo": "video",
+   "titulo": "'Regulação da IA deve prever revisões, como a reforma tributária'",
+   "resumo": "A votação do projeto de lei que regula a inteligência artificial no Brasil, o PL 2.338/2023, deve ficar para o ano que vem. A avaliação é do deputado federal Reginaldo Lopes (PT-MG), que participou nesta semana do evento 'Caminhos para impulsionar a IA na economia', realizado pelo Estúdio JOTA com patrocínio da OpenAI.",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "PL 2.338/2023"
+   ],
+   "data": "2026-12-13T20:30:42+00:00",
+   "atualizada": "2026-12-13T20:30:42+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "JOTA (vídeos)",
+     "categoria": "video",
+     "titulo": "'Regulação da IA deve prever revisões, como a reforma tributária'",
+     "url": "https://www.youtube.com/shorts/AbCAkRmwLOU",
+     "data": "2026-12-13T20:30:42+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1383ab0365",
+   "tipo": "video",
+   "titulo": "Tributologia # 335 - ITCMD no exterior: Justiça mantém cobrança de R$ 43MM. O que está em jogo?",
+   "resumo": "Uma transferência de patrimônio por meio de trusts no exterior. Três irmãos beneficiários em São Paulo. E uma cobrança de R$ 43,1 milhões de ITCMD, mantida em sentença pela Justiça paulista. O caso reúne duas questões fundamentais: a prova de quem efetivamente doou o patrimônio e os efeitos da reforma tributária. Para ",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-12-13T12:15:19+00:00",
+   "atualizada": "2026-12-13T12:15:19+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Prof. Gabriel Quintanilha",
+     "categoria": "video",
+     "titulo": "Tributologia # 335 - ITCMD no exterior: Justiça mantém cobrança de R$ 43MM. O que está em jogo?",
+     "url": "https://www.youtube.com/watch?v=1P6WrYi_GS4",
+     "data": "2026-12-13T12:15:19+00:00"
+    }
+   ]
+  },
+  {
+   "id": "481a646aed",
+   "tipo": "noticia",
+   "titulo": "Cide-Digital entre taxa, imposto e contribuição",
+   "resumo": "Senado aprovou a Proposta de Emenda à Constituição do ajuste fiscal e o Projeto de Lei 6.155/2026, que institui a Cide-Digital",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [
+    "Lei 6.155/2026"
+   ],
+   "data": "2026-12-10T20:51:17+00:00",
+   "atualizada": "2026-12-13T12:00:00+00:00",
+   "n_fontes": 2,
+   "itens": [
+    {
+     "fonte": "Flávia Holanda Gaeta",
+     "categoria": "video",
+     "titulo": "CIDE DIGITAL PARA MARKETPLACES",
+     "url": "https://www.youtube.com/shorts/nywLhA9cipg",
+     "data": "2026-12-10T20:51:17+00:00"
+    },
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Cide-Digital entre taxa, imposto e contribuição",
+     "url": "https://conjur.com.br/2026-dez-13/cide-digital-entre-taxa-imposto-e-contribuicao/",
+     "data": "2026-12-13T12:00:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "70034fef93",
    "tipo": "noticia",
    "titulo": "Reforma tributária: fúria arrecadatória e legitimidade democrática",
@@ -649,29 +867,6 @@
    ]
   },
   {
-   "id": "97dab14fa7",
-   "tipo": "noticia",
-   "titulo": "Cide-Digital entre taxa, imposto e contribuição",
-   "resumo": "Senado aprovou a Proposta de Emenda à Constituição do ajuste fiscal e o Projeto de Lei 6.155/2026, que institui a Cide-Digital",
-   "editoria": "Legislativo",
-   "reforma": false,
-   "citacoes": [
-    "Lei 6.155/2026"
-   ],
-   "data": "2026-12-13T12:00:00+00:00",
-   "atualizada": "2026-12-13T12:00:00+00:00",
-   "n_fontes": 1,
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Cide-Digital entre taxa, imposto e contribuição",
-     "url": "https://conjur.com.br/2026-dez-13/cide-digital-entre-taxa-imposto-e-contribuicao/",
-     "data": "2026-12-13T12:00:00+00:00"
-    }
-   ]
-  },
-  {
    "id": "aa88b9d918",
    "tipo": "noticia",
    "titulo": "Não cabe crédito de PIS e Cofins em insumos de alíquota zero, afirma STJ",
@@ -696,6 +891,29 @@
      "titulo": "STJ nega crédito de PIS/Cofins por insumos comprados com alíquota zero",
      "url": "https://www.jota.info/tributos/stj-nega-credito-de-pis-cofins-por-insumos-comprados-com-aliquota-zero",
      "data": "2026-12-13T10:20:40+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fdcc3aff21",
+   "tipo": "video",
+   "titulo": "Crédito de PIS/Cofins sobrando? Use na CBS: o PUC da Receita #shorts",
+   "resumo": "Crédito de PIS/Cofins sobrando? A Receita publicou o passo a passo para usar na CBS: o PUC, Pedido de Utilização de Crédito. PIS e Cofins acabam em 2027, mas o crédito acumulado continua válido, e o prazo continua correndo (LC 214/2025, art. 378). Dois caminhos: 1. Ressarcimento ou compensação com outros tributos feder",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [
+    "LC 214/2025"
+   ],
+   "data": "2026-12-13T09:00:04+00:00",
+   "atualizada": "2026-12-13T09:00:04+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Auditor Jefferson Valentin",
+     "categoria": "video",
+     "titulo": "Crédito de PIS/Cofins sobrando? Use na CBS: o PUC da Receita #shorts",
+     "url": "https://www.youtube.com/shorts/QBNJbqaxWgQ",
+     "data": "2026-12-13T09:00:04+00:00"
     }
    ]
   },
@@ -807,6 +1025,50 @@
    ]
   },
   {
+   "id": "50ec8ab24b",
+   "tipo": "video",
+   "titulo": "CBS no imóvel em 2027: a conta na venda e no aluguel",
+   "resumo": "CBS no imóvel em 2027: a conta na prática. A alíquota de referência da CBS para 2027 é de 10,5% (Resolução do Senado nº 61/2026, promulgada). Para imóveis, a LC 214/2025 (art. 261) reduz: na venda, 10,5% x 50% = 5,25%; no aluguel, 10,5% x 30% = 3,15%. Quem é contribuinte (art. 251): empresa, sim. Pessoa física só se pa",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "LC 214/2025"
+   ],
+   "data": "2026-12-12T09:00:22+00:00",
+   "atualizada": "2026-12-12T09:00:22+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Auditor Jefferson Valentin",
+     "categoria": "video",
+     "titulo": "CBS no imóvel em 2027: a conta na venda e no aluguel",
+     "url": "https://www.youtube.com/shorts/N_Qoq_q7BuE",
+     "data": "2026-12-12T09:00:22+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6036a32c17",
+   "tipo": "video",
+   "titulo": "BRASIL BRASILEIRO",
+   "resumo": "",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-11T21:04:43+00:00",
+   "atualizada": "2026-12-11T21:04:43+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Flávia Holanda Gaeta",
+     "categoria": "video",
+     "titulo": "BRASIL BRASILEIRO",
+     "url": "https://www.youtube.com/shorts/0JKNGBumV1M",
+     "data": "2026-12-11T21:04:43+00:00"
+    }
+   ]
+  },
+  {
    "id": "a76915a55c",
    "tipo": "artigo",
    "titulo": "Contratos à prova de futuro: Reforma tributária, IA, cibersegurança e novas jornadas",
@@ -845,6 +1107,48 @@
      "titulo": "O projeto que falta ao mercado imobiliário",
      "url": "https://www.migalhas.com.br/depeso/470366/o-projeto-que-falta-ao-mercado-imobiliario",
      "data": "2026-12-11T17:25:39-03:00"
+    }
+   ]
+  },
+  {
+   "id": "c176a5e4ae",
+   "tipo": "video",
+   "titulo": "SAIRAM AS REGRAS PARA CALCULAR VALOR DE MERCADO ATÉ 31/12/2026",
+   "resumo": "",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-11T14:34:50+00:00",
+   "atualizada": "2026-12-11T14:34:50+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Flávia Holanda Gaeta",
+     "categoria": "video",
+     "titulo": "SAIRAM AS REGRAS PARA CALCULAR VALOR DE MERCADO ATÉ 31/12/2026",
+     "url": "https://www.youtube.com/shorts/l-nSltmvpEg",
+     "data": "2026-12-11T14:34:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "58d76589fb",
+   "tipo": "video",
+   "titulo": "Lula prioriza fiscal e deixa promessas para 2027 | JOTA no CNN Money",
+   "resumo": "O presidente Lula aproveita o seu melhor momento de governabilidade, após a reeleição, para garantir a aprovação de um pacote de ajuste fiscal possível. As medidas para a economia avançam de forma acelerada, enquanto outros temas considerados prioritários e até promessas de campanha, como a tarifa zero, ficam para 2027",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-11T14:30:52+00:00",
+   "atualizada": "2026-12-11T14:30:52+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "JOTA (vídeos)",
+     "categoria": "video",
+     "titulo": "Lula prioriza fiscal e deixa promessas para 2027 | JOTA no CNN Money",
+     "url": "https://www.youtube.com/shorts/rZPtV-k7NNs",
+     "data": "2026-12-11T14:30:52+00:00"
     }
    ]
   },
@@ -959,6 +1263,97 @@
    ]
   },
   {
+   "id": "7b2e5c5a49",
+   "tipo": "noticia",
+   "titulo": "Ajuste fiscal que taxa big techs vai à sanção",
+   "resumo": "Vai à sanção o projeto de lei do ajuste fiscal que, entre outras coisas, taxa grandes empresas de tecnologia da informação, as big techs,  aumenta o imposto pago pelos bancos e tributa investimentos hoje isentos.  O  PL 6.155/2026  foi aprovado na noite dessa quinta-feira (10) na Câmara,  algumas horas depois de ter pa",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [
+    "PL 6.155/2026"
+   ],
+   "data": "2026-12-11T12:00:00+00:00",
+   "atualizada": "2026-12-11T12:00:00+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Agência Senado",
+     "categoria": "oficial",
+     "titulo": "Ajuste fiscal que taxa big techs vai à sanção",
+     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/ajuste-fiscal-que-taxa-big-techs-vai-a-sancao",
+     "data": "2026-12-11T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3e4c0cfc33",
+   "tipo": "video",
+   "titulo": "Valor de mercado como redutor: Ato Conjunto 11 | CBS na venda de imóvel #shorts",
+   "resumo": "Saiu o Ato Conjunto RFB/CGIBS nº 11 (09/12/2026): o valor de mercado do imóvel em 31/12/2026 pode virar o redutor de ajuste na venda. Para o contribuinte que já tem o imóvel em 31/12/2026, o redutor é o valor de aquisição atualizado ou, por opção, o valor de referência do Cadastro Imobiliário Brasileiro. Se o valor de ",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [
+    "Ato Conjunto 11"
+   ],
+   "data": "2026-12-11T11:44:32+00:00",
+   "atualizada": "2026-12-11T11:44:32+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Auditor Jefferson Valentin",
+     "categoria": "video",
+     "titulo": "Valor de mercado como redutor: Ato Conjunto 11 | CBS na venda de imóvel #shorts",
+     "url": "https://www.youtube.com/shorts/3KspMFPaTwA",
+     "data": "2026-12-11T11:44:32+00:00"
+    }
+   ]
+  },
+  {
+   "id": "aa4506a44c",
+   "tipo": "video",
+   "titulo": "3 medidas que vão mexer no seu bolso em 2027",
+   "resumo": "3 medidas que vão mexer no seu bolso em 2027, e qual é lei e qual ainda é projeto. CBS: a alíquota de referência de 10,5% já foi promulgada, na Resolução do Senado nº 61/2026. Em 2027 a alíquota-padrão efetiva fica em 10,4%. Em 1º/01/2027 a CBS entra e PIS e Cofins saem. Lucro presumido: a LC 239/2026 elevou de 10% par",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "LC 239/2026",
+    "PL 6.155/2026"
+   ],
+   "data": "2026-12-11T09:30:39+00:00",
+   "atualizada": "2026-12-11T09:30:39+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Auditor Jefferson Valentin",
+     "categoria": "video",
+     "titulo": "3 medidas que vão mexer no seu bolso em 2027",
+     "url": "https://www.youtube.com/shorts/IXKV2sS9ml0",
+     "data": "2026-12-11T09:30:39+00:00"
+    }
+   ]
+  },
+  {
+   "id": "afb3fd5c1a",
+   "tipo": "video",
+   "titulo": "PEC APROVADA NO SENADO",
+   "resumo": "",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-10T20:50:16+00:00",
+   "atualizada": "2026-12-10T20:50:16+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Flávia Holanda Gaeta",
+     "categoria": "video",
+     "titulo": "PEC APROVADA NO SENADO",
+     "url": "https://www.youtube.com/shorts/2PAX104W40w",
+     "data": "2026-12-10T20:50:16+00:00"
+    }
+   ]
+  },
+  {
    "id": "e9c94fe040",
    "tipo": "noticia",
    "titulo": "Receita Federal viabiliza destinação de mais de 7 mil itens para ações sociais da UFPE em parceria com a Seap",
@@ -978,9 +1373,1911 @@
      "data": "2026-12-10T19:10:40+00:00"
     }
    ]
+  },
+  {
+   "id": "34363ecd5d",
+   "tipo": "video",
+   "titulo": "TRIBUTAÇO APROVADO NA CÂMARA",
+   "resumo": "O que saiu * Produtor rural. No projeto original, era o art. 17, que revogava o inciso VIII do § 1º do art. 16-A da Lei 9.250/1995. No substitutivo, esse dispositivo não existe. O art. 17 agora abre o capítulo do Imposto Seletivo. O que ficou * CIDE-Digital de 5%. Art. 9º, caput. Capítulo I, arts. 1º a 13. * Marketplac",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [
+    "Lei 9.250/1995"
+   ],
+   "data": "2026-12-10T11:35:43+00:00",
+   "atualizada": "2026-12-10T11:35:43+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Flávia Holanda Gaeta",
+     "categoria": "video",
+     "titulo": "TRIBUTAÇO APROVADO NA CÂMARA",
+     "url": "https://www.youtube.com/shorts/j83pJFOOFwM",
+     "data": "2026-12-10T11:35:43+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fd04b7e124",
+   "tipo": "video",
+   "titulo": "Reforma Tributária: imobiliário entre os vencedores na Bolsa",
+   "resumo": "O Bradesco BBI analisou 140 empresas da Bolsa: efeito quase neutro no Ibovespa, mas incorporadoras como MRV, Tenda, Cury e Plano & Plano entre as beneficiadas. Explico os três motivos (créditos dos materiais, redução de 50% nas alíquotas e redutor social de R$ 100 mil) e o alerta para quem optou pelo RET. Fonte: Brades",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-12-10T09:00:23+00:00",
+   "atualizada": "2026-12-10T09:00:23+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Auditor Jefferson Valentin",
+     "categoria": "video",
+     "titulo": "Reforma Tributária: imobiliário entre os vencedores na Bolsa",
+     "url": "https://www.youtube.com/shorts/iEKJJCxoCpA",
+     "data": "2026-12-10T09:00:23+00:00"
+    }
+   ]
+  },
+  {
+   "id": "cceff55b2a",
+   "tipo": "video",
+   "titulo": "Mesa de Debates IBDT/Tax&Women - 09/12/2026",
+   "resumo": "O Instituto Brasileiro de Direito Tributário (IBDT), em parceria com o Tax & Women, promove, no dia 9 de dezembro, uma Mesa de Debates sobre o tema “Arbitragem Especial Tributária e Aduaneira no Brasil e a experiência portuguesa”. O encontro reunirá especialistas brasileiros e portugueses para promover o debate e a tro",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-10T01:55:50+00:00",
+   "atualizada": "2026-12-10T01:55:50+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "IBDT",
+     "categoria": "video",
+     "titulo": "Mesa de Debates IBDT/Tax&Women - 09/12/2026",
+     "url": "https://www.youtube.com/watch?v=Hxm74KhQ8Lc",
+     "data": "2026-12-10T01:55:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "daebf4f006",
+   "tipo": "video",
+   "titulo": "Imposto antecipado pressiona caixa da indústria e deixa produtor exposto ao dólar",
+   "resumo": "Distorção da reforma tributária sobre defensivos pode ser corrigida sem passar pelo Congresso | Renato Gomides, gerente-executivo da CropLife Brasil, explica o impacto da nova regra sobre o caixa dos fabricantes a partir de 1º de janeiro [conteúdo patrocinado pela CropLife Brasil, associação que representa empresas de ",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-12-09T23:00:55+00:00",
+   "atualizada": "2026-12-09T23:00:55+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "JOTA (vídeos)",
+     "categoria": "video",
+     "titulo": "Imposto antecipado pressiona caixa da indústria e deixa produtor exposto ao dólar",
+     "url": "https://www.youtube.com/shorts/h_nPWcXKF30",
+     "data": "2026-12-09T23:00:55+00:00"
+    }
+   ]
+  },
+  {
+   "id": "33d1a460fa",
+   "tipo": "video",
+   "titulo": "Provisão: provisionar estraga o resultado da empresa?",
+   "resumo": "Trecho da conversa entre Augusto Mansur e Nikolas Belfort no curso Gestão, Tributos e Resultado. O Nikolas fala da resistência de muito empresário em provisionar, porque parece que o resultado diminui. Para ele, o número às vezes precisa ficar menos bonito para ficar verdadeiro: provisionar não é atrair o problema, é r",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-09T20:00:07+00:00",
+   "atualizada": "2026-12-09T20:00:07+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Provisão: provisionar estraga o resultado da empresa?",
+     "url": "https://www.youtube.com/shorts/c3oMwFQsfWw",
+     "data": "2026-12-09T20:00:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a7c07709f0",
+   "tipo": "video",
+   "titulo": "IBS/CBS IMÓVEIS: PRECISO DE LAUDO DE AVALIAÇÃO ATÉ 31/12/2026?",
+   "resumo": "Fundamento legal. Lei: LC 214/2025. Regulamento da CBS: Decreto 12.955/2026, com o Decreto 13.194/2026. 1. QUEM É CONTRIBUINTE Pessoa física entra no regime regular em 3 hipóteses, medidas no ano anterior: locação de mais de 3 imóveis com receita acima de R$ 240 mil; alienação de mais de 3 imóveis detidos há menos de 5",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [
+    "Decreto 12.955/2026",
+    "Decreto 13.194/2026",
+    "LC 214/2025"
+   ],
+   "data": "2026-12-09T18:34:57+00:00",
+   "atualizada": "2026-12-09T18:34:57+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Flávia Holanda Gaeta",
+     "categoria": "video",
+     "titulo": "IBS/CBS IMÓVEIS: PRECISO DE LAUDO DE AVALIAÇÃO ATÉ 31/12/2026?",
+     "url": "https://www.youtube.com/shorts/UueFM5PEVCU",
+     "data": "2026-12-09T18:34:57+00:00"
+    }
+   ]
+  },
+  {
+   "id": "55afcf9ad9",
+   "tipo": "video",
+   "titulo": "SAIU % CBS: relatório Eduardo Braga",
+   "resumo": "Link 🔗 do relatório https://legis.senado.gov.br/sdleg-getter/documento/download/d9d1cab2-bd57-45fc-9d43-471a6b252c6a?ts=1796826506962&amp;rendition_principal=S&amp;disposition=inline",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-12-09T15:03:50+00:00",
+   "atualizada": "2026-12-09T15:03:50+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Flávia Holanda Gaeta",
+     "categoria": "video",
+     "titulo": "SAIU % CBS: relatório Eduardo Braga",
+     "url": "https://www.youtube.com/shorts/pkFaIJL5lP0",
+     "data": "2026-12-09T15:03:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "42799ad5a3",
+   "tipo": "video",
+   "titulo": "Simples 2027: o que fazer até 20 de dezembro (IBS, CBS e PGDAS-D)",
+   "resumo": "Simples Nacional 2027: você tem até 20 de dezembro para rever a sua escolha. E 20 de dezembro é domingo: não deixe para a última hora. Pediu para entrar no Simples? O pedido deferido vale a partir de 1º de janeiro. Dá para cancelar até 20 de dezembro, no Portal do Simples Nacional. O cancelamento não tem volta. Regime ",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-12-09T14:41:48+00:00",
+   "atualizada": "2026-12-09T14:41:48+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Auditor Jefferson Valentin",
+     "categoria": "video",
+     "titulo": "Simples 2027: o que fazer até 20 de dezembro (IBS, CBS e PGDAS-D)",
+     "url": "https://www.youtube.com/shorts/bELKRs8dtn4",
+     "data": "2026-12-09T14:41:48+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6e3d4787d6",
+   "tipo": "video",
+   "titulo": "24/11/2026 - Fundamentos Jurídicos da Incidência - Paulo de Barros Carvalho",
+   "resumo": "Ano 42 - Edição 14 Autor: Paulo de Barros Carvalho Livro: Fundamentos Jurídicos da Incidência Edição: 11ª Ano da edição: 2021 Capítulo II - Sobre o fato jurídico tributário - Item 1 – “Enunciados e objetos da experiência – fato como enunciado protocolar – a constituição jurídica do fato”, pág. 123. Data: 24/11/2026 Par",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-08T22:17:22+00:00",
+   "atualizada": "2026-12-08T22:17:22+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "IBET",
+     "categoria": "video",
+     "titulo": "24/11/2026 - Fundamentos Jurídicos da Incidência - Paulo de Barros Carvalho",
+     "url": "https://www.youtube.com/watch?v=LRcSf_mwWbU",
+     "data": "2026-12-08T22:17:22+00:00"
+    }
+   ]
+  },
+  {
+   "id": "cbb7797b33",
+   "tipo": "video",
+   "titulo": "PEC DO IPI, SELETIVO e nova CIDE",
+   "resumo": "",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-08T16:51:08+00:00",
+   "atualizada": "2026-12-08T16:51:08+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Flávia Holanda Gaeta",
+     "categoria": "video",
+     "titulo": "PEC DO IPI, SELETIVO e nova CIDE",
+     "url": "https://www.youtube.com/shorts/rh3O0UQZMrM",
+     "data": "2026-12-08T16:51:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e1fbfffce4",
+   "tipo": "video",
+   "titulo": "PRODUTOR RURAL e IRPFM",
+   "resumo": "",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-08T16:50:39+00:00",
+   "atualizada": "2026-12-08T16:50:39+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Flávia Holanda Gaeta",
+     "categoria": "video",
+     "titulo": "PRODUTOR RURAL e IRPFM",
+     "url": "https://www.youtube.com/shorts/cgK0w0xZkCk",
+     "data": "2026-12-08T16:50:39+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1389cc1777",
+   "tipo": "video",
+   "titulo": "CBS ADIADA",
+   "resumo": "",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-12-08T16:48:58+00:00",
+   "atualizada": "2026-12-08T16:48:58+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Flávia Holanda Gaeta",
+     "categoria": "video",
+     "titulo": "CBS ADIADA",
+     "url": "https://www.youtube.com/shorts/JhvzGWRR3_Q",
+     "data": "2026-12-08T16:48:58+00:00"
+    }
+   ]
+  },
+  {
+   "id": "25f51292c0",
+   "tipo": "video",
+   "titulo": "Você trabalha no CPF? CNPJ e nota fiscal em 2027 (MEI, nano e IBS/CBS)",
+   "resumo": "Você trabalha no CPF? A partir de janeiro de 2027, alguns vão precisar de CNPJ e de nota fiscal. Outros, não. Veja em qual grupo você está. Profissão regulamentada (psicóloga, dentista, advogado, contador, arquiteto) não pode ser MEI nem nanoempreendedor. MEI: no essencial, nada muda. Mesmo CNPJ e DAS mensal. Nanoempre",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-12-08T12:26:13+00:00",
+   "atualizada": "2026-12-08T12:26:13+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Auditor Jefferson Valentin",
+     "categoria": "video",
+     "titulo": "Você trabalha no CPF? CNPJ e nota fiscal em 2027 (MEI, nano e IBS/CBS)",
+     "url": "https://www.youtube.com/shorts/907K7VkKGrM",
+     "data": "2026-12-08T12:26:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8f5181c547",
+   "tipo": "video",
+   "titulo": "Redutor de ajuste: a data que vale dinheiro na venda do seu imóvel (IBS e CBS)",
+   "resumo": "Existe uma data que pode valer muito dinheiro na venda do seu imóvel: 31 de dezembro de 2026. A partir de 2027, a venda de imóvel por contribuinte do IBS e da CBS (construtoras, incorporadoras e holdings) passa a ser tributada. Para não tributar de novo o que ficou para trás, a LC 214/2025 criou o redutor de ajuste, ab",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [
+    "LC 214/2025"
+   ],
+   "data": "2026-12-07T15:36:46+00:00",
+   "atualizada": "2026-12-07T15:36:46+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Auditor Jefferson Valentin",
+     "categoria": "video",
+     "titulo": "Redutor de ajuste: a data que vale dinheiro na venda do seu imóvel (IBS e CBS)",
+     "url": "https://www.youtube.com/shorts/d8u1ISd4TB8",
+     "data": "2026-12-07T15:36:46+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f36fae2856",
+   "tipo": "video",
+   "titulo": "Aluga imóvel? Em 2027 você pode precisar de CNPJ (IBS e CBS)",
+   "resumo": "Aluga imóvel? A partir de 1º de janeiro de 2027, a pessoa física contribuinte da CBS e do IBS precisa se inscrever no CNPJ. No aluguel, isso vale para quem recebeu mais de R$ 240 mil no ano anterior (valor corrigido pelo IPCA) com mais de 3 imóveis. Passou o limite em mais de 20% no próprio ano, com mais de 3 imóveis? ",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-12-06T12:22:51+00:00",
+   "atualizada": "2026-12-06T12:22:51+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Auditor Jefferson Valentin",
+     "categoria": "video",
+     "titulo": "Aluga imóvel? Em 2027 você pode precisar de CNPJ (IBS e CBS)",
+     "url": "https://www.youtube.com/shorts/CA-m6mu2Pco",
+     "data": "2026-12-06T12:22:51+00:00"
+    }
+   ]
+  },
+  {
+   "id": "cb250c53f5",
+   "tipo": "video",
+   "titulo": "Tributologia # 334 - STF barra adicional de ICMS em Sergipe a partir de 2027",
+   "resumo": "Se a lei reconhece a telefonia como serviço essencial desde 2022, por que Sergipe pode cobrar até o fim de 2026 um adicional de ICMS reservado a bens e serviços supérfluos? Na ADI 7.816, o STF entendeu que a lei sergipana que destinava o adicional ao Fundo Estadual de Combate e Erradicação da Pobreza era válida quando ",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "ADI 7.816",
+    "LC 194/2022"
+   ],
+   "data": "2026-12-06T12:15:04+00:00",
+   "atualizada": "2026-12-06T12:15:04+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Prof. Gabriel Quintanilha",
+     "categoria": "video",
+     "titulo": "Tributologia # 334 - STF barra adicional de ICMS em Sergipe a partir de 2027",
+     "url": "https://www.youtube.com/watch?v=Ssij543O1yw",
+     "data": "2026-12-06T12:15:04+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b8c77f6466",
+   "tipo": "video",
+   "titulo": "Programa Nacional de Conformidade Tributária.",
+   "resumo": "O Programa Nacional de Conformidade Tributária (PNCT), regulamentado pelo Ato Conjunto RFB/CGIBS nº 9/2026 (publicado em 2 de dezembro de 2026), estabelece regras de orientação e proteção contra penalidades para quem age de boa-fé durante a transição da Reforma Tributária para o IBS e a CBS, com vigência prevista até 3",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-12-05T23:12:17+00:00",
+   "atualizada": "2026-12-05T23:12:17+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Prof. Gabriel Quintanilha",
+     "categoria": "video",
+     "titulo": "Programa Nacional de Conformidade Tributária.",
+     "url": "https://www.youtube.com/watch?v=dgNQhROHLqE",
+     "data": "2026-12-05T23:12:17+00:00"
+    }
+   ]
+  },
+  {
+   "id": "40f7de3cf8",
+   "tipo": "video",
+   "titulo": "MEI: sua dívida do INSS vai ser perdoada em 1º de janeiro (mas cuidado)",
+   "resumo": "Se você é MEI e tem dívida de INSS atrasada, a Lei Complementar 238/2026 perdoa essa dívida a partir de 1º de janeiro de 2027, sem precisar pedir nada. Mas atenção: para manter o perdão, você precisa pagar em dia o DAS de janeiro a junho de 2027 (vencimentos de fevereiro a julho). Atrasou um só, a dívida inteira volta.",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [
+    "LC 238/2026"
+   ],
+   "data": "2026-12-05T18:25:01+00:00",
+   "atualizada": "2026-12-05T18:25:01+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Auditor Jefferson Valentin",
+     "categoria": "video",
+     "titulo": "MEI: sua dívida do INSS vai ser perdoada em 1º de janeiro (mas cuidado)",
+     "url": "https://www.youtube.com/shorts/h6L-IkT_evk",
+     "data": "2026-12-05T18:25:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3e55c88d5b",
+   "tipo": "video",
+   "titulo": "9º ENCONTRO ORDINÁRIO DO NÚCLEO DE CONTABILIDADE TRIBUTÁRIA",
+   "resumo": "📊 9º ENCONTRO ORDINÁRIO DO NÚCLEO DE CONTABILIDADE TRIBUTÁRIA DA AGET A Reforma Tributária também transforma a forma como as empresas deverão compreender, estruturar e interpretar suas demonstrações contábeis. No próximo encontro do Núcleo de Contabilidade Tributária, a AGET recebe Marcos Nunes e Roberto Martins para u",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-12-05T17:32:33+00:00",
+   "atualizada": "2026-12-05T17:32:33+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "AGET Goiás",
+     "categoria": "video",
+     "titulo": "9º ENCONTRO ORDINÁRIO DO NÚCLEO DE CONTABILIDADE TRIBUTÁRIA",
+     "url": "https://www.youtube.com/watch?v=PExbLz49sbA",
+     "data": "2026-12-05T17:32:33+00:00"
+    }
+   ]
+  },
+  {
+   "id": "066710c19a",
+   "tipo": "video",
+   "titulo": "13º ENCONTRO DO PROJETO: \"CAFÉ COM TRIBUTO NO AGRO\", DO NÚCLEO DE DIREITO TRIBUTÁRIO DO AGRONEGÓCIO",
+   "resumo": "🌱☕ CAFÉ COM TRIBUTO NO AGRO | 13º ENCONTRO A AGET, por meio do Núcleo de Direito Tributário do Agronegócio, convida para mais uma edição do projeto “Café com Tributo no Agro”, espaço dedicado ao debate técnico e prático sobre os principais temas tributários relacionados ao setor. Nesta edição, receberemos Fernanda Buen",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-05T17:32:05+00:00",
+   "atualizada": "2026-12-05T17:32:05+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "AGET Goiás",
+     "categoria": "video",
+     "titulo": "13º ENCONTRO DO PROJETO: \"CAFÉ COM TRIBUTO NO AGRO\", DO NÚCLEO DE DIREITO TRIBUTÁRIO DO AGRONEGÓCIO",
+     "url": "https://www.youtube.com/watch?v=YkwlrY9V4nc",
+     "data": "2026-12-05T17:32:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "059be045e5",
+   "tipo": "video",
+   "titulo": "11º ENCONTRO ORDINÁRIO DO NÚCLEO DO OBSERVATÓRIO DE JURISPRUDÊNCIA TRIBUTÁRIA",
+   "resumo": "Tema: Agenda Jurídica da Confederação Nacional da Indústria (CNI) nos Tribunais Superiores – Pauta Tributária. Palestrantes: Marcos Abreu Torres: Gerente de Assuntos Jurídicos de Representação da CNI, com ampla atuação na coordenação estratégica perante STF, STJ e TST. Amanda Valença: Advogada com atuação na Diretoria ",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-05T17:31:52+00:00",
+   "atualizada": "2026-12-05T17:31:52+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "AGET Goiás",
+     "categoria": "video",
+     "titulo": "11º ENCONTRO ORDINÁRIO DO NÚCLEO DO OBSERVATÓRIO DE JURISPRUDÊNCIA TRIBUTÁRIA",
+     "url": "https://www.youtube.com/watch?v=QoRwT33W5rU",
+     "data": "2026-12-05T17:31:52+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c3d284c173",
+   "tipo": "video",
+   "titulo": "1º ENCONTRO EXTRAORDINÁRIO DO GRUPO GERAL DE ESTUDOS PARA 2026.",
+   "resumo": "Tema: ⏳ \"Tempo é Ativo: Gestão do Tempo para os Profissionais do Direito Tributário\" Palestrante: Rafael Medeiros Considerado o maior especialista do país em gestão do tempo e produtividade. Fundador da Time School (Escola de Gestão do Tempo).Foi o especialista em Gestão do Tempo escolhido pelo Comitê Olímpico Brasilei",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-05T17:31:26+00:00",
+   "atualizada": "2026-12-05T17:31:26+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "AGET Goiás",
+     "categoria": "video",
+     "titulo": "1º ENCONTRO EXTRAORDINÁRIO DO GRUPO GERAL DE ESTUDOS PARA 2026.",
+     "url": "https://www.youtube.com/watch?v=JJNv5XCx--o",
+     "data": "2026-12-05T17:31:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "142b016c56",
+   "tipo": "video",
+   "titulo": "IVA Dual e os 5 tributos que serão substituídos no Brasil",
+   "resumo": "",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-03T14:18:30+00:00",
+   "atualizada": "2026-12-03T14:18:30+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Aprendendo Contabilidade",
+     "categoria": "video",
+     "titulo": "IVA Dual e os 5 tributos que serão substituídos no Brasil",
+     "url": "https://www.youtube.com/shorts/aNjDPkNmx0U",
+     "data": "2026-12-03T14:18:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d39b47dcdf",
+   "tipo": "video",
+   "titulo": "Transmissão ao vivo de IBET",
+   "resumo": "",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-01T23:12:38+00:00",
+   "atualizada": "2026-12-03T03:59:11+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "IBET",
+     "categoria": "video",
+     "titulo": "Transmissão ao vivo de IBET",
+     "url": "https://www.youtube.com/watch?v=3s5gjVtmsJc",
+     "data": "2026-12-01T23:12:38+00:00"
+    },
+    {
+     "fonte": "IBET",
+     "categoria": "video",
+     "titulo": "Transmissão ao vivo de IBET",
+     "url": "https://www.youtube.com/watch?v=blVeVogmbbc",
+     "data": "2026-12-02T14:54:09+00:00"
+    },
+    {
+     "fonte": "IBET",
+     "categoria": "video",
+     "titulo": "Transmissão ao vivo de IBET",
+     "url": "https://www.youtube.com/watch?v=QWfev4jLlDc",
+     "data": "2026-12-03T03:59:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "03abf5fec7",
+   "tipo": "video",
+   "titulo": "PROGRAMA DE CONFORMIDADE TRIBUTÁRIA SABOR GENEROSIDADE",
+   "resumo": "",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-02T20:17:38+00:00",
+   "atualizada": "2026-12-02T20:17:38+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Flávia Holanda Gaeta",
+     "categoria": "video",
+     "titulo": "PROGRAMA DE CONFORMIDADE TRIBUTÁRIA SABOR GENEROSIDADE",
+     "url": "https://www.youtube.com/shorts/oawSNE7_v90",
+     "data": "2026-12-02T20:17:38+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f850fa19b9",
+   "tipo": "video",
+   "titulo": "ALÍQUOTA CBS CAE 08/12",
+   "resumo": "",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-12-02T20:15:17+00:00",
+   "atualizada": "2026-12-02T20:15:17+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Flávia Holanda Gaeta",
+     "categoria": "video",
+     "titulo": "ALÍQUOTA CBS CAE 08/12",
+     "url": "https://www.youtube.com/shorts/HBcWMFFaoa4",
+     "data": "2026-12-02T20:15:17+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ba40b0b182",
+   "tipo": "video",
+   "titulo": "Formação de preço: o produto que mais vende é o que mais deixa resultado?",
+   "resumo": "Trecho da conversa entre Augusto Mansur e Nikolas Belfort no curso Gestão, Tributos e Resultado. O Nikolas começa pela formação do preço: o produto que mais vende nem sempre é o que mais contribui, e a pergunta é se o preço foi montado para vender ou para deixar resultado. Não basta comparar quanto se paga e quanto se ",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-02T20:00:08+00:00",
+   "atualizada": "2026-12-02T20:00:08+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Formação de preço: o produto que mais vende é o que mais deixa resultado?",
+     "url": "https://www.youtube.com/shorts/qHo0l2_OTYI",
+     "data": "2026-12-02T20:00:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3694fdc6c0",
+   "tipo": "video",
+   "titulo": "SAIU O REGULAMENTO CBS 2.0",
+   "resumo": "Regulamento 2.0 CBS (Diário Oficial) https://lousaeduca.com.br/material-2-02-12-2026 Regulamento 2.0 CBS https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-12-02T17:39:00+00:00",
+   "atualizada": "2026-12-02T17:39:00+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Flávia Holanda Gaeta",
+     "categoria": "video",
+     "titulo": "SAIU O REGULAMENTO CBS 2.0",
+     "url": "https://www.youtube.com/shorts/4JZy5UyNj7U",
+     "data": "2026-12-02T17:39:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "68efd8ac49",
+   "tipo": "video",
+   "titulo": "Atenção ao Programa Nacional de Conformidade Tributária. Saiu Hoje!",
+   "resumo": "",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-02T11:49:52+00:00",
+   "atualizada": "2026-12-02T11:49:52+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Auditor Jefferson Valentin",
+     "categoria": "video",
+     "titulo": "Atenção ao Programa Nacional de Conformidade Tributária. Saiu Hoje!",
+     "url": "https://www.youtube.com/shorts/eXcw6atfK_Q",
+     "data": "2026-12-02T11:49:52+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b82971597b",
+   "tipo": "video",
+   "titulo": "APP do CNPJ Técnico já está no ar",
+   "resumo": "",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-01T09:46:17+00:00",
+   "atualizada": "2026-12-01T21:36:19+00:00",
+   "n_fontes": 2,
+   "itens": [
+    {
+     "fonte": "Auditor Jefferson Valentin",
+     "categoria": "video",
+     "titulo": "APP do CNPJ Técnico já está no ar",
+     "url": "https://www.youtube.com/shorts/4W38okNA9Xo",
+     "data": "2026-12-01T09:46:17+00:00"
+    },
+    {
+     "fonte": "Flávia Holanda Gaeta",
+     "categoria": "video",
+     "titulo": "CNPJ TÉCNICO",
+     "url": "https://www.youtube.com/shorts/jMEaGv8PS2U",
+     "data": "2026-12-01T21:36:19+00:00"
+    }
+   ]
+  },
+  {
+   "id": "30c12c86db",
+   "tipo": "video",
+   "titulo": "Haverá multa para os erros cometidos na transição da Reforma Tributária?",
+   "resumo": "",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-12-01T19:05:17+00:00",
+   "atualizada": "2026-12-01T19:05:17+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Auditor Jefferson Valentin",
+     "categoria": "video",
+     "titulo": "Haverá multa para os erros cometidos na transição da Reforma Tributária?",
+     "url": "https://www.youtube.com/shorts/_bgJmfUxmp0",
+     "data": "2026-12-01T19:05:17+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d4b7863186",
+   "tipo": "video",
+   "titulo": "Fundamentos do Direito Tributário Brasileiro - AGETCAST - ESPECIAL FINAL DE ANO",
+   "resumo": "Fundamentos do Direito Tributário Brasileiro - Entrevistado: Sérgio André Rocha - Professor Titular de Direito Financeiro e Tributário da UERJ.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-01T16:39:28+00:00",
+   "atualizada": "2026-12-01T16:39:28+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "AGET Goiás",
+     "categoria": "video",
+     "titulo": "Fundamentos do Direito Tributário Brasileiro - AGETCAST - ESPECIAL FINAL DE ANO",
+     "url": "https://www.youtube.com/watch?v=TbnGDnzcWkc",
+     "data": "2026-12-01T16:39:28+00:00"
+    }
+   ]
+  },
+  {
+   "id": "eba9bc7be7",
+   "tipo": "video",
+   "titulo": "RJ propõe mudança no ITD",
+   "resumo": "",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-11-30T17:10:31+00:00",
+   "atualizada": "2026-11-30T17:10:31+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Auditor Jefferson Valentin",
+     "categoria": "video",
+     "titulo": "RJ propõe mudança no ITD",
+     "url": "https://www.youtube.com/shorts/gE0k70akYYc",
+     "data": "2026-11-30T17:10:31+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c18bb67516",
+   "tipo": "video",
+   "titulo": "Tributologia # 333 - IBS e CBS na Justiça: o valor da causa deve definir quem julga?",
+   "resumo": "Imagine que uma empresa discuta o direito a crédito de IBS e de CBS sobre a mesma compra. Ela teria de levar a mesma discussão a dois juízes? E se cada um desse uma resposta diferente? O STJ encaminhou ao STF uma proposta para reunir essa discussão em um único processo. Um só ente representaria os demais em juízo, e o ",
+   "editoria": "STF",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-11-29T12:15:38+00:00",
+   "atualizada": "2026-11-29T12:15:38+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Prof. Gabriel Quintanilha",
+     "categoria": "video",
+     "titulo": "Tributologia # 333 - IBS e CBS na Justiça: o valor da causa deve definir quem julga?",
+     "url": "https://www.youtube.com/watch?v=Y8L3x7tUw2o",
+     "data": "2026-11-29T12:15:38+00:00"
+    }
+   ]
+  },
+  {
+   "id": "638bb6a345",
+   "tipo": "video",
+   "titulo": "Tributação de dividendos como salários nas sociedades médicas.",
+   "resumo": "Quem resolve a troca de um plantão pode ajudar a explicar a natureza tributária do pagamento feito ao médico. Foi o que aconteceu no julgamento de uma sociedade de profissionais de saúde de Manaus. Ao examinar os repasses de 2016 e 2017, a maioria do CARF deu peso ao próprio regulamento da sociedade. O profissional ace",
+   "editoria": "Contencioso administrativo",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-11-29T00:06:59+00:00",
+   "atualizada": "2026-11-29T00:06:59+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Prof. Gabriel Quintanilha",
+     "categoria": "video",
+     "titulo": "Tributação de dividendos como salários nas sociedades médicas.",
+     "url": "https://www.youtube.com/shorts/LS0bgWU6uEc",
+     "data": "2026-11-29T00:06:59+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3487348e5d",
+   "tipo": "video",
+   "titulo": "Webinar | A Tributação dos Ricos no Brasil",
+   "resumo": "O Núcleo de Pesquisas do Mestrado Profissional em Direito Tributário Internacional e Comparado (NUPEM) do IBDT realizará o webinar “A Tributação dos Ricos no Brasil”. O evento híbrido promove o debate aprofundado sobre o tema e integra as atividades do grupo de pesquisa coordenado por Luís Eduardo Schoueri, Luís Flávio",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-11-27T03:45:35+00:00",
+   "atualizada": "2026-11-27T03:45:35+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "IBDT",
+     "categoria": "video",
+     "titulo": "Webinar | A Tributação dos Ricos no Brasil",
+     "url": "https://www.youtube.com/watch?v=P8Y28w-NRzE",
+     "data": "2026-11-27T03:45:35+00:00"
+    }
+   ]
+  },
+  {
+   "id": "426fa69c7d",
+   "tipo": "video",
+   "titulo": "Stable coin, IOF e o posicionamento da Receita Federal.",
+   "resumo": "",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-11-26T21:57:42+00:00",
+   "atualizada": "2026-11-26T21:57:42+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Prof. Gabriel Quintanilha",
+     "categoria": "video",
+     "titulo": "Stable coin, IOF e o posicionamento da Receita Federal.",
+     "url": "https://www.youtube.com/shorts/4qbe6RtShwM",
+     "data": "2026-11-26T21:57:42+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fa262383cc",
+   "tipo": "video",
+   "titulo": "Reforma tributária e impacto no regime de caixa do simples nacional",
+   "resumo": "Você vendeu em dezembro, mas só vai receber em fevereiro. E o DAS? A Resolução CGSN nº 196/2026 trouxe uma regra de transição que merece atenção de quem apurou o Simples Nacional pelo regime de caixa em 2026. Os valores de vendas e serviços já realizados que ainda estiverem em aberto em 31 de dezembro entram na apuraçã",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-11-25T16:58:16+00:00",
+   "atualizada": "2026-11-25T16:58:16+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Prof. Gabriel Quintanilha",
+     "categoria": "video",
+     "titulo": "Reforma tributária e impacto no regime de caixa do simples nacional",
+     "url": "https://www.youtube.com/watch?v=_W1Z9OBjgNw",
+     "data": "2026-11-25T16:58:16+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0cc9599a72",
+   "tipo": "video",
+   "titulo": "Folha de pagamento gera créditos de IBS e CBS?",
+   "resumo": "",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-11-24T20:33:11+00:00",
+   "atualizada": "2026-11-24T20:33:11+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Aprendendo Contabilidade",
+     "categoria": "video",
+     "titulo": "Folha de pagamento gera créditos de IBS e CBS?",
+     "url": "https://www.youtube.com/shorts/R0sEtX1MFHk",
+     "data": "2026-11-24T20:33:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ddc910b2c1",
+   "tipo": "video",
+   "titulo": "A LC 239/2026 elevou de 10% para 20% o acréscimo nos percentuais de presunção do IRPJ e a CSLL.",
+   "resumo": "O lucro da sua empresa pode continuar igual. O lucro presumido pelo Fisco vai aumentar. A LC 239/2026 elevou de 10% para 20% o acréscimo nos percentuais de presunção usado para calcular o IRPJ e a CSLL, ampliando o aumento instituído pela LC 224/2025. Para serviços sujeitos à presunção original de 32%, a evolução é est",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "LC 224/2025",
+    "LC 239/2026"
+   ],
+   "data": "2026-11-24T19:50:01+00:00",
+   "atualizada": "2026-11-24T19:50:01+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Prof. Gabriel Quintanilha",
+     "categoria": "video",
+     "titulo": "A LC 239/2026 elevou de 10% para 20% o acréscimo nos percentuais de presunção do IRPJ e a CSLL.",
+     "url": "https://www.youtube.com/shorts/vA9Xrr79-xE",
+     "data": "2026-11-24T19:50:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fc608b0578",
+   "tipo": "video",
+   "titulo": "06/10/2026 - Fundamentos Jurídicos da Incidência - Paulo de Barros Carvalho",
+   "resumo": "Ano 42 - Edição 09 Autor: Paulo de Barros Carvalho Livro: Fundamentos Jurídicos da Incidência Edição: 11ª Ano da edição: 2021 Capítulo 1 - Item Item 14: A prescritividade constitutiva do direito”, pág. 61. Data: 17/11/2026 Participação: Professor Lucas Galvão de Britto, Professor Tárek Moyses Moussallem e Professora Pr",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-11-22T22:58:10+00:00",
+   "atualizada": "2026-11-22T22:58:10+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "IBET",
+     "categoria": "video",
+     "titulo": "06/10/2026 - Fundamentos Jurídicos da Incidência - Paulo de Barros Carvalho",
+     "url": "https://www.youtube.com/watch?v=EgBVM91W9Es",
+     "data": "2026-11-22T22:58:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "89eaee4be0",
+   "tipo": "video",
+   "titulo": "Tributologia # 332 - FUTEBOL E TRIBUTAÇÃO: TJSP afasta ISS sobre intermediação de atletas",
+   "resumo": "O jogador vai para um clube estrangeiro. E a intermediação dessa contratação deve pagar ISS no Brasil? A 18ª Câmara de Direito Público do TJSP afastou a cobrança sobre serviços prestados por uma agência esportiva, considerando que o resultado da intermediação foi aproveitado no exterior. O ponto central é identificar o",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-11-22T12:15:07+00:00",
+   "atualizada": "2026-11-22T12:15:07+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Prof. Gabriel Quintanilha",
+     "categoria": "video",
+     "titulo": "Tributologia # 332 - FUTEBOL E TRIBUTAÇÃO: TJSP afasta ISS sobre intermediação de atletas",
+     "url": "https://www.youtube.com/watch?v=8AqVzYwYdx4",
+     "data": "2026-11-22T12:15:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a1d099bb94",
+   "tipo": "video",
+   "titulo": "APURAÇÃO ASSISTIDA NA REFORMA TRIBUTÁRIA: Como Vai Funcionar na Prática?",
+   "resumo": "#reformatributaria #apuracao",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-11-18T19:56:35+00:00",
+   "atualizada": "2026-11-18T19:56:35+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Aprendendo Contabilidade",
+     "categoria": "video",
+     "titulo": "APURAÇÃO ASSISTIDA NA REFORMA TRIBUTÁRIA: Como Vai Funcionar na Prática?",
+     "url": "https://www.youtube.com/watch?v=wUtULpfTKik",
+     "data": "2026-11-18T19:56:35+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ad9a88a072",
+   "tipo": "video",
+   "titulo": "10/11/2026 - Fundamentos Jurídicos da Incidência - Paulo de Barros Carvalho",
+   "resumo": "Ano 42 - Edição 12 Autor: Paulo de Barros Carvalho Livro: Fundamentos Jurídicos da Incidência Edição: 11ª Ano da edição: 2021 Capítulo 1 - Item 17.1 – “A unicidade do texto jurídico-positivo e os quatro subsistemas”, pág. 87. Data: 10/11/2026 Participação: Professor Lucas Galvão de Britto, Professor Tárek Moyses Moussa",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-11-17T00:52:17+00:00",
+   "atualizada": "2026-11-17T20:47:18+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "IBET",
+     "categoria": "video",
+     "titulo": "10/11/2026 - Fundamentos Jurídicos da Incidência - Paulo de Barros Carvalho",
+     "url": "https://www.youtube.com/watch?v=1m-0jrbKK78",
+     "data": "2026-11-17T00:52:17+00:00"
+    },
+    {
+     "fonte": "IBET",
+     "categoria": "video",
+     "titulo": "17/11/2026 - Fundamentos Jurídicos da Incidência - Paulo de Barros Carvalho",
+     "url": "https://www.youtube.com/watch?v=PzCdDwDoLVQ",
+     "data": "2026-11-17T20:47:18+00:00"
+    }
+   ]
+  },
+  {
+   "id": "48859ce7ba",
+   "tipo": "video",
+   "titulo": "Arbitragem Tributária - AGETCAST - Especial Final de Ano",
+   "resumo": "Arbitragem Tributária - Entrevistada: Lana Borges - Advogada. Ex-Procuradora-Geral Adjunta de Representação Judicial da Fazenda Nacional. Ex-assessora no STF. Doutoranda na UnB em Direito e Mestre em Direito e Políticas Públicas pelo Centro Universitário de Brasília (UniCEUB). Autora do livro: Tributação e Gênero: poli",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-11-17T20:34:28+00:00",
+   "atualizada": "2026-11-17T20:34:28+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "AGET Goiás",
+     "categoria": "video",
+     "titulo": "Arbitragem Tributária - AGETCAST - Especial Final de Ano",
+     "url": "https://www.youtube.com/watch?v=C9pfTfvW9Bo",
+     "data": "2026-11-17T20:34:28+00:00"
+    }
+   ]
+  },
+  {
+   "id": "78d5da9188",
+   "tipo": "video",
+   "titulo": "Reforma Tributária: o que muda de verdade para as empresas na virada de 2027 | IDP Talks",
+   "resumo": "O Brasil vive a maior reforma do seu sistema tributário em quase 60 anos. A partir de janeiro de 2027, o PIS e a Cofins começam a dar lugar à CBS, o IBS passa a substituir o ICMS e o ISS, e cinco tributos serão extintos ao longo de uma transição que só se encerra em 2033. As grandes empresas já estão correndo: cerca de",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-11-17T12:00:11+00:00",
+   "atualizada": "2026-11-17T12:00:11+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "IDP",
+     "categoria": "video",
+     "titulo": "Reforma Tributária: o que muda de verdade para as empresas na virada de 2027 | IDP Talks",
+     "url": "https://www.youtube.com/watch?v=ZDRH1G-cqis",
+     "data": "2026-11-17T12:00:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a7237b19f3",
+   "tipo": "video",
+   "titulo": "Tributologia # 331 - MAIS TRIBUTOS À VISTA? Seis propostas no Congresso para acompanhar",
+   "resumo": "Uma semana, seis propostas e diferentes caminhos para aumentar a tributação. No Tributologia desta semana, analiso as propostas federais identificadas entre 9 e 14 de novembro de 2026 que buscam criar imposto, elevar a carga tributária ou alcançar situações que hoje não são tributadas. O radar passa por patrimônio, inv",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [
+    "PLP 299"
+   ],
+   "data": "2026-11-15T12:15:13+00:00",
+   "atualizada": "2026-11-15T12:15:13+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Prof. Gabriel Quintanilha",
+     "categoria": "video",
+     "titulo": "Tributologia # 331 - MAIS TRIBUTOS À VISTA? Seis propostas no Congresso para acompanhar",
+     "url": "https://www.youtube.com/watch?v=j9Mx_aEnXiU",
+     "data": "2026-11-15T12:15:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b678c70f44",
+   "tipo": "video",
+   "titulo": "Projeto de lei prevê tributação sobre investimentos isentos. Aqueles LCI, LCA, todos…",
+   "resumo": "",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-11-14T21:56:48+00:00",
+   "atualizada": "2026-11-14T21:56:48+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Prof. Gabriel Quintanilha",
+     "categoria": "video",
+     "titulo": "Projeto de lei prevê tributação sobre investimentos isentos. Aqueles LCI, LCA, todos…",
+     "url": "https://www.youtube.com/shorts/_h22_zLSZso",
+     "data": "2026-11-14T21:56:48+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a44e36f5f5",
+   "tipo": "video",
+   "titulo": "Mais um projeto para criação do Imposto sobre Grandes Fortunas no Brasil.",
+   "resumo": "Mais um projeto para criação do Imposto sobre Grandes Fortunas no Brasil. Nesse caso, o contribuinte terá que pagar sem ter dinheiro…",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-11-14T16:34:57+00:00",
+   "atualizada": "2026-11-14T16:34:57+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Prof. Gabriel Quintanilha",
+     "categoria": "video",
+     "titulo": "Mais um projeto para criação do Imposto sobre Grandes Fortunas no Brasil.",
+     "url": "https://www.youtube.com/shorts/2x6V_Dq9pdU",
+     "data": "2026-11-14T16:34:57+00:00"
+    }
+   ]
   }
  ],
  "historico": [
+  {
+   "id": "ae68ca2241",
+   "tipo": "video",
+   "titulo": "Mais um aumento no lucro presumido!",
+   "resumo": "Sua empresa pode pagar mais imposto sem faturar mais e sem ganhar um centavo a mais de lucro. É esse o impacto da proposta de aumento dos percentuais de presunção que analiso neste vídeo sobre o PLP 299/2026. Quando o governo eleva a base presumida, passa a tributar como se a empresa tivesse uma margem maior. Mas a rea",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [
+    "PLP 299/2026"
+   ],
+   "data": "2026-11-13T14:50:09+00:00",
+   "atualizada": "2026-11-13T14:50:09+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Prof. Gabriel Quintanilha",
+     "categoria": "video",
+     "titulo": "Mais um aumento no lucro presumido!",
+     "url": "https://www.youtube.com/shorts/I-r9bj3aSOM",
+     "data": "2026-11-13T14:50:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "42529db45d",
+   "tipo": "video",
+   "titulo": "Reforma tributária e condomínios.",
+   "resumo": "",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-11-12T22:12:00+00:00",
+   "atualizada": "2026-11-12T22:12:00+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Prof. Gabriel Quintanilha",
+     "categoria": "video",
+     "titulo": "Reforma tributária e condomínios.",
+     "url": "https://www.youtube.com/watch?v=y1yHPrNit9M",
+     "data": "2026-11-12T22:12:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "22b3768c4d",
+   "tipo": "video",
+   "titulo": "Reforma Tributária no Departamento Pessoal: O Que Muda na Prática?",
+   "resumo": "",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-11-11T13:05:23+00:00",
+   "atualizada": "2026-11-11T13:05:23+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Aprendendo Contabilidade",
+     "categoria": "video",
+     "titulo": "Reforma Tributária no Departamento Pessoal: O Que Muda na Prática?",
+     "url": "https://www.youtube.com/watch?v=o1RyZS0Z3RA",
+     "data": "2026-11-11T13:05:23+00:00"
+    }
+   ]
+  },
+  {
+   "id": "beadbe858b",
+   "tipo": "video",
+   "titulo": "Por que a Reforma Tributária é URGENTE no Brasil #reformatributária",
+   "resumo": "",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-11-11T00:44:54+00:00",
+   "atualizada": "2026-11-11T00:44:54+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Aprendendo Contabilidade",
+     "categoria": "video",
+     "titulo": "Por que a Reforma Tributária é URGENTE no Brasil #reformatributária",
+     "url": "https://www.youtube.com/shorts/6r3TCM3Mi6o",
+     "data": "2026-11-11T00:44:54+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e9e02b8b65",
+   "tipo": "video",
+   "titulo": "CBS 2027: A Alíquota NÃO Será de 11,3%! Entenda.",
+   "resumo": "",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-11-09T13:27:42+00:00",
+   "atualizada": "2026-11-09T13:27:42+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Aprendendo Contabilidade",
+     "categoria": "video",
+     "titulo": "CBS 2027: A Alíquota NÃO Será de 11,3%! Entenda.",
+     "url": "https://www.youtube.com/watch?v=jnwpA1ZfJag",
+     "data": "2026-11-09T13:27:42+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1ee73f2327",
+   "tipo": "video",
+   "titulo": "Quando as condições são adversas, você trava ou se adapta?",
+   "resumo": "",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-11-08T14:34:48+00:00",
+   "atualizada": "2026-11-08T14:34:48+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Prof. Gabriel Quintanilha",
+     "categoria": "video",
+     "titulo": "Quando as condições são adversas, você trava ou se adapta?",
+     "url": "https://www.youtube.com/shorts/5G_6AHdHsHk",
+     "data": "2026-11-08T14:34:48+00:00"
+    }
+   ]
+  },
+  {
+   "id": "28380010e7",
+   "tipo": "video",
+   "titulo": "REFORMA TRIBUTÁRIA SERÁ ADIADA? Veja o que está acontecendo!",
+   "resumo": "",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-11-06T17:48:54+00:00",
+   "atualizada": "2026-11-06T17:48:54+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Aprendendo Contabilidade",
+     "categoria": "video",
+     "titulo": "REFORMA TRIBUTÁRIA SERÁ ADIADA? Veja o que está acontecendo!",
+     "url": "https://www.youtube.com/watch?v=kbLnF6x1beg",
+     "data": "2026-11-06T17:48:54+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d8cd3e1ae8",
+   "tipo": "video",
+   "titulo": "27/10/2026 - Fundamentos Jurídicos da Incidência - Paulo de Barros Carvalho",
+   "resumo": "Ano 42 - Edição 10 Autor: Paulo de Barros Carvalho Livro: Fundamentos Jurídicos da Incidência Edição: 11ª Ano da edição: 2021 Capítulo 1 - 14.5 – “Súmula dominante e súmula vinculante”, pág. 69 Data: 07/10/2026 Participação: Professor Robson Maia Lins, Professor Lucas Galvão de Britto, Professor Tárek Moyses Moussallem",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-11-03T10:26:51+00:00",
+   "atualizada": "2026-11-06T12:52:54+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "IBET",
+     "categoria": "video",
+     "titulo": "27/10/2026 - Fundamentos Jurídicos da Incidência - Paulo de Barros Carvalho",
+     "url": "https://www.youtube.com/watch?v=AX2jLi271dw",
+     "data": "2026-11-03T10:26:51+00:00"
+    },
+    {
+     "fonte": "IBET",
+     "categoria": "video",
+     "titulo": "03/11/2026 - Fundamentos Jurídicos da Incidência - Paulo de Barros Carvalho",
+     "url": "https://www.youtube.com/watch?v=nNkFql93sFI",
+     "data": "2026-11-06T12:52:54+00:00"
+    }
+   ]
+  },
+  {
+   "id": "cba1e62727",
+   "tipo": "video",
+   "titulo": "Responsabilidade de Sócios e Acionistas - AGETCAST - 3ª TEMPORADA - Episódio 10",
+   "resumo": "Responsabilidade de Sócios e Acionistas - Entrevistado: Carlos Eduardo Fagundes de Paula é Conselheiro e Vice-Presidente da 2ª Turma Ordinária da 1ª Câmara da 2ª Seção do Conselho Administrativo de Recursos Fiscais (CARF). Advogado licenciado, inscrito na OAB dos Estados de Goiás, Minas Gerais e Distrito Federal, bem c",
+   "editoria": "Contencioso administrativo",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-11-03T17:11:08+00:00",
+   "atualizada": "2026-11-03T17:11:08+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "AGET Goiás",
+     "categoria": "video",
+     "titulo": "Responsabilidade de Sócios e Acionistas - AGETCAST - 3ª TEMPORADA - Episódio 10",
+     "url": "https://www.youtube.com/watch?v=EtwMXKMgNCA",
+     "data": "2026-11-03T17:11:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ab89a5e92f",
+   "tipo": "video",
+   "titulo": "Mesa de Debates 1.873 do IBDT - 29/10/2026",
+   "resumo": "Evento contou com a seguinte pauta: - O §4º do art. 37 do CTN: norma válida, vigente e eficaz (Michell Przepiorka); - Aspectos práticos do split payment na tributação do consumo no Brasil e na Polônia (Fernando Zilveti e Salvador Brandão Junior). Evento presencial no Auditório Alcides Jorge Costa: Rua Padre João Manuel",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-10-30T02:02:32+00:00",
+   "atualizada": "2026-10-30T02:02:32+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "IBDT",
+     "categoria": "video",
+     "titulo": "Mesa de Debates 1.873 do IBDT - 29/10/2026",
+     "url": "https://www.youtube.com/watch?v=ugMJ2USPKLU",
+     "data": "2026-10-30T02:02:32+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5e92c9843c",
+   "tipo": "video",
+   "titulo": "Aula Inaugural Aberta | Fundos de Investimento: Regulação e Tributação",
+   "resumo": "O IBDT dá início à 1ª edição do curso Fundos de Investimento: Regulação e Tributação, com uma aula inaugural dedicada ao tema “Mercados de capitais: conceitos e regulação”. O encontro contará com a participação de Luciana Dias e Roberto Quiroga Mosquera, que abordarão os principais conceitos e aspectos regulatórios do ",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-10-22T13:17:57+00:00",
+   "atualizada": "2026-10-22T13:17:57+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "IBDT",
+     "categoria": "video",
+     "titulo": "Aula Inaugural Aberta | Fundos de Investimento: Regulação e Tributação",
+     "url": "https://www.youtube.com/watch?v=yfP3AhHSly8",
+     "data": "2026-10-22T13:17:57+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1e13ef98f6",
+   "tipo": "video",
+   "titulo": "Dr Frederico Medeiros - Entrevista Megaconf",
+   "resumo": "Pela terceira vez como palestrante do MegaConf, recebemos o Dr. Frederico Medeiros, advogado tributarista, conselheiro do Conselho Tributário Fiscal (CTF) do Município de Goiânia e presidente da Academia Goiana de Estudos Tributários (AGET). Em sua palestra, ele abordou a reforma tributára e destacou um ponto important",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-10-15T12:02:26+00:00",
+   "atualizada": "2026-10-15T12:02:26+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "AGET Goiás",
+     "categoria": "video",
+     "titulo": "Dr Frederico Medeiros - Entrevista Megaconf",
+     "url": "https://www.youtube.com/shorts/uGRAFij5j5U",
+     "data": "2026-10-15T12:02:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "50216ef8ce",
+   "tipo": "video",
+   "titulo": "Aula Inaugural | Curso Reforma Tributária sobre o Consumo – 3ª edição",
+   "resumo": "No dia 07 de outubro, o IBDT dá início à 3ª edição do curso Reforma Tributária sobre o Consumo – IBS, CBS e Imposto Seletivo. A aula inaugural terá como tema “IVA Dual Brasileiro na EC 132/2023”, com debates conduzidos pelos professores José Maria Arruda de Andrade e Roberto Quiroga Mosquera. Entre os pontos abordados ",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [
+    "EC 132/2023"
+   ],
+   "data": "2026-10-08T12:14:34+00:00",
+   "atualizada": "2026-10-08T12:14:34+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "IBDT",
+     "categoria": "video",
+     "titulo": "Aula Inaugural | Curso Reforma Tributária sobre o Consumo – 3ª edição",
+     "url": "https://www.youtube.com/watch?v=ja6c8IZwZY8",
+     "data": "2026-10-08T12:14:34+00:00"
+    }
+   ]
+  },
+  {
+   "id": "45144eb3ec",
+   "tipo": "video",
+   "titulo": "Mesa de Debates IBDT/Tax&Women - 07/10/2026",
+   "resumo": "O IBDT, em parceria com o Tax & Women, realizará, no dia 7 de outubro, a Mesa de Debates “Tecnologia, Split Payment e reflexões sobre segurança jurídica”. O encontro reunirá Fabiana Carsoni, Bruno Fajersztajn, Alessandra Okuma, Sonia Accioly, Vanessa Bulara, Leonardo Aguirra, Kaliane Abreu e Martha Leão para debater os",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-10-08T01:33:05+00:00",
+   "atualizada": "2026-10-08T01:33:05+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "IBDT",
+     "categoria": "video",
+     "titulo": "Mesa de Debates IBDT/Tax&Women - 07/10/2026",
+     "url": "https://www.youtube.com/watch?v=pio9U_Mfuu4",
+     "data": "2026-10-08T01:33:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "256f03619d",
+   "tipo": "video",
+   "titulo": "Conferência | Pillar Two Ramifications and Future – a European perspective",
+   "resumo": "📚 O IBDT realizará, no dia 1º de outubro de 2026, a conferência “Pillar Two Ramifications and Future – a European perspective”, dedicada à análise dos impactos e dos próximos passos do Pillar Two sob a perspectiva europeia. O encontro contará com a participação de Joachim Englisch, da Universidade de Münster, além de G",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-10-02T11:29:33+00:00",
+   "atualizada": "2026-10-02T11:29:33+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "IBDT",
+     "categoria": "video",
+     "titulo": "Conferência | Pillar Two Ramifications and Future – a European perspective",
+     "url": "https://www.youtube.com/watch?v=zgPoe9wm120",
+     "data": "2026-10-02T11:29:33+00:00"
+    }
+   ]
+  },
+  {
+   "id": "462a19e2c3",
+   "tipo": "video",
+   "titulo": "Dia 1 - Painel 5 -Incentivos fiscais sob ataque na era pós BEPS INGLES",
+   "resumo": "",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-10-01T22:01:42+00:00",
+   "atualizada": "2026-10-01T22:01:42+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "IBDT",
+     "categoria": "video",
+     "titulo": "Dia 1 - Painel 5 -Incentivos fiscais sob ataque na era pós BEPS INGLES",
+     "url": "https://www.youtube.com/watch?v=iwbCr7hQxNU",
+     "data": "2026-10-01T22:01:42+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a8e1f49cc8",
+   "tipo": "video",
+   "titulo": "Dia 1 - Painel 4 -Tributação Internacional de Pessoas Físicas de Alta Renda e Heranças PT",
+   "resumo": "",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-10-01T21:59:32+00:00",
+   "atualizada": "2026-10-01T22:00:36+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "IBDT",
+     "categoria": "video",
+     "titulo": "Dia 1 - Painel 4 -Tributação Internacional de Pessoas Físicas de Alta Renda e Heranças PT",
+     "url": "https://www.youtube.com/watch?v=sLyotUxkOLE",
+     "data": "2026-10-01T21:59:32+00:00"
+    },
+    {
+     "fonte": "IBDT",
+     "categoria": "video",
+     "titulo": "Dia 1 - Painel 4 -Tributação Internacional de Pessoas Físicas de Alta Renda e Heranças ORIGINAL",
+     "url": "https://www.youtube.com/watch?v=-NDxdfaP6cw",
+     "data": "2026-10-01T21:59:45+00:00"
+    },
+    {
+     "fonte": "IBDT",
+     "categoria": "video",
+     "titulo": "Dia 1 - Painel 4 -Tributação Internacional de Pessoas Físicas de Alta Renda e Heranças ING",
+     "url": "https://www.youtube.com/watch?v=-R07rM1JDTU",
+     "data": "2026-10-01T21:59:55+00:00"
+    },
+    {
+     "fonte": "IBDT",
+     "categoria": "video",
+     "titulo": "Dia 1 - Painel 2 -O estado das relações tributárias internacionais ORIGINAL",
+     "url": "https://www.youtube.com/watch?v=cgprJqUuwkw",
+     "data": "2026-10-01T22:00:26+00:00"
+    },
+    {
+     "fonte": "IBDT",
+     "categoria": "video",
+     "titulo": "Dia 1 - Painel 2 -O estado das relações tributárias internacionais ING",
+     "url": "https://www.youtube.com/watch?v=ny5i61nuKlE",
+     "data": "2026-10-01T22:00:36+00:00"
+    }
+   ]
+  },
+  {
+   "id": "459c9a5909",
+   "tipo": "video",
+   "titulo": "Dia 3 - Painel 5 -Antigos e novos critérios de conexão para a tributação internacional ING",
+   "resumo": "",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-10-01T21:58:34+00:00",
+   "atualizada": "2026-10-01T21:58:44+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "IBDT",
+     "categoria": "video",
+     "titulo": "Dia 3 - Painel 5 -Antigos e novos critérios de conexão para a tributação internacional ING",
+     "url": "https://www.youtube.com/watch?v=se3FrmDVszk",
+     "data": "2026-10-01T21:58:34+00:00"
+    },
+    {
+     "fonte": "IBDT",
+     "categoria": "video",
+     "titulo": "Dia 3 - Painel 5 -Antigos e novos critérios de conexão para a tributação internacional PT",
+     "url": "https://www.youtube.com/watch?v=hb02gvCqYVg",
+     "data": "2026-10-01T21:58:44+00:00"
+    }
+   ]
+  },
+  {
+   "id": "99b19ead88",
+   "tipo": "video",
+   "titulo": "29/09/2026 - Fundamentos Jurídicos da Incidência - Paulo de Barros Carvalho",
+   "resumo": "Ano 42 - Edição 08 Autor: Paulo de Barros Carvalho Livro: Fundamentos Jurídicos da Incidência Edição: 11ª Ano da edição: 2021 Capítulo 1 - item 7 – “ item 11 – “Classificação dos sistemas”, pág. 50 ”, Data: 29/09/2026 Participação: Professor Lucas Galvão de Britto, Professor Tárek Moyses Moussallem e Professora Priscil",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-09-29T19:44:38+00:00",
+   "atualizada": "2026-09-29T19:44:38+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "IBET",
+     "categoria": "video",
+     "titulo": "29/09/2026 - Fundamentos Jurídicos da Incidência - Paulo de Barros Carvalho",
+     "url": "https://www.youtube.com/watch?v=Gzk9MotBrY0",
+     "data": "2026-09-29T19:44:38+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3faf64373d",
+   "tipo": "video",
+   "titulo": "Justiça, IA e o mundo digital: os novos conflitos que o direito precisa resolver | IDP Talks",
+   "resumo": "O Brasil é um dos países mais litigiosos do mundo: só no último ano, quase 40 milhões de novos processos ingressaram no sistema judicial. Ao mesmo tempo, surgem conflitos que nascem no ambiente digital, envolvem plataformas estrangeiras e tensionam direitos fundamentais que o legislador nunca imaginou. Como o direito r",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-09-28T12:00:06+00:00",
+   "atualizada": "2026-09-28T12:00:06+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "IDP",
+     "categoria": "video",
+     "titulo": "Justiça, IA e o mundo digital: os novos conflitos que o direito precisa resolver | IDP Talks",
+     "url": "https://www.youtube.com/watch?v=aCFTha65L_U",
+     "data": "2026-09-28T12:00:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "70b035f511",
+   "tipo": "video",
+   "titulo": "[1º DIA] III Congresso de Direito Tributário (22/09)",
+   "resumo": "O IDP convida você para acompanhar a 3ª edição do Congresso de Direito Tributário, que acontecerá nos dias 22, 23 e 24 de Setembro, no Campus IDP Sul. O evento reunirá especialistas, acadêmicos e profissionais do mercado para discutir as principais mudanças, tendências e perspectivas do Direito Tributário no Brasil, pr",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-09-23T12:11:40+00:00",
+   "atualizada": "2026-09-25T01:03:49+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "IDP",
+     "categoria": "video",
+     "titulo": "[1º DIA] III Congresso de Direito Tributário (22/09)",
+     "url": "https://www.youtube.com/watch?v=UcasvPjdxGY",
+     "data": "2026-09-23T12:11:40+00:00"
+    },
+    {
+     "fonte": "IDP",
+     "categoria": "video",
+     "titulo": "[2º DIA] III Congresso de Direito Tributário (23/09)",
+     "url": "https://www.youtube.com/watch?v=HCzbdxtA3ug",
+     "data": "2026-09-24T00:17:45+00:00"
+    },
+    {
+     "fonte": "IDP",
+     "categoria": "video",
+     "titulo": "[3º DIA] III Congresso de Direito Tributário (24/09)",
+     "url": "https://www.youtube.com/watch?v=6MyyWPR_XPU",
+     "data": "2026-09-25T01:03:49+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0bea2a598d",
+   "tipo": "video",
+   "titulo": "22/09/2026 - Fundamentos Jurídicos da Incidência - Paulo de Barros Carvalho",
+   "resumo": "Ano 42 - Edição 07 Autor: Paulo de Barros Carvalho Livro: Fundamentos Jurídicos da Incidência Edição: 11ª Ano da edição: 2021 Capítulo 1 - item 7 – “Normas gerais e individuais, abstratas e concretas”, a partir da página 38 da 11ª edição. Data: 22/09/2026 Participação: Professor Lucas Galvão de Britto, Professor Tárek ",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-09-23T17:23:56+00:00",
+   "atualizada": "2026-09-23T17:23:56+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "IBET",
+     "categoria": "video",
+     "titulo": "22/09/2026 - Fundamentos Jurídicos da Incidência - Paulo de Barros Carvalho",
+     "url": "https://www.youtube.com/watch?v=N1-zcoBV3nM",
+     "data": "2026-09-23T17:23:56+00:00"
+    }
+   ]
+  },
+  {
+   "id": "005477452f",
+   "tipo": "video",
+   "titulo": "Lançamento da Cátedra Elena Piscopia",
+   "resumo": "Nos dias 9 e 10 de abril, o IDP - Brasília será palco do lançamento da Cátedra Elena Piscopia — um espaço de ideias, diálogo e transformação! Em parceria com a OEI, vamos falar de justiça social, inovação, inclusão, gênero, sustentabilidade e tecnologia. Tudo isso reunido em dois dias de evento com grandes nomes do Bra",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-09-21T19:57:40+00:00",
+   "atualizada": "2026-09-21T19:57:40+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "IDP",
+     "categoria": "video",
+     "titulo": "Lançamento da Cátedra Elena Piscopia",
+     "url": "https://www.youtube.com/watch?v=b-P93gjsEvo",
+     "data": "2026-09-21T19:57:40+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bf508a6b76",
+   "tipo": "video",
+   "titulo": "Por que quem ganha mais paga menos imposto no Brasil | IDP Talks",
+   "resumo": "Em 2026, o Brasil colocou em vigor a maior mudança no Imposto de Renda das últimas décadas. Quem ganha até cinco mil reais por mês ficou isento, e um novo imposto mínimo passou a mirar as altas rendas. Por trás dos números, uma pergunta antiga: por que quem ganha mais, muitas vezes, paga proporcionalmente menos? Neste ",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [
+    "Lei 15.270/2025"
+   ],
+   "data": "2026-09-21T12:00:10+00:00",
+   "atualizada": "2026-09-21T12:00:10+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "IDP",
+     "categoria": "video",
+     "titulo": "Por que quem ganha mais paga menos imposto no Brasil | IDP Talks",
+     "url": "https://www.youtube.com/watch?v=Rg4EVukiDHQ",
+     "data": "2026-09-21T12:00:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b7cef237a5",
+   "tipo": "video",
+   "titulo": "LC nº 236/2026: Consenso e Solução de Controvérsias Tributárias - AGETCAST - 3ª TEMP. - Episódio 9",
+   "resumo": "LC nº 236/2026: Consenso e Solução de Controvérsias Tributárias - Entrevistado: Pedro Henrique Siqueira de Moraes: Mestre em direito tributário pelo IBET, associado do IBATT, professor assistente no curso de Advocacia no Contencioso Administrativo do IBET, advogado.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "LC 236/2026"
+   ],
+   "data": "2026-09-21T11:56:21+00:00",
+   "atualizada": "2026-09-21T11:56:21+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "AGET Goiás",
+     "categoria": "video",
+     "titulo": "LC nº 236/2026: Consenso e Solução de Controvérsias Tributárias - AGETCAST - 3ª TEMP. - Episódio 9",
+     "url": "https://www.youtube.com/watch?v=nCHs6ei_S5A",
+     "data": "2026-09-21T11:56:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "62f731d249",
+   "tipo": "video",
+   "titulo": "20º ENCONTRO ORDINÁRIO DO NÚCLEO DE ESTUDOS DA REFORMA TRIBUTÁRIA",
+   "resumo": "📚 20º Encontro Ordinário do Núcleo de Estudos da Reforma Tributária | AGET A Academia Goiana de Estudos Tributários – AGET promove mais um encontro dedicado ao estudo e ao debate dos principais impactos da Reforma Tributária. Nesta edição, receberemos Vanderson Martins, pesquisador do NEF/FGV, para abordar o tema: 🔎 “C",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-09-16T10:57:45+00:00",
+   "atualizada": "2026-09-16T10:57:45+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "AGET Goiás",
+     "categoria": "video",
+     "titulo": "20º ENCONTRO ORDINÁRIO DO NÚCLEO DE ESTUDOS DA REFORMA TRIBUTÁRIA",
+     "url": "https://www.youtube.com/watch?v=9AkWQHoD7_M",
+     "data": "2026-09-16T10:57:45+00:00"
+    }
+   ]
+  },
+  {
+   "id": "af02eb2b13",
+   "tipo": "video",
+   "titulo": "15/09/2026 - Fundamentos Jurídicos da Incidência - Paulo de Barros Carvalho",
+   "resumo": "Ano 42 - Edição 06 Autor: Paulo de Barros Carvalho Livro: Fundamentos Jurídicos da Incidência Edição: 11ª Ano da edição: 2021 Capítulo 1 - item 5 – “O consequente normativo”, a partir da página 33 da 11ª edição Data: 15/09/2026 Participação: Professor Tárek Moyses Moussallem e Professora Priscila de Souza.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-09-15T18:56:21+00:00",
+   "atualizada": "2026-09-15T18:56:21+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "IBET",
+     "categoria": "video",
+     "titulo": "15/09/2026 - Fundamentos Jurídicos da Incidência - Paulo de Barros Carvalho",
+     "url": "https://www.youtube.com/watch?v=_OB4g4G64EM",
+     "data": "2026-09-15T18:56:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fb9e1d2f7a",
+   "tipo": "video",
+   "titulo": "IA e deepfake nas eleições de 2026: o que mudou nas regras do TSE | IDP Talks",
+   "resumo": "Em 2026, o Brasil vive a primeira eleição presidencial regulamentada para o uso de inteligência artificial. Deepfakes, chatbots e conteúdo sintético entraram na disputa, e a legislação eleitoral correu para acompanhar. Entender essas regras deixou de ser detalhe técnico e virou condição para atuar. Neste episódio do ID",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-09-14T20:00:06+00:00",
+   "atualizada": "2026-09-14T20:00:06+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "IDP",
+     "categoria": "video",
+     "titulo": "IA e deepfake nas eleições de 2026: o que mudou nas regras do TSE | IDP Talks",
+     "url": "https://www.youtube.com/watch?v=cAgBRqaEOe8",
+     "data": "2026-09-14T20:00:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "36ebee31b3",
+   "tipo": "video",
+   "titulo": "5º ENCONTRO ORDINÁRIO DO NÚCLEO DE CONTENCIOSO TRIBUTÁRIO",
+   "resumo": "⚖️ 5º ENCONTRO ORDINÁRIO DO NÚCLEO DE CONTENCIOSO TRIBUTÁRIO DA AGET A AGET convida toda a comunidade jurídica para mais um encontro dedicado ao debate dos grandes desafios do Direito Tributário contemporâneo. Nesta edição, receberemos o Prof. Leonardo Buissa, Doutor em Direito Tributário pela USP, para abordar o tema:",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-09-11T11:15:54+00:00",
+   "atualizada": "2026-09-11T11:15:54+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "AGET Goiás",
+     "categoria": "video",
+     "titulo": "5º ENCONTRO ORDINÁRIO DO NÚCLEO DE CONTENCIOSO TRIBUTÁRIO",
+     "url": "https://www.youtube.com/watch?v=WcDQIKY80YQ",
+     "data": "2026-09-11T11:15:54+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5d3dfdf082",
+   "tipo": "video",
+   "titulo": "Lançamento da Cátedra Elena Piscopia",
+   "resumo": "Nos dias 9 e 10 de abril, o IDP - Brasília será palco do lançamento da Cátedra Elena Piscopia — um espaço de ideias, diálogo e transformação! Em parceria com a OEI, vamos falar de justiça social, inovação, inclusão, gênero, sustentabilidade e tecnologia. Tudo isso reunido em dois dias de evento com grandes nomes do Bra",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-09-10T08:35:04+00:00",
+   "atualizada": "2026-09-10T08:35:04+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "IDP",
+     "categoria": "video",
+     "titulo": "Lançamento da Cátedra Elena Piscopia",
+     "url": "https://www.youtube.com/watch?v=htYi16JhB-U",
+     "data": "2026-09-10T08:35:04+00:00"
+    }
+   ]
+  },
+  {
+   "id": "62541be6b6",
+   "tipo": "video",
+   "titulo": "01/09/2026 - Fundamentos Jurídicos da Incidência - Paulo de Barros Carvalho",
+   "resumo": "Ano 42 - Edição 04 Autor: Paulo de Barros Carvalho Livro: Fundamentos Jurídicos da Incidência Edição: 11ª Ano da edição: 2021 Capítulo: Palavras Introdutórias – Pág. 1 Data: 01/09/2026 Participação: Profa. Priscila de Souza, Prof. Tárek Moyses Moussallem e Prof. Lucas Galvão de Britto.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-09-08T20:24:07+00:00",
+   "atualizada": "2026-09-08T20:25:07+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "IBET",
+     "categoria": "video",
+     "titulo": "01/09/2026 - Fundamentos Jurídicos da Incidência - Paulo de Barros Carvalho",
+     "url": "https://www.youtube.com/watch?v=-zzkRIXeSuA",
+     "data": "2026-09-08T20:24:07+00:00"
+    },
+    {
+     "fonte": "IBET",
+     "categoria": "video",
+     "titulo": "08/09/2026 - Fundamentos Jurídicos da Incidência - Paulo de Barros Carvalho",
+     "url": "https://www.youtube.com/watch?v=xQ9SSR-iGUQ",
+     "data": "2026-09-08T20:25:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "34acf4e649",
+   "tipo": "video",
+   "titulo": "8º ENCONTRO ORDINÁRIO DO NÚCLEO DE TRANSAÇÃO MEDIAÇÃO E ARBITRAGEM",
+   "resumo": "A AGET – Academia Goiana de Estudos Tributários convida seus associados e toda a comunidade jurídica para mais um encontro do **Núcleo de Transação, Mediação e Arbitragem**. Nesta edição, receberemos **Thiago Batista da Costa** para uma exposição sobre: 🔎 **“Revisão de CAPAG e suas atualizações”** O encontro será uma o",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-09-02T01:20:07+00:00",
+   "atualizada": "2026-09-02T01:20:07+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "AGET Goiás",
+     "categoria": "video",
+     "titulo": "8º ENCONTRO ORDINÁRIO DO NÚCLEO DE TRANSAÇÃO MEDIAÇÃO E ARBITRAGEM",
+     "url": "https://www.youtube.com/watch?v=45udIJ1_5HQ",
+     "data": "2026-09-02T01:20:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0b4a23b594",
+   "tipo": "video",
+   "titulo": "📢 O ACONCARF ITINERANTE ESTÁ DE VOLTA A GOIÂNIA!",
+   "resumo": "No dia 20 de outubro de 2026, a capital goiana receberá a 3ª edição do ACONCARF Itinerante, um encontro que promete colocar Goiânia no centro dos grandes debates sobre o contencioso administrativo e a tributação federal no Brasil. ⚖️🇧🇷 A iniciativa reunirá Conselheiros do Conselho Administrativo de Recursos Fiscais – C",
+   "editoria": "Contencioso administrativo",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-08-24T23:03:36+00:00",
+   "atualizada": "2026-08-24T23:03:36+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "AGET Goiás",
+     "categoria": "video",
+     "titulo": "📢 O ACONCARF ITINERANTE ESTÁ DE VOLTA A GOIÂNIA!",
+     "url": "https://www.youtube.com/watch?v=d6k429UyDq0",
+     "data": "2026-08-24T23:03:36+00:00"
+    }
+   ]
+  },
+  {
+   "id": "57409f2ae2",
+   "tipo": "video",
+   "titulo": "4º ENCONTRO ORDINÁRIO DO NÚCLEO DE CONTENCIOSO TRIBUTÁRIO",
+   "resumo": "🏛️ 4º Encontro Ordinário do Núcleo de Contencioso Tributário da AGET Convidamos toda a nossa comunidade jurídica e acadêmica para mais um debate de alto nível técnico! Receberemos o renomado Procurador do Estado de Goiás, Frederico Antunes Costa Tormin, para palestrar sobre um tema fundamental na prática tributária: 📌 ",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-08-20T12:05:11+00:00",
+   "atualizada": "2026-08-20T12:05:11+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "AGET Goiás",
+     "categoria": "video",
+     "titulo": "4º ENCONTRO ORDINÁRIO DO NÚCLEO DE CONTENCIOSO TRIBUTÁRIO",
+     "url": "https://www.youtube.com/watch?v=P3zLqkVievQ",
+     "data": "2026-08-20T12:05:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0cde794c4b",
+   "tipo": "video",
+   "titulo": "Reforma Tributária e os Benefícios e Incentivos Fiscais - AGETCAST - 3ª TEMPORADA - Episódio 8",
+   "resumo": "Tema: Reforma Tributária e os Benefícios e Incentivos Fiscais - Entrevistada: Fernanda Terra - Sócia do Escritório Terra e Vecci Advogados Associados, Mestre em Direito Tributário pela FGV/SP, atua há mais de 25 anos exclusivamente com Direito Tributário em Goiás, atua no contencioso e no consultivo para média e grande",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-08-18T01:24:03+00:00",
+   "atualizada": "2026-08-18T01:24:03+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "AGET Goiás",
+     "categoria": "video",
+     "titulo": "Reforma Tributária e os Benefícios e Incentivos Fiscais - AGETCAST - 3ª TEMPORADA - Episódio 8",
+     "url": "https://www.youtube.com/watch?v=gQxXrRrv9dY",
+     "data": "2026-08-18T01:24:03+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6e153aacca",
+   "tipo": "video",
+   "titulo": "Grupo de Estudos Paulo de Barros Carvalho – Ano 42 – Edição 01 | Encontro 01 – Abertura",
+   "resumo": "Grupo de Estudos Paulo de Barros Carvalho – Ano 42 – Edição 01 | Encontro 01 – Abertura",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-08-11T18:25:58+00:00",
+   "atualizada": "2026-08-11T18:25:58+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "IBET",
+     "categoria": "video",
+     "titulo": "Grupo de Estudos Paulo de Barros Carvalho – Ano 42 – Edição 01 | Encontro 01 – Abertura",
+     "url": "https://www.youtube.com/watch?v=SoD_JJJOCdI",
+     "data": "2026-08-11T18:25:58+00:00"
+    }
+   ]
+  },
   {
    "id": "08398f1e2c",
    "tipo": "noticia",
@@ -1026,11 +3323,54 @@
  ],
  "dossies": [
   {
+   "chave": "lc 214",
+   "rotulo": "LC 214/2025",
+   "pautas": [
+    "a6a9282aa3",
+    "8f5181c547",
+    "a7c07709f0",
+    "50ec8ab24b",
+    "fdcc3aff21"
+   ]
+  },
+  {
+   "chave": "ec 132",
+   "rotulo": "EC 132/2023",
+   "pautas": [
+    "50216ef8ce",
+    "a6a9282aa3"
+   ]
+  },
+  {
+   "chave": "plp 299",
+   "rotulo": "PLP 299/2026",
+   "pautas": [
+    "ae68ca2241",
+    "a7237b19f3"
+   ]
+  },
+  {
+   "chave": "lc 239",
+   "rotulo": "LC 239/2026",
+   "pautas": [
+    "ddc910b2c1",
+    "aa4506a44c"
+   ]
+  },
+  {
    "chave": "lei 6155",
    "rotulo": "Lei 6.155/2026",
    "pautas": [
-    "97dab14fa7",
+    "481a646aed",
     "3486d17fdd"
+   ]
+  },
+  {
+   "chave": "pl 6155",
+   "rotulo": "PL 6.155/2026",
+   "pautas": [
+    "aa4506a44c",
+    "7b2e5c5a49"
    ]
   }
  ]
