@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-14T16:26:22.863988+00:00",
+ "gerado_em": "2026-12-14T17:28:18.347431+00:00",
  "amostra": false,
  "fontes": [
   "Agência Câmara",
@@ -447,6 +447,27 @@
      "titulo": "Kafka e a PEC 26/2026: quando a vítima passa a responder pelo erro do Estado",
      "url": "https://www.jota.info/opiniao-e-analise/artigos/kafka-e-a-pec-26-2026-quando-a-vitima-passa-a-responder-pelo-erro-do-estado",
      "data": "2026-12-14T15:00:33+00:00"
+    }
+   ]
+  },
+  {
+   "id": "29f276a46d",
+   "tipo": "artigo",
+   "titulo": "IPVA e a perda do domínio ou da posse do veículo",
+   "resumo": "Por Alonso Santos Alvares, Ricardo Siguematu. Os limites da exigibilidade do imposto.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-14T13:40:50-03:00",
+   "atualizada": "2026-12-14T13:40:50-03:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "IPVA e a perda do domínio ou da posse do veículo",
+     "url": "https://www.migalhas.com.br/depeso/469924/ipva-e-a-perda-do-dominio-ou-da-posse-do-veiculo",
+     "data": "2026-12-14T13:40:50-03:00"
     }
    ]
   },
@@ -2427,7 +2448,9 @@
      "data": "2026-11-14T21:56:48+00:00"
     }
    ]
-  },
+  }
+ ],
+ "historico": [
   {
    "id": "a44e36f5f5",
    "tipo": "video",
@@ -2448,9 +2471,7 @@
      "data": "2026-11-14T16:34:57+00:00"
     }
    ]
-  }
- ],
- "historico": [
+  },
   {
    "id": "ae68ca2241",
    "tipo": "video",
