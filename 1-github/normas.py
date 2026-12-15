@@ -144,8 +144,9 @@ def dados_oficiais(db, sessao, chave, rotulo, cota):
         res = buscar_oficial(sessao, rotulo) or fixo
         ok = 1 if res.get("ementa") else 0
     except Exception as e:
-        print(f"Normas: falhou {rotulo}: {type(e).__name__}: {str(e)[:100]}")
-        res, ok = fixo, 0
+        print(f"Normas: falhou {rotulo}: {type(e).__name__}: {str(e)[:100]} (tenta de novo na próxima rodada)")
+        time.sleep(1)
+        return fixo                                     # falha de conexão: não grava, tenta na próxima rodada
     db.execute("INSERT OR REPLACE INTO normas_oficiais VALUES (?,?,?,?,?,?,?)",
                (chave, res.get("link"), res.get("ementa", ""), res.get("data", ""), res.get("fonte", ""), agora.isoformat(), ok))
     db.commit()

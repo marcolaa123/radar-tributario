@@ -8,12 +8,15 @@ Resumos de IA com o Gemini (nível gratuito da API).
   para ficar dentro dos limites do nível gratuito.
 - A IA só recebe título e trecho das matérias (o que já é público) e é instruída a não inventar.
 
-Para trocar de modelo: variável GEMINI_MODEL (padrão gemini-2.5-flash).
+Modelo: escolhido sozinho na lista de modelos da sua chave (o "Flash" mais novo que gera texto).
+O Google aposenta modelos de tempos em tempos; assim o robô não quebra quando isso acontece.
+Para forçar um modelo: variável GEMINI_MODEL (ex.: gemini-3.5-flash).
 """
 import hashlib, os, re, time
 from datetime import datetime, timezone
 
-MODELO = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+MODELO_FIXO = os.environ.get("GEMINI_MODEL", "").strip()
+LISTA = "https://generativelanguage.googleapis.com/v1beta/models"
 URL = "https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
 MAX_POR_RODADA = int(os.environ.get("IA_MAX", "30"))
 PAUSA = float(os.environ.get("IA_PAUSA", "7"))
@@ -39,12 +42,48 @@ class IA:
     def ativa(self):
         return bool(self.chave) or self.chamador is not None
 
+    def _modelos(self):
+        """Modelos de texto 'Flash' disponíveis para a chave, do melhor para o pior."""
+        import requests
+        nomes, token = [], ""
+        for _ in range(5):
+            r = requests.get(LISTA, timeout=30, headers={"x-goog-api-key": self.chave},
+                             params={"pageSize": 1000, **({"pageToken": token} if token else {})})
+            r.raise_for_status()
+            j = r.json()
+            nomes += [m["name"].split("/")[-1] for m in j.get("models", [])
+                      if "generateContent" in m.get("supportedGenerationMethods", [])]
+            token = j.get("nextPageToken")
+            if not token:
+                break
+        ruins = re.compile(r"tts|image|live|audio|embed|vision|robotics|computer|thinking|exp|learnlm|gemma|-\d{2}-\d{2}|\d{3}$")
+        def nota(n):
+            v = re.search(r"gemini-(\d+(?:\.\d+)?)", n)
+            return (0 if "preview" in n else 1, 0 if "lite" in n else 1, float(v.group(1)) if v else 0, "latest" not in n)
+        bons = [n for n in nomes if "flash" in n and not ruins.search(n)]
+        return sorted(set(bons), key=nota, reverse=True)
+
+    def _modelo(self, trocar=False):
+        if MODELO_FIXO and not trocar:
+            return MODELO_FIXO
+        if trocar or not getattr(self, "_escolhidos", None):
+            self._escolhidos = [m for m in self._modelos() if m != getattr(self, "_atual", None)]
+            if not self._escolhidos:
+                raise RuntimeError("nenhum modelo Flash disponível para esta chave")
+            self._atual = self._escolhidos[0]
+            print(f"IA: usando o modelo {self._atual}")
+        return self._atual
+
     def _gemini(self, prompt):
         import requests
-        r = requests.post(URL.format(m=MODELO), timeout=90,
-                          headers={"x-goog-api-key": self.chave, "Content-Type": "application/json"},
-                          json={"contents": [{"parts": [{"text": prompt}]}],
-                                "generationConfig": {"temperature": 0.2, "maxOutputTokens": 600}})
+        for tentativa in range(2):
+            r = requests.post(URL.format(m=self._modelo(trocar=tentativa > 0)), timeout=120,
+                              headers={"x-goog-api-key": self.chave, "Content-Type": "application/json"},
+                              json={"contents": [{"parts": [{"text": prompt}]}],
+                                    "generationConfig": {"temperature": 0.2, "maxOutputTokens": 4096}})
+            if r.status_code == 404 and tentativa == 0:
+                continue                        # modelo aposentado: escolhe outro na lista e tenta de novo
+            break
         if r.status_code == 429:
             raise RuntimeError("limite do nível gratuito atingido (429)")
         r.raise_for_status()

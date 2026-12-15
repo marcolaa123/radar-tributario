@@ -512,7 +512,7 @@ def coletar_historico(sessao, db, f, so_testar=False):
         pag = int(cursor or h.get("inicio", 2))
         for _ in range(1 if so_testar else PAGINAS_POR_RODADA):
             url = h["url"].format(n=pag)
-            r = sessao.get(url, headers=UA, timeout=25); r.raise_for_status()
+            r = sessao.get(url, headers=UA, timeout=60); r.raise_for_status()
             links = _links(r.text, url, f["padrao"])
             if so_testar:
                 print(f"OK   {nome + ' (páginas)':<22} {len(links):>3} links na página {pag}"); return
@@ -589,17 +589,19 @@ def _num_da_url(u):
 def processar_fila(sessao, db):
     """Abre as matérias da fila (título, data, resumo, foto), dividindo a cota entre as fontes."""
     _tabelas_historico(db)
-    nomes = [n for (n,) in db.execute("SELECT DISTINCT fonte FROM fila")]
-    if not nomes:
+    tamanhos = dict(db.execute("SELECT fonte, COUNT(*) FROM fila GROUP BY fonte").fetchall())
+    if not tamanhos:
         return
-    cota = max(5, FILA_POR_RODADA // len(nomes))
+    total = sum(tamanhos.values())
+    nomes = sorted(tamanhos, key=tamanhos.get, reverse=True)
+    cotas = {n: max(5, round(FILA_POR_RODADA * tamanhos[n] / total)) for n in nomes}   # fila maior anda mais rápido
     por_nome = {f["nome"]: f for f in FONTES}
     abertas = guardadas = 0
     for nome in nomes:
         f = por_nome.get(nome)
         if not f:
             db.execute("DELETE FROM fila WHERE fonte=?", (nome,)); continue
-        for (u,) in db.execute("SELECT url FROM fila WHERE fonte=? ORDER BY lastmod DESC, url DESC LIMIT ?", (nome, cota)).fetchall():
+        for (u,) in db.execute("SELECT url FROM fila WHERE fonte=? ORDER BY lastmod DESC, url DESC LIMIT ?", (nome, cotas[nome])).fetchall():
             p = ler_pagina(sessao, u); abertas += 1
             if p and p["titulo"]:
                 if p["data"] and p["data"].isoformat() < ARQUIVO_DESDE:
