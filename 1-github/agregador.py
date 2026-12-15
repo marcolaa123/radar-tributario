@@ -18,13 +18,19 @@ Uso:
 
 Dependências: pip install feedparser requests beautifulsoup4
 """
-import argparse, hashlib, json, math, re, sqlite3, sys, time, unicodedata
+import argparse, hashlib, json, math, os, re, sqlite3, sys, time, unicodedata
 from collections import Counter, defaultdict
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urljoin
 
-from fontes import FONTES, PALAVRAS_TRIBUTARIAS, PALAVRAS_EXCLUIR
+from fontes import FONTES, PALAVRAS_TRIBUTARIAS, PALAVRAS_EXCLUIR, PALAVRAS_FINANCEIRAS
+from ia import IA, prompt_pauta, prompt_tema, ler_ficha
+from normas import montar_normas, prompt_norma, ler_norma_ia
+
+# Leis amplas demais para virar "tema" (aparecem em quase toda notícia da reforma).
+# Continuam tendo página própria de norma.
+NORMAS_AMPLAS = {"lc 214", "ec 132"}
 try:
     from fontes import YOUTUBE
 except ImportError:
@@ -44,7 +50,9 @@ LIMIAR_COM_ID = 0.15   # semelhança mínima quando as duas citam o mesmo ato/pr
 LIMIAR_LEI_AMPLA = 0.30  # leis amplas (LC 214, EC 132...) aparecem em muita coisa: exigem mais texto
 AMPLAS = {"lc", "ec", "lei"}
 DIAS_NO_SITE = 30      # quantos dias de pautas vão para o JSON
-DIAS_DOSSIE = 365      # quanto tempo para trás um dossiê olha
+ARQUIVO_DESDE = "2023-01-01"   # o site guarda (e a busca alcança) tudo desde esta data; nada mais antigo entra
+FILA_POR_RODADA = 100          # quantas matérias antigas abrir por rodada, somando todas as fontes (1 s de pausa entre elas)
+PAGINAS_POR_RODADA = 8         # páginas de listagem/arquivo por fonte por rodada, no histórico
 
 # ------------------------------------------------------------------ texto
 
@@ -90,7 +98,8 @@ def tokens(t):
 
 # ------------------------------------------------- normas e processos citados
 
-ALIAS = {"lei complementar": "LC", "lc": "LC", "lei": "Lei", "decreto": "Decreto",
+ALIAS = {"projeto de lei complementar": "PLP", "projeto de lei": "PL", "proposta de emenda a constituicao": "PEC",
+         "proposta de emenda constitucional": "PEC", "lei complementar": "LC", "lc": "LC", "lei": "Lei", "decreto": "Decreto",
          "medida provisoria": "MP", "mp": "MP", "pec": "PEC", "plp": "PLP", "pl": "PL",
          "emenda constitucional": "EC", "ec": "EC", "instrucao normativa": "IN", "in": "IN",
          "resolucao cgibs": "Resolução CGIBS", "portaria conjunta": "Portaria Conjunta",
@@ -99,7 +108,8 @@ ALIAS = {"lei complementar": "LC", "lc": "LC", "lei": "Lei", "decreto": "Decreto
          "re": "RE", "are": "ARE", "resp": "REsp", "aresp": "AREsp", "eresp": "EREsp"}
 
 RE_NORMA = re.compile(
-    r"\b(lei complementar|medida provisoria|emenda constitucional|instrucao normativa|resolucao cgibs|"
+    r"\b(projeto de lei complementar|projeto de lei|proposta de emenda a constituicao|proposta de emenda constitucional|"
+    r"lei complementar|medida provisoria|emenda constitucional|instrucao normativa|resolucao cgibs|"
     r"portaria conjunta|ato conjunto|solucao de consulta|decreto|portaria|lei|lc|mp|pec|plp|pl|ec|in|"
     r"tema|adin|adi|adc|adpf|aresp|eresp|resp|are|re)"
     r"(?:\s+(?:rfb/pgfn(?:/mf)?|cosit|de repercussao geral))?"
@@ -144,11 +154,21 @@ def editoria(texto):
             return nome
     return "Mercado e setores"
 
+def _padrao_palavras(lista):
+    """Termos curtos (até 5 letras) só como palavra inteira; maiores também como começo de palavra."""
+    partes = [re.escape(p.strip()) + (r"(?![a-z0-9])" if len(p.strip()) <= 5 else "") for p in lista]
+    return re.compile(r"(?<![a-z0-9])(?:" + "|".join(partes) + ")")
+RE_TRIB = _padrao_palavras(PALAVRAS_TRIBUTARIAS)
+RE_FIN = _padrao_palavras(PALAVRAS_FINANCEIRAS)
+
 def eh_tributaria(texto):
+    """Direito Tributário; Financeiro/Econômico só com pertinência tributária (ver fontes.py)."""
     n = " " + normalizar(texto) + " "
     if any(x in n for x in PALAVRAS_EXCLUIR):
         return False
-    return any(p in n for p in PALAVRAS_TRIBUTARIAS)
+    if RE_TRIB.search(n):
+        return True
+    return len(set(RE_FIN.findall(n))) >= 2
 
 # ------------------------------------------------------------------- coleta
 
@@ -164,13 +184,20 @@ def data_pela_url(url):
     return None
 
 def ler_metadados(sessao, url):
-    """Abre a matéria e pega data e descrição curta das meta tags (og:description etc.)."""
+    """Abre a matéria e pega data, descrição curta e imagem das meta tags (og:description, og:image etc.)."""
+    p = ler_pagina(sessao, url)
+    return (p["data"], p["resumo"], p["imagem"]) if p else (None, "", None)
+
+def ler_pagina(sessao, url):
+    """Abre a matéria e devolve título, data, descrição e imagem (meta tags). None se não abrir."""
     from bs4 import BeautifulSoup
     try:
         r = sessao.get(url, headers=UA, timeout=20)
+        if r.status_code >= 400:
+            return None
         s = BeautifulSoup(r.text, "html.parser")
     except Exception:
-        return None, ""
+        return None
     def meta(*nomes):
         for n in nomes:
             t = s.find("meta", attrs={"property": n}) or s.find("meta", attrs={"name": n})
@@ -184,7 +211,11 @@ def ler_metadados(sessao, url):
             data = datetime.fromisoformat(bruta.replace("Z", "+00:00"))
         except ValueError:
             pass
-    return data, meta("og:description", "description")
+    img = meta("og:image", "og:image:url", "twitter:image", "twitter:image:src")
+    titulo = meta("og:title", "twitter:title") or (s.title.get_text(" ", strip=True) if s.title else "")
+    titulo = re.sub(r"\s*[|\-–]\s*(JOTA|Migalhas|Conjur|Consultor Jur[ií]dico)[^|\-–]*$", "", titulo, flags=re.I).strip()
+    return {"titulo": limpar_html(titulo), "data": data, "resumo": limpar_html(meta("og:description", "description"))[:600],
+            "imagem": urljoin(url, img) if img.startswith(("http", "/")) else ""}
 
 def coletar_rss(sessao, f):
     import feedparser
@@ -197,8 +228,36 @@ def coletar_rss(sessao, f):
             "url": e.get("link", ""), "titulo": limpar_html(e.get("title", "")),
             "resumo": limpar_html(e.get("summary", ""))[:600],
             "data": datetime(*quando[:6], tzinfo=timezone.utc) if quando else None,
+            "imagem": imagem_do_feed(e),
         })
     return saida
+
+def imagem_do_feed(e):
+    """Imagem que alguns feeds já trazem (media:content, media:thumbnail, enclosure). None = ainda não sabemos."""
+    for m in (e.get("media_content") or []) + (e.get("media_thumbnail") or []):
+        if m.get("url") and (m.get("medium", "image") == "image" or "image" in m.get("type", "image")):
+            return m["url"]
+    for l in e.get("links", []):
+        if l.get("rel") == "enclosure" and "image" in l.get("type", ""):
+            return l.get("href")
+    return None
+
+def completar_imagens(db, sessao, max_por_vez=40):
+    """Abre as matérias recentes que ainda não têm imagem e lê a og:image. '' = a página não tem."""
+    limite = (datetime.now(timezone.utc) - timedelta(days=DIAS_NO_SITE)).isoformat()
+    urls = [u for (u,) in db.execute("SELECT url FROM itens WHERE imagem IS NULL AND categoria != 'video' "
+                                     "AND data >= ? ORDER BY data DESC LIMIT ?", (limite, max_por_vez))]
+    achadas = 0
+    for u in urls:
+        _, desc, img = ler_metadados(sessao, u)
+        db.execute("UPDATE itens SET imagem=? WHERE url=?", (img or "", u))
+        if desc:
+            db.execute("UPDATE itens SET resumo=? WHERE url=? AND (resumo IS NULL OR resumo='')", (desc[:600], u))
+        achadas += bool(img)
+        time.sleep(1)
+    db.commit()
+    if urls:
+        print(f"Imagens: {achadas} de {len(urls)} matérias abertas")
 
 def coletar_html(sessao, f, ja_tenho, max_novas=30):
     from bs4 import BeautifulSoup
@@ -214,9 +273,10 @@ def coletar_html(sessao, f, ja_tenho, max_novas=30):
         vistos.add(url)
         item = {"url": url, "titulo": titulo, "resumo": "", "data": data_pela_url(url)}
         if url not in ja_tenho and len(saida) < max_novas:
-            data, desc = ler_metadados(sessao, url)
+            data, desc, img = ler_metadados(sessao, url)
             item["data"] = item["data"] or data
             item["resumo"] = desc[:600]
+            item["imagem"] = img
             time.sleep(1)                   # educação com o site
         saida.append(item)
     return saida
@@ -228,6 +288,8 @@ def abrir_banco():
     db.execute("""CREATE TABLE IF NOT EXISTS itens(
         url TEXT PRIMARY KEY, fonte TEXT, categoria TEXT, peso INT,
         titulo TEXT, resumo TEXT, data TEXT, coletado_em TEXT)""")
+    if "imagem" not in [c[1] for c in db.execute("PRAGMA table_info(itens)")]:
+        db.execute("ALTER TABLE itens ADD COLUMN imagem TEXT")     # NULL = ainda não procurada
     return db
 
 def guardar(db, fonte, itens):
@@ -238,12 +300,20 @@ def guardar(db, fonte, itens):
             continue
         if fonte.get("so_secao") and not any(sec in it["url"] for sec in fonte["so_secao"]):
             continue
-        if fonte.get("filtrar", True) and not eh_tributaria(it["titulo"] + " " + it["resumo"]):
+        if fonte.get("excluir") and re.search(fonte["excluir"], normalizar(it["titulo"] + " " + it["resumo"])):
             continue
+        integral = any(sec in it["url"] for sec in fonte.get("secoes_integrais", []))
+        if not integral and fonte.get("filtrar", True) and not eh_tributaria(it["titulo"] + " " + it["resumo"]):
+            continue
+        if it["data"] and it["data"].isoformat() < ARQUIVO_DESDE:
+            continue                                   # mais antigo que o arquivo do site
         data = (it["data"] or agora).isoformat()
-        cur = db.execute("INSERT OR IGNORE INTO itens VALUES (?,?,?,?,?,?,?,?)",
-                         (it["url"], fonte["nome"], fonte["categoria"], fonte["peso"],
-                          it["titulo"], it["resumo"], data, agora.isoformat()))
+        img = None if fonte["categoria"] == "video" else it.get("imagem")
+        cat = "analise" if any(sec in it["url"] for sec in fonte.get("secoes_analise", [])) else fonte["categoria"]
+        cur = db.execute("INSERT OR IGNORE INTO itens(url,fonte,categoria,peso,titulo,resumo,data,coletado_em,imagem) "
+                         "VALUES (?,?,?,?,?,?,?,?,?)",
+                         (it["url"], fonte["nome"], cat, fonte["peso"],
+                          it["titulo"], it["resumo"], data, agora.isoformat(), img))
         novos += cur.rowcount
     db.commit()
     return novos
@@ -261,6 +331,17 @@ def coletar_tudo(db, so_testar=False):
                 print(f"{f['nome']:<22} {len(itens):>3} lidas, {guardar(db, f, itens):>3} novas tributárias")
         except Exception as e:
             print(f"FALHA {f['nome']:<21} {type(e).__name__}: {str(e)[:90]}")
+    for f in FONTES:
+        if f.get("sitemap_noticias") or f.get("sitemap_mensal") or f.get("historico"):
+            try:
+                coletar_historico(sessao, db, f, so_testar)
+            except Exception as e:
+                print(f"FALHA {f['nome']+' (histórico)':<21} {type(e).__name__}: {str(e)[:90]}")
+    if not so_testar:
+        try:
+            processar_fila(sessao, db)
+        except Exception as e:
+            print(f"FALHA fila {type(e).__name__}: {str(e)[:90]}")
     for c in YOUTUBE:
         f = {"nome": c["nome"], "categoria": "video", "peso": 1, "filtrar": c.get("filtrar", True)}
         try:
@@ -277,11 +358,278 @@ def coletar_tudo(db, so_testar=False):
             print(f"{rev['sigla']:<22} {n:>3} artigos lidos" + (f", {apagados} removidos" if apagados else ""))
         except Exception as e:
             print(f"FALHA {rev['sigla']:<21} {type(e).__name__}: {str(e)[:90]}")
+    if not so_testar:
+        try:
+            completar_imagens(db, sessao)
+        except Exception as e:
+            print(f"FALHA imagens {type(e).__name__}: {str(e)[:90]}")
+
+# ------------------------------------------------------- mapas do site (sitemaps)
+NS_SM = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9", "n": "http://www.google.com/schemas/sitemap-news/0.9"}
+
+def ler_sitemap(conteudo):
+    """Devolve lista de {url, lastmod, titulo, data} de um sitemap comum ou de notícias."""
+    import xml.etree.ElementTree as ET
+    raiz = ET.fromstring(conteudo)
+    saida = []
+    for u in raiz.iterfind("s:url", NS_SM):
+        d = {"url": (u.findtext("s:loc", "", NS_SM) or "").strip(), "lastmod": (u.findtext("s:lastmod", "", NS_SM) or "").strip()}
+        nw = u.find("n:news", NS_SM)
+        if nw is not None:
+            d["titulo"] = limpar_html(nw.findtext("n:title", "", NS_SM))
+            d["data"] = (nw.findtext("n:publication_date", "", NS_SM) or "").strip()
+        saida.append(d)
+    return saida
+
+def _quando(txt):
+    try:
+        d = datetime.fromisoformat(txt.replace("Z", "+00:00"))
+        return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+    except (ValueError, AttributeError):
+        return None
+
+def interessa(f, url, texto=""):
+    """A matéria é de uma seção integral, ou de outra seção aceita e com assunto tributário?"""
+    if f.get("excluir") and re.search(f["excluir"], normalizar(texto or url.rstrip("/").rsplit("/", 1)[-1].replace("-", " "))):
+        return False
+    if any(sec in url for sec in f.get("secoes_integrais", [])):
+        return True
+    if f.get("so_secao") and not any(sec in url for sec in f["so_secao"]):
+        return False
+    if not f.get("filtrar", True):
+        return True
+    return eh_tributaria(texto or url.rstrip("/").rsplit("/", 1)[-1].replace("-", " "))
+
+def fonte_da_url(url, padrao=None):
+    """Qual fonte (do fontes.py) é dona deste endereço, pelo 'padrao'."""
+    for f in FONTES:
+        if f.get("padrao") and re.search(f["padrao"], url):
+            return f
+    return padrao
+
+def _tabelas_historico(db):
+    db.execute("CREATE TABLE IF NOT EXISTS fila(url TEXT PRIMARY KEY, fonte TEXT, lastmod TEXT, tentativas INT DEFAULT 0)")
+    db.execute("CREATE TABLE IF NOT EXISTS sitemaps_lidos(url TEXT PRIMARY KEY, lido_em TEXT)")
+    db.execute("CREATE TABLE IF NOT EXISTS historico(fonte TEXT PRIMARY KEY, cursor TEXT, completo INT DEFAULT 0)")
+
+def _estado(db, nome):
+    r = db.execute("SELECT cursor, completo FROM historico WHERE fonte=?", (nome,)).fetchone()
+    return (r[0], bool(r[1])) if r else (None, False)
+
+def _salvar_estado(db, nome, cursor, completo=False):
+    db.execute("INSERT OR REPLACE INTO historico VALUES (?,?,?)", (nome, str(cursor), int(completo)))
+    db.commit()
+
+def enfileirar(db, f, url, lastmod="", ja=None):
+    if ja is not None and url in ja:
+        return 0
+    return db.execute("INSERT OR IGNORE INTO fila(url,fonte,lastmod) VALUES (?,?,?)", (url, f["nome"], lastmod)).rowcount
+
+def _meses_desde(desde):
+    hoje = datetime.now(timezone.utc)
+    ano, mes = map(int, desde[:7].split("-"))
+    meses = []
+    while (ano, mes) <= (hoje.year, hoje.month):
+        meses.append((ano, mes)); mes += 1
+        if mes > 12: ano, mes = ano + 1, 1
+    return meses
+
+NOME_MES = "janeiro fevereiro marco abril maio junho julho agosto setembro outubro novembro dezembro".split()
+
+def _links(html, base, padrao):
+    """(url, texto) dos links de uma página de listagem que casam com o padrão."""
+    from bs4 import BeautifulSoup
+    vistos, saida = set(), []
+    for a in BeautifulSoup(html, "html.parser").find_all("a", href=True):
+        url = urljoin(base, a["href"]).split("#")[0].split("?")[0]
+        tit = re.sub(r"\s+", " ", a.get_text(" ", strip=True))
+        if url not in vistos and re.search(padrao, url) and len(tit) >= 20:
+            vistos.add(url); saida.append((url, tit))
+    return saida
+
+def coletar_historico(sessao, db, f, so_testar=False):
+    """Preenche o arquivo do site desde ARQUIVO_DESDE, aos poucos, sem pesar nos sites.
+    O que precisa ser aberto vai para a 'fila' (processar_fila); o que já vem com título entra direto."""
+    _tabelas_historico(db)
+    ja = {u for (u,) in db.execute("SELECT url FROM itens")}
+    nome = f["nome"]
+    # mapa de notícias do Google News (JOTA): últimos dias, já com título
+    if f.get("sitemap_noticias"):
+        r = sessao.get(f["sitemap_noticias"], headers=UA, timeout=25); r.raise_for_status()
+        novos = [{"url": d["url"], "titulo": d.get("titulo", ""), "resumo": "", "data": _quando(d.get("data", "")) or _quando(d["lastmod"])}
+                 for d in ler_sitemap(r.content) if d["url"] not in ja and interessa(f, d["url"], d.get("titulo", ""))]
+        if so_testar:
+            print(f"OK   {nome + ' (notícias)':<22} {len(novos):>3} novas no mapa")
+        else:
+            print(f"{nome + ' (notícias)':<22} {len(novos):>3} no mapa, {guardar(db, f, novos):>3} novas tributárias")
+    # mapas mensais (JOTA)
+    if f.get("sitemap_mensal"):
+        meses = _meses_desde(f.get("historico_desde", ARQUIVO_DESDE))
+        recentes, lidos, n = set(meses[-2:]), {u for (u,) in db.execute("SELECT url FROM sitemaps_lidos")}, 0
+        for (a, m) in reversed(meses):
+            url = f["sitemap_mensal"].format(ano=a, mes=m)
+            if (a, m) not in recentes and url in lidos:
+                continue
+            r = sessao.get(url, headers=UA, timeout=25); r.raise_for_status()
+            if so_testar:
+                print(f"OK   {nome + f' (mapa {m:02d}/{a})':<22} {len(ler_sitemap(r.content)):>4} endereços"); break
+            for d in ler_sitemap(r.content):
+                if interessa(f, d["url"]):
+                    n += enfileirar(db, f, d["url"], d["lastmod"], ja)
+            if (a, m) not in recentes:
+                db.execute("INSERT OR REPLACE INTO sitemaps_lidos VALUES (?,?)", (url, datetime.now(timezone.utc).isoformat()))
+            time.sleep(1)
+        db.commit()
+        if not so_testar:
+            print(f"{nome + ' (mapas)':<22} {n:>3} novas na fila")
+    h = f.get("historico")
+    if not h:
+        return
+    cursor, completo = _estado(db, nome)
+    if completo and h["tipo"] != "arquivo_mensal":
+        return
+    n = 0
+    if h["tipo"] == "wp_api":
+        # API do WordPress: lista de 100 em 100, da mais nova para a mais antiga; já traz título e resumo
+        antes = cursor or datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S")
+        for _ in range(1 if so_testar else PAGINAS_POR_RODADA):
+            r = sessao.get(h["url"], headers=UA, timeout=30, params={"categories": h["categoria"], "after": ARQUIVO_DESDE + "T00:00:00",
+                           "before": antes, "per_page": 100, "orderby": "date", "order": "desc", "_fields": "link,title,excerpt,date,date_gmt"})
+            r.raise_for_status()
+            lista = r.json()
+            if so_testar:
+                print(f"OK   {nome + ' (API)':<22} {len(lista):>3} posts por página"); return
+            if not lista:
+                completo = True; break
+            itens = [{"url": x["link"], "titulo": limpar_html(x["title"]["rendered"]), "resumo": limpar_html(x["excerpt"]["rendered"])[:600],
+                      "data": _quando(x["date_gmt"] + "+00:00")} for x in lista]
+            n += guardar(db, {**f, "filtrar": False}, itens)     # a categoria já é Tributário
+            antes = min(x["date"] for x in lista)
+            time.sleep(1)
+        _salvar_estado(db, nome, antes, completo)
+    elif h["tipo"] == "paginas":
+        # páginas de "últimas notícias" numeradas: lê o título no link; só vai para a fila o que for tributário
+        pag = int(cursor or h.get("inicio", 2))
+        for _ in range(1 if so_testar else PAGINAS_POR_RODADA):
+            url = h["url"].format(n=pag)
+            r = sessao.get(url, headers=UA, timeout=25); r.raise_for_status()
+            links = _links(r.text, url, f["padrao"])
+            if so_testar:
+                print(f"OK   {nome + ' (páginas)':<22} {len(links):>3} links na página {pag}"); return
+            datas = [d for d in (data_pela_url(u) for u, _ in links) if d]
+            datas += [datetime(int(a), int(m), int(d), tzinfo=timezone.utc) for d, m, a in re.findall(r"\b(\d{2})/(\d{2})/(20\d{2})\b", r.text)]
+            if not links or (datas and max(datas).isoformat() < ARQUIVO_DESDE):
+                completo = True; break
+            for u, tit in links:
+                if interessa(f, u, tit):
+                    n += enfileirar(db, f, u, (max(datas).isoformat() if datas else ""), ja)
+            pag += 1
+            time.sleep(1)
+        db.commit()
+        _salvar_estado(db, nome, pag, completo)
+    elif h["tipo"] == "arquivo_mensal":
+        # gov.br: pasta de notícias por mês (…/noticias/2025/janeiro), com páginas de 20 ou 30
+        lidos = {u for (u,) in db.execute("SELECT url FROM sitemaps_lidos")}
+        meses = _meses_desde(ARQUIVO_DESDE)
+        recentes, feitas = set(meses[-2:]), 0
+        for (a, m) in reversed(meses):
+            base = h["url"].format(ano=a, mes=NOME_MES[m - 1])
+            if (a, m) not in recentes and base in lidos:
+                continue
+            if feitas >= (1 if so_testar else PAGINAS_POR_RODADA):
+                break
+            ini = 0
+            while True:
+                url = base + (f"?b_start:int={ini}" if ini else "")
+                r = sessao.get(url, headers=UA, timeout=25); r.raise_for_status(); feitas += 1
+                pasta = rf"/noticias/{a}/{NOME_MES[m - 1]}/"
+                links = [(u, t) for u, t in _links(r.text, url, f.get("padrao", "")) if pasta in u]
+                if so_testar:
+                    print(f"OK   {nome + f' ({m:02d}/{a})':<22} {len(links):>3} notícias na página"); return
+                for u, tit in links:
+                    if interessa(f, u, tit):
+                        n += enfileirar(db, f, u, f"{a}-{m:02d}-15", ja)
+                time.sleep(1)
+                if len(links) < h.get("passo", 20) or ini > 600:
+                    break
+                ini += h.get("passo", 20)
+            if (a, m) not in recentes:
+                db.execute("INSERT OR REPLACE INTO sitemaps_lidos VALUES (?,?)", (base, datetime.now(timezone.utc).isoformat()))
+            db.commit()
+    elif h["tipo"] == "sitemap_numerado":
+        # Migalhas: sitemap-1.xml é o mais novo; cada endereço vai para a fonte dona do padrão (Migalhas ou Migalhas de Peso)
+        k = int(cursor or 1)
+        for _ in range(1 if so_testar else 3):
+            if k > h.get("max", 60):
+                completo = True; break
+            url = h["url"].format(n=k)
+            r = sessao.get(url, headers=UA, timeout=30); r.raise_for_status()
+            entradas = ler_sitemap(r.content)
+            if so_testar:
+                print(f"OK   {nome + f' (mapa {k})':<22} {len(entradas):>4} endereços"); return
+            datas = [d["lastmod"] for d in entradas if d["lastmod"]]
+            if not entradas or (datas and max(datas) < ARQUIVO_DESDE):
+                completo = True; break
+            for d in entradas:
+                dono = fonte_da_url(d["url"])
+                if dono and dono.get("historico", h) is not None and interessa(dono, d["url"]):
+                    if d["lastmod"] and d["lastmod"] < ARQUIVO_DESDE:
+                        continue
+                    n += enfileirar(db, dono, d["url"], d["lastmod"], ja)
+            k += 1
+            time.sleep(1)
+        db.commit()
+        _salvar_estado(db, nome, k, completo)
+    print(f"{nome + ' (histórico)':<22} {n:>3} novas" + (" — histórico completo" if completo else ""))
+
+def _num_da_url(u):
+    m = re.search(r"/(\d{5,})(?:[/-]|$)", u)
+    return int(m.group(1)) if m else None
+
+def processar_fila(sessao, db):
+    """Abre as matérias da fila (título, data, resumo, foto), dividindo a cota entre as fontes."""
+    _tabelas_historico(db)
+    nomes = [n for (n,) in db.execute("SELECT DISTINCT fonte FROM fila")]
+    if not nomes:
+        return
+    cota = max(5, FILA_POR_RODADA // len(nomes))
+    por_nome = {f["nome"]: f for f in FONTES}
+    abertas = guardadas = 0
+    for nome in nomes:
+        f = por_nome.get(nome)
+        if not f:
+            db.execute("DELETE FROM fila WHERE fonte=?", (nome,)); continue
+        for (u,) in db.execute("SELECT url FROM fila WHERE fonte=? ORDER BY lastmod DESC, url DESC LIMIT ?", (nome, cota)).fetchall():
+            p = ler_pagina(sessao, u); abertas += 1
+            if p and p["titulo"]:
+                if p["data"] and p["data"].isoformat() < ARQUIVO_DESDE:
+                    # mais antiga que o arquivo: tira da fila esta e as de número menor (mais antigas) da mesma fonte
+                    lim = _num_da_url(u)
+                    if lim:
+                        velhas = [v for (v,) in db.execute("SELECT url FROM fila WHERE fonte=?", (nome,)) if (_num_da_url(v) or lim + 1) < lim]
+                        db.executemany("DELETE FROM fila WHERE url=?", [(v,) for v in velhas])
+                else:
+                    guardadas += guardar(db, f, [{"url": u, "titulo": p["titulo"], "resumo": p["resumo"], "data": p["data"], "imagem": p["imagem"]}])
+                db.execute("DELETE FROM fila WHERE url=?", (u,))
+            else:
+                db.execute("UPDATE fila SET tentativas = tentativas + 1 WHERE url=?", (u,))
+                db.execute("DELETE FROM fila WHERE url=? AND tentativas >= 3", (u,))
+            time.sleep(1)
+        db.commit()
+    resta = dict(db.execute("SELECT fonte, COUNT(*) FROM fila GROUP BY fonte").fetchall())
+    print(f"Histórico: {abertas} matérias abertas, {guardadas} guardadas; na fila: " + (", ".join(f"{k} {v}" for k, v in resta.items()) or "nada"))
 
 # --------------------------------------------------------- revistas (OAI-PMH)
 NS = {"oai": "http://www.openarchives.org/OAI/2.0/", "dc": "http://purl.org/dc/elements/1.1/",
       "oai_dc": "http://www.openarchives.org/OAI/2.0/oai_dc/"}
 XML_LANG = "{http://www.w3.org/XML/1998/namespace}lang"
+# textos institucionais: ficam no site, mas só aparecem quando a pessoa filtra por eles
+SECOES_INSTITUCIONAIS = {"ndir", "cde", "dis", "discursoles", "hom", "np"}   # Nota da Diretoria, Carta dos Editores, Discursos, Homenagem, Nota da Presidência
+RE_INSTITUCIONAL = re.compile(r"^(laudatio|discurso\b|abertura\s*-|nota da (presid[eê]ncia|diretoria)|in memoriam|homenagem\b(?! a[o]? )|apresenta[cç][aã]o\s*$|pref[aá]cio\s*$)", re.I)
+
+def eh_institucional(titulo, secao):
+    return (secao or "").split(":")[-1].lower() in SECOES_INSTITUCIONAIS or bool(RE_INSTITUCIONAL.search((titulo or "").strip()))
+
 RE_NAO_ARTIGO = re.compile(r"^(carta d[oa]s? editor|expediente|sum[aá]rio|editorial|errata)", re.I)
 
 def _pt(elems):
@@ -305,6 +653,7 @@ def ler_oai(conteudo, base_artigo):
     for rec in raiz.iterfind(".//oai:record", NS):
         cab = rec.find("oai:header", NS)
         ident = cab.findtext("oai:identifier", "", NS)
+        secao = next((e.text.strip() for e in cab.findall("oai:setSpec", NS) if e.text and ":" in e.text), "")
         num = ident.rsplit("/", 1)[-1]
         if cab.get("status") == "deleted":
             apagados.append(base_artigo + num)
@@ -331,6 +680,7 @@ def ler_oai(conteudo, base_artigo):
             "data": (dc.findtext("dc:date", "", NS) or "")[:10],
             "edicao": partes[1] if len(partes) > 1 else "",
             "paginas": partes[2] if len(partes) > 2 else "",
+            "secao": secao,
         })
     tok = raiz.find(".//oai:resumptionToken", NS)
     token = tok.text.strip() if tok is not None and tok.text and tok.text.strip() else None
@@ -340,13 +690,16 @@ def abrir_tabelas_artigos(db):
     db.execute("""CREATE TABLE IF NOT EXISTS artigos(url TEXT PRIMARY KEY, revista TEXT, titulo TEXT,
         autores TEXT, resumo TEXT, palavras TEXT, data TEXT, edicao TEXT, paginas TEXT, colhido_em TEXT)""")
     db.execute("CREATE TABLE IF NOT EXISTS colheitas(revista TEXT PRIMARY KEY, ultima TEXT)")
+    if "secao" not in [c[1] for c in db.execute("PRAGMA table_info(artigos)")]:
+        db.execute("ALTER TABLE artigos ADD COLUMN secao TEXT")
 
 def guardar_artigos(db, sigla, artigos, apagados):
     agora = datetime.now(timezone.utc).isoformat()
     for a in artigos:
-        db.execute("INSERT OR REPLACE INTO artigos VALUES (?,?,?,?,?,?,?,?,?,?)",
+        db.execute("INSERT OR REPLACE INTO artigos(url,revista,titulo,autores,resumo,palavras,data,edicao,paginas,colhido_em,secao) "
+                   "VALUES (?,?,?,?,?,?,?,?,?,?,?)",
                    (a["url"], sigla, a["titulo"], json.dumps(a["autores"], ensure_ascii=False), a["resumo"],
-                    json.dumps(a["palavras"], ensure_ascii=False), a["data"], a["edicao"], a["paginas"], agora))
+                    json.dumps(a["palavras"], ensure_ascii=False), a["data"], a["edicao"], a["paginas"], agora, a.get("secao", "")))
     for u in apagados:
         db.execute("DELETE FROM artigos WHERE url=?", (u,))
     db.commit()
@@ -379,17 +732,18 @@ def coletar_revista(sessao, db, rev, so_testar=False):
 
 def gerar_artigos(db):
     abrir_tabelas_artigos(db)
-    cols = ["url", "revista", "titulo", "autores", "resumo", "palavras", "data", "edicao", "paginas"]
+    cols = ["url", "revista", "titulo", "autores", "resumo", "palavras", "data", "edicao", "paginas", "secao"]
     saida = []
     for linha in db.execute(f"SELECT {','.join(cols)} FROM artigos ORDER BY data DESC, url DESC"):
         a = dict(zip(cols, linha))
         a["autores"] = json.loads(a["autores"] or "[]")
         a["palavras"] = json.loads(a["palavras"] or "[]")
-        res = a["resumo"] or ""
-        a["resumo"] = res if len(res) <= 300 else res[:300].rsplit(" ", 1)[0] + "…"
+        res = a["resumo"] or ""                      # resumo completo: a página do artigo mostra tudo
         cit = citacoes(a["titulo"] + " " + res + " " + " ".join(a["palavras"]))
         a["chaves"], a["citacoes"] = sorted(cit), sorted(cit.values())
         a["id"] = hashlib.sha1(a["url"].encode()).hexdigest()[:10]
+        if eh_institucional(a["titulo"], a.pop("secao")):
+            a["institucional"] = True
         saida.append(a)
     return saida
 
@@ -451,6 +805,7 @@ def similaridade_textos(docs):
 
 def agrupar(itens):
     """Union-find: junta i e j se forem o mesmo fato."""
+    itens.sort(key=lambda x: datetime.fromisoformat(x["data"]))
     pai = list(range(len(itens)))
     def raiz(i):
         while pai[i] != i:
@@ -464,7 +819,9 @@ def agrupar(itens):
     for i in range(len(itens)):
         for j in range(i + 1, len(itens)):
             a, b = itens[i], itens[j]
-            if a["url"] == b["url"] or abs((a["_dt"] - b["_dt"]).days) > JANELA_DIAS:
+            if (b["_dt"] - a["_dt"]).days > JANELA_DIAS:
+                break                                   # itens em ordem de data: o resto está mais longe ainda
+            if a["url"] == b["url"]:
                 continue
             comuns = set(a["_cit"]) & set(b["_cit"])
             especificas = {c for c in comuns if c.split()[0] not in AMPLAS}
@@ -495,9 +852,12 @@ def montar_pauta(grupo):
         "editoria": editoria(texto),
         "reforma": bool(RE_REFORMA.search(normalizar(texto))),
         "citacoes": sorted(cit.values()),
+        "chaves": sorted(cit.keys()),
         "_cit": cit,
         "data": grupo[0]["data"], "atualizada": grupo[-1]["data"],
         "n_fontes": len({x["fonte"] for x in grupo}),
+        "imagem": next(({"src": x["imagem"], "fonte": x["fonte"]} for x in
+                        sorted(textos, key=lambda x: (x is not base, -x["peso"])) if x.get("imagem")), None),
         "itens": [{"fonte": x["fonte"], "categoria": x["categoria"], "titulo": x["titulo"],
                    "url": x["url"], "data": x["data"]} for x in grupo],
     }
@@ -507,6 +867,8 @@ def montar_dossies(pautas):
     por_chave, rotulo = defaultdict(list), {}
     for p in sorted(pautas, key=lambda p: p["data"]):
         for ch, rot in p["_cit"].items():
+            if ch in NORMAS_AMPLAS:
+                continue
             por_chave[ch].append(p["id"])
             if "/" in rot or ch not in rotulo:
                 rotulo[ch] = rot
@@ -514,34 +876,92 @@ def montar_dossies(pautas):
                for ch, ids in por_chave.items() if len(set(ids)) >= 2]
     return sorted(dossies, key=lambda d: -len(d["pautas"]))
 
+def chamador_de_teste():
+    """Com IA_EXEMPLOS=arquivo.json, responde com textos prontos (para testar sem chave)."""
+    arq = os.environ.get("IA_EXEMPLOS")
+    if not arq:
+        return None
+    exemplos = json.loads(Path(arq).read_text(encoding="utf-8"))
+    def responder(prompt):
+        for trecho, texto in exemplos.items():
+            if trecho in prompt:
+                return texto
+        return ""
+    return responder
+
+def aplicar_ia(db, itens, pautas, visiveis, dossies, artigos, normas=None):
+    ia = IA(db, chamador=chamador_de_teste(), pausa=0 if os.environ.get("IA_EXEMPLOS") else None)
+    if not ia.ativa:
+        print("IA: desligada (sem GEMINI_API_KEY)")
+    resumos = {i["url"]: i["resumo"] for i in itens}
+    por_id = {p["id"]: p for p in pautas}
+    for d in dossies:                                   # 1º os temas (são poucos)
+        ps = sorted((por_id[i] for i in d["pautas"] if i in por_id), key=lambda p: p["data"])
+        arts = [a for a in artigos if d["chave"] in a.get("chaves", [])]
+        d["n_artigos"] = len(arts)
+        txt = ia.texto("tema:" + d["chave"], prompt_tema(d["rotulo"], ps, arts))
+        if txt:
+            d["ficha"] = ler_ficha(txt)
+    for n in sorted((normas or {}).values(), key=lambda n: -len(n["pautas"])):   # 2º as normas mais citadas
+        ps = [por_id[i] for i in n["pautas"] if i in por_id]
+        txt = ia.texto("norma:" + n["chave"], prompt_norma(n, ps))
+        if txt:
+            n["ia"] = ler_norma_ia(txt)
+    candidatas = [p for p in visiveis if len({i["fonte"] for i in p["itens"] if i["categoria"] != "video"}) >= 2]
+    for p in sorted(candidatas, key=lambda p: p["atualizada"], reverse=True):
+        txt = ia.texto("pauta:" + p["id"], prompt_pauta(p, resumos))
+        if txt:
+            p["resumo_ia"] = txt
+    if ia.ativa:
+        print(f"IA: {ia.feitas} textos novos nesta rodada" + (f", {ia.erros} falhas" if ia.erros else ""))
+
 def gerar_json(db, saida, dias=DIAS_NO_SITE, amostra=False):
-    limite = (datetime.now(timezone.utc) - timedelta(days=DIAS_DOSSIE)).isoformat()
-    cols = ["url", "fonte", "categoria", "peso", "titulo", "resumo", "data"]
+    limite = ARQUIVO_DESDE
+    for f in FONTES:                    # colunas de opinião viram "análise" (não disputam a manchete)
+        for sec in f.get("secoes_analise", []):
+            db.execute("UPDATE itens SET categoria='analise' WHERE fonte=? AND url LIKE ?", (f["nome"], f"%{sec}%"))
+    db.commit()
+    cols = ["url", "fonte", "categoria", "peso", "titulo", "resumo", "data", "imagem"]
     itens = [dict(zip(cols, r)) for r in db.execute(
         f"SELECT {','.join(cols)} FROM itens WHERE data >= ? ORDER BY data", (limite,))]
+    por_nome = {f["nome"]: f for f in FONTES}
+    itens = [x for x in itens if x["categoria"] == "video" or x["fonte"] not in por_nome
+             or interessa(por_nome[x["fonte"]], x["url"], x["titulo"] + " " + (x["resumo"] or ""))]
+    repetidas = Counter(x["imagem"] for x in itens if x["imagem"])
+    for x in itens:                     # logotipo/imagem genérica do site aparece em muitas matérias
+        if x["imagem"] and repetidas[x["imagem"]] >= 3:
+            x["imagem"] = ""
     pautas = [montar_pauta(g) for g in agrupar(itens)]
     pautas.sort(key=lambda p: (p["atualizada"], p["n_fontes"]), reverse=True)
     dossies = montar_dossies(pautas)
     corte = (datetime.now(timezone.utc) - timedelta(days=dias)).isoformat()
     visiveis = [p for p in pautas if p["atualizada"] >= corte]
+    artigos = gerar_artigos(db)
+    normas = montar_normas(db, pautas)
+    aplicar_ia(db, itens, pautas, visiveis, dossies, artigos, normas)
     for p in pautas:
         p.pop("_cit", None)
+    ids_tema = {i for d in dossies for i in d["pautas"]}
+    arquivo = [p for p in pautas if p["atualizada"] < corte and p["id"] not in ids_tema]   # resto do arquivo: carregado só na busca
     dados = {"gerado_em": datetime.now(timezone.utc).isoformat(), "amostra": amostra,
              "fontes": sorted({f["nome"] for f in FONTES}),
              "pautas": visiveis,
-             "historico": [p for p in pautas if p["atualizada"] < corte],   # para os dossiês
-             "dossies": dossies}
+             "historico": [p for p in pautas if p["atualizada"] < corte and p["id"] in ids_tema],   # linhas do tempo dos temas
+             "dossies": dossies,
+             "normas": normas}
     Path(saida).parent.mkdir(parents=True, exist_ok=True)
     Path(saida).write_text(json.dumps(dados, ensure_ascii=False, indent=1), encoding="utf-8")
-    artigos = gerar_artigos(db)
     Path(saida).with_name("artigos.json").write_text(json.dumps(artigos, ensure_ascii=False), encoding="utf-8")
+    Path(saida).with_name("historico.json").write_text(json.dumps(arquivo, ensure_ascii=False), encoding="utf-8")
     print(f"{len(artigos)} artigos -> {Path(saida).with_name('artigos.json')}")
     modelo = BASE / "site" / "modelo.html"
     if modelo.exists():                       # página estática pronta, com os dados dentro
         embutido = json.dumps(dados, ensure_ascii=False).replace("</", "<\\/")
         emb_art = json.dumps(artigos, ensure_ascii=False).replace("</", "<\\/")
         pagina = Path(saida).with_name("index.html")
-        pagina.write_text(modelo.read_text(encoding="utf-8").replace("__DADOS__", embutido).replace("__ARTIGOS__", emb_art), encoding="utf-8")
+        emb_hist = json.dumps(arquivo, ensure_ascii=False).replace("</", "<\\/")
+        pagina.write_text(modelo.read_text(encoding="utf-8").replace("__DADOS__", embutido).replace("__ARTIGOS__", emb_art)
+                          .replace("__HISTORICO__", emb_hist), encoding="utf-8")
         print(f"página: {pagina}")
     print(f"{len(itens)} matérias -> {len(pautas)} pautas ({len(visiveis)} no site), {len(dossies)} dossiês -> {saida}")
 

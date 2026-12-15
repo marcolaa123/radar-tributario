@@ -4,568 +4,1078 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Radar Tributário</title>
-<meta name="claude:search" content="Portal de notícias de Direito Tributário com visual de escritório de advocacia: faixa azul-marinho no topo, cartões em três colunas com etiqueta, data, título em serifa e o link Leia na íntegra. Junta matérias de vários sites sobre o mesmo fato em uma pauta, com as fontes listadas, e liga pautas da mesma norma em dossiês. Tem menu lateral com ícones, busca e filtros por editoria e fonte.">
+<meta name="claude:search" content="Portal de notícias de Direito Tributário com cara de jornal jurídico: barra de editorias, manchete, lista de últimas notícias com hora e linha fina, artigos de revista e vídeos ao lado. Junta matérias de vários sites sobre o mesmo fato numa pauta, com resumo por IA, e acompanha temas como devedor contumaz e Imposto Seletivo. Busca única em notícias, artigos e vídeos, com sugestões e visão geral do tema.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap">
 <style>
-/* VOICE sóbrio, institucional, de escritório de advocacia
-   IDEA a área "Conhecimento Jurídico" de um grande escritório, aplicada a notícias agregadas
-   PICTURE faixa marinho com o título + pauta em destaque; cartões com painel tipográfico no lugar da foto
-   COLOUR branco, marinho #093145, ardósia #3D6579, cinza #D2D8DA, vinho #9A2618, coral #CE5949 no rodapé
-   TYPE Source Serif 4 (no lugar da Capitolium) + Figtree (no lugar da Proxima Nova)
-   LAYOUT container 1110px; 3 colunas acima de 1180px, 2 até 768px, 1 abaixo; menu em gaveta à direita */
-:root{color-scheme:light;--nav:#093145;--txt:#3D6579;--cin:#D2D8DA;--cla:#F4F6F7;--vin:#9A2618;--cor:#CE5949;--serif:"Source Serif 4",Georgia,serif;--sans:Figtree,"Helvetica Neue",Arial,sans-serif}
+/* VOICE jornal jurídico sóbrio: legível antes de tudo
+   IDEA a página de notícias de um tribunal (lista com hora e linha fina) vestida com o portal de um escritório e a hierarquia de um portal como o JOTA
+   PICTURE a manchete do dia com o resumo e as fontes; a lista de últimas notícias logo abaixo
+   COLOUR branco, marinho #093145, ardósia #3D6579, cinza #D2D8DA, vinho #9A2618 para chamadas e item ativo
+   TYPE Source Serif 4 nos títulos + Figtree no texto
+   LAYOUT topo com busca grande; barra de editorias fixa; coluna de leitura 2/3 + lateral 1/3; tudo empilha no celular */
+:root{color-scheme:light;--nav:#093145;--txt:#3D6579;--cin:#D2D8DA;--cla:#F4F6F7;--vin:#9A2618;--cor:#CE5949;--ia:#EEF4F6;--serif:"Source Serif 4",Georgia,serif;--sans:Figtree,"Helvetica Neue",Arial,sans-serif}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 html,body{margin:0;background:#fff}
-body{font:16px/1.6 var(--sans);color:var(--txt);overflow-x:clip}
+body{font:17px/1.6 var(--sans);color:#24414F;overflow-x:clip}
 a{color:inherit;text-decoration:none}
 button,input,select{font:inherit;color:inherit}
-:focus-visible{outline:2px solid var(--cor);outline-offset:3px}
-.container{max-width:1110px;margin:0 auto;padding:0 30px}
-@media(max-width:767px){.container{padding:0 20px}}
+:focus-visible{outline:2px solid var(--cor);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+@media(max-width:767px){.wrap{padding:0 18px}}
+mark{background:#F7E3B5;color:inherit;padding:0 1px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
 <style>
-header.topo{position:fixed;inset:0 0 auto;z-index:30;padding:24px 0;transition:background .2s,padding .2s}
-header.topo.sol{background:rgba(255,255,255,.85);backdrop-filter:blur(6px);padding:16px 0;box-shadow:0 1px 0 var(--cin)}
-.topo .container{display:flex;justify-content:space-between;align-items:center;gap:16px}
-.marca{font:700 24px/1 var(--serif);color:#fff;letter-spacing:-.01em;display:flex;align-items:baseline;gap:8px;transition:color .2s}
-.marca small{font:600 12px var(--sans);opacity:.8}
-.sol .marca{color:var(--nav)}
-.acoes{display:flex;align-items:center;gap:32px}
-.ico-btn{background:none;border:0;padding:8px;margin:-8px;cursor:pointer;color:#fff;display:flex;transition:color .2s}
-.sol .ico-btn{color:var(--nav)}
-.burger{display:block;width:33px}
-.burger i{display:block;height:3px;border-radius:3px;background:var(--cla);margin-bottom:7px;transition:background .2s}
-.burger i:nth-child(1){width:33px}.burger i:nth-child(2){width:19px;margin-left:14px}.burger i:nth-child(3){width:28px;margin-left:5px;margin-bottom:0}
-.sol .burger i{background:#2E5061}
-.vistas{display:flex;gap:36px;margin-left:auto;margin-right:20px}
-.vistas a{color:#fff;font-size:16px;padding:6px 0;border-bottom:2px solid transparent;transition:color .2s}
-.sol .vistas a{color:var(--nav)}
-.vistas a.on{border-bottom-color:var(--cor);font-weight:700}
-@media(max-width:900px){.vistas{display:none}}
+.faixa{background:var(--nav);color:#C9D4D9;font-size:14px}
+.faixa .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:7px;padding-bottom:7px;flex-wrap:wrap}
+.faixa a{color:#fff}.faixa a:hover{text-decoration:underline}
+.cabeca .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:40px;align-items:center;padding-top:22px;padding-bottom:22px}
+.marca{display:block;color:var(--nav)}
+.marca b{display:block;font:700 34px/1 var(--serif);letter-spacing:-.01em}
+.marca span{display:block;font-size:14px;color:var(--txt);margin-top:6px}
+.busca{position:relative;max-width:640px;justify-self:end;width:100%}
+.busca form{display:flex;border:2px solid var(--nav);background:#fff}
+.busca input{flex:1;border:0;padding:0 16px;height:52px;font-size:17px;color:var(--nav);background:transparent}
+.busca input:focus{outline:none}
+.busca form:focus-within{box-shadow:0 0 0 3px rgba(206,89,73,.35)}
+.busca button[type=submit]{border:0;background:var(--nav);color:#fff;padding:0 22px;font-weight:700;cursor:pointer;display:flex;align-items:center;gap:8px}
+.busca button[type=submit]:hover{background:var(--vin)}
+.sug{position:absolute;left:0;right:0;top:100%;background:#fff;border:1px solid var(--cin);border-top:0;z-index:40;box-shadow:0 12px 24px rgba(9,49,69,.12);max-height:380px;overflow-y:auto}
+.sug button{display:flex;justify-content:space-between;gap:12px;width:100%;text-align:left;border:0;background:#fff;padding:11px 16px;cursor:pointer;font-size:16px;color:var(--nav)}
+.sug button small{color:var(--txt);font-size:13px;white-space:nowrap}
+.sug button:hover,.sug button.on{background:var(--cla)}
+@media(max-width:860px){.cabeca .wrap{grid-template-columns:minmax(0,1fr);gap:14px;padding-top:16px;padding-bottom:16px}.marca b{font-size:28px}.busca{justify-self:stretch;max-width:none}.busca button[type=submit] span{display:none}}
 </style>
-<header class="topo" id="topo"><div class="container">
-  <a href="#inicio" class="marca">Radar Tributário <small id="marcaSub">notícias</small></a>
-  <nav class="vistas" aria-label="Guias"><a href="#inicio" data-v="noticias">Notícias</a><a href="#artigos" data-v="artigos">Artigos</a><a href="#secVideos" data-v="videos">Vídeos</a></nav>
-  <div class="acoes">
-    <button class="ico-btn" id="abrirBusca" aria-label="Buscar"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 6 6"/></svg></button>
-    <button class="ico-btn burger" id="abrirMenu" aria-label="Abrir menu"><i></i><i></i><i></i></button>
+<div class="faixa"><div class="wrap"><span id="hoje"></span><span id="atual"></span></div></div>
+<header class="cabeca"><div class="wrap">
+  <a class="marca" href="#inicio"><b>Radar Tributário</b><span>Notícias, artigos e vídeos de Direito Tributário, de várias fontes</span></a>
+  <div class="busca" id="caixaBusca">
+    <form id="formBusca" role="search" autocomplete="off">
+      <input type="search" id="q" placeholder="Pesquise: devedor contumaz, LC 214, ITBI, Tema 1.348…" aria-label="Pesquisar no site" aria-autocomplete="list" aria-controls="sug">
+      <button type="submit"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 6 6"/></svg><span>Buscar</span></button>
+    </form>
+    <div class="sug" id="sug" role="listbox" hidden></div>
   </div>
 </div></header>
 
 <style>
-.hero{background:var(--nav);color:#fff;padding:170px 0 64px;position:relative;overflow:hidden}
-.hero::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 46px,rgba(255,255,255,.035) 46px 47px);pointer-events:none}
-.hero .container{position:relative;z-index:1}
-.hero h1{font:400 40px/1.25 var(--serif);margin:0 0 24px;color:#fff}
-.hero p{font-size:20px;line-height:1.5;margin:0 0 28px;max-width:640px}
-.hero .amostra{font-size:14px;opacity:.75;margin:0}
-.abas{display:flex;gap:28px;margin-top:40px;border-top:1px solid rgba(255,255,255,.18);padding-top:18px;overflow-x:auto;scrollbar-width:none}
-.abas button{flex:none;background:none;border:0;padding:6px 0;color:#C9D4D9;cursor:pointer;font-size:16px;border-bottom:2px solid transparent}
-.abas button:hover{color:#fff}
-.abas button[aria-pressed=true]{color:#fff;font-weight:700;border-bottom-color:var(--cor)}
-@media(max-width:767px){.hero{padding:120px 0 40px}.hero h1{font-size:32px}.hero p{font-size:18px}}
+.secoes{position:sticky;top:0;z-index:30;background:#fff;border-top:1px solid var(--cin);border-bottom:3px solid var(--nav)}
+.secoes .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.secoes .wrap::-webkit-scrollbar{display:none}
+.secoes a{flex:none;padding:14px 12px 12px;font-size:16px;font-weight:600;color:var(--nav);border-bottom:3px solid transparent;margin-bottom:-3px}
+.secoes a:hover{color:var(--vin)}
+.secoes a.on{color:var(--vin);border-bottom-color:var(--vin)}
 </style>
-<section class="hero" id="inicio"><div class="container">
-  <h1 id="heroTit">Notícias Tributárias</h1>
-  <p id="heroTxt">Reforma tributária, STF, STJ, CARF e legislação, reunidos de várias fontes. Quando mais de um site dá o mesmo fato, ele aparece uma vez só, com todas as fontes.</p>
-  <p class="amostra" id="amostraTxt" hidden>Protótipo com 20 matérias reais (março a 10/12/2026). Os resumos foram escritos para a demonstração e cada título leva à matéria original. Os 3 vídeos são exemplos fictícios e levam ao canal. Os artigos são das edições atuais da RDTA e da RDTI-Atual.</p>
-  <nav class="abas" id="abas" aria-label="Editorias"></nav>
-</div></section>
+<nav class="secoes" aria-label="Editorias"><div class="wrap" id="secoes"></div></nav>
 
 <style>
-.filtros{padding:48px 0 0}
-.filtros .linha{display:grid;grid-template-columns:minmax(0,1fr) repeat(2,minmax(0,220px));gap:28px;align-items:end}
-.busca{position:relative}
-.busca input{width:100%;height:50px;border:0;background:var(--cla);padding:0 28px 0 54px;font-size:16px;color:var(--nav)}
-.busca input::placeholder{color:#7F98A4}
-.busca svg{position:absolute;left:22px;top:15px;color:var(--nav)}
-.sel{appearance:none;-webkit-appearance:none;width:100%;height:39px;border:0;border-bottom:1px solid var(--nav);background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' fill='none' stroke='%239A2618' stroke-width='2'%3E%3Cpath d='m1 1 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 4px top 8px;padding:0 28px 16px 12px;font-size:16px;color:var(--nav);cursor:pointer;border-radius:0}
-.marcar{display:flex;gap:10px;align-items:center;margin-top:20px;font-size:15px;color:var(--nav);cursor:pointer;width:max-content}
-.marcar input{width:18px;height:18px;accent-color:var(--nav)}
-@media(max-width:900px){.filtros .linha{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.busca{grid-column:1/-1}}
-@media(max-width:480px){.filtros .linha{grid-template-columns:minmax(0,1fr);gap:18px}}
+main{padding:28px 0 72px;min-height:60vh}
+.amostra{font-size:14px;color:var(--txt);background:var(--cla);padding:8px 12px;margin:0 0 22px}
+.trilha{font-size:14px;color:var(--txt);margin:0 0 10px}
+.trilha a{color:var(--vin);font-weight:600}.trilha a:hover{text-decoration:underline}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:48px;align-items:start}
+@media(max-width:980px){.cols{grid-template-columns:minmax(0,1fr);gap:36px}}
+.lado{position:sticky;top:76px;display:grid;gap:34px}
+@media(max-width:980px){.lado{position:static}}
+.tit-sec{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:2px solid var(--nav);padding-bottom:8px;margin:0 0 6px}
+.tit-sec h2{font:700 24px/1.2 var(--serif);color:var(--nav);margin:0}
+.tit-sec a,.tit-sec button{font-size:15px;font-weight:700;color:var(--vin);background:none;border:0;padding:0;cursor:pointer}
+.tit-sec a:hover,.tit-sec button:hover{text-decoration:underline}
+.kick{font-size:14px;font-weight:700;color:var(--vin)}
+.kick .r{color:var(--nav);font-weight:600}
+.kick .r::before{content:"·";margin:0 6px;color:var(--txt)}
+.pg-tit{font:700 clamp(30px,4vw,42px)/1.12 var(--serif);color:var(--nav);margin:6px 0 12px;letter-spacing:-.01em;text-wrap:balance}
+.pg-sub{font-size:18px;color:var(--txt);margin:0 0 26px;max-width:62ch}
 </style>
-<section class="filtros v-not" id="filtros"><div class="container">
-  <div class="linha">
-    <label class="busca"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 6 6"/></svg>
-      <input type="search" id="busca" placeholder="Buscar por tema, norma ou processo: ITBI, Tema 1.348, devedor contumaz…" aria-label="Buscar"></label>
-    <select class="sel" id="fonte" aria-label="Fonte"><option value="">Todas as fontes</option></select>
-    <select class="sel" id="tipo" aria-label="Tipo"><option value="">Notícias e artigos</option><option value="noticia">Só notícias</option><option value="artigo">Só artigos</option><option value="video">Só vídeos</option></select>
-  </div>
-  <label class="marcar"><input type="checkbox" id="multi"> Só fatos noticiados por 2 ou mais fontes</label>
-</div></section>
+<main><div class="wrap">
+  <p class="amostra" id="amostraTxt" hidden>Protótipo: notícias reais de março a 10/12/2026, com resumos escritos para a demonstração; vídeos de exemplo fictícios; artigos reais das edições atuais da RDTA e da RDTI-Atual; os resumos de IA são exemplos de como o Gemini vai escrever.</p>
+  <div id="vista"></div>
+</div></main>
 
 <style>
-.secao{padding:56px 0 0}
-.secao h2{font:400 36px/1.25 var(--serif);color:var(--nav);margin:0 0 36px}
-.destaque{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;padding-bottom:56px;border-bottom:1px solid var(--cin)}
-.destaque .painel{align-self:start;min-height:400px;background:var(--nav);color:#fff;padding:32px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
-.destaque .painel::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 30px,rgba(255,255,255,.04) 30px 31px)}
-.destaque .painel>*{position:relative;z-index:1}
-.destaque .painel .cit{font:700 clamp(28px,3.4vw,40px)/1.1 var(--serif)}
-.destaque .painel .nf{font-size:15px;display:flex;flex-direction:column;gap:6px}
-.destaque .painel .nf b{font:400 64px/1 var(--serif)}
-.destaque h3{font:700 clamp(26px,2.8vw,32px)/1.2 var(--serif);color:var(--nav);margin:22px 0 16px}
-.destaque h3 a:hover{text-decoration:underline;text-decoration-thickness:1px}
-.destaque p.res{margin:0 0 20px;line-height:1.5}
-.cob{list-style:none;margin:0 0 24px;padding:0;border-top:1px solid var(--cin)}
-.cob li{display:grid;grid-template-columns:9em minmax(0,1fr) auto;gap:14px;padding:10px 0;border-bottom:1px solid var(--cin);font-size:15px;line-height:1.4;align-items:baseline}
-.cob b{color:var(--nav);font-weight:700}
-.cob a{color:var(--nav)}.cob a:hover{text-decoration:underline}
-.cob time{font-size:14px;white-space:nowrap}
-.cob .cat{display:block;font-size:12px;font-weight:400;color:var(--txt)}
-@media(max-width:900px){.destaque{grid-template-columns:minmax(0,1fr)}.destaque .painel{min-height:220px;position:static}}
-@media(max-width:600px){.cob li{grid-template-columns:minmax(0,1fr) auto}.cob b{grid-column:1/-1}}
+.temas-alta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 26px}
+.temas-alta b{font-size:15px;color:var(--nav);margin-right:4px}
+.chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--cin);background:#fff;padding:6px 12px;font-size:15px;color:var(--nav);cursor:pointer;min-height:36px}
+.chip:hover{border-color:var(--nav)}
+.chip.on{background:var(--nav);color:#fff;border-color:var(--nav)}
+.chip small{color:var(--txt);font-size:13px}
+/* fotos das notícias */
+.item.cf{grid-template-columns:96px minmax(0,1fr) 200px}
+.foto{position:relative;display:block;aspect-ratio:3/2;background:var(--cin);overflow:hidden}
+.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.foto .cred{position:absolute;right:0;bottom:0;background:rgba(9,49,69,.75);color:#fff;font-size:11px;padding:2px 6px}
+.foto.grande{aspect-ratio:16/9;margin-bottom:16px}.foto.media{aspect-ratio:16/9;margin-bottom:10px}
+.pfoto{margin:0 0 22px}.pfoto img{width:100%;max-height:440px;object-fit:cover;display:block;background:var(--cin)}
+.pfoto figcaption{font-size:13px;color:var(--txt);margin-top:6px}
+@media(max-width:600px){.item.cf{grid-template-columns:minmax(0,1fr)}.item.cf .foto{order:-1;margin-bottom:6px}}
+/* busca */
+.bres{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;color:var(--txt);font-size:15px;margin:-6px 0 16px}
+.lnk{border:0;background:none;padding:0;color:var(--vin);font:inherit;font-weight:700;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.quis{font-size:18px;margin:0 0 18px}.quis a{color:var(--vin);font-weight:700;text-decoration:underline}
+.bcols{display:grid;grid-template-columns:270px minmax(0,1fr);gap:44px;align-items:start}
+@media(max-width:980px){.bcols{grid-template-columns:minmax(0,1fr);gap:18px}}
+.bfiltros{position:sticky;top:76px;max-height:calc(100vh - 90px);overflow:auto;padding-right:6px}
+@media(max-width:980px){.bfiltros{position:static;max-height:none;overflow:visible}}
+.bfiltros>details>summary,.ajuda>summary{cursor:pointer;font:700 18px var(--serif);color:var(--nav);padding:10px 0;border-bottom:2px solid var(--nav);list-style:none;display:flex;align-items:center;gap:8px}
+.bfiltros>details>summary::after,.ajuda>summary::after{content:"+";margin-left:auto;font:700 20px var(--sans)}
+.bfiltros>details[open]>summary::after,.ajuda[open]>summary::after{content:"–"}
+.nfi{background:var(--vin);color:#fff;font:700 12px var(--sans);border-radius:10px;padding:2px 7px}
+.fbloco{padding:14px 0;border-bottom:1px solid var(--cin)}
+.fbloco h3{font:700 13px var(--sans);text-transform:uppercase;letter-spacing:.04em;color:var(--txt);margin:0 0 8px}
+.fbloco select{width:100%;height:40px;border:1px solid var(--cin);background:#fff;color:var(--nav);font:inherit;padding:0 8px}
+.flista{list-style:none;margin:0;padding:0}
+.flista button{display:flex;justify-content:space-between;gap:10px;width:100%;border:0;background:none;padding:7px 8px;margin:0 -8px;width:calc(100% + 16px);font:inherit;font-size:15px;color:var(--nav);cursor:pointer;text-align:left;min-height:36px}
+.flista button:hover{background:var(--cla)}
+.flista button.on{background:var(--nav);color:#fff}.flista button.on small{color:#fff}
+.flista small{color:var(--txt)}
+.datas{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.datas label{font-size:13px;color:var(--txt);display:grid;gap:3px}
+.datas input{height:38px;border:1px solid var(--cin);font:inherit;font-size:14px;color:var(--nav);padding:0 6px;min-width:0}
+.ck{display:flex;gap:8px;align-items:center;font-size:15px;color:var(--nav);padding:5px 0;cursor:pointer}
+.ck{display:grid!important;grid-template-columns:20px 1fr;align-items:start}.ck input{width:18px!important;height:18px!important;min-height:0!important;margin:2px 0 0!important;padding:0!important;flex:none;accent-color:var(--nav)}
+.tempo{display:flex;align-items:flex-end;gap:3px;height:84px;overflow-x:auto;padding-bottom:2px}
+.tempo button{flex:1 0 18px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:3px;border:0;background:none;padding:0;cursor:pointer;height:100%}
+.tempo i{display:block;width:100%;background:var(--txt);min-height:6px}
+.tempo button:hover i{background:var(--cor)}.tempo button.on i{background:var(--vin)}
+.tempo span{font-size:9px;color:var(--txt);white-space:nowrap}
+.fdica{font-size:12px;color:var(--txt);margin:6px 0 0}
+.ativos{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:-6px 0 14px}
+.ativos .chip{font-size:14px;min-height:32px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.gloss{border:1px solid var(--cin);border-left:4px solid var(--cor);padding:14px 20px;margin:0 0 24px}
+.gloss h3{font:700 20px/1.3 var(--serif);color:var(--nav);margin:2px 0 6px}.gloss p{margin:0;font-size:16px}
+.relac{margin-top:34px;padding-top:18px;border-top:1px solid var(--cin)}
+.relac h3{font:700 20px var(--serif);color:var(--nav);margin:0 0 12px}
+.dicas{font-size:16px;padding-left:20px}.dicas a{color:var(--vin);font-weight:700}
+.ajuda{margin-top:18px}.ajuda ul{padding-left:18px;font-size:14px;margin:10px 0 0}.ajuda li{margin-bottom:8px}
+.ajuda code,.ajuda kbd{background:var(--cla);border:1px solid var(--cin);padding:0 5px;font-size:13px;white-space:nowrap}
+.sugtit{font:700 12px var(--sans);text-transform:uppercase;letter-spacing:.04em;color:var(--txt);padding:10px 14px 4px}
+.chip.nrm{font-size:14px;min-height:32px;padding:4px 10px;border-color:#B9C6CC;background:var(--cla)}
+.cita{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 22px;font-size:14px;color:var(--txt)}
+.ementa{border-left:4px solid var(--cin);padding:6px 0 6px 18px;margin:0 0 24px;font:400 19px/1.55 var(--serif);color:var(--nav)}
+.ementa small{display:block;font:700 13px var(--sans);color:var(--txt);margin-bottom:4px}
+.btn-o{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;font-weight:700;border:2px solid var(--nav);color:var(--nav);margin:0 10px 22px 0}
+.btn-o:hover{background:var(--cla)}
+.ncard{border:1px solid var(--cin);border-top:4px solid var(--nav);padding:18px 22px;margin:0 0 26px}
+.ncard .kick{margin-bottom:2px}
+.ncard h3{font:700 24px/1.2 var(--serif);color:var(--nav);margin:2px 0 8px}
+.ncard p{margin:0 0 10px;font-size:16px}
+.ncard .lks{display:flex;gap:18px;flex-wrap:wrap;font-weight:700}
+.ncard .lks a{color:var(--vin)}.ncard .lks a:hover{text-decoration:underline}
+.chip.on small{color:#C9D4D9}
+.manchete{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:48px;padding-bottom:30px;border-bottom:1px solid var(--cin);margin-bottom:30px}
+@media(max-width:980px){.manchete{grid-template-columns:minmax(0,1fr);gap:30px}}
+.lead h2{font:700 clamp(28px,3.4vw,40px)/1.12 var(--serif);color:var(--nav);margin:8px 0 14px;letter-spacing:-.01em;text-wrap:balance}
+.lead h2 a:hover,.sub h3 a:hover,.item h3 a:hover,.rank a:hover,.mini a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.lead p{font-size:18px;margin:0 0 14px}
+.subs{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:26px;padding-top:22px;border-top:1px solid var(--cin)}
+@media(max-width:600px){.subs{grid-template-columns:1fr}}
+.sub h3{font:700 21px/1.25 var(--serif);color:var(--nav);margin:6px 0 8px}
+.sub p{font-size:16px;margin:0}
+.rank{list-style:none;margin:0;padding:0;counter-reset:r}
+.rank li{counter-increment:r;display:grid;grid-template-columns:34px minmax(0,1fr);gap:8px;padding:14px 0;border-bottom:1px solid var(--cin)}
+.rank li::before{content:counter(r);font:700 28px/1 var(--serif);color:var(--vin)}
+.rank a{font:600 17px/1.35 var(--serif);color:var(--nav)}
+.rank small{display:block;font-size:13px;color:var(--txt);margin-top:4px}
+.fts{font-size:14px;color:var(--txt);display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;margin-top:8px}
+.fts b{color:var(--nav);font-weight:600}
+.fts .v{color:var(--vin);font-weight:700}
+.selo{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;color:var(--nav);background:var(--ia);padding:2px 8px;border-radius:2px}
 </style>
-<section class="secao v-not" id="secDestaque"><div class="container">
-  <h2>Em destaque</h2>
-  <div class="destaque" id="destaque"></div>
-</div></section>
 
 <style>
-.grade{display:flex;flex-wrap:wrap;margin:0 -20px}
-.card{width:33.333%;padding:0 20px 68px;margin-bottom:68px;border-bottom:1px solid var(--cin);position:relative;display:flex;flex-direction:column}
-.card .dentro{padding-right:40px;display:flex;flex-direction:column;flex:1}
-@media(max-width:1180px){.card{width:50%}}
-@media(max-width:767px){.card{width:100%;padding-bottom:44px;margin-bottom:44px}.card .dentro{padding-right:0}}
-.cab{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap}
-.tags{display:flex;gap:6px;flex-wrap:wrap}
-.tag{display:inline-flex;align-items:center;height:30px;padding:0 12px;background:var(--txt);color:#fff;font-size:14px;font-weight:600;white-space:nowrap}
-.tag.rt{background:var(--nav)}
-.tag.art{background:transparent;color:var(--txt);box-shadow:inset 0 0 0 1px var(--cin)}
-.cab time{font-size:14px;white-space:nowrap}
-.miolo{height:192px;background:var(--cin);margin-bottom:24px;padding:20px 22px;display:flex;flex-direction:column;justify-content:space-between;color:var(--nav);position:relative;overflow:hidden}
-.miolo::before{content:"";position:absolute;right:-30px;bottom:-30px;width:150px;height:150px;border:1px solid rgba(9,49,69,.16);border-radius:50%}
-.miolo::after{content:"";position:absolute;right:10px;bottom:10px;width:70px;height:70px;border:1px solid rgba(9,49,69,.16);border-radius:50%}
-.miolo .cit{font:700 26px/1.12 var(--serif);position:relative;z-index:1}
-.miolo .ed{font:400 22px/1.2 var(--serif);opacity:.85}
-.miolo .pe{display:flex;justify-content:space-between;gap:10px;position:relative;z-index:1;font-size:14px;font-weight:600}
-.miolo .rf{background:var(--nav);color:#fff;padding:2px 8px;font-size:12px;white-space:nowrap}
-.card h3{font:700 22px/1.25 var(--serif);color:var(--nav);margin:0 0 16px}
-.card h3 a:hover{text-decoration:underline;text-decoration-thickness:1px}
-.card p{margin:0 0 20px;line-height:1.5}
-.fontes{font-size:14px;margin:auto 0 18px;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center}
-.fontes .lnk{background:none;border:0;padding:4px 0;color:var(--vin);font-weight:700;cursor:pointer;font-size:14px}
-.fontes .lnk:hover{text-decoration:underline}
-.seta{display:inline-flex;align-items:center;height:40px;padding:0 24px 0 64px;position:relative;font-size:14px;font-weight:700;line-height:1;color:var(--nav);align-self:flex-start;transition:padding .3s}
-.seta::before{content:"";position:absolute;left:0;top:50%;width:44px;height:1px;background:var(--nav);transition:width .3s}
-.seta::after{content:"";position:absolute;left:38px;top:calc(50% - 4px);width:7px;height:7px;border-top:1px solid var(--nav);border-right:1px solid var(--nav);transform:rotate(45deg);transition:left .3s}
-.seta:hover{padding-left:76px}.seta:hover::before{width:56px}.seta:hover::after{left:50px}
-.vermais{display:flex;justify-content:center;margin:-20px 0 20px}
-.vermais button{background:none;border:0;font-size:18px;font-weight:700;color:var(--vin);cursor:pointer;padding:12px 8px;display:flex;align-items:center;gap:10px}
-.vermais button:hover{text-decoration:underline}
-.vazio{padding:20px 0 60px;font-size:18px;color:var(--nav)}
-.vazio button{margin-left:8px;background:none;border:0;color:var(--vin);font-weight:700;cursor:pointer;font-size:18px}
-</style>
-<section class="secao v-not" id="secNoticias"><div class="container">
-  <h2 id="tituloLista">Últimas notícias</h2>
-  <div class="grade" id="grade"></div>
-  <div class="vermais" id="vermais" hidden><button id="btnMais">Ver mais <svg width="14" height="9" fill="none" stroke="currentColor" stroke-width="2"><path d="m1 1 6 6 6-6"/></svg></button></div>
-</div></section>
-
-<style>
-.vgrade{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;padding-bottom:20px}
-@media(max-width:1180px){.vgrade{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:767px){.vgrade{grid-template-columns:minmax(0,1fr);gap:36px}}
-.vid{display:flex;flex-direction:column;border-bottom:1px solid var(--cin);padding-bottom:32px}
-.thumb{position:relative;aspect-ratio:16/9;background:var(--nav);margin-bottom:16px;overflow:hidden;display:block}
+.lista{list-style:none;margin:0;padding:0}
+.item{display:grid;grid-template-columns:96px minmax(0,1fr);gap:20px;padding:20px 0;border-bottom:1px solid var(--cin)}
+.item time{font-size:14px;color:var(--txt);line-height:1.35;padding-top:3px}
+.item time b{display:block;color:var(--nav);font-size:15px}
+.item h3{font:700 22px/1.28 var(--serif);color:var(--nav);margin:4px 0 6px}
+.item p{margin:0;font-size:16px;max-width:68ch}
+@media(max-width:600px){.item{grid-template-columns:minmax(0,1fr);gap:4px}.item time{display:flex;gap:8px;padding:0}.item time b{display:inline;font-size:14px}.item h3{font-size:20px}}
+.mais{display:block;margin:22px auto 0;border:2px solid var(--nav);background:#fff;color:var(--nav);font-weight:700;padding:12px 26px;cursor:pointer}
+.mais:hover{background:var(--nav);color:#fff}
+.vazio{padding:28px 0;font-size:18px;color:var(--nav)}
+.mini{list-style:none;margin:0;padding:0}
+.mini li{padding:12px 0;border-bottom:1px solid var(--cin)}
+.mini .k{font-size:13px;font-weight:700;color:var(--vin)}
+.mini a{display:block;font:600 16px/1.35 var(--serif);color:var(--nav);margin:2px 0}
+.mini small{font-size:13px;color:var(--txt)}
+.mini .s{display:block;font-size:14px;color:#24414F;margin-top:4px;line-height:1.45}
+.vmini{display:grid;grid-template-columns:120px minmax(0,1fr);gap:12px;align-items:start}
+.thumb{position:relative;aspect-ratio:16/9;background:var(--nav);overflow:hidden;display:block}
 .thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.thumb .alt{position:absolute;inset:0;padding:18px 20px;color:#fff;font:700 20px/1.2 var(--serif);display:flex;align-items:flex-end;background:repeating-linear-gradient(115deg,transparent 0 30px,rgba(255,255,255,.05) 30px 31px)}
-.thumb .play{position:absolute;left:50%;top:50%;width:62px;height:44px;margin:-22px 0 0 -31px;background:rgba(9,49,69,.85);border-radius:10px;display:flex;align-items:center;justify-content:center;transition:background .2s}
-.thumb .play::after{content:"";border-left:16px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px}
-.thumb:hover .play{background:var(--vin)}
-.vid .cab{margin-bottom:10px}
-.vid h3{font:700 20px/1.3 var(--serif);color:var(--nav);margin:0 0 12px}
-.vid h3 a:hover{text-decoration:underline;text-decoration-thickness:1px}
-.vid .rel{font-size:14px;margin:0 0 12px}
-.vid .rel button{background:none;border:0;padding:0;color:var(--vin);font-weight:700;cursor:pointer;font-size:14px;text-align:left}
-.vid .rel button:hover{text-decoration:underline}
-.vid .seta{margin-top:auto}
-.tag.yt{background:var(--vin)}
+.thumb .alt{position:absolute;inset:0;padding:8px 10px;color:#fff;font:600 13px/1.2 var(--sans);display:flex;align-items:flex-end;background:repeating-linear-gradient(115deg,transparent 0 22px,rgba(255,255,255,.06) 22px 23px)}
+.thumb .play{position:absolute;left:50%;top:50%;width:40px;height:28px;margin:-14px 0 0 -20px;background:rgba(154,38,24,.92);border-radius:6px}
+.thumb .play::after{content:"";position:absolute;left:16px;top:7px;border-left:11px solid #fff;border-top:7px solid transparent;border-bottom:7px solid transparent}
 </style>
-<section class="secao v-not" id="secVideos"><div class="container">
-  <h2>Vídeos</h2>
-  <div class="vgrade" id="vgrade"></div>
-  <div class="vermais" id="vmais" hidden style="margin-top:28px"><button id="btnVmais">Ver mais vídeos <svg width="14" height="9" fill="none" stroke="currentColor" stroke-width="2"><path d="m1 1 6 6 6-6"/></svg></button></div>
-</div></section>
 
 <style>
-.doss{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:28px;padding-bottom:72px}
-.dos{border-top:3px solid var(--nav);padding-top:20px;display:flex;flex-direction:column}
-.dos .tipo{font-size:14px;font-weight:600}
-.dos h3{font:700 26px/1.15 var(--serif);color:var(--nav);margin:6px 0 4px}
-.dos .per{font-size:14px;margin-bottom:14px}
-.dos ol{margin:0 0 18px;padding:0;list-style:none;border-left:1px solid var(--cin)}
-.dos li{position:relative;padding:0 0 12px 18px;font-size:15px;line-height:1.4;color:var(--nav)}
-.dos li::before{content:"";position:absolute;left:-4px;top:7px;width:7px;height:7px;border-radius:50%;background:var(--vin)}
-.dos li time{display:block;font-size:13px;color:var(--txt)}
-.dos button.seta{background:none;border:0;cursor:pointer;margin-top:auto}
+.ia{background:var(--ia);border-left:4px solid var(--nav);padding:18px 22px;margin:0 0 26px}
+.ia h3{display:flex;align-items:center;gap:8px;font:700 18px/1.3 var(--sans);color:var(--nav);margin:0 0 8px}
+.ia p{margin:0 0 8px;font-size:17px}
+.ia dl{margin:0;display:grid;gap:10px}
+.ia dt{font-weight:700;color:var(--nav);font-size:15px}
+.ia dd{margin:0;font-size:17px}
+.ia .aviso{font-size:13px;color:var(--txt);margin:10px 0 0}
+.ia a.ver{display:inline-block;margin-top:10px;font-weight:700;color:var(--vin)}
+.ia a.ver:hover{text-decoration:underline}
+.cob{list-style:none;margin:0 0 30px;padding:0;border-top:2px solid var(--nav)}
+.cob li{display:grid;grid-template-columns:170px minmax(0,1fr) auto;gap:16px;padding:14px 0;border-bottom:1px solid var(--cin);align-items:baseline}
+.cob b{color:var(--nav);font-size:16px}
+.cob .cat{display:block;font-weight:400;font-size:13px;color:var(--txt)}
+.cob a{font:600 18px/1.35 var(--serif);color:var(--nav)}
+.cob a:hover{text-decoration:underline}
+.cob time{font-size:14px;color:var(--txt);white-space:nowrap}
+@media(max-width:600px){.cob li{grid-template-columns:minmax(0,1fr) auto;gap:4px 12px}.cob b{grid-column:1/-1}}
+.bloco{margin:0 0 34px}
+.ficha-mini{border:1px solid var(--cin);padding:18px 20px}
+.ficha-mini h3{font:700 22px/1.2 var(--serif);color:var(--nav);margin:2px 0 8px}
+.ficha-mini p{margin:0 0 10px;font-size:16px}
+.temas-grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:24px}
+.tcard{border-top:4px solid var(--nav);background:var(--cla);padding:20px 22px;display:flex;flex-direction:column;gap:6px}
+.tcard h3{font:700 24px/1.2 var(--serif);color:var(--nav);margin:0}
+.tcard h3 a:hover{text-decoration:underline}
+.tcard .rot{font-size:14px;font-weight:700;color:var(--vin)}
+.tcard p{margin:4px 0;font-size:16px}
+.tcard small{font-size:14px;color:var(--txt)}
+.linha-tempo{list-style:none;margin:0;padding:0 0 0 24px;border-left:2px solid var(--cin)}
+.linha-tempo li{position:relative;padding:0 0 22px}
+.linha-tempo li::before{content:"";position:absolute;left:-31px;top:7px;width:12px;height:12px;border-radius:50%;background:#fff;border:2px solid var(--vin)}
+.linha-tempo time{font-size:14px;color:var(--txt);display:block}
+.linha-tempo a{font:700 19px/1.3 var(--serif);color:var(--nav)}
+.linha-tempo a:hover{text-decoration:underline}
+.linha-tempo small{display:block;font-size:14px;color:var(--txt);margin-top:2px}
 </style>
+
 <style>
-.art-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:28px}
-.art-top h2{margin:0}
-.art-top p{margin:0;font-size:15px}
-#artigos .filtros{padding:0 0 48px}
-.miolo.rev{background:var(--nav);color:#fff}
-.miolo.rev::before,.miolo.rev::after{border-color:rgba(255,255,255,.16)}
-.miolo.rev .sig{font:700 34px/1 var(--serif);position:relative;z-index:1}
-.miolo.rev .ed{font:400 18px/1.3 var(--sans);opacity:1;position:relative;z-index:1}
-.card .autores{color:var(--nav);font-weight:600;font-size:15px;margin:-6px 0 14px}
-.kws{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 18px}
-.kw{border:1px solid var(--cin);background:#fff;padding:3px 10px;font-size:13px;color:var(--txt);cursor:pointer}
+.abas{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 18px}
+.filtros{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 8px;align-items:center}
+.filtros select{appearance:none;-webkit-appearance:none;border:1px solid var(--cin);background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%239A2618' stroke-width='2'%3E%3Cpath d='m1 1 5 5 5-5'/%3E%3C/svg%3E") no-repeat right 12px center;padding:8px 36px 8px 12px;font-size:16px;color:var(--nav);border-radius:0;min-height:42px}
+.filtros input{border:1px solid var(--cin);padding:8px 12px;font-size:16px;min-height:42px;flex:1 1 240px;color:var(--nav)}
+.art h3{font:700 21px/1.3 var(--serif);color:var(--nav);margin:4px 0 4px}
+.art h3 a:hover{text-decoration:underline}
+.art .au{font-size:15px;font-weight:600;color:var(--nav);margin:0 0 6px}
+.kws{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.kw{border:1px solid var(--cin);background:#fff;padding:2px 9px;font-size:13px;color:var(--txt);cursor:pointer}
 .kw:hover{border-color:var(--nav);color:var(--nav)}
-.gaveta h4{font:400 22px/1.2 var(--serif);color:var(--nav);margin:12px 0 14px}
+.vgrade{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:28px}
+.vid h3{font:700 18px/1.3 var(--serif);color:var(--nav);margin:10px 0 6px}
+.vid h3 a:hover{text-decoration:underline}
+.vid .k{font-size:14px;font-weight:700;color:var(--vin)}
+.vid .rel{font-size:14px;margin:6px 0 0}
+.vid .rel a{color:var(--vin);font-weight:600}
+.pa-sub{font:400 clamp(20px,2.4vw,25px)/1.3 var(--serif);color:var(--nav);margin:0 0 18px}
+.pa-autor{display:flex;gap:14px;align-items:center;padding:16px 0;border-top:1px solid var(--cin);border-bottom:1px solid var(--cin);margin:14px 0 22px;flex-wrap:wrap}
+.pa-autor .ini{width:46px;height:46px;border-radius:50%;background:var(--nav);color:#fff;display:flex;align-items:center;justify-content:center;font:700 17px var(--serif);flex:none}
+.pa-autor b{color:var(--nav);font-size:17px}
+.pa-autor .meta{margin-left:auto;font-size:14px;color:var(--txt);text-align:right;line-height:1.5}
+.pa-autor .meta a{color:var(--vin);font-weight:600}
+@media(max-width:600px){.pa-autor .meta{margin-left:0;text-align:left;flex-basis:100%}}
+.btn-p{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;font-weight:700;background:var(--nav);color:#fff;margin:0 0 26px}
+.btn-p:hover{background:var(--vin)}
+.pa-ia{padding:22px 26px}
+.pa-ia .g{font-size:19px;line-height:1.6}
+.pa-ia hr{border:0;border-top:1px solid #CFDDE2;margin:18px 0}
+.pa-ia ol{margin:0;padding:0;list-style:none;counter-reset:n;display:grid;gap:14px}
+.pa-ia li{counter-increment:n;display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;font-size:17px}
+.pa-ia li::before{content:counter(n);width:28px;height:28px;border-radius:50%;background:var(--nav);color:#fff;font:700 14px/28px var(--sans);text-align:center}
+.pa-ia li b{color:var(--nav)}
+.pa-res p{margin:0;font-size:17px;max-width:70ch}
+.pa-res.fechado{position:relative;max-height:9.9em;overflow:hidden}
+.pa-res.fechado::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3.3em;background:linear-gradient(transparent,#fff)}
+.pa-mais{background:none;border:0;padding:6px 0;color:var(--vin);font-weight:700;cursor:pointer;font-size:16px}
+.pa-capa{background:var(--nav);color:#fff;padding:22px;display:grid;gap:4px}
+.pa-capa b{font:700 40px/1 var(--serif)}
+.pa-capa span{font-size:15px;color:#C9D4D9}
+.pa-capa small{font-size:13px;color:#C9D4D9;margin-top:8px}
+.tipo{font-size:12px;font-weight:700;color:#fff;background:var(--txt);padding:2px 7px;margin-right:6px}
+.tipo.a{background:var(--nav)}.tipo.v{background:var(--vin)}
 </style>
-<section class="secao v-art" id="artigos" hidden><div class="container">
-  <div class="art-top"><h2>Artigos</h2><p id="artCont">Carregando o acervo…</p></div>
-  <div class="filtros"><div class="linha">
-    <label class="busca"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 6 6"/></svg>
-      <input type="search" id="artBusca" placeholder="Buscar por título, autor, palavra-chave ou resumo…" aria-label="Buscar artigos"></label>
-    <select class="sel" id="artRev" aria-label="Revista"><option value="">Todas as revistas</option></select>
-    <select class="sel" id="artAno" aria-label="Ano"><option value="">Todos os anos</option></select>
-  </div></div>
-  <div class="grade" id="artGrade"></div>
-  <div class="vermais" id="artMais" hidden><button id="btnArtMais">Ver mais artigos <svg width="14" height="9" fill="none" stroke="currentColor" stroke-width="2"><path d="m1 1 6 6 6-6"/></svg></button></div>
-</div></section>
-
-<section class="secao v-not" id="secDossies"><div class="container">
-  <h2>Dossiês</h2>
-  <div class="doss" id="doss"></div>
-</div></section>
 
 <style>
-footer{background:var(--nav);color:#fff;padding:68px 0 36px}
-.rod1{display:flex;align-items:center;gap:60px;margin-bottom:36px;flex-wrap:wrap}
-.rod1 .marca{color:#fff}
-.social{display:flex;gap:40px;list-style:none;margin:0;padding:0}
-.social a{color:#fff;display:flex;opacity:.9}.social a:hover{opacity:1}
-.rod2{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-bottom:36px;font-size:14px;line-height:1.5}
-.rod2 strong{display:block;margin-bottom:6px}
-.rod2 p{margin:0}
-.rod3{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12px;border-top:1px solid rgba(255,255,255,.14);padding-top:20px}
-.rod3 a{color:var(--cor)}.rod3 a:hover{text-decoration:underline}
-.rod3 nav{display:flex;gap:28px}
-@media(max-width:900px){.rod2{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:520px){.rod2{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--nav);color:#fff;padding:44px 0 30px;font-size:15px}
+footer .g{display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px;margin-bottom:28px}
+footer b.m{font:700 26px/1 var(--serif);display:block;margin-bottom:10px}
+footer p{margin:0 0 6px;color:#C9D4D9}
+footer strong{display:block;margin-bottom:6px}
+footer a{color:#fff}footer a:hover{text-decoration:underline}
+footer .fim{border-top:1px solid rgba(255,255,255,.15);padding-top:18px;font-size:13px;color:#C9D4D9}
+@media(max-width:760px){footer .g{grid-template-columns:1fr}}
 </style>
-<footer><div class="container">
-  <div class="rod1">
-    <span class="marca">Radar Tributário</span>
-    <ul class="social">
-      <li><a href="#" aria-label="E-mail"><svg width="24" height="18" viewBox="0 0 24 18" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="1" y="1" width="22" height="16" rx="1"/><path d="m1 2 11 8 11-8"/></svg></a></li>
-      <li><a href="#" aria-label="LinkedIn"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2.1 1.4-2.1 2.8V21h-4z"/></svg></a></li>
-      <li><a href="#" aria-label="YouTube"><svg width="26" height="18" viewBox="0 0 26 18" fill="currentColor"><path d="M25.4 2.8A3.2 3.2 0 0 0 23.2.5C21.2 0 13 0 13 0S4.8 0 2.8.5A3.2 3.2 0 0 0 .6 2.8C0 4.8 0 9 0 9s0 4.2.6 6.2a3.2 3.2 0 0 0 2.2 2.3C4.8 18 13 18 13 18s8.2 0 10.2-.5a3.2 3.2 0 0 0 2.2-2.3C26 13.2 26 9 26 9s0-4.2-.6-6.2ZM10.4 12.8V5.2L17.2 9Z"/></svg></a></li>
-    </ul>
-  </div>
-  <div class="rod2">
-    <div><strong>Editorias</strong><p>Reforma tributária<br>STF e STJ<br>Contencioso administrativo<br>Legislativo<br>Normas e Fisco</p></div>
+<footer><div class="wrap">
+  <div class="g">
+    <div><b class="m">Radar Tributário</b><p>Projeto pessoal e sem fins lucrativos de acompanhamento de notícias tributárias. Aqui ficam o título, um resumo curto e o link: a matéria completa, inclusive a exclusiva para assinantes, continua no site que a publicou.</p><p>Os resumos marcados como "Resumo por IA" são gerados automaticamente a partir dos títulos e trechos das fontes listadas e podem conter imprecisões. Confira sempre na fonte.</p></div>
+    <div><strong>Navegue</strong><p><a href="#inicio">Últimas notícias</a><br><a href="#temas">Temas</a><br><a href="#artigos">Artigos</a><br><a href="#videos">Vídeos</a></p></div>
     <div><strong>Fontes acompanhadas</strong><p id="listaFontes"></p></div>
-    <div><strong>Atualização</strong><p id="atual"></p></div>
-    <div><strong>Sobre o conteúdo</strong><p>Aqui ficam só título, resumo curto e link. A matéria completa, inclusive a exclusiva para assinantes, continua no site que a publicou.</p></div>
   </div>
-  <div class="rod3">
-    <p style="margin:0">Radar Tributário · projeto pessoal de acompanhamento de notícias.</p>
-    <nav><a href="#">Política de privacidade</a><a href="#">Sobre as fontes</a></nav>
-  </div>
+  <div class="fim" id="rodapeAtual"></div>
 </div></footer>
-
-<style>
-.veu{position:fixed;inset:0;background:rgba(9,49,69,.4);z-index:40;opacity:0;pointer-events:none;transition:opacity .3s}
-.veu.on{opacity:1;pointer-events:auto}
-.gaveta{position:fixed;top:0;right:0;bottom:0;width:min(620px,100%);background:#fff;z-index:50;padding:120px 110px 50px;overflow-y:auto;transform:translateX(100%);transition:transform .4s ease-in-out;box-shadow:-1px 0 0 var(--cin)}
-.gaveta.on{transform:none}
-.fechar{position:absolute;top:28px;right:32px;background:none;border:0;padding:10px;cursor:pointer;color:var(--nav)}
-.menu{list-style:none;margin:0;padding:0}
-.menu>li{margin-bottom:28px}
-.menu a,.menu button.item{display:flex;align-items:center;gap:20px;color:var(--nav);font-size:16px;background:none;border:0;padding:0;cursor:pointer;width:100%;text-align:left}
-.menu a:hover,.menu button.item:hover,.menu .ativo>.item{color:var(--vin)}
-.menu .ativo>.item{font-weight:700}
-.menu svg.i{flex:none;width:24px;height:24px;color:var(--nav)}
-.menu .chev{margin-left:-8px;transition:transform .2s}
-.menu .aberto .chev{transform:rotate(180deg)}
-.menu ul{list-style:none;margin:14px 0 0 44px;padding:0;display:none}
-.menu .aberto ul{display:block}
-.menu ul li{margin:12px 0}
-.menu ul a{color:var(--nav)}
-.gaveta h3{font:400 32px/1.2 var(--serif);color:var(--nav);margin:0 0 6px}
-.gaveta .sub{font-size:15px;margin:0 0 28px}
-.gaveta .lin{list-style:none;margin:0;padding:0 0 0 22px;border-left:1px solid var(--cin)}
-.gaveta .lin li{position:relative;padding:0 0 24px}
-.gaveta .lin li::before{content:"";position:absolute;left:-27px;top:6px;width:9px;height:9px;border-radius:50%;background:#fff;border:1px solid var(--vin)}
-.gaveta .lin time,.gaveta .lin small{display:block;font-size:14px}
-.gaveta .lin a{font:700 19px/1.3 var(--serif);color:var(--nav);display:block;margin:2px 0}
-.gaveta .lin a:hover{text-decoration:underline}
-@media(max-width:767px){.gaveta{padding:100px 28px 40px}.fechar{right:16px;top:20px}}
-</style>
-<div class="veu" id="veu"></div>
-<aside class="gaveta" id="gMenu" aria-label="Menu" aria-hidden="true">
-  <button class="fechar" data-fechar aria-label="Fechar"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 2l18 18M20 2 2 20"/></svg></button>
-  <ul class="menu" id="menu"></ul>
-</aside>
-<aside class="gaveta" id="gPainel" aria-label="Detalhes" aria-hidden="true">
-  <button class="fechar" data-fechar aria-label="Fechar"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 2l18 18M20 2 2 20"/></svg></button>
-  <div id="painelConteudo"></div>
-</aside>
 
 <script id="dados" type="application/json">__DADOS__</script>
 <script id="artigosDados" type="application/json">__ARTIGOS__</script>
+<script id="historicoDados" type="application/json">__HISTORICO__</script>
 <script>
 function iniciar(D){
-const ED = ['STF','STJ','Contencioso administrativo','Legislativo','Normas e Fisco','Mercado e setores'];
+/* ================= utilidades ================= */
+const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const dt = s => new Date(s);
 const tz = {timeZone:'America/Sao_Paulo'};
 const data = d => d.toLocaleDateString('pt-BR',{...tz,day:'2-digit',month:'2-digit',year:'numeric'});
-const curta = d => d.toLocaleDateString('pt-BR',{...tz,day:'2-digit',month:'2-digit'});
-const todas = [...D.pautas, ...(D.historico||[])];
+const diaMes = d => d.toLocaleDateString('pt-BR',{...tz,day:'2-digit',month:'2-digit'});
+const hora = d => d.toLocaleTimeString('pt-BR',{...tz,hour:'2-digit',minute:'2-digit'}).replace(':','h');
+const dataLonga = d => { const t = d.toLocaleDateString('pt-BR',{...tz,weekday:'long',day:'numeric',month:'long',year:'numeric'}); return t[0].toUpperCase() + t.slice(1); };
+const slug = s => String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const SIN = [[/contribuicao (social )?sobre bens e servicos/g,'cbs'],[/imposto sobre bens e servicos/g,'ibs'],[/comite gestor( do ibs)?/g,'cgibs'],[/medida provisoria/g,'mp'],[/lei complementar/g,'lc'],[/emenda constitucional/g,'ec'],[/supremo tribunal federal|\bsupremo\b/g,'stf'],[/superior tribunal de justica/g,'stj'],[/procuradoria-?geral da fazenda nacional/g,'pgfn'],[/\badin\b/g,'adi'],[/imposto do pecado/g,'imposto seletivo']];
+const norm = s => { let t = String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/(\d)\.(?=\d{3}\b)/g,'$1').replace(/\bn[oº]\.?\s*(?=\d)/g,''); for (const [r,v] of SIN) t = t.replace(r, v); return t; };
+const PARADAS = new Set('a o as os um uma de do da dos das em no na nos nas por para com e ou que se ao aos sobre entre'.split(' '));
+const toks = s => norm(s).split(/[^a-z0-9]+/).filter(w => w && !PARADAS.has(w));
+const raiz = w => w.length > 5 ? w.slice(0, w.length > 8 ? 7 : 5) : w;
+const curto = (t, n) => { t = String(t || ''); return t.length <= n ? t : t.slice(0, n).replace(/\s+\S*$/, '') + '…'; };
+const REV = {'RDTA':'Revista Direito Tributário Atual','RDTI-Atual':'Revista de Direito Tributário Internacional Atual'};
+const autor = a => { const [sob, nome] = String(a).split(/,\s*/); return nome ? nome + ' ' + sob : sob; };
+
+/* ================= dados ================= */
+const todas = [...D.pautas, ...(D.historico || [])];
 const porId = Object.fromEntries(todas.map(p => [p.id, p]));
-const fontesDe = p => [...new Set(p.itens.map(i => i.fonte))];
-const link = p => (p.itens.find(i => i.titulo === p.titulo) || p.itens[0]).url;
-const dossiesDe = p => D.dossies.filter(x => x.pautas.includes(p.id));
-const citPrincipal = p => p.citacoes.find(c => /Decreto|MP|Resolu|Tema|ADI|Portaria|Ato|PEC|PLP|RE|REsp/.test(c)) || p.citacoes[0] || '';
-const ref = D.pautas.length ? new Date(Math.max(...D.pautas.map(p => +dt(p.atualizada)))) : new Date();
-document.getElementById('amostraTxt').hidden = !D.amostra;
-const nfTxt = n => n + (n > 1 ? ' fontes' : ' fonte');
-
-/* ---------- menu lateral ---------- */
-const IC = {
-  casa:'<path d="M3 11 12 3l9 8v10H3z"/><path d="M9 21v-6h6v6"/>',
-  jornal:'<rect x="3" y="4" width="18" height="16" rx="1"/><path d="M7 8h10M7 12h10M7 16h6"/>',
-  balanca:'<path d="M12 3v18M7 21h10M4 7h16"/><path d="m6 7-3 7h6zM18 7l-3 7h6z"/>',
-  predio:'<rect x="5" y="3" width="14" height="18"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M10 21v-4h4v4"/>',
-  livro:'<path d="M4 4h6a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4zM20 4h-6a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h6z"/>',
-  pasta:'<path d="M3 6h7l2 2h9v11H3z"/>',
-  play:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/>',
-  info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/>'
-};
-const svg = k => `<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round">${IC[k]}</svg>`;
-const chev = '<svg class="chev" width="14" height="9" fill="none" stroke="currentColor" stroke-width="2"><path d="m1 1 6 6 6-6"/></svg>';
-const MENU = [
-  {t:'Notícias (início)', i:'casa', a:'#inicio'},
-  {t:'Editorias', i:'jornal', sub:['Reforma tributária',...ED].map(e => ({t:e, ed:e})), ativo:true},
-  {t:'Jurisprudência', i:'balanca', sub:[{t:'STF',ed:'STF'},{t:'STJ',ed:'STJ'},{t:'CARF e tribunais administrativos',ed:'Contencioso administrativo'}]},
-  {t:'Legislação e normas', i:'predio', ed:'Normas e Fisco'},
-  {t:'Artigos das revistas', i:'livro', a:'#artigos'},
-  {t:'Dossiês', i:'pasta', a:'#secDossies'},
-  {t:'Vídeos', i:'play', a:'#secVideos'},
-  {t:'Sobre as fontes', i:'info', a:'#listaFontes'}
-];
-document.getElementById('menu').innerHTML = MENU.map((m,k) => m.sub
-  ? `<li class="${m.ativo?'ativo aberto':''}" data-k="${k}"><button class="item" data-sub="${k}" aria-expanded="${!!m.ativo}">${svg(m.i)}<span>${esc(m.t)}</span>${chev}</button><ul>${m.sub.map(s => `<li><a href="#secNoticias" data-ed="${esc(s.ed)}">${esc(s.t)}</a></li>`).join('')}</ul></li>`
-  : `<li><a href="${m.a||'#secNoticias'}" ${m.ed?`data-ed="${esc(m.ed)}"`:''} ${m.tipo?`data-tipo="${m.tipo}"`:''}>${svg(m.i)}<span>${esc(m.t)}${m.nota?` <small style="color:var(--txt)">(${m.nota})</small>`:''}</span></a></li>`).join('');
-
-const veu = document.getElementById('veu'), gMenu = document.getElementById('gMenu'), gPainel = document.getElementById('gPainel');
-function abrir(g){ [gMenu,gPainel].forEach(x => { x.classList.toggle('on', x===g); x.setAttribute('aria-hidden', x!==g); }); veu.classList.add('on'); g.querySelector('[data-fechar]').focus(); }
-function fechar(){ [gMenu,gPainel].forEach(x => { x.classList.remove('on'); x.setAttribute('aria-hidden','true'); }); veu.classList.remove('on'); }
-
-/* ---------- cabeçalho ---------- */
-const topo = document.getElementById('topo');
-const rolar = () => topo.classList.toggle('sol', scrollY > 40);
-addEventListener('scroll', rolar, {passive:true}); rolar();
-
-/* ---------- destaque ---------- */
-const semana = D.pautas.filter(p => ref - dt(p.atualizada) < 8*864e5 && p.tipo === 'noticia');
-const L = [...semana].sort((a,b) => b.n_fontes - a.n_fontes || dt(b.atualizada) - dt(a.atualizada))[0];
-const tagsHtml = p => p.tipo==='artigo' ? `<span class="tag art">Artigo · ${esc(p.editoria)}</span>` : p.tipo==='video' ? `<span class="tag yt">Vídeo · ${esc(p.editoria)}</span>` : `<span class="tag">${esc(p.editoria)}</span>`;
-const ytId = u => (String(u).match(/[?&]v=([\w-]{11})/) || [])[1];
+const fontesDe = p => [...new Set(p.itens.filter(i => i.categoria !== 'video').map(i => i.fonte))];
 const videosDe = p => p.itens.filter(i => i.categoria === 'video');
-const tagsLead = p => `<span class="tags">${tagsHtml(p)}${p.reforma?'<span class="tag rt">Reforma tributária</span>':''}</span>`;
-if (L) document.getElementById('destaque').innerHTML = `
-  <div class="painel"><span class="cit">${esc(citPrincipal(L) || L.editoria)}</span>
-    <span class="nf"><b>${L.n_fontes}</b>${L.n_fontes>1?'fontes noticiaram este fato':'fonte'} entre ${curta(dt(L.data))} e ${curta(dt(L.atualizada))}</span></div>
-  <div>
-    <div class="cab">${tagsLead(L)}<time>${data(dt(L.atualizada))}</time></div>
-    <h3><a href="${esc(link(L))}" target="_blank" rel="noopener">${esc(L.titulo)}</a></h3>
-    <p class="res">${esc(L.resumo)}</p>
-    <ul class="cob">${L.itens.map(i => `<li><b>${esc(i.fonte)}${i.categoria!=='imprensa'?`<span class="cat">${i.categoria==='oficial'?'fonte oficial':i.categoria==='video'?'vídeo':'análise'}</span>`:''}</b><a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.titulo)}</a><time>${curta(dt(i.data))}</time></li>`).join('')}</ul>
-    <a class="seta" href="${esc(link(L))}" target="_blank" rel="noopener">Leia na íntegra</a>
-  </div>`;
-else document.getElementById('secDestaque').hidden = true;
+const link = p => (p.itens.find(i => i.titulo === p.titulo) || p.itens[0]).url;
+const NORMAS = D.normas || {};
+const normaSlug = ch => slug(ch);
+const normaPorSlug = Object.fromEntries(Object.values(NORMAS).map(n => [normaSlug(n.chave), n]));
+const chavesDe = p => p.chaves || [];
+const TEMAS = D.dossies.map(t => ({...t, slug: slug(t.chave), nome: (t.ficha && t.ficha.nome) || (NORMAS[t.chave] && NORMAS[t.chave].nome) || t.rotulo, temNome: !!(t.ficha && t.ficha.nome),
+  ps: t.pautas.map(i => porId[i]).filter(Boolean).sort((a,b) => dt(a.data) - dt(b.data))}))
+  .filter(t => t.ps.length).map(t => ({...t, ultima: t.ps[t.ps.length-1].atualizada})).sort((a,b) => b.ultima.localeCompare(a.ultima));
+const temaPorSlug = Object.fromEntries(TEMAS.map(t => [t.slug, t]));
+const temasDe = p => TEMAS.filter(t => t.pautas.includes(p.id));
+const NOT = D.pautas.filter(p => p.tipo !== 'video').sort((a,b) => dt(b.atualizada) - dt(a.atualizada));
+const VIDS = D.pautas.flatMap(p => videosDe(p).map(v => ({...v, pauta:p}))).sort((a,b) => dt(b.data) - dt(a.data));
+const ytId = u => (String(u).match(/(?:[?&]v=|\/shorts\/|youtu\.be\/)([\w-]{11})/) || [])[1];
+const ED = [['reforma','Reforma tributária',p => p.reforma],['stf','STF',p => p.editoria==='STF'],['stj','STJ',p => p.editoria==='STJ'],
+  ['carf','CARF e administrativo',p => p.editoria==='Contencioso administrativo'],['legislativo','Legislativo',p => p.editoria==='Legislativo'],
+  ['normas','Normas e Fisco',p => p.editoria==='Normas e Fisco'],['mercado','Mercado e setores',p => p.editoria==='Mercado e setores']];
+const ED_ROT = {'Contencioso administrativo':'CARF e administrativo'};
+const edRot = p => ED_ROT[p.editoria] || p.editoria;
+const AE = $('artigosDados').textContent.trim();
+let ART_INST = [], INST_BUSCA = false;            // discursos, homenagens, notas: fora das listas gerais
+const separar = a => { ART_INST = a.filter(x => x.institucional); return a.filter(x => !x.institucional); };
+let ART = AE.startsWith('[') ? separar(JSON.parse(AE)) : null, artProm = null;
+/* arquivo de notícias antigas (desde 2023): só carrega quando a busca, uma norma ou um link antigo precisam */
+let histProm = null;
+function carregarHistorico(){
+  if (histProm) return histProm;
+  const he = $('historicoDados').textContent.trim();
+  histProm = (he.startsWith('[') ? Promise.resolve(JSON.parse(he)) : fetch('historico.json').then(r => r.json()).catch(() => []))
+    .then(h => { h.forEach(p => { if (!porId[p.id]){ todas.push(p); porId[p.id] = p; } }); VOCAB = null; return h; });
+  return histProm;
+}
+const carregarArtigos = () => ART ? Promise.resolve(ART) : (artProm = artProm || fetch('artigos.json').then(r => r.json()).then(a => ART = separar(a)).catch(() => ART = []));
 
-/* ---------- filtros e lista ---------- */
-const st = {ed:'Todas', q:'', fonte:'', tipo:'', multi:false, n:6};
-try { const s = JSON.parse(localStorage.getItem('radar2')||'{}'); Object.assign(st, {fonte:s.fonte||'', tipo:s.tipo||'', multi:!!s.multi}); } catch(e){}
-const ABAS = ['Todas','Reforma tributária',...ED];
-const abas = document.getElementById('abas');
-abas.innerHTML = ABAS.map(a => `<button data-ed="${esc(a)}">${esc(a)}</button>`).join('');
-const fSel = document.getElementById('fonte'), tSel = document.getElementById('tipo'), mChk = document.getElementById('multi'), busca = document.getElementById('busca');
-[...new Set(D.pautas.flatMap(fontesDe))].sort().forEach(f => fSel.add(new Option(f, f)));
-fSel.value = st.fonte; tSel.value = st.tipo; mChk.checked = st.multi;
-const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/\./g,'');
-function passa(p){
-  if (L && p.id === L.id && st.ed === 'Todas' && !st.q && !st.fonte && !st.tipo && !st.multi) return false;
-  if (st.ed === 'Reforma tributária' && !p.reforma) return false;
-  if (!['Todas','Reforma tributária'].includes(st.ed) && p.editoria !== st.ed) return false;
-  if (st.fonte && !fontesDe(p).includes(st.fonte)) return false;
-  if (st.tipo ? p.tipo !== st.tipo : p.tipo === 'video') return false;
-  if (st.multi && p.n_fontes < 2) return false;
-  if (st.q){ const t = norm([p.titulo,p.resumo,p.citacoes.join(' '),...p.itens.map(i=>i.titulo+' '+i.fonte)].join(' '));
-    if (!norm(st.q).split(/\s+/).every(w => t.includes(w))) return false; }
+/* ================= cabeçalho e navegação ================= */
+$('hoje').textContent = dataLonga(new Date());
+const ger = dt(D.gerado_em);
+$('atual').innerHTML = `Atualizado em ${data(ger)}, às ${esc(hora(ger))}`;
+$('amostraTxt').hidden = !(D.amostra || D.aviso);
+if (D.aviso) $('amostraTxt').textContent = D.aviso;
+const NAV = [['inicio','Últimas'],...ED.slice(0,6).map(e => ['ed-' + e[0], e[1]]),['temas','Temas'],['artigos','Artigos'],['videos','Vídeos']];
+$('secoes').innerHTML = NAV.map(([h,t]) => `<a href="#${h}" data-nav="${h}">${esc(t)}</a>`).join('');
+const marcarNav = h => document.querySelectorAll('[data-nav]').forEach(a => a.classList.toggle('on', a.dataset.nav === h));
+
+/* ================= peças ================= */
+const kicker = p => `<div class="kick">${esc(edRot(p))}${p.reforma && p.editoria !== 'Reforma' ? '<span class="r">Reforma tributária</span>' : ''}${p.tipo==='artigo'?'<span class="r">Análise</span>':''}</div>`;
+const resumoDe = p => p.resumo_ia || p.resumo;
+function linhaFontes(p){
+  const fs = fontesDe(p), vs = videosDe(p);
+  return `<div class="fts">${p.resumo_ia ? '<span class="selo">✦ Resumo por IA</span>' : ''}<span><b>${fs.length || vs.length} ${(fs.length || vs.length) > 1 ? 'fontes' : 'fonte'}</b>: ${esc(fs.slice(0,3).join(' · ') || vs.map(v => v.fonte).join(' · '))}${fs.length > 3 ? ' +' + (fs.length - 3) : ''}</span>${vs.length && fs.length ? `<span class="v">▶ em vídeo</span>` : ''}</div>`;
+}
+const urlPauta = p => '#pauta-' + p.id;
+const chipNorma = ch => { const n = NORMAS[ch]; return n ? `<a class="chip nrm" href="#norma-${normaSlug(ch)}" title="${esc(n.nome)}">${esc(n.rotulo)}</a>` : ''; };
+const chipsNormas = chs => chs.filter(ch => NORMAS[ch]).map(chipNorma).join('');
+const foto = (p, cls = 'foto') => p.imagem && p.imagem.src ? `<a class="${cls}" href="${urlPauta(p)}" tabindex="-1" aria-hidden="true"><img src="${esc(p.imagem.src)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"><span class="cred">Foto: via ${esc(p.imagem.fonte)}</span></a>` : '';
+function itemPauta(p, termos){
+  const d = dt(p.atualizada), f = foto(p);
+  return `<li class="item${f ? ' cf' : ''}"><time><b>${diaMes(d)}</b>${esc(hora(d))}</time><div>${kicker(p)}
+    <h3><a href="${urlPauta(p)}">${marca(p.titulo, termos)}</a></h3><p>${marca(resumoDe(p), termos)}</p>${linhaFontes(p)}</div>${f}</li>`;
+}
+function itemArtigo(a, termos){
+  return `<li class="item art"><time><b>${esc((a.data||'').slice(0,4))}</b>${esc(a.revista)}</time><div><div class="kick">${esc(a.revista)}<span class="r">${esc(a.edicao)}${a.paginas ? ', pp. ' + esc(a.paginas) : ''}</span></div>
+    <h3><a href="#artigo-${a.id}">${marca(a.titulo, termos)}</a></h3>
+    ${a.autores.length ? `<p class="au">${marca(a.autores.map(autor).join(', '), termos)}</p>` : ''}
+    ${a.ia && a.ia.simples ? `<p>${marca(a.ia.simples, termos)}</p>` : a.resumo ? `<p>${marca(curto(a.resumo, 240), termos)}</p>` : ''}
+    ${a.palavras.length ? `<div class="kws">${a.palavras.slice(0,6).map(k => `<button class="kw" data-busca="${esc(k)}">${esc(k)}</button>`).join('')}</div>` : ''}</div></li>`;
+}
+function itemVideo(v, termos){
+  const id = ytId(v.url), d = dt(v.data);
+  return `<li class="item"><time><b>${diaMes(d)}</b>vídeo</time><div class="vmini" style="grid-template-columns:160px minmax(0,1fr)">
+    <a class="thumb" href="${esc(v.url)}" target="_blank" rel="noopener" aria-label="Assistir"><span class="alt">${esc(v.fonte)}</span>${id ? `<img src="https://i.ytimg.com/vi/${id}/mqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">` : ''}<span class="play"></span></a>
+    <div><div class="kick">${esc(v.fonte)}</div><h3 style="font-size:19px"><a href="${esc(v.url)}" target="_blank" rel="noopener">${marca(v.titulo, termos)}</a></h3>
+    ${v.pauta.tipo !== 'video' ? `<div class="fts">Notícia relacionada: <a class="v" href="${urlPauta(v.pauta)}">${esc(v.pauta.titulo)}</a></div>` : ''}</div></div></li>`;
+}
+function cardVideo(v){
+  const id = ytId(v.url);
+  return `<article class="vid"><a class="thumb" href="${esc(v.url)}" target="_blank" rel="noopener" aria-label="Assistir: ${esc(v.titulo)}"><span class="alt">${esc(v.fonte)}</span>${id ? `<img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">` : ''}<span class="play"></span></a>
+    <div class="k" style="margin-top:10px">${esc(v.fonte)} · ${data(dt(v.data))}</div><h3><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.titulo)}</a></h3>
+    ${v.pauta.tipo !== 'video' ? `<p class="rel">Notícia relacionada: <a href="${urlPauta(v.pauta)}">${esc(v.pauta.titulo)}</a></p>` : ''}</article>`;
+}
+function fichaHtml(t, comLink){
+  const f = t.ficha || {};
+  if (!f.o_que_e && !f.discussao && !f.recente) return comLink ? `<div class="ia"><h3>${esc(t.nome)}</h3><p>${t.ps.length} notícias acompanhadas desde ${data(dt(t.ps[0].data))}.</p><a class="ver" href="#tema-${t.slug}">Ver o tema completo</a></div>` : '';
+  return `<div class="ia"><h3>✦ Visão geral${comLink ? ': ' + esc(t.nome) : ''}</h3><dl>
+    ${f.o_que_e ? `<div><dt>O que é</dt><dd>${esc(f.o_que_e)}</dd></div>` : ''}
+    ${f.discussao ? `<div><dt>Onde está a discussão</dt><dd>${esc(f.discussao)}</dd></div>` : ''}
+    ${f.recente ? `<div><dt>Mais recente</dt><dd>${esc(f.recente)}</dd></div>` : ''}</dl>
+    <p class="aviso">Gerado por IA a partir das notícias deste tema. Confira nas fontes.</p>${comLink ? `<a class="ver" href="#tema-${t.slug}">Ver o tema completo (${t.ps.length} notícias)</a>` : ''}</div>`;
+}
+function ladoPadrao(){
+  return `<aside class="lado">
+    <section><div class="tit-sec"><h2>Mais repercutidas</h2></div><ol class="rank">${maisRep().slice(0,5).map(p => `<li><div><a href="${urlPauta(p)}">${esc(p.titulo)}</a><small>${esc(edRot(p))} · ${p.n_fontes} fontes</small></div></li>`).join('')}</ol></section>
+    <section><div class="tit-sec"><h2>Artigos recentes</h2><a href="#artigos">Ver todos</a></div><ul class="mini" id="ladoArt"><li><small>Carregando…</small></li></ul></section>
+    ${VIDS.length ? `<section><div class="tit-sec"><h2>Vídeos</h2><a href="#videos">Ver todos</a></div><ul class="mini">${VIDS.slice(0,3).map(v => { const id = ytId(v.url); return `<li class="vmini"><a class="thumb" href="${esc(v.url)}" target="_blank" rel="noopener" aria-label="Assistir"><span class="alt">${esc(v.fonte)}</span>${id ? `<img src="https://i.ytimg.com/vi/${id}/mqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">` : ''}<span class="play"></span></a><div><span class="k">${esc(v.fonte)}</span><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.titulo)}</a></div></li>`; }).join('')}</ul></section>` : ''}
+  </aside>`;
+}
+function preencherLadoArt(){
+  carregarArtigos().then(a => { const el = $('ladoArt'); if (el) el.innerHTML = a.length ? a.slice(0,5).map(x => `<li><span class="k">${esc(x.revista)} · ${esc(x.edicao)}</span><a href="#artigo-${x.id}">${esc(x.titulo)}</a><small>${esc(x.autores.slice(0,2).map(autor).join(', '))}</small>${x.ia && x.ia.simples ? `<span class="s">✦ ${esc(curto(x.ia.simples, 140))}</span>` : ''}</li>`).join('') : '<li><small>Nenhum artigo coletado ainda.</small></li>'; });
+}
+const maisRep = () => !NOT.length ? [] : NOT.filter(p => dt(NOT[0].atualizada) - dt(p.atualizada) < 8*864e5 && p.n_fontes > 1).sort((a,b) => b.n_fontes - a.n_fontes || dt(b.atualizada) - dt(a.atualizada));
+
+/* ================= realce dos termos buscados ================= */
+const MAPA = {a:'[aáàâã]',e:'[eéê]',i:'[ií]',o:'[oóôõ]',u:'[uúü]',c:'[cç]'};
+function marca(txt, termos){
+  const s = esc(txt);
+  if (!termos || !termos.length) return s;
+  const pads = termos.filter(t => t.length > 2).map(t => t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&').split('').map(ch => MAPA[ch] || ch).join(''));
+  if (!pads.length) return s;
+  return s.replace(new RegExp('(' + pads.join('|') + ')[\\wÀ-ÿ]*', 'gi'), m => `<mark>${m}</mark>`);
+}
+
+/* ================= busca ================= */
+function indice(){
+  const docs = [];
+  todas.filter(p => p.tipo !== 'video').forEach(p => docs.push({tipo:'n', obj:p, t:norm(p.titulo), c:norm(p.citacoes.join(' ') + ' ' + temasDe(p).map(t => t.nome).join(' ')),
+    b:norm([p.resumo, p.resumo_ia, edRot(p), ...p.itens.map(i => i.titulo + ' ' + i.fonte)].join(' ')), d:dt(p.atualizada)}));
+  VIDS.forEach(v => docs.push({tipo:'v', obj:v, t:norm(v.titulo), c:'', b:norm(v.fonte + ' ' + v.pauta.titulo), d:dt(v.data)}));
+  [...(ART || []), ...(INST_BUSCA ? ART_INST : [])].forEach(a => docs.push({tipo:'a', obj:a, t:norm(a.titulo), c:norm(a.palavras.join(' ') + ' ' + a.citacoes.join(' ')),
+    b:norm([a.resumo, a.autores.map(autor).join(' '), a.revista, a.edicao].join(' ')), d:new Date((a.data || '2000-01-01') + 'T12:00:00')}));
+  return docs;
+}
+function buscar(q){
+  const qt = toks(q), qn = norm(q).trim();
+  if (!qt.length) return [];
+  const agora = Date.now();
+  return indice().map(d => {
+    let s = 0, achou = 0;
+    for (const w of qt){
+      const r = raiz(w), re = new RegExp('\\b' + r.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'));
+      const hT = re.test(d.t), hC = re.test(d.c), hB = re.test(d.b);
+      if (hT || hC || hB) achou++;
+      s += (hT ? 6 : 0) + (hC ? 5 : 0) + (hB ? 2 : 0);
+    }
+    if (!achou) return null;
+    if (achou < qt.length) s *= .35;                       // nem todos os termos: vai para o fim
+    if (qn.length > 4 && d.t.includes(qn)) s += 10;        // frase exata no título
+    if (qn.length > 4 && d.c.includes(qn)) s += 6;
+    const dias = (agora - d.d) / 864e5;
+    s += d.tipo === 'a' ? Math.max(0, 2 - dias / 365) : Math.max(0, 4 - dias / 20);
+    return {...d, s, todos: achou === qt.length};
+  }).filter(Boolean).sort((a,b) => b.s - a.s);
+}
+function buscarTudo(q){ const r = buscar(q), todos = r.filter(x => x.todos); return todos.length ? todos : r; }
+function normaDaBusca(q){
+  const qn = norm(q);
+  let melhor = null;
+  for (const n of Object.values(NORMAS)){
+    const base = norm(n.rotulo).split('/')[0].trim();
+    if (base && new RegExp('(^|[^a-z0-9])' + base.replace(/[.*+?^${}()|[\]\\]/g,'\\$&') + '([^a-z0-9]|$)').test(qn) && (!melhor || base.length > melhor.b.length)) melhor = {n, b:base};
+  }
+  return melhor && melhor.n;
+}
+function citamNorma(ch){
+  const ns = todas.filter(p => p.tipo !== 'video' && chavesDe(p).includes(ch)).sort((a,b) => dt(b.atualizada) - dt(a.atualizada));
+  const vs = todas.filter(p => chavesDe(p).includes(ch)).flatMap(p => videosDe(p).map(v => ({...v, pauta:p})));
+  const as = (ART || []).filter(a => (a.chaves || []).includes(ch));
+  return {ns, vs, as};
+}
+function normaCard(n){
+  const c = citamNorma(n.chave);
+  return `<div class="ncard"><div class="kick">${esc(n.tipo)}</div><h3>${esc(n.nome)}${n.data ? `<span style="font-weight:400;font-size:18px">, de ${esc(n.data)}</span>` : ''}</h3>
+    ${n.ia && n.ia.simples ? `<p><span class="selo">✦ IA</span> ${esc(n.ia.simples)}</p>` : n.ementa ? `<p>${esc(curto(n.ementa, 260))}</p>` : ''}
+    <div class="lks"><a href="#norma-${normaSlug(n.chave)}">Ver página da norma (${c.ns.length} notícias, ${c.as.length} artigos)</a>${n.link ? `<a href="${esc(n.link)}" target="_blank" rel="noopener">Texto oficial ↗</a>` : ''}</div></div>`;
+}
+function temaDaBusca(q, res){
+  const qn = norm(q).trim(), qt = toks(q);
+  let t = TEMAS.find(t => { const n = norm(t.rotulo).split('/')[0].trim(); return qn.includes(n) || norm(t.nome) === qn; });
+  if (t) return t;
+  t = TEMAS.find(t => { const nt = toks(t.nome).filter(w => !/^\d+$/.test(w)).map(raiz), qr = qt.filter(w => !/^\d+$/.test(w)).map(raiz);
+    return qr.length && nt.length && (qr.every(w => nt.includes(w)) || nt.every(w => qr.includes(w))); });
+  if (t) return t;
+  const cont = {};
+  res.filter(r => r.tipo === 'n' && r.todos).slice(0, 8).forEach(r => temasDe(r.obj).forEach(t => cont[t.slug] = (cont[t.slug] || 0) + 1));
+  const [melhor, n] = Object.entries(cont).sort((a,b) => b[1] - a[1])[0] || [];
+  return n >= 2 ? temaPorSlug[melhor] : null;
+}
+
+/* sugestões enquanto digita */
+const qIn = $('q'), sug = $('sug');
+let sugIdx = -1, SUGS = [];
+function fontesSug(){
+  const s = [];
+  TEMAS.forEach(t => s.push({rot:t.nome, tipo:'tema', alvo:'#tema-' + t.slug, extra:t.rotulo}));
+  Object.values(NORMAS).forEach(n => s.push({rot:n.rotulo, tipo:n.tipo.toLowerCase(), alvo:'#norma-' + normaSlug(n.chave), extra:n.nome}));
+  ED.forEach(e => s.push({rot:e[1], tipo:'editoria', alvo:'#ed-' + e[0]}));
+  Object.entries(GLOSS).forEach(([k, g]) => s.push({rot: k.length <= 6 ? k.toUpperCase() : g[0], tipo:'glossário', extra:g[0]}));
+  const aut = new Set(); (ART || []).forEach(a => a.autores.forEach(x => aut.add(autor(x)))); aut.forEach(x => s.push({rot:x, tipo:'autor'}));
+  const kw = new Set(); (ART || []).forEach(a => a.palavras.forEach(k => kw.add(k))); kw.forEach(k => s.push({rot:k, tipo:'palavra-chave'}));
+  return s;
+}
+function mostrarSug(){
+  const v = norm(qIn.value).trim();
+  if (v.length < 2){
+    const rc = recentes();
+    if (!rc.length || document.activeElement !== qIn){ sug.hidden = true; return; }
+    SUGS = rc.map(x => ({rot:x, tipo:'busca recente'})); sugIdx = -1;
+    sug.innerHTML = `<div class="sugtit">Buscas recentes</div>` + SUGS.map((x,i) => `<button type="button" role="option" data-i="${i}"><span>${esc(x.rot)}</span><small>recente</small></button>`).join('')
+      + `<button type="button" data-limpar="1"><span>Limpar buscas recentes</span><small></small></button>`;
+    sug.hidden = false; return;
+  }
+  const vt = v.split(/\s+/);
+  SUGS = fontesSug().filter(x => { const n = norm(x.rot + ' ' + (x.extra || '')); return vt.every(w => n.includes(w)); })
+    .sort((a,b) => (norm(a.rot).startsWith(v) ? 0 : 1) - (norm(b.rot).startsWith(v) ? 0 : 1) || a.rot.length - b.rot.length).slice(0, 8);
+  sugIdx = -1;
+  sug.innerHTML = SUGS.map((x,i) => `<button type="button" role="option" data-i="${i}"><span>${esc(x.rot)}</span><small>${esc(x.tipo)}</small></button>`).join('')
+    + `<button type="button" data-i="-1"><span>Buscar "${esc(qIn.value.trim())}" em tudo</span><small>Enter</small></button>`;
+  sug.hidden = false;
+}
+function escolherSug(i){
+  sug.hidden = true;
+  if (i < 0 || !SUGS[i]) return irBusca(qIn.value);
+  const x = SUGS[i];
+  if (x.alvo){ qIn.value = ''; location.hash = x.alvo; } else irBusca(x.rot);
+}
+let ultimaBusca = '';
+qIn.addEventListener('input', () => { carregarArtigos(); mostrarSug(); });
+qIn.addEventListener('focus', () => { if (!qIn.value.trim()) mostrarSug(); });
+qIn.addEventListener('keydown', e => {
+  if (sug.hidden) return;
+  const bs = [...sug.querySelectorAll('button')];
+  if (e.key === 'ArrowDown' || e.key === 'ArrowUp'){ e.preventDefault(); sugIdx = Math.max(-1, Math.min(bs.length - 2, sugIdx + (e.key === 'ArrowDown' ? 1 : -1))); bs.forEach((b,i) => b.classList.toggle('on', i === sugIdx)); }
+  if (e.key === 'Escape') sug.hidden = true;
+});
+$('formBusca').addEventListener('submit', e => { e.preventDefault(); sugIdx >= 0 ? escolherSug(sugIdx) : irBusca(qIn.value); });
+sug.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.limpar){ try { localStorage.removeItem('rt_buscas'); } catch(_) {} sug.hidden = true; return; } escolherSug(+b.dataset.i); });
+document.addEventListener('click', e => { if (!e.target.closest('#caixaBusca')) sug.hidden = true; });
+
+/* ================= páginas ================= */
+const V = $('vista');
+let nLista = 12;
+function paginaInicio(){
+  const rep = maisRep(), L = rep[0] || NOT[0];
+  const subs = (rep.length > 2 ? rep.slice(1,3) : NOT.filter(p => p !== L).slice(0,2));
+  const usados = new Set([L, ...subs].filter(Boolean).map(p => p.id));
+  const resto = NOT.filter(p => !usados.has(p.id));
+  V.innerHTML = `
+    ${TEMAS.filter(t => t.temNome).length ? `<div class="temas-alta"><b>Entenda os assuntos do momento:</b>${TEMAS.filter(t => t.temNome).slice(0,4).map(t => `<a class="chip" href="#tema-${t.slug}">${esc(t.nome)}</a>`).join('')}<a class="chip" href="#temas">Todos os temas</a></div>` : ''}
+    ${L ? `<section class="manchete"><div class="lead">${foto(L, 'foto grande')}${kicker(L)}<h2><a href="${urlPauta(L)}">${esc(L.titulo)}</a></h2><p>${esc(resumoDe(L))}</p>${linhaFontes(L)}
+      ${subs.length ? `<div class="subs">${subs.map(p => `<div class="sub">${foto(p, 'foto media')}${kicker(p)}<h3><a href="${urlPauta(p)}">${esc(p.titulo)}</a></h3><p>${esc(resumoDe(p))}</p>${linhaFontes(p)}</div>`).join('')}</div>` : ''}</div>
+      <div><div class="tit-sec"><h2>${rep.length >= 6 ? 'Mais repercutidas' : 'Destaques'}</h2></div><ol class="rank">${rep.slice(subs.length ? 3 : 1, 8).concat(rep.length < 4 ? NOT.filter(p => !usados.has(p.id)).slice(0, 4) : []).slice(0,5).map(p => `<li><div><a href="${urlPauta(p)}">${esc(p.titulo)}</a><small>${esc(edRot(p))} · ${p.n_fontes} ${p.n_fontes > 1 ? 'fontes' : 'fonte'}</small></div></li>`).join('')}</ol></div></section>` : '<p class="vazio">Ainda não há notícias coletadas. A coleta automática roda a cada 2 horas.</p>'}
+    <div class="cols"><section><div class="tit-sec"><h2>Últimas notícias</h2></div><ul class="lista" id="lista"></ul><button class="mais" id="maisLista" hidden>Carregar mais notícias</button></section>
+      ${ladoSemRep()}</div>`;
+  const desenhar = () => { $('lista').innerHTML = resto.slice(0, nLista).map(p => itemPauta(p)).join(''); $('maisLista').hidden = resto.length <= nLista; };
+  desenhar(); $('maisLista').onclick = () => { nLista += 12; desenhar(); };
+  preencherLadoArt();
+}
+const ladoSemRep = () => ladoPadrao().replace(/<section><div class="tit-sec"><h2>Mais repercutidas[\s\S]*?<\/section>/, '');
+function paginaEditoria(k){
+  const e = ED.find(x => x[0] === k); if (!e) return paginaInicio();
+  const ps = NOT.filter(e[2]);
+  V.innerHTML = `<p class="trilha"><a href="#inicio">Início</a> › Editoria</p><h1 class="pg-tit">${esc(e[1])}</h1>
+    <p class="pg-sub">${ps.length} ${ps.length === 1 ? 'pauta' : 'pautas'} nos últimos 30 dias, da mais recente para a mais antiga.</p>
+    <div class="cols"><section><ul class="lista" id="lista"></ul><button class="mais" id="maisLista" hidden>Carregar mais notícias</button>${ps.length ? '' : '<p class="vazio">Nenhuma notícia desta editoria no período.</p>'}</section>${ladoPadrao()}</div>`;
+  const desenhar = () => { $('lista').innerHTML = ps.slice(0, nLista).map(p => itemPauta(p)).join(''); $('maisLista').hidden = ps.length <= nLista; };
+  desenhar(); $('maisLista').onclick = () => { nLista += 12; desenhar(); };
+  preencherLadoArt();
+}
+function paginaPauta(id){
+  const p = porId[id];
+  if (!p){ V.innerHTML = '<p class="trilha">Carregando…</p>'; return carregarHistorico().then(() => porId[id] ? paginaPauta(id) : paginaInicio()); }
+  const ts = temasDe(p), vs = videosDe(p), txt = p.itens.filter(i => i.categoria !== 'video');
+  const rel = NOT.filter(x => x.id !== p.id && x.editoria === p.editoria).slice(0, 4);
+  V.innerHTML = `<p class="trilha"><a href="#inicio">Início</a> › <a href="#ed-${(ED.find(e => e[2](p) && e[0] !== 'reforma') || ED[0])[0]}">${esc(edRot(p))}</a></p>
+    <div class="cols"><article>${kicker(p)}<h1 class="pg-tit">${esc(p.titulo)}</h1>
+      ${p.imagem && p.imagem.src ? `<figure class="pfoto"><img src="${esc(p.imagem.src)}" alt="" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"><figcaption>Imagem reproduzida de ${esc(p.imagem.fonte)}</figcaption></figure>` : ''}
+      <p class="trilha">${data(dt(p.data))}${p.atualizada !== p.data ? ' · atualizado em ' + data(dt(p.atualizada)) : ''} · ${txt.length} ${txt.length === 1 ? 'matéria' : 'matérias'} de ${fontesDe(p).length} ${fontesDe(p).length === 1 ? 'fonte' : 'fontes'}${vs.length ? ' · ' + vs.length + ' vídeo' + (vs.length > 1 ? 's' : '') : ''}</p>
+      ${chavesDe(p).some(ch => NORMAS[ch]) ? `<div class="cita">Cita: ${chipsNormas(chavesDe(p))}</div>` : ''}
+      ${p.resumo_ia ? `<div class="ia"><h3>✦ Resumo por IA</h3><p>${esc(p.resumo_ia)}</p><p class="aviso">Gerado a partir dos títulos e trechos das matérias abaixo. Confira nas fontes.</p></div>` : `<p class="pg-sub">${esc(p.resumo)}</p>`}
+      <div class="bloco"><div class="tit-sec"><h2>Quem noticiou</h2></div><ul class="cob">${txt.map(i => `<li><b>${esc(i.fonte)}${i.categoria !== 'imprensa' ? `<span class="cat">${i.categoria === 'oficial' ? 'fonte oficial' : 'análise'}</span>` : ''}</b><a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.titulo)} ↗</a><time>${data(dt(i.data))}</time></li>`).join('')}</ul></div>
+      ${vs.length ? `<div class="bloco"><div class="tit-sec"><h2>Em vídeo</h2></div><div class="vgrade">${vs.map(v => cardVideo({...v, pauta:{tipo:'video'}})).join('')}</div></div>` : ''}
+      ${ts.map(t => `<div class="bloco">${fichaHtml(t, true)}</div>`).join('')}
+      <div class="bloco" id="doutrinaPauta"></div>
+    </article>
+    <aside class="lado">${rel.length ? `<section><div class="tit-sec"><h2>Leia também</h2></div><ul class="mini">${rel.map(x => `<li><span class="k">${esc(edRot(x))}</span><a href="${urlPauta(x)}">${esc(x.titulo)}</a><small>${data(dt(x.atualizada))}</small></li>`).join('')}</ul></section>` : ''}
+      <section><div class="tit-sec"><h2>Artigos recentes</h2><a href="#artigos">Ver todos</a></div><ul class="mini" id="ladoArt"></ul></section></aside></div>`;
+  preencherLadoArt();
+  const chaves = new Set(p.citacoes.map(c => norm(c).split('/')[0].replace(/\s+/g,' ').trim()));
+  carregarArtigos().then(a => { const r = a.filter(x => x.chaves.some(k => chaves.has(k))).slice(0, 5); const el = $('doutrinaPauta');
+    if (el && r.length) el.innerHTML = `<div class="tit-sec"><h2>Doutrina relacionada</h2></div><ul class="lista">${r.map(x => itemArtigo(x)).join('')}</ul>`; });
+}
+function paginaNorma(s){
+  const n = normaPorSlug[s];
+  if (!n){ V.innerHTML = '<p class="vazio">Norma não encontrada.</p>'; return; }
+  V.innerHTML = '<p class="trilha">Carregando…</p>';
+  Promise.all([carregarArtigos(), carregarHistorico()]).then(() => {
+    const c = citamNorma(n.chave), ts = TEMAS.filter(t => t.chave === n.chave || t.ps.some(p => chavesDe(p).includes(n.chave)));
+    const rel = {}; c.ns.forEach(p => chavesDe(p).forEach(ch => { if (ch !== n.chave && NORMAS[ch]) rel[ch] = (rel[ch] || 0) + 1; }));
+    let aba = c.ns.length ? 'n' : c.as.length ? 'a' : 'v', nn = 12;
+    V.innerHTML = `<p class="trilha"><a href="#inicio">Início</a> › Normas e processos</p>
+    <div class="cols"><article><div class="kick">${esc(n.tipo)}<span class="r">${esc(n.rotulo)}</span></div>
+      <h1 class="pg-tit" style="margin-bottom:4px">${esc(n.nome)}</h1>${n.data ? `<p class="pa-sub">de ${esc(n.data)}</p>` : '<div style="height:14px"></div>'}
+      ${n.link ? `<a class="btn-p" href="${esc(n.link)}" target="_blank" rel="noopener" style="margin-right:10px">Texto oficial${n.fonte_link ? ' · ' + esc(n.fonte_link) : ''} ↗</a>` : '<p class="trilha">O link oficial ainda não está disponível para este tipo de norma ou processo.</p>'}
+      ${n.ementa ? `<p class="ementa"><small>Ementa oficial</small>${esc(n.ementa)}</p>` : ''}
+      ${n.ia && (n.ia.simples || n.ia.discussao) ? `<div class="ia"><dl>${n.ia.simples ? `<div><dt>✦ Em linguagem simples</dt><dd>${esc(n.ia.simples)}</dd></div>` : ''}${n.ia.discussao ? `<div><dt>✦ Em discussão nas notícias</dt><dd>${esc(n.ia.discussao)}</dd></div>` : ''}</dl>
+        <p class="aviso">Gerado por IA a partir da ementa oficial e das notícias abaixo. Confira no texto oficial.</p></div>` : ''}
+      ${ts.length ? `<div class="cita">Temas: ${ts.map(t => `<a class="chip" href="#tema-${t.slug}">${esc(t.nome)}</a>`).join('')}</div>` : ''}
+      <div class="abas" id="nAbas"></div><ul class="lista" id="lista"></ul><button class="mais" id="maisLista" hidden>Carregar mais</button></article>
+    <aside class="lado">${Object.keys(rel).length ? `<section><div class="tit-sec"><h2>Citada junto com</h2></div><div class="kws" style="gap:8px">${Object.entries(rel).sort((a,b) => b[1]-a[1]).slice(0,8).map(([ch]) => chipNorma(ch)).join('')}</div></section>` : ''}
+      <section><div class="tit-sec"><h2>Temas em acompanhamento</h2></div><ul class="mini">${TEMAS.filter(t => t.temNome).slice(0,5).map(x => `<a href="#tema-${x.slug}" style="display:block;padding:10px 0;border-bottom:1px solid var(--cin);font:600 16px/1.35 var(--serif);color:var(--nav)">${esc(x.nome)}</a>`).join('') || '<li><small>Nenhum ainda.</small></li>'}</ul></section></aside></div>`;
+    const desenhar = () => {
+      $('nAbas').innerHTML = [['n','Notícias',c.ns.length],['a','Artigos',c.as.length],['v','Vídeos',c.vs.length]].map(([k,r,q]) => `<button class="chip${aba === k ? ' on' : ''}" data-naba="${k}">${r} <small>${q}</small></button>`).join('');
+      const lista = aba === 'n' ? c.ns.map(p => itemPauta(p)) : aba === 'a' ? c.as.map(a => itemArtigo(a)) : c.vs.map(v => itemVideo(v));
+      $('lista').innerHTML = lista.slice(0, nn).join('') || '<p class="vazio" style="font-size:16px">Nada aqui ainda.</p>';
+      $('maisLista').hidden = lista.length <= nn;
+    };
+    $('nAbas').onclick = e => { const b = e.target.closest('[data-naba]'); if (b){ aba = b.dataset.naba; nn = 12; desenhar(); } };
+    $('maisLista').onclick = () => { nn += 12; desenhar(); };
+    desenhar();
+  });
+}
+function paginaTemas(){
+  V.innerHTML = `<p class="trilha"><a href="#inicio">Início</a> › Temas</p><h1 class="pg-tit">Temas em acompanhamento</h1>
+    <p class="pg-sub">Cada tema junta, em ordem de data, as notícias que citam a mesma norma ou o mesmo processo, com uma visão geral e a doutrina relacionada.</p>
+    ${TEMAS.length ? `<div class="temas-grade">${TEMAS.map(t => `<article class="tcard"><span class="rot">${esc(t.rotulo)}</span><h3><a href="#tema-${t.slug}">${esc(t.nome)}</a></h3>
+      ${t.ficha && t.ficha.o_que_e ? `<p>${esc(t.ficha.o_que_e)}</p>` : ''}<small>${t.ps.length} notícias · de ${data(dt(t.ps[0].data))} a ${data(dt(t.ultima))}${t.n_artigos ? ' · ' + t.n_artigos + ' artigos' : ''}</small>
+      <a class="ver" href="#tema-${t.slug}" style="color:var(--vin);font-weight:700;margin-top:6px">Ver tema</a></article>`).join('')}</div>` : '<p class="vazio">Os temas aparecem quando duas ou mais notícias citam a mesma norma ou processo.</p>'}`;
+}
+function paginaTema(s){
+  const t = temaPorSlug[s]; if (!t) return paginaTemas();
+  const vs = t.ps.flatMap(p => videosDe(p).map(v => ({...v, pauta:p})));
+  V.innerHTML = `<p class="trilha"><a href="#inicio">Início</a> › <a href="#temas">Temas</a></p>
+    <div class="cols"><article><div class="kick">${esc(t.rotulo)}</div><h1 class="pg-tit">${esc(t.nome)}</h1>
+      <p class="trilha">${t.ps.length} notícias de ${data(dt(t.ps[0].data))} a ${data(dt(t.ultima))}</p>
+      ${NORMAS[t.chave] ? `<div class="cita">Norma principal: ${chipNorma(t.chave)}</div>` : ''}
+      ${fichaHtml(t, false)}
+      <div class="bloco"><div class="tit-sec"><h2>Linha do tempo</h2></div><ol class="linha-tempo" style="margin-top:18px">${t.ps.map(p => `<li><time>${data(dt(p.data))}</time><a href="${urlPauta(p)}">${esc(p.titulo)}</a><small>${esc(edRot(p))} · ${esc(fontesDe(p).join(', ') || videosDe(p).map(v => v.fonte).join(', '))}</small></li>`).join('')}</ol></div>
+      ${vs.length ? `<div class="bloco"><div class="tit-sec"><h2>Vídeos</h2></div><div class="vgrade">${vs.map(cardVideo).join('')}</div></div>` : ''}
+      <div class="bloco" id="doutrinaTema"></div></article>
+    <aside class="lado"><section><div class="tit-sec"><h2>Outros temas</h2></div><ul class="mini">${TEMAS.filter(x => x !== t).slice(0,6).map(x => `<li><span class="k">${esc(x.rotulo)}</span><a href="#tema-${x.slug}">${esc(x.nome)}</a><small>${x.ps.length} notícias</small></li>`).join('')}</ul></section></aside></div>`;
+  carregarArtigos().then(a => { const r = a.filter(x => x.chaves.includes(t.chave)); const el = $('doutrinaTema');
+    if (el) el.innerHTML = `<div class="tit-sec"><h2>Doutrina relacionada</h2></div>` + (r.length ? `<ul class="lista">${r.map(x => itemArtigo(x)).join('')}</ul>` : '<p class="vazio" style="font-size:16px">Nenhum artigo das revistas acompanhadas cita este tema ainda.</p>'); });
+}
+function paginaArtigo(id){
+  V.innerHTML = '<p class="trilha">Carregando o artigo…</p>';
+  carregarArtigos().then(arts => {
+    const a = arts.find(x => x.id === id) || ART_INST.find(x => x.id === id);
+    if (!a){ V.innerHTML = '<p class="vazio">Artigo não encontrado. <a href="#artigos" style="color:var(--vin);font-weight:700">Ver todos os artigos</a></p>'; return; }
+    const [tit, ...sub] = a.titulo.split(/:\s+/), nome = REV[a.revista] || a.revista, ia = a.ia || {};
+    const temas = TEMAS.filter(t => (a.chaves || []).includes(t.chave));
+    const ed = arts.filter(x => x.revista === a.revista && x.edicao === a.edicao && x.id !== a.id).slice(0, 6);
+    const ini = (a.autores[0] ? autor(a.autores[0]) : a.revista).split(/\s+/).filter(Boolean);
+    V.innerHTML = `<p class="trilha"><a href="#inicio">Início</a> › <a href="#artigos">Artigos</a> › ${esc(a.revista)} ${esc(a.edicao)}</p>
+    <div class="cols"><article class="pa">
+      <div class="kick">${esc(nome)}<span class="r">${esc(a.edicao)}${a.paginas ? ' · pp. ' + esc(a.paginas) : ''}</span></div>
+      <h1 class="pg-tit" style="margin-bottom:4px">${esc(tit)}</h1>${sub.length ? `<p class="pa-sub">${esc(sub.join(': '))}</p>` : ''}
+      <div class="pa-autor">${a.autores.length ? `<span class="ini" aria-hidden="true">${esc((ini[0]||'')[0] + (ini.length > 1 ? ini[ini.length-1][0] : ''))}</span><div><b>${esc(a.autores.map(autor).join(', '))}</b></div>` : ''}
+        <div class="meta">${a.data ? 'Publicado em ' + data(new Date(a.data + 'T12:00:00')) : ''}${a.doi ? `<br>DOI <a href="https://doi.org/${esc(a.doi)}" target="_blank" rel="noopener">${esc(a.doi)}</a>` : ''}</div></div>
+      <p><a class="btn-p" href="${esc(a.url)}" target="_blank" rel="noopener">Ler o artigo completo na revista ↗</a></p>
+      ${ia.simples || (ia.pontos && ia.pontos.length) ? `<section class="ia pa-ia">${ia.simples ? `<h3>✦ Em linguagem simples</h3><p class="g">${esc(ia.simples)}</p>` : ''}
+        ${ia.pontos && ia.pontos.length ? `${ia.simples ? '<hr>' : ''}<h3>✦ O que o artigo aborda</h3><ol>${ia.pontos.map(pt => `<li><span>${pt.t ? `<b>${esc(pt.t)}.</b> ` : ''}${esc(pt.d || pt)}</span></li>`).join('')}</ol>` : ''}
+        <p class="aviso">Gerado por IA apenas a partir do resumo dos autores. Para as conclusões, leia o artigo completo.</p></section>` : ''}
+      ${a.resumo ? `<section class="bloco"><div class="tit-sec"><h2>Resumo dos autores</h2></div><div class="pa-res${a.resumo.length > 520 ? ' fechado' : ''}" id="paRes"><p>${esc(a.resumo)}</p></div>
+        ${a.resumo.length > 520 ? '<button class="pa-mais" id="paMais" type="button" aria-expanded="false">Ver resumo completo</button>' : ''}
+        <p class="aviso" style="margin-top:8px">Resumo reproduzido da ${esc(nome)}, com crédito ${a.autores.length > 1 ? 'aos autores' : a.autores.length ? 'ao(à) autor(a)' : 'à revista'}. A licença de uso está indicada na página do artigo.</p></section>` : '<p class="pg-sub">A revista não informou resumo para este artigo.</p>'}
+      ${a.palavras.length || temas.length || (a.chaves||[]).some(ch => NORMAS[ch]) ? `<section class="bloco"><div class="tit-sec"><h2>Palavras-chave, temas e normas</h2></div><div class="kws" style="gap:8px">${temas.map(t => `<a class="chip on" href="#tema-${t.slug}">Tema: ${esc(t.nome)}</a>`).join('')}${chipsNormas(a.chaves || [])}${a.palavras.map(k => `<button class="chip" data-busca="${esc(k)}">${esc(k)}</button>`).join('')}</div></section>` : ''}
+    </article>
+    <aside class="lado"><div class="pa-capa"><b>${esc(a.revista)}</b><span>${esc(nome)}</span><span>${esc(a.edicao)}</span><small>Instituto Brasileiro de Direito Tributário (IBDT)</small></div>
+      ${ed.length ? `<section><div class="tit-sec"><h2>Nesta edição</h2></div><ul class="mini">${ed.map(x => `<li><a href="#artigo-${x.id}">${esc(x.titulo)}</a><small>${esc(x.autores.slice(0,2).map(autor).join(', '))}</small>${x.ia && x.ia.simples ? `<span class="s">✦ ${esc(curto(x.ia.simples, 140))}</span>` : ''}</li>`).join('')}</ul></section>` : ''}</aside></div>`;
+    const b = $('paMais'); if (b) b.onclick = () => { const r = $('paRes'), f = r.classList.toggle('fechado'); b.textContent = f ? 'Ver resumo completo' : 'Mostrar menos'; b.setAttribute('aria-expanded', !f); };
+  });
+}
+const fa = {q:'', rev:'', ano:'', n:15};
+function paginaArtigos(){
+  V.innerHTML = `<p class="trilha"><a href="#inicio">Início</a> › Artigos</p><h1 class="pg-tit">Artigos e doutrina</h1>
+    <p class="pg-sub">Artigos científicos da Revista Direito Tributário Atual (RDTA) e da Revista de Direito Tributário Internacional Atual (RDTI-Atual), do IBDT. Cada título abre a página do artigo na revista, com o texto completo.</p>
+    <div class="cols"><section><div class="filtros"><input type="search" id="fq" placeholder="Filtrar por título, autor ou palavra-chave" aria-label="Filtrar artigos" value="${esc(fa.q)}"><select id="frev" aria-label="Revista"><option value="">Todas as revistas</option></select><select id="fano" aria-label="Ano"><option value="">Todos os anos</option></select><select id="ftipo" aria-label="Tipo de texto"><option value="">Artigos</option><option value="inst">Institucionais (discursos, homenagens, notas)</option></select></div>
+      <p class="trilha" id="fcont">Carregando o acervo…</p><ul class="lista" id="lista"></ul><button class="mais" id="maisLista" hidden>Carregar mais artigos</button></section>
+      <aside class="lado"><section><div class="tit-sec"><h2>Temas em acompanhamento</h2></div><ul class="mini">${TEMAS.slice(0,6).map(x => `<li><span class="k">${esc(x.rotulo)}</span><a href="#tema-${x.slug}">${esc(x.nome)}</a></li>`).join('')}</ul></section></aside></div>`;
+  carregarArtigos().then(arts => {
+    const rev = $('frev'), ano = $('fano'); if (!rev) return;
+    [...new Set(arts.map(a => a.revista))].forEach(r => rev.add(new Option(r, r)));
+    [...new Set(arts.map(a => (a.data || '').slice(0,4)).filter(Boolean))].sort().reverse().forEach(y => ano.add(new Option(y, y)));
+    rev.value = fa.rev; ano.value = fa.ano; $('ftipo').value = fa.tipo || '';
+    const desenhar = () => {
+      const qt = toks(fa.q).map(raiz), base = fa.tipo ? ART_INST : arts;
+      const fs = base.filter(a => (!fa.rev || a.revista === fa.rev) && (!fa.ano || (a.data || '').startsWith(fa.ano)) &&
+        (!qt.length || (t => qt.every(w => t.includes(w)))(norm([a.titulo, a.resumo, a.autores.map(autor).join(' '), a.palavras.join(' ')].join(' ')))));
+      $('fcont').textContent = arts.length ? `${fs.length} de ${base.length} ${fa.tipo ? 'textos institucionais' : 'artigos'}` : 'Nenhum artigo coletado ainda.';
+      $('lista').innerHTML = fs.slice(0, fa.n).map(a => itemArtigo(a, toks(fa.q))).join('') || (arts.length ? '<p class="vazio">Nenhum artigo com esses filtros.</p>' : '');
+      $('maisLista').hidden = fs.length <= fa.n;
+    };
+    $('fq').oninput = e => { fa.q = e.target.value; fa.n = 15; desenhar(); };
+    rev.onchange = () => { fa.rev = rev.value; fa.n = 15; desenhar(); };
+    ano.onchange = () => { fa.ano = ano.value; fa.n = 15; desenhar(); };
+    $('ftipo').onchange = ev => { fa.tipo = ev.target.value; fa.n = 15; desenhar(); };
+    $('maisLista').onclick = () => { fa.n += 15; desenhar(); };
+    desenhar();
+  });
+}
+function paginaVideos(){
+  const canais = [...new Set(VIDS.map(v => v.fonte))];
+  let canal = '', n = 12;
+  V.innerHTML = `<p class="trilha"><a href="#inicio">Início</a> › Vídeos</p><h1 class="pg-tit">Vídeos</h1>
+    <p class="pg-sub">Vídeos dos canais de Direito Tributário acompanhados. Quando um vídeo trata do mesmo fato de uma notícia, ele aparece ligado a ela.</p>
+    <div class="abas" id="canais"></div><div class="vgrade" id="vg"></div><button class="mais" id="maisV" hidden>Carregar mais vídeos</button>`;
+  const desenhar = () => {
+    $('canais').innerHTML = ['', ...canais].map(c => `<button class="chip${c === canal ? ' on' : ''}" data-canal="${esc(c)}">${esc(c || 'Todos os canais')}</button>`).join('');
+    const vs = VIDS.filter(v => !canal || v.fonte === canal);
+    $('vg').innerHTML = vs.slice(0, n).map(cardVideo).join('') || '<p class="vazio">Nenhum vídeo coletado ainda.</p>';
+    $('maisV').hidden = vs.length <= n;
+  };
+  $('canais').onclick = e => { const b = e.target.closest('[data-canal]'); if (b){ canal = b.dataset.canal; n = 12; desenhar(); } };
+  $('maisV').onclick = () => { n += 12; desenhar(); };
+  desenhar();
+}
+/* ================= busca completa ================= */
+/* glossário fixo de siglas: aparece quando a busca é a própria sigla */
+const GLOSS = {
+  ibs:['Imposto sobre Bens e Serviços','Tributo criado pela Reforma Tributária do consumo, de competência de estados, Distrito Federal e municípios. Vai substituir o ICMS e o ISS.'],
+  cbs:['Contribuição Social sobre Bens e Serviços','Tributo federal criado pela Reforma Tributária do consumo. Vai substituir o PIS e a Cofins.'],
+  'imposto seletivo':['Imposto Seletivo (IS)','Tributo federal da Reforma Tributária que incide sobre bens e serviços prejudiciais à saúde ou ao meio ambiente, como cigarros e bebidas alcoólicas. Apelidado de "imposto do pecado".'],
+  cgibs:['Comitê Gestor do IBS (CGIBS)','Órgão formado por estados, Distrito Federal e municípios que administra em conjunto o IBS: arrecadação, distribuição e regulamentação.'],
+  icms:['Imposto sobre Circulação de Mercadorias e Serviços','Imposto estadual sobre a venda de mercadorias, o transporte interestadual e intermunicipal e a comunicação. Será extinto aos poucos e substituído pelo IBS.'],
+  iss:['Imposto Sobre Serviços','Imposto municipal sobre a prestação de serviços. Será extinto aos poucos e substituído pelo IBS.'],
+  ipi:['Imposto sobre Produtos Industrializados','Imposto federal sobre produtos industrializados.'],
+  pis:['Programa de Integração Social','Contribuição federal sobre o faturamento das empresas, cobrada junto com a Cofins. Será substituída pela CBS.'],
+  cofins:['Contribuição para o Financiamento da Seguridade Social','Contribuição federal sobre o faturamento das empresas. Será substituída pela CBS.'],
+  irpj:['Imposto de Renda da Pessoa Jurídica','Imposto federal sobre o lucro das empresas.'],
+  irpf:['Imposto de Renda da Pessoa Física','Imposto federal sobre a renda das pessoas físicas.'],
+  csll:['Contribuição Social sobre o Lucro Líquido','Contribuição federal sobre o lucro das empresas, calculada de forma parecida com o IRPJ.'],
+  itcmd:['Imposto sobre Transmissão Causa Mortis e Doação','Imposto estadual cobrado sobre heranças e doações.'],
+  itbi:['Imposto sobre Transmissão de Bens Imóveis','Imposto municipal cobrado na compra e venda de imóveis.'],
+  iptu:['Imposto Predial e Territorial Urbano','Imposto municipal anual sobre imóveis urbanos.'],
+  ipva:['Imposto sobre a Propriedade de Veículos Automotores','Imposto estadual anual sobre a propriedade de veículos.'],
+  cide:['Contribuição de Intervenção no Domínio Econômico','Contribuição federal usada para intervir em um setor da economia, como a Cide-Combustíveis.'],
+  carf:['Conselho Administrativo de Recursos Fiscais','Órgão do Ministério da Fazenda que julga, na esfera administrativa, os recursos contra autuações de tributos federais.'],
+  pgfn:['Procuradoria-Geral da Fazenda Nacional','Órgão que representa a União na cobrança da dívida ativa e nas ações judiciais tributárias.'],
+  rfb:['Receita Federal do Brasil','Órgão que administra, fiscaliza e arrecada os tributos federais.'],
+  stf:['Supremo Tribunal Federal','Tribunal que dá a última palavra sobre a Constituição. Em matéria tributária, decide temas de repercussão geral e ações de controle de constitucionalidade.'],
+  stj:['Superior Tribunal de Justiça','Tribunal que uniformiza a interpretação das leis federais, inclusive tributárias, por meio de recursos repetitivos.'],
+  lc:['Lei Complementar','Lei que exige maioria absoluta para aprovação. A Constituição reserva a ela temas como normas gerais de Direito Tributário.'],
+  ec:['Emenda Constitucional','Alteração do texto da Constituição. A Reforma Tributária do consumo foi feita pela EC 132/2023.'],
+  mp:['Medida Provisória','Ato do Presidente da República com força de lei, que precisa ser votado pelo Congresso para continuar valendo.'],
+  plp:['Projeto de Lei Complementar','Proposta, em tramitação no Congresso, de uma futura lei complementar.'],
+  pec:['Proposta de Emenda à Constituição','Proposta, em tramitação no Congresso, de alteração do texto da Constituição.'],
+  pl:['Projeto de Lei','Proposta, em tramitação no Congresso, de uma futura lei ordinária.'],
+  adi:['Ação Direta de Inconstitucionalidade','Ação no STF que pede que uma lei seja declarada contrária à Constituição.'],
+  adc:['Ação Declaratória de Constitucionalidade','Ação no STF que pede que uma lei seja confirmada como compatível com a Constituição.'],
+  adpf:['Arguição de Descumprimento de Preceito Fundamental','Ação no STF contra atos do poder público que violem preceitos fundamentais da Constituição.'],
+  re:['Recurso Extraordinário','Recurso ao STF contra decisão que contraria a Constituição.'],
+  resp:['Recurso Especial','Recurso ao STJ contra decisão que contraria lei federal.'],
+  'split payment':['Split payment (pagamento dividido)','Forma de recolhimento prevista na Reforma Tributária em que o IBS e a CBS são separados e enviados ao Fisco no momento do pagamento da compra.'],
+  cashback:['Cashback tributário','Devolução de parte do IBS e da CBS a famílias de baixa renda, prevista na Reforma Tributária.'],
+  'lucro presumido':['Lucro presumido','Regime em que o IRPJ e a CSLL são calculados sobre um percentual do faturamento fixado em lei, em vez do lucro efetivamente apurado.'],
+  'simples nacional':['Simples Nacional','Regime de pagamento unificado de tributos para micro e pequenas empresas.'],
+  'devedor contumaz':['Devedor contumaz','Contribuinte que deixa de pagar tributos de forma reiterada e injustificada, como estratégia de negócio.'],
+};
+const glossDe = q => { const k = norm(q).replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim(); return GLOSS[k] ? [k, ...GLOSS[k]] : null; };
+
+/* estado da busca na URL: #busca?q=...&tipo=n&per=30 ... (dá para salvar e compartilhar) */
+const FILTROS = ['tipo','per','de','ate','ed','fonte','rev','ano','canal','ord','rep','ia','exato','inst'];
+function lerEstado(){
+  const h = location.hash.slice(1), i = h.indexOf('?'), u = new URLSearchParams(i < 0 ? '' : h.slice(i + 1)), e = {q: u.get('q') || ultimaBusca || ''};
+  FILTROS.forEach(k => e[k] = u.get(k) || '');
+  e.tipo = e.tipo || 'tudo'; e.ord = e.ord || 'rel';
+  return e;
+}
+const hashBusca = e => '#busca?' + new URLSearchParams(Object.entries(e).filter(([k,v]) => v && !(k === 'tipo' && v === 'tudo') && !(k === 'ord' && v === 'rel'))).toString();
+function irBusca(q){ q = String(q).trim(); if (!q) return; ultimaBusca = q; qIn.value = q; sug.hidden = true; guardarRecente(q); location.hash = hashBusca({q}); }
+
+/* buscas recentes (só no navegador de quem usa) */
+const recentes = () => { try { return JSON.parse(localStorage.getItem('rt_buscas') || '[]'); } catch(_) { return []; } };
+function guardarRecente(q){ try { localStorage.setItem('rt_buscas', JSON.stringify([q, ...recentes().filter(x => x !== q)].slice(0, 8))); } catch(_) {} }
+
+/* operadores: "frase exata", -palavra para excluir, OU entre alternativas */
+function lerConsulta(q){
+  const frases = [], excl = [];
+  let r = String(q).replace(/"([^"]+)"/g, (_, f) => { frases.push(norm(f).trim()); return ' ' + f + ' '; });
+  r = r.replace(/(^|\s)-([^\s]+)/g, (_, a, w) => { excl.push(...toks(w)); return ' '; });
+  const alternativas = r.split(/\s+OU\s+/).map(x => x.trim()).filter(Boolean);
+  return {frases, excl, alternativas: alternativas.length ? alternativas : [''], termos: toks(r.replace(/\s+OU\s+/g, ' '))};
+}
+function buscarAvancado(q){
+  const c = lerConsulta(q);
+  const mapa = new Map();
+  for (const alt of c.alternativas){
+    const lista = alt ? buscarTudo(alt) : [];
+    lista.forEach(r => { const k = r.tipo + (r.obj.id || r.obj.url); if (!mapa.has(k) || mapa.get(k).s < r.s) mapa.set(k, r); });
+  }
+  let res = [...mapa.values()];
+  if (!c.alternativas[0] && c.frases.length) res = indice().map(d => ({...d, s:1, todos:true}));
+  const texto = r => r.t + ' ' + r.c + ' ' + r.b;
+  if (c.frases.length) res = res.filter(r => c.frases.every(f => texto(r).includes(f))).map(r => ({...r, s: r.s + 8}));
+  if (c.excl.length) res = res.filter(r => !c.excl.some(w => new RegExp('\\b' + raiz(w)).test(texto(r))));
+  return {res: res.sort((a,b) => b.s - a.s), c};
+}
+
+/* "você quis dizer": corrige erro de digitação comparando com as palavras do site */
+let VOCAB = null;
+function vocab(){
+  if (VOCAB) return VOCAB;
+  VOCAB = new Map();
+  indice().forEach(d => (d.t + ' ' + d.c).split(/[^a-z0-9]+/).forEach(w => { if (w.length > 3 && !/^\d+$/.test(w)) VOCAB.set(w, (VOCAB.get(w) || 0) + 1); }));
+  Object.keys(GLOSS).forEach(k => VOCAB.set(k, (VOCAB.get(k) || 0) + 50));
+  return VOCAB;
+}
+function distancia(a, b){
+  if (Math.abs(a.length - b.length) > 2) return 9;
+  const m = [Array.from({length: b.length + 1}, (_, i) => i)];
+  for (let i = 1; i <= a.length; i++){
+    m[i] = [i];
+    for (let j = 1; j <= b.length; j++){
+      m[i][j] = Math.min(m[i-1][j] + 1, m[i][j-1] + 1, m[i-1][j-1] + (a[i-1] === b[j-1] ? 0 : 1));
+      if (i > 1 && j > 1 && a[i-1] === b[j-2] && a[i-2] === b[j-1]) m[i][j] = Math.min(m[i][j], m[i-2][j-2] + 1);   // letras trocadas
+    }
+  }
+  return m[a.length][b.length];
+}
+function quisDizer(q){
+  const v = vocab(); let mudou = false;
+  const saida = toks(q).map(w => {
+    if (w.length < 4 || /\d/.test(w) || v.has(w)) return w;
+    let melhor = null;
+    v.forEach((n, x) => { const d = distancia(w, x); if (d <= (w.length > 7 ? 2 : 1) && (!melhor || d < melhor.d || (d === melhor.d && n > melhor.n))) melhor = {x, d, n}; });
+    if (melhor){ mudou = true; return melhor.x; }
+    return w;
+  });
+  return mudou ? saida.join(' ') : null;
+}
+
+/* dados de cada resultado, para filtrar e ordenar */
+function dataRes(r){ return r.tipo === 'a' ? new Date((r.obj.data || '2000-01-01') + 'T12:00:00') : dt(r.tipo === 'v' ? r.obj.data : r.obj.atualizada); }
+const PERIODOS = [['', 'Qualquer data'], ['7', 'Últimos 7 dias'], ['30', 'Últimos 30 dias'], ['365', 'Últimos 12 meses']];
+function passa(r, e, ignorar){
+  const d = dataRes(r);
+  if (ignorar !== 'per'){
+    if (e.per && (Date.now() - d) / 864e5 > +e.per) return false;
+    if (e.de && d < new Date(e.de + 'T00:00:00')) return false;
+    if (e.ate && d > new Date(e.ate + 'T23:59:59')) return false;
+  }
+  const o = r.obj;
+  if (r.tipo === 'n'){
+    if (ignorar !== 'ed' && e.ed && !(ED.find(x => x[0] === e.ed) || [0,0,() => true])[2](o)) return false;
+    if (ignorar !== 'fonte' && e.fonte && !fontesDe(o).includes(e.fonte)) return false;
+    if (e.rep && o.n_fontes < 2) return false;
+    if (e.ia && !o.resumo_ia) return false;
+  } else if (e.ed || e.fonte || e.rep) return false;
+  if (r.tipo === 'a'){
+    if (ignorar !== 'rev' && e.rev && o.revista !== e.rev) return false;
+    if (ignorar !== 'ano' && e.ano && (o.data || '').slice(0,4) !== e.ano) return false;
+    if (e.ia && !o.ia) return false;
+  } else if (e.rev || e.ano) return false;
+  if (r.tipo === 'v'){
+    if (ignorar !== 'canal' && e.canal && o.fonte !== e.canal) return false;
+    if (e.ia) return false;
+  } else if (e.canal) return false;
   return true;
 }
-function card(p){
-  const fs = fontesDe(p), cit = citPrincipal(p);
-  return `<article class="card"><div class="dentro">
-    <div class="cab">${tagsHtml(p)}<time>${data(dt(p.atualizada))}</time></div>
-    <div class="miolo">${cit ? `<span class="cit">${esc(cit)}</span>` : `<span class="ed">${esc(p.editoria)}</span>`}<span class="pe"><span class="nf">${nfTxt(p.n_fontes)}</span>${p.reforma?'<span class="rf">Reforma tributária</span>':''}</span></div>
-    <h3><a href="${esc(link(p))}" target="_blank" rel="noopener">${esc(p.titulo)}</a></h3>
-    <p>${esc(p.resumo)}</p>
-    <div class="fontes"><span>${esc(fs.slice(0,2).join(' · '))}${fs.length>2?' +'+(fs.length-2):''}</span>${p.tipo!=='video'&&videosDe(p).length?`<a class="lnk" style="color:var(--vin);font-weight:700" href="${esc(videosDe(p)[0].url)}" target="_blank" rel="noopener">▶ Em vídeo</a>`:''}${p.itens.length>1||dossiesDe(p).length?`<button class="lnk" data-pauta="${p.id}">${p.itens.length>1?'Ver as '+p.itens.length+' matérias':'Ver dossiê'}</button>`:''}</div>
-    <a class="seta" href="${esc(link(p))}" target="_blank" rel="noopener">Leia na íntegra</a>
-  </div></article>`;
-}
-function render(){
-  abas.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.ed === st.ed));
-  try { localStorage.setItem('radar2', JSON.stringify({fonte:st.fonte,tipo:st.tipo,multi:st.multi})); } catch(e){}
-  document.getElementById('tituloLista').textContent = st.ed === 'Todas' ? (st.tipo==='artigo'?'Artigos e análises':st.tipo==='video'?'Vídeos por assunto':'Últimas notícias') : st.ed;
-  const ps = D.pautas.filter(passa).sort((a,b) => dt(b.atualizada) - dt(a.atualizada));
-  const g = document.getElementById('grade');
-  g.innerHTML = ps.length ? ps.slice(0, st.n).map(card).join('') : !D.pautas.length ? `<p class="vazio">Ainda não há notícias coletadas. A coleta automática roda a cada 2 horas.</p>` : `<p class="vazio">Nenhuma notícia com esses filtros.<button id="limpar">Limpar filtros</button></p>`;
-  document.getElementById('vermais').hidden = ps.length <= st.n;
-}
-function limpar(){ Object.assign(st,{ed:'Todas',q:'',fonte:'',tipo:'',multi:false,n:6}); busca.value=''; fSel.value=''; tSel.value=''; mChk.checked=false; render(); }
+function contar(lista, chave){ const c = {}; lista.forEach(r => [].concat(chave(r)).forEach(k => { if (k) c[k] = (c[k] || 0) + 1; })); return Object.entries(c).sort((a,b) => b[1] - a[1]); }
 
-/* ---------- vídeos ---------- */
-const VIDS = D.pautas.flatMap(p => videosDe(p).map(v => ({...v, pauta:p}))).sort((a,b) => dt(b.data) - dt(a.data));
-let nv = 6;
-function renderVideos(){
-  document.getElementById('secVideos').hidden = !VIDS.length;
-  document.getElementById('vgrade').innerHTML = VIDS.slice(0, nv).map(v => { const id = ytId(v.url), p = v.pauta, temNoticia = p.tipo !== 'video';
-    return `<article class="vid">
-      <a class="thumb" href="${esc(v.url)}" target="_blank" rel="noopener" aria-label="Assistir: ${esc(v.titulo)}"><span class="alt">${esc(v.fonte)}</span>${id?`<img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">`:''}<span class="play"></span></a>
-      <div class="cab"><span class="tag yt">${esc(v.fonte)}</span><time>${data(dt(v.data))}</time></div>
-      <h3><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.titulo)}</a></h3>
-      ${temNoticia?`<p class="rel">Notícia relacionada: <button data-pauta="${p.id}">${esc(p.titulo)}</button></p>`:''}
-      <a class="seta" href="${esc(v.url)}" target="_blank" rel="noopener">Assistir no YouTube</a></article>`; }).join('');
-  document.getElementById('vmais').hidden = VIDS.length <= nv;
-}
-renderVideos();
+let nBusca = 20;
+function paginaBusca(){
+  const e = lerEstado(), q = e.q;
+  if (q) { ultimaBusca = q; qIn.value = q; }
+  if (!q.trim()){ V.innerHTML = `<p class="trilha"><a href="#inicio">Início</a> › Busca</p><h1 class="pg-tit">Busca</h1><p class="vazio">Digite o que procura na caixa de busca acima.</p>${ajudaBusca(true)}`; return; }
+  V.innerHTML = `<p class="trilha"><a href="#inicio">Início</a> › Busca</p><h1 class="pg-tit">Resultados para “${esc(q)}”</h1><p class="trilha">Procurando em notícias, artigos e vídeos…</p>`;
+  Promise.all([carregarArtigos(), carregarHistorico()]).then(() => {
+    const t0 = performance.now();
+    INST_BUSCA = true;
+    let {res: base, c} = buscarAvancado(q);
+    let corrigida = null;
+    if (!e.exato && !base.some(r => r.todos)){                 // nenhum texto tem todas as palavras: tenta corrigir a digitação
+      const qd = quisDizer(q);
+      if (qd){ const r2 = buscarAvancado(qd); if (r2.res.some(r => r.todos)){ corrigida = qd; base = r2.res; c = r2.c; } }
+    }
+    const nq = c.alternativas.length === 1 ? normaDaBusca(c.alternativas[0]) : null;
+    let res = base;
+    if (nq){                                        // tudo o que cita a norma, mesmo sem a palavra no texto
+      const ci = citamNorma(nq.chave), vistos = new Set(res.map(r => r.tipo + (r.obj.id || r.obj.url)));
+      const extra = [...ci.ns.map(p => ({tipo:'n', obj:p, s:5})), ...ci.as.map(a => ({tipo:'a', obj:a, s:5})), ...ci.vs.map(v => ({tipo:'v', obj:v, s:5}))]
+        .filter(r => { const k = r.tipo + (r.obj.id || r.obj.url); if (vistos.has(k)) return false; vistos.add(k); return true; });
+      const cita = new Set([...ci.ns.map(p => 'n' + p.id), ...ci.as.map(a => 'a' + a.id)]);
+      res = [...res.map(r => cita.has(r.tipo + r.obj.id) ? {...r, s: r.s + 20} : r), ...extra].sort((a,b) => b.s - a.s);
+    }
+    INST_BUSCA = false;
+    const ehInst = r => r.tipo === 'a' && r.obj.institucional, nInst = res.filter(ehInst).length;
+    res = e.inst ? res.filter(ehInst) : res.filter(r => !ehInst(r));
+    const tema = nq ? null : temaDaBusca(c.alternativas[0] || q, res), gl = glossDe(q);
+    const termos = c.termos;
+    // filtros: cada grupo conta os resultados como se ele próprio não estivesse aplicado
+    const doTipo = (r, ign) => (e.tipo === 'tudo' || r.tipo === e.tipo) && passa(r, e, ign);
+    const final = res.filter(r => doTipo(r));
+    if (e.ord === 'rec') final.sort((a,b) => dataRes(b) - dataRes(a));
+    if (e.ord === 'ant') final.sort((a,b) => dataRes(a) - dataRes(b));
+    if (e.ord === 'fontes') final.sort((a,b) => (b.obj.n_fontes || 0) - (a.obj.n_fontes || 0) || b.s - a.s);
+    const porTipo = k => res.filter(r => r.tipo === k && passa(r, e)).length;
+    const cont = {n: porTipo('n'), a: porTipo('a'), v: porTipo('v')};
+    const ms = Math.max(1, Math.round(performance.now() - t0));
+    const quis = !corrigida && res.length < 3 ? quisDizer(q) : null;
 
-/* ---------- dossiês ---------- */
-const intervalo = ps => `${data(dt(ps[0].data))} a ${data(dt(ps[ps.length-1].atualizada))}`;
-document.getElementById('doss').innerHTML = D.dossies.map(x => { const ps = x.pautas.map(i => porId[i]).filter(Boolean).sort((a,b) => dt(a.data)-dt(b.data));
-  return `<article class="dos"><span class="tipo">Dossiê · ${ps.length} pautas</span><h3>${esc(x.rotulo)}</h3><span class="per">${intervalo(ps)}</span>
-    <ol>${ps.slice(-3).map(p => `<li><time>${data(dt(p.data))}</time>${esc(p.titulo)}</li>`).join('')}</ol>
-    <button class="seta" data-dos="${esc(x.chave)}">Ver linha do tempo</button></article>`; }).join('');
-if (!D.dossies.length) document.getElementById('secDossies').hidden = true;
+    const facEd = contar(res.filter(r => r.tipo === 'n' && passa(r, e, 'ed')), r => ED.filter(x => x[2](r.obj)).map(x => x[0]));
+    const facFonte = contar(res.filter(r => r.tipo === 'n' && passa(r, e, 'fonte')), r => fontesDe(r.obj));
+    const facRev = contar(res.filter(r => r.tipo === 'a' && passa(r, e, 'rev')), r => r.obj.revista);
+    const facAno = contar(res.filter(r => r.tipo === 'a' && passa(r, e, 'ano')), r => (r.obj.data || '').slice(0,4)).sort((a,b) => b[0].localeCompare(a[0]));
+    const facCanal = contar(res.filter(r => r.tipo === 'v' && passa(r, e, 'canal')), r => r.obj.fonte);
+    const ativos = [];
+    const rotPer = (PERIODOS.find(x => x[0] === e.per) || [])[1];
+    if (e.per) ativos.push(['per', rotPer]);
+    if (e.de || e.ate) ativos.push(['de', `${e.de ? 'de ' + e.de.split('-').reverse().join('/') : ''} ${e.ate ? 'até ' + e.ate.split('-').reverse().join('/') : ''}`.trim()]);
+    if (e.ed) ativos.push(['ed', (ED.find(x => x[0] === e.ed) || [,e.ed])[1]]);
+    if (e.fonte) ativos.push(['fonte', e.fonte]);
+    if (e.rev) ativos.push(['rev', e.rev]);
+    if (e.ano) ativos.push(['ano', 'Ano ' + e.ano]);
+    if (e.canal) ativos.push(['canal', e.canal]);
+    if (e.rep) ativos.push(['rep', 'Repercutidas']);
+    if (e.ia) ativos.push(['ia', 'Com resumo de IA']);
+    if (e.inst) ativos.push(['inst', 'Textos institucionais']);
 
-/* ---------- painel lateral: fontes de uma pauta / dossiê ---------- */
-const pc = document.getElementById('painelConteudo');
-function painelPauta(p){
-  const ds = dossiesDe(p);
-  pc.innerHTML = `<div class="cab" style="margin-bottom:18px">${tagsLead(p)}</div><h3>${esc(p.titulo)}</h3><p class="sub">${nfTxt(p.n_fontes)} · ${intervalo([p])}</p>
-    <ul class="lin">${p.itens.map(i => `<li><time>${data(dt(i.data))}</time><a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.titulo)}</a><small>${esc(i.fonte)}${i.categoria==='analise'?' · análise':i.categoria==='oficial'?' · fonte oficial':i.categoria==='video'?' · vídeo no YouTube':''}</small></li>`).join('')}</ul>
-    ${ds.map(x => `<button class="seta" style="background:none;border:0;cursor:pointer" data-dos="${esc(x.chave)}">Dossiê ${esc(x.rotulo)}</button>`).join('')}`;
-  abrir(gPainel);
-}
-function painelDossie(ch){
-  const x = D.dossies.find(d => d.chave === ch); if (!x) return;
-  const ps = x.pautas.map(i => porId[i]).filter(Boolean).sort((a,b) => dt(a.data)-dt(b.data));
-  pc.innerHTML = `<span class="tag" style="margin-bottom:18px">Dossiê</span><h3>${esc(x.rotulo)}</h3><p class="sub">${ps.length} pautas · ${intervalo(ps)}</p>
-    <ul class="lin">${ps.map(p => `<li><time>${data(dt(p.data))}</time><a href="${esc(link(p))}" target="_blank" rel="noopener">${esc(p.titulo)}</a><small>${esc(p.editoria)} · ${esc(fontesDe(p).join(', '))}</small></li>`).join('')}</ul><div id="doutrina"></div>`;
-  abrir(gPainel);
-  carregarArtigos().then(arts => { const rel = arts.filter(a => (a.chaves||[]).includes(ch)); const el = document.getElementById('doutrina');
-    if (el && rel.length) el.innerHTML = `<h4>Doutrina relacionada</h4><ul class="lin">${rel.map(a => `<li><time>${esc(a.revista)} · ${esc(a.edicao)}</time><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.titulo)}</a><small>${esc(a.autores.map(autor).join(', '))}</small></li>`).join('')}</ul>`; });
-}
+    // relacionadas: normas, temas e palavras-chave que mais aparecem junto nos primeiros resultados
+    const qn = norm(q), relac = {};
+    final.slice(0, 40).forEach(r => {
+      (r.tipo === 'a' ? (r.obj.chaves || []) : chavesDe(r.obj)).forEach(ch => { if (NORMAS[ch] && !qn.includes(norm(NORMAS[ch].rotulo).split('/')[0])) relac[NORMAS[ch].rotulo] = (relac[NORMAS[ch].rotulo] || 0) + 2; });
+      if (r.tipo === 'n') temasDe(r.obj).forEach(t => { if (t.temNome && !qn.includes(norm(t.nome))) relac[t.nome] = (relac[t.nome] || 0) + 3; });
+      if (r.tipo === 'a') r.obj.palavras.slice(0, 4).forEach(k => { if (!qn.includes(norm(k)) && !norm(k).includes(qn)) relac[k] = (relac[k] || 0) + 1; });
+    });
+    const vistosRel = new Set([norm(q).trim()]);
+    const relacionadas = Object.entries(relac).filter(x => x[1] >= 2).sort((a,b) => b[1] - a[1]).map(x => x[0])
+      .filter(x => { const k = norm(x).trim(); if (vistosRel.has(k)) return false; vistosRel.add(k); return true; }).slice(0, 8);
 
-/* ---------- artigos ---------- */
-const AE = document.getElementById('artigosDados').textContent.trim();
-let ART = AE.startsWith('[') ? JSON.parse(AE) : null, artPromessa = null;
-function carregarArtigos(){
-  if (ART) return Promise.resolve(ART);
-  return artPromessa = artPromessa || fetch('artigos.json').then(r => r.json()).then(a => ART = a).catch(() => ART = []);
-}
-const autor = a => { const [sob, nome] = String(a).split(/,\s*/); return nome ? nome + ' ' + sob : sob; };
-const sa = {q:'', rev:'', ano:'', n:9};
-const artBusca = document.getElementById('artBusca'), artRev = document.getElementById('artRev'), artAno = document.getElementById('artAno');
-let selPronto = false;
-function cardArtigo(a){
-  return `<article class="card"><div class="dentro">
-    <div class="cab"><span class="tag">Doutrina</span><time>${a.data ? data(new Date(a.data + 'T12:00:00')) : ''}</time></div>
-    <div class="miolo rev"><span class="sig">${esc(a.revista)}</span><span class="ed">${esc(a.edicao)}${a.paginas ? ' · pp. ' + esc(a.paginas) : ''}</span></div>
-    <h3><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.titulo)}</a></h3>
-    ${a.autores.length ? `<p class="autores">${esc(a.autores.map(autor).join(', '))}</p>` : ''}
-    ${a.resumo ? `<p>${esc(a.resumo)}</p>` : ''}
-    ${a.palavras.length ? `<div class="kws">${a.palavras.slice(0,5).map(k => `<button class="kw" data-kw="${esc(k)}">${esc(k)}</button>`).join('')}</div>` : ''}
-    <a class="seta" href="${esc(a.url)}" target="_blank" rel="noopener">Ler na revista</a>
-  </div></article>`;
-}
-function renderArtigos(){
-  const arts = ART || [];
-  if (!selPronto && arts.length){
-    [...new Set(arts.map(a => a.revista))].forEach(r => artRev.add(new Option(r, r)));
-    [...new Set(arts.map(a => (a.data||'').slice(0,4)).filter(Boolean))].sort().reverse().forEach(y => artAno.add(new Option(y, y)));
-    selPronto = true;
-  }
-  const q = norm(sa.q).split(/\s+/).filter(Boolean);
-  const fs = arts.filter(a => (!sa.rev || a.revista === sa.rev) && (!sa.ano || (a.data||'').startsWith(sa.ano)) &&
-    (!q.length || (t => q.every(w => t.includes(w)))(norm([a.titulo, a.resumo, a.autores.map(autor).join(' '), a.palavras.join(' '), a.citacoes.join(' ')].join(' ')))));
-  document.getElementById('artCont').textContent = arts.length ? `${fs.length} de ${arts.length} artigos · ${[...new Set(arts.map(a => a.revista))].join(' e ')}` : 'Nenhum artigo coletado ainda.';
-  document.getElementById('artGrade').innerHTML = fs.length ? fs.slice(0, sa.n).map(cardArtigo).join('') : (arts.length ? `<p class="vazio">Nenhum artigo com esses filtros.<button id="limparArt">Limpar filtros</button></p>` : '');
-  document.getElementById('artMais').hidden = fs.length <= sa.n;
-}
-artBusca.addEventListener('input', () => { sa.q = artBusca.value.trim(); sa.n = 9; renderArtigos(); });
-artRev.addEventListener('change', () => { sa.rev = artRev.value; sa.n = 9; renderArtigos(); });
-artAno.addEventListener('change', () => { sa.ano = artAno.value; sa.n = 9; renderArtigos(); });
+    // linha do tempo dos resultados (por mês, ou por ano quando o período é longo)
+    const datas = res.filter(r => (e.tipo === 'tudo' || r.tipo === e.tipo) && passa(r, e, 'per')).map(dataRes);
+    let tempo = '';
+    if (datas.length >= 3){
+      const min = Math.min(...datas), max = Math.max(...datas), porAno = (max - min) / 864e5 > 540;
+      const chave = d => porAno ? String(d.getFullYear()) : d.toISOString().slice(0, 7);
+      const grupos = {}; datas.forEach(d => grupos[chave(d)] = (grupos[chave(d)] || 0) + 1);
+      const ks = Object.keys(grupos).sort().slice(-12), top = Math.max(...ks.map(k => grupos[k]));
+      const MES = ['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+      const rot = k => porAno ? k : MES[+k.slice(5) - 1] + '/' + k.slice(2, 4);
+      const faixa = k => porAno ? [k + '-01-01', k + '-12-31'] : [k + '-01', k + '-' + String(new Date(+k.slice(0,4), +k.slice(5), 0).getDate()).padStart(2, '0')];
+      tempo = `<section class="fbloco"><h3>Quando foi publicado</h3><div class="tempo" role="list">${ks.map(k => { const [a, b] = faixa(k); const on = e.de === a && e.ate === b;
+        return `<button role="listitem" class="${on ? 'on' : ''}" data-faixa="${a}|${b}" title="${rot(k)}: ${grupos[k]} resultado(s)"><i style="height:${Math.max(6, Math.round(Math.sqrt(grupos[k] / top) * 56))}px"></i><span>${porAno ? "'" + k.slice(2) : rot(k).split('/')[0]}</span></button>`; }).join('')}</div>
+        <p class="fdica">${porAno ? 'Últimos 12 anos com publicação' : 'Por mês'}. Toque numa barra para ver só aquele ${porAno ? 'ano' : 'mês'}.</p></section>`;
+    }
 
-/* ---------- guias: notícias x artigos ---------- */
-const heroTit = document.getElementById('heroTit'), heroTxt = document.getElementById('heroTxt'), txtNot = heroTxt.textContent;
-function vista(){
-  const art = location.hash === '#artigos';
-  document.querySelectorAll('.v-not').forEach(e => e.hidden = art || (e.id === 'secDestaque' && !L) || (e.id === 'secVideos' && !VIDS.length) || (e.id === 'secDossies' && !D.dossies.length));
-  document.getElementById('artigos').hidden = !art;
-  abas.hidden = art;
-  heroTit.textContent = art ? 'Artigos e Doutrina' : 'Notícias Tributárias';
-  heroTxt.textContent = art ? 'Artigos científicos das revistas do IBDT, a Revista Direito Tributário Atual (RDTA) e a Revista de Direito Tributário Internacional Atual (RDTI-Atual), com busca por tema, autor e palavra-chave. Cada artigo leva à página da revista, onde está o texto completo.' : txtNot;
-  document.getElementById('marcaSub').textContent = art ? 'artigos' : 'notícias';
-  document.querySelectorAll('.vistas a').forEach(a => a.classList.toggle('on', a.dataset.v === (art ? 'artigos' : location.hash === '#secVideos' ? 'videos' : 'noticias')));
-  if (art){ scrollTo(0, 0); carregarArtigos().then(renderArtigos); }
+    const grupoLista = (tit, chave, itens, rotulo = x => x) => itens.length ? `<section class="fbloco"><h3>${tit}</h3><ul class="flista">${itens.slice(0, 8).map(([k, n]) =>
+      `<li><button data-f="${chave}" data-v="${esc(k)}" class="${e[chave] === k ? 'on' : ''}"><span>${esc(rotulo(k))}</span><small>${n}</small></button></li>`).join('')}</ul></section>` : '';
+    const filtrosHtml = `
+      <section class="fbloco"><h3>Ordenar por</h3><select id="ord" aria-label="Ordenar resultados">
+        ${[['rel','Mais relevantes'],['rec','Mais recentes'],['ant','Mais antigos'],['fontes','Mais fontes noticiaram']].map(([k,r]) => `<option value="${k}"${e.ord === k ? ' selected' : ''}>${r}</option>`).join('')}</select></section>
+      <section class="fbloco"><h3>Período</h3><ul class="flista">${PERIODOS.map(([k,r]) => `<li><button data-f="per" data-v="${k}" class="${(e.per || '') === k && !e.de && !e.ate ? 'on' : ''}"><span>${r}</span></button></li>`).join('')}</ul>
+        <div class="datas"><label>De<input type="date" id="fDe" value="${esc(e.de)}"></label><label>Até<input type="date" id="fAte" value="${esc(e.ate)}"></label></div></section>
+      ${tempo}
+      ${e.tipo === 'tudo' || e.tipo === 'n' ? `<section class="fbloco"><h3>Mostrar só</h3><label class="ck"><input type="checkbox" data-ck="rep"${e.rep ? ' checked' : ''}> Notícias com 2 ou mais fontes</label><label class="ck"><input type="checkbox" data-ck="ia"${e.ia ? ' checked' : ''}> Com resumo de IA</label></section>` : ''}
+      ${e.tipo === 'tudo' || e.tipo === 'n' ? grupoLista('Editoria', 'ed', facEd, k => (ED.find(x => x[0] === k) || [,k])[1]) + grupoLista('Fonte', 'fonte', facFonte) : ''}
+      ${e.tipo === 'tudo' || e.tipo === 'a' ? grupoLista('Revista', 'rev', facRev, k => REV[k] || k) + grupoLista('Ano do artigo', 'ano', facAno) : ''}
+      ${e.tipo === 'tudo' || e.tipo === 'v' ? grupoLista('Canal', 'canal', facCanal) : ''}
+      ${nInst || e.inst ? `<section class="fbloco"><h3>Revistas: outros textos</h3><label class="ck"><input type="checkbox" data-ck="inst"${e.inst ? ' checked' : ''}> Ver só textos institucionais (${nInst}): discursos, homenagens e notas</label></section>` : ''}`;
+
+    let topo = '';
+    if (nq) topo = normaCard(nq);
+    else if (tema) topo = fichaHtml(tema, true);
+    if (gl) topo += `<div class="gloss"><div class="kick">Glossário</div><h3>${esc(gl[0].length <= 6 ? gl[0].toUpperCase() + ' · ' : '')}${esc(gl[1])}</h3><p>${esc(gl[2])}</p></div>`;
+
+    V.innerHTML = `<p class="trilha"><a href="#inicio">Início</a> › Busca</p>
+      <h1 class="pg-tit">Resultados para “${esc(q)}”</h1>
+      <p class="bres">${final.length} ${final.length === 1 ? 'resultado' : 'resultados'} em ${ms} ms
+        <button class="lnk" id="copiarBusca">Copiar link desta busca</button></p>
+      ${corrigida ? `<p class="quis">Mostrando resultados para <b>${esc(corrigida)}</b>. <a href="${hashBusca({q, exato:'1'})}">Buscar exatamente “${esc(q)}”</a></p>` : ''}
+      ${quis ? `<p class="quis">Você quis dizer <a href="${hashBusca({q: quis})}">${esc(quis)}</a>?</p>` : ''}
+      <div class="bcols">
+        <aside class="bfiltros"><details id="detFiltros"${innerWidth > 980 ? ' open' : ''}><summary>Filtros${ativos.length ? ` <span class="nfi">${ativos.length}</span>` : ''}</summary>${filtrosHtml}</details>${ajudaBusca(false)}</aside>
+        <section>
+          ${topo}
+          <div class="abas">${[['tudo','Tudo',cont.n + cont.a + cont.v],['n','Notícias',cont.n],['a','Artigos',cont.a],['v','Vídeos',cont.v]].map(([k,r,n]) => `<button class="chip${e.tipo === k ? ' on' : ''}" data-tipo="${k}">${r} <small>${n}</small></button>`).join('')}</div>
+          ${ativos.length ? `<div class="ativos">${ativos.map(([k, r]) => `<button class="chip on" data-tirar="${k}">${esc(r)} <span aria-hidden="true">✕</span><span class="sr">remover filtro</span></button>`).join('')}<button class="lnk" data-tirar="*">Limpar filtros</button></div>` : ''}
+          <ul class="lista" id="lista"></ul><button class="mais" id="maisLista" hidden>Mais resultados</button>
+          ${final.length ? '' : `<div class="vazio"><p>Nada encontrado para “${esc(q)}”${ativos.length ? ' com esses filtros' : ''}.</p>
+            <ul class="dicas">${nInst && !e.inst ? `<li>Há ${nInst} ${nInst > 1 ? 'textos institucionais' : 'texto institucional'} das revistas (discursos, homenagens, notas) com essa busca: <a href="${hashBusca({...e, inst:'1'})}">ver</a>.</li>` : ''}${ativos.length ? '<li><button class="lnk" data-tirar="*">Tirar os filtros</button> e buscar de novo.</li>' : ''}
+            <li>Confira a grafia ou use menos palavras.</li><li>Busque pelo número da norma (ex.: <button class="lnk" data-busca="LC 214">LC 214</button>) ou pela sigla (ex.: <button class="lnk" data-busca="ITCMD">ITCMD</button>).</li>
+            <li>Veja os <a href="#temas">temas em acompanhamento</a>.</li></ul></div>`}
+          ${relacionadas.length ? `<section class="relac"><h3>Buscas relacionadas</h3><div class="kws" style="gap:8px">${relacionadas.map(x => `<button class="chip" data-busca="${esc(x)}">${esc(x)}</button>`).join('')}</div></section>` : ''}
+        </section>
+      </div>`;
+    const linha = r => r.tipo === 'n' ? itemPauta(r.obj, termos) : r.tipo === 'a' ? itemArtigo(r.obj, termos) : itemVideo(r.obj, termos);
+    const desenhar = () => { $('lista').innerHTML = final.slice(0, nBusca).map(linha).join(''); $('maisLista').hidden = final.length <= nBusca; };
+    desenhar(); $('maisLista').onclick = () => { nBusca += 20; desenhar(); };
+    const ir = mud => { nBusca = 20; location.hash = hashBusca({...e, ...mud}); };
+    V.querySelectorAll('[data-tipo]').forEach(b => b.onclick = () => ir({tipo: b.dataset.tipo, ed:'', fonte:'', rev:'', ano:'', canal:'', rep:'', ia:''}));
+    V.querySelectorAll('[data-f]').forEach(b => b.onclick = () => { const k = b.dataset.f, v = b.dataset.v; ir(k === 'per' ? {per: v, de:'', ate:''} : {[k]: e[k] === v ? '' : v}); });
+    V.querySelectorAll('[data-faixa]').forEach(b => b.onclick = () => { const [a, z] = b.dataset.faixa.split('|'); ir(e.de === a && e.ate === z ? {de:'', ate:''} : {de:a, ate:z, per:''}); });
+    V.querySelectorAll('[data-ck]').forEach(b => b.onchange = () => ir({[b.dataset.ck]: b.checked ? '1' : ''}));
+    V.querySelectorAll('[data-tirar]').forEach(b => b.onclick = () => { const k = b.dataset.tirar; ir(k === '*' ? Object.fromEntries(FILTROS.filter(x => x !== 'tipo' && x !== 'ord').map(x => [x, ''])) : k === 'de' ? {de:'', ate:''} : {[k]: ''}); });
+    $('ord').onchange = ev => ir({ord: ev.target.value});
+    $('fDe').onchange = ev => ir({de: ev.target.value, per:''});
+    $('fAte').onchange = ev => ir({ate: ev.target.value, per:''});
+    $('copiarBusca').onclick = ev => { const b = ev.target; try { navigator.clipboard.writeText(location.href).then(() => { b.textContent = 'Link copiado'; }, () => { b.textContent = 'Não foi possível copiar'; }); } catch(_) { b.textContent = 'Não foi possível copiar'; } };
+  });
 }
-addEventListener('hashchange', vista);
+function ajudaBusca(aberta){
+  return `<details class="ajuda"${aberta ? ' open' : ''}><summary>Como pesquisar</summary><ul>
+    <li><b>Palavras soltas</b> acham textos com todas elas: <code>ITCMD previdência</code></li>
+    <li><b>Aspas</b> para a frase exata: <code>"devedor contumaz"</code></li>
+    <li><b>Sinal de menos</b> para excluir: <code>ICMS -combustíveis</code></li>
+    <li><b>OU</b>, em maiúsculas, para alternativas: <code>ITBI OU ITCMD</code></li>
+    <li><b>Normas e processos</b> pelo número, com ou sem ponto: <code>LC 214</code>, <code>Tema 1.348</code>, <code>REsp 2091202</code></li>
+    <li><b>Siglas ou nome por extenso</b> dão no mesmo: <code>CBS</code> = <code>contribuição sobre bens e serviços</code></li>
+    <li><b>Acentos e maiúsculas</b> não fazem diferença.</li>
+    <li>Aperte <kbd>/</kbd> em qualquer página para ir direto à busca.</li></ul></details>`;
+}
+document.addEventListener('keydown', ev => { if (ev.key === '/' && !/^(input|textarea|select)$/i.test((ev.target.tagName || ''))){ ev.preventDefault(); qIn.focus(); } });
 
-/* ---------- eventos ---------- */
-document.addEventListener('click', e => {
-  const t = e.target.closest('[data-ed],[data-tipo],[data-sub],[data-pauta],[data-dos],[data-fechar],[data-kw],#limpar,#limparArt,#btnMais,#btnVmais,#btnArtMais,#gMenu a[href^="#"],#abrirMenu,#abrirBusca,#veu');
-  if (!t) return;
-  if (t.id === 'abrirMenu') return abrir(gMenu);
-  if (t.matches('#gMenu a[href^="#"]') && !t.dataset.ed && !t.dataset.tipo) return fechar();
-  if (t.id === 'abrirBusca'){ document.getElementById('filtros').scrollIntoView({behavior:'smooth'}); setTimeout(() => busca.focus(), 400); return; }
-  if (t.id === 'veu' || t.dataset.fechar !== undefined) return fechar();
-  if (t.dataset.sub){ const li = t.parentElement, ab = !li.classList.contains('aberto'); li.classList.toggle('aberto', ab); t.setAttribute('aria-expanded', ab); return; }
-  if (t.dataset.pauta) return painelPauta(porId[t.dataset.pauta]);
-  if (t.dataset.dos) return painelDossie(t.dataset.dos);
-  if (t.id === 'limpar') return limpar();
-  if (t.id === 'btnMais'){ st.n += 6; return render(); }
-  if (t.id === 'btnVmais'){ nv += 6; return renderVideos(); }
-  if (t.id === 'btnArtMais'){ sa.n += 9; return renderArtigos(); }
-  if (t.id === 'limparArt'){ Object.assign(sa,{q:'',rev:'',ano:'',n:9}); artBusca.value=''; artRev.value=''; artAno.value=''; return renderArtigos(); }
-  if (t.dataset.kw){ sa.q = t.dataset.kw; artBusca.value = sa.q; sa.n = 9; renderArtigos(); return document.getElementById('artigos').scrollIntoView({behavior:'smooth'}); }
-  if ((t.dataset.ed || t.dataset.tipo) && location.hash === '#artigos') history.replaceState(null, '', '#inicio'), vista();
-  if (t.dataset.ed || t.dataset.tipo){ st.ed = t.dataset.ed || 'Todas'; st.tipo = t.dataset.tipo || (t.dataset.ed ? st.tipo : ''); tSel.value = st.tipo; st.n = 6; render();
-    if (gMenu.classList.contains('on')){ e.preventDefault(); fechar(); document.getElementById('secNoticias').scrollIntoView({behavior:'smooth'}); } }
-});
-document.addEventListener('keydown', e => { if (e.key === 'Escape') fechar(); });
-busca.addEventListener('input', () => { st.q = busca.value.trim(); st.n = 6; render(); });
-fSel.addEventListener('change', () => { st.fonte = fSel.value; st.n = 6; render(); });
-tSel.addEventListener('change', () => { st.tipo = tSel.value; st.n = 6; render(); });
-mChk.addEventListener('change', () => { st.multi = mChk.checked; st.n = 6; render(); });
+/* ================= rotas ================= */
+function rotear(){
+  const h = (location.hash || '#inicio').slice(1);
+  nLista = 12;
+  sug.hidden = true;
+  if (h.startsWith('pauta-')) { marcarNav(''); paginaPauta(h.slice(6)); }
+  else if (h.startsWith('tema-')) { marcarNav('temas'); paginaTema(h.slice(5)); }
+  else if (h.startsWith('artigo-')) { marcarNav('artigos'); paginaArtigo(h.slice(7)); }
+  else if (h.startsWith('norma-')) { marcarNav(''); paginaNorma(h.slice(6)); }
+  else if (h.startsWith('ed-')) { marcarNav(h); paginaEditoria(h.slice(3)); }
+  else if (h === 'temas') { marcarNav(h); paginaTemas(); }
+  else if (h === 'artigos') { marcarNav(h); paginaArtigos(); }
+  else if (h === 'videos') { marcarNav(h); paginaVideos(); }
+  else if (h === 'busca' || h.startsWith('busca?')) { marcarNav(''); paginaBusca(); }
+  else { marcarNav('inicio'); paginaInicio(); }
+  if (!h.startsWith('busca')) nBusca = 20;
+  scrollTo(0, 0);
+}
+addEventListener('hashchange', rotear);
+document.addEventListener('click', e => { const k = e.target.closest('[data-busca]'); if (k){ e.preventDefault(); irBusca(k.dataset.busca); scrollTo(0, 0); } });
 
-document.getElementById('listaFontes').innerHTML = [...new Set(todas.flatMap(fontesDe))].sort().map(esc).join('<br>');
-vista();
-document.getElementById('atual').innerHTML = `Atualizado em ${data(dt(D.gerado_em))}<br>${D.pautas.length} pautas no site<br>Coleta automática a cada 2 horas`;
-render();
+$('listaFontes').innerHTML = [...new Set(todas.flatMap(p => p.itens.map(i => i.fonte)))].sort().map(esc).join('<br>') || 'Ainda sem fontes coletadas.';
+$('rodapeAtual').textContent = `Radar Tributário · atualizado em ${data(ger)} · coleta automática a cada 2 horas`;
+rotear();
+if ('requestIdleCallback' in window) requestIdleCallback(() => carregarArtigos()); else setTimeout(carregarArtigos, 1500);
 }
 {
   const t = document.getElementById('dados').textContent.trim();
   if (t.startsWith('{')) iniciar(JSON.parse(t));
   else fetch('noticias.json').then(r => r.json()).then(iniciar)
-    .catch(() => { document.getElementById('grade').textContent = 'Não foi possível carregar noticias.json.'; });
+    .catch(() => { document.getElementById('vista').textContent = 'Não foi possível carregar as notícias.'; });
 }
 </script>
 </body>

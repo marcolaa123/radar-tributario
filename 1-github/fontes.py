@@ -27,13 +27,21 @@ FONTES = [
         "peso": 5,
         "categoria": "imprensa",
         # o feed é geral; ficam só tributos e coberturas que o filtro de palavras aprovar
-        "so_secao": ["/tributos/", "/coberturas-especiais/", "/legislativo/", "/stf/", "/opiniao-e-analise/"],
+        "so_secao": ["/tributos/", "/tributos-e-empresas/", "/coberturas-especiais/", "/legislativo/", "/stf/", "/opiniao-e-analise/"],
+        "secoes_integrais": ["/tributos/", "/tributos-e-empresas/"],   # entram sem precisar do filtro de palavras
+        "secoes_analise": ["/opiniao-e-analise/"],                     # colunas e artigos de opinião: marcados como Análise
+        # mapas do site (sitemaps): histórico completo e notícias de outras seções
+        "sitemap_noticias": "https://sitemap.jota.info/sitemap-google-news.xml",
+        "sitemap_mensal": "https://sitemap.jota.info/posts/{ano}/sitemap-post-{mes}-{ano}.xml",
+        "historico_desde": "2023-01",
     },
     {
         "nome": "Migalhas",
         "tipo": "html",
         "url": "https://www.migalhas.com.br/quentes",
         "padrao": r"migalhas\.com\.br/quentes/\d+/",
+        # histórico: mapas numerados do site (1 = mais novo); serve também ao Migalhas de Peso
+        "historico": {"tipo": "sitemap_numerado", "url": "https://www.migalhas.com.br/sitemap-{n}.xml", "max": 60},
         "peso": 5,
         "categoria": "imprensa",
     },
@@ -50,6 +58,9 @@ FONTES = [
         "tipo": "html",
         "url": "https://www.conjur.com.br/secoes/tributario/",
         "padrao": r"conjur\.com\.br/\d{4}-[a-z]{3}-\d{2}/",
+        "secoes_integrais": ["conjur.com.br/"],   # só entra o que vem da categoria Tributário
+        # histórico: API do WordPress da Conjur, categoria Tributário (id 22331), já com título e resumo
+        "historico": {"tipo": "wp_api", "url": "https://www.conjur.com.br/wp-json/wp/v2/posts", "categoria": 22331},
         "peso": 5,
         "categoria": "imprensa",
     },
@@ -58,6 +69,10 @@ FONTES = [
         "nome": "Receita Federal",
         "tipo": "rss",
         "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/RSS",
+        "padrao": r"gov\.br/receitafederal/pt-br/assuntos/noticias/",
+        # operações policiais/aduaneiras de rotina ficam de fora; o aduaneiro normativo (II, drawback, classificação) continua
+        "excluir": r"\b(apreen\w*|contrabando|descaminho|cocaina|maconha|entorpecentes?|drogas?|armas?|municao|municoes)\b|cigarros? (ilega|contraband)|operacao .*fronteira|destinacao de .*(itens|mercadorias)|doacao de mercadorias|leilao de mercadorias",
+        "historico": {"tipo": "arquivo_mensal", "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/{ano}/{mes}", "passo": 30},
         "peso": 4,
         "categoria": "oficial",
     },
@@ -66,6 +81,7 @@ FONTES = [
         "tipo": "html",
         "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
         "padrao": r"gov\.br/fazenda/pt-br/assuntos/noticias/\d{4}/",
+        "historico": {"tipo": "arquivo_mensal", "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/{ano}/{mes}", "passo": 20},
         "peso": 4,
         "categoria": "oficial",
     },
@@ -74,6 +90,7 @@ FONTES = [
         "tipo": "html",
         "url": "https://www12.senado.leg.br/noticias/ultimas",
         "padrao": r"senado\.leg\.br/noticias/materias/\d{4}/\d{2}/\d{2}/",
+        "historico": {"tipo": "paginas", "url": "https://www12.senado.leg.br/noticias/ultimas/{n}", "inicio": 2},
         "peso": 4,
         "categoria": "oficial",
     },
@@ -82,6 +99,7 @@ FONTES = [
         "tipo": "html",
         "url": "https://www.camara.leg.br/noticias/ultimas",
         "padrao": r"camara\.leg\.br/noticias/\d+-",
+        "historico": {"tipo": "paginas", "url": "https://www.camara.leg.br/noticias/ultimas?pagina={n}", "inicio": 2},
         "peso": 4,
         "categoria": "oficial",
     },
@@ -90,16 +108,30 @@ FONTES = [
 # Palavras que fazem uma matéria contar como tributária (sem acento, minúsculas).
 # Basta UMA aparecer no título ou no resumo.
 PALAVRAS_TRIBUTARIAS = [
-    "tribut", "imposto", "contribuinte", "fisco", "fiscal", "fiscais", "reforma tributaria",
-    "icms", "iss ", "ibs", "cbs", "ipi", "irpj", "irpf", "csll", "pis", "cofins",
+    # termos de até 5 letras só contam como palavra inteira (ex.: "pis" não pega "piscina");
+    # termos maiores contam também como começo de palavra (ex.: "tribut" pega tributo, tributária…)
+    "tribut", "imposto", "contribuinte", "fisco", "reforma tributaria",
+    "icms", "iss", "ibs", "cbs", "ipi", "irpj", "irpf", "csll", "pis", "cofins", "cide", "iof",
     "itbi", "itcmd", "iptu", "ipva", "simples nacional", "imposto seletivo",
-    "carf", "pgfn", "receita federal", "cgibs", "comite gestor", "sefaz",
-    "execucao fiscal", "divida ativa", "transacao tributaria", "devedor contumaz",
-    "lc 214", "lei complementar 214", "split payment", "dere", "nf-e", "aliquota",
-    "credito presumido", "beneficio fiscal", "incentivo fiscal", "renuncia de receita",
+    "carf", "pgfn", "receita federal", "cgibs", "comite gestor do ibs", "sefaz",
+    "execucao fiscal", "execucoes fiscais", "divida ativa", "transacao tributaria", "devedor contumaz",
+    "lc 214", "lei complementar 214", "split payment", "aliquota",
+    "credito presumido", "creditos fiscais", "credito fiscal", "beneficio fiscal", "beneficios fiscais",
+    "incentivo fiscal", "incentivos fiscais", "guerra fiscal", "nota fiscal", "renuncia de receita",
+    "lucro presumido", "lucro real", "planejamento tributario", "elisao", "evasao fiscal", "sonegacao",
+    "base de calculo", "fato gerador", "isencao", "imunidade tributaria", "substituicao tributaria",
+    "drawback", "imposto de renda", "contribuicao previdenciaria", "contribuicoes previdenciarias", "taxa de fiscalizacao",
+]
+# Direito Financeiro/Econômico: só entra quando tem pertinência com tributos. Estas palavras valem meio ponto;
+# a matéria precisa de 1 palavra tributária acima OU de 2 destas (ex.: "arrecadação" + "ajuste fiscal").
+# "fiscal" sozinho não basta: pega "PEC do ajuste fiscal permite doação a campanhas" (política, não tributo).
+PALAVRAS_FINANCEIRAS = [
+    "fiscal", "fiscais", "arrecadacao", "receita publica", "orcamento", "orcamentaria", "arcabouco fiscal",
+    "responsabilidade fiscal", "precatorio", "precatorios", "divida publica", "gasto tributario", "gastos tributarios",
+    "fundo de participacao", "repasse", "federalismo fiscal", "compensacao financeira", "royalties",
 ]
 
-# Palavras que derrubam falsos positivos ("fiscal" de contrato, "fiscalização" sanitária etc.)
+# Palavras que derrubam falsos positivos
 PALAVRAS_EXCLUIR = ["fiscal de contrato", "fiscalizacao sanitaria", "conselho fiscal da"]
 
 # ---------- canais do YouTube ----------
@@ -109,12 +141,13 @@ PALAVRAS_EXCLUIR = ["fiscal de contrato", "fiscalizacao sanitaria", "conselho fi
 YOUTUBE = [
     {"nome": "IBET",                        "handle": "IBETBRASIL",                   "filtrar": False},
     {"nome": "IBDT",                        "handle": "IBDTvideo",                    "filtrar": False},
-    {"nome": "ABAT",                        "handle": "associacaobrasileiradeadvo909", "filtrar": False},
+    {"nome": "ABAT",                        "handle": "associacaobrasileiradeadvo9093", "filtrar": False},
     {"nome": "Ágora Fiscal",                "handle": "agorafiscal",                  "filtrar": False},
     {"nome": "AGET Goiás",                  "handle": "AGETGO",                       "filtrar": False},
     {"nome": "Flávia Holanda Gaeta",        "handle": "gaetaflavia",                  "filtrar": False},
     {"nome": "Prof. Gabriel Quintanilha",   "handle": "ProfessorGabrielQuintanilha",  "filtrar": False},
     {"nome": "Auditor Jefferson Valentin",  "handle": "jefferson.valentin",           "filtrar": False},
+    {"nome": "Prof. Mateus Pontalti",       "handle": "prof.pontalti",                "filtrar": False},
     {"nome": "JOTA (vídeos)",               "handle": "jotalive",                     "filtrar": True},
     {"nome": "IDP",                         "handle": "sejaidp",                      "filtrar": True},
     {"nome": "Aprendendo Contabilidade",    "handle": "AprendendoContabilidade",      "filtrar": True},
