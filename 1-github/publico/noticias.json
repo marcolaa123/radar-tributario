@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-14T17:28:18.347431+00:00",
+ "gerado_em": "2026-12-15T12:41:55.994608+00:00",
  "amostra": false,
  "fontes": [
   "Agência Câmara",
@@ -12,6 +12,337 @@
   "Receita Federal"
  ],
  "pautas": [
+  {
+   "id": "4c7c7260dc",
+   "tipo": "noticia",
+   "titulo": "Comissão debate transição da reforma tributária e impacto na base de cálculo do ICMS",
+   "resumo": "Kim Kataguiri: medida busca evitar o aumento artificial da carga tributária - Foto: Renato Araújo / Câmara dos Deputados",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-12-15T12:41:51.732268+00:00",
+   "atualizada": "2026-12-15T12:41:51.732268+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Agência Câmara",
+     "categoria": "oficial",
+     "titulo": "Comissão debate transição da reforma tributária e impacto na base de cálculo do ICMS",
+     "url": "https://www.camara.leg.br/noticias/1328250-comissao-debate-transicao-da-reforma-tributaria-e-impacto-na-base-de-calculo-do-icms",
+     "data": "2026-12-15T12:41:51.732268+00:00"
+    }
+   ]
+  },
+  {
+   "id": "13aafbbd80",
+   "tipo": "noticia",
+   "titulo": "Comissão debate abertura plena da Ponte Internacional da Integração Brasil-Paraguai; participe",
+   "resumo": "Ponte Internacional da Integração Brasil/Paraguai, que conecta Foz do Iguaçu (PR) ao município paraguaio de Presidente Franco - Foto: Divulgação/Dnit",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-15T12:41:51.732268+00:00",
+   "atualizada": "2026-12-15T12:41:51.732268+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Agência Câmara",
+     "categoria": "oficial",
+     "titulo": "Comissão debate abertura plena da Ponte Internacional da Integração Brasil-Paraguai; participe",
+     "url": "https://www.camara.leg.br/noticias/1328247-comissao-debate-abertura-plena-da-ponte-internacional-da-integracao-brasil-paraguai-participe",
+     "data": "2026-12-15T12:41:51.732268+00:00"
+    }
+   ]
+  },
+  {
+   "id": "47b925bfcf",
+   "tipo": "noticia",
+   "titulo": "Receita Federal regulamenta a utilização de saldos credores da não-cumulatividade de PIS/Pasep e de Cofins para compensação com a CBS",
+   "resumo": "Nova Instrução Normativa cria o Pedido de Utilização de Créditos (PUC) e estabelece regras para aproveitamento de créditos da não-cumulatividade remanescentes para compensação com débitos da CBS",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-12-15T12:41:18.968585+00:00",
+   "atualizada": "2026-12-15T12:41:18.968585+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Receita Federal regulamenta a utilização de saldos credores da não-cumulatividade de PIS/Pasep e de Cofins para compensação com a CBS",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs",
+     "data": "2026-12-15T12:41:18.968585+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0e601d3f34",
+   "tipo": "noticia",
+   "titulo": "Prisma Fiscal: projeção de déficit primário do Governo Central em 2026 recua para R$ 52,790 bilhões em dezembro",
+   "resumo": "Levantamento foi divulgado nesta segunda-feira (14/12) pela Secretaria de Política Econômica do Ministério da Fazenda",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-15T12:41:18.968585+00:00",
+   "atualizada": "2026-12-15T12:41:18.968585+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Prisma Fiscal: projeção de déficit primário do Governo Central em 2026 recua para R$ 52,790 bilhões em dezembro",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/prisma-fiscal-projecao-de-deficit-primario-do-governo-central-em-2026-recua-para-r-52-790-bilhoes-em-dezembro",
+     "data": "2026-12-15T12:41:18.968585+00:00"
+    }
+   ]
+  },
+  {
+   "id": "85394981a7",
+   "tipo": "video",
+   "titulo": "CNPJ TÉCNICO E INSCRIÇÃO MUNICIPAL",
+   "resumo": "",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-15T10:19:49+00:00",
+   "atualizada": "2026-12-15T10:19:49+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Flávia Holanda Gaeta",
+     "categoria": "video",
+     "titulo": "CNPJ TÉCNICO E INSCRIÇÃO MUNICIPAL",
+     "url": "https://www.youtube.com/shorts/sW7VEyEdowY",
+     "data": "2026-12-15T10:19:49+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e5a8377e86",
+   "tipo": "noticia",
+   "titulo": "Carf nega amortização de ágio em redução de capital",
+   "resumo": "Caso envolve compra das ações da Latasa em 2003. Empresa buscava deduzir 50% dos valores da base do IRPJ/CSLL",
+   "editoria": "Contencioso administrativo",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-15T09:34:31+00:00",
+   "atualizada": "2026-12-15T09:34:31+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Carf nega amortização de ágio em redução de capital",
+     "url": "https://www.jota.info/tributos/carf-nega-amortizacao-de-agio-em-reducao-de-capital",
+     "data": "2026-12-15T09:34:31+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9a6fb96bf3",
+   "tipo": "noticia",
+   "titulo": "15.dez.2026 CNJ estabelece novas regras para controle financeiro dos cartórios Provimento disciplina registro de receitas e despesas, guarda de comprovantes e fiscalização do cumprimento de obrigações tributárias.",
+   "resumo": "Provimento disciplina registro de receitas e despesas, guarda de comprovantes e fiscalização do cumprimento de obrigações tributárias.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-15T09:31:00-03:00",
+   "atualizada": "2026-12-15T09:31:00-03:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "15.dez.2026 CNJ estabelece novas regras para controle financeiro dos cartórios Provimento disciplina registro de receitas e despesas, guarda de comprovantes e fiscalização do cumprimento de obrigações tributárias.",
+     "url": "https://www.migalhas.com.br/quentes/470556/cnj-estabelece-novas-regras-para-controle-financeiro-dos-cartorios",
+     "data": "2026-12-15T09:31:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "477dd70494",
+   "tipo": "video",
+   "titulo": "A CBS é mais cara que o PIS/Cofins? A conta certa #shorts",
+   "resumo": "Comparar a CBS de 10,5% com o PIS/Cofins de 9,25% é um erro técnico: o PIS/Cofins é calculado por dentro e a CBS, por fora. Na mesma base, o PIS/Cofins equivale a 10,19%. A CBS também incorpora parte do IPI. Veja também como o crédito fica mais amplo, quem tende a sentir mais (lucro presumido e serviços com pouca compr",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-12-15T09:00:22+00:00",
+   "atualizada": "2026-12-15T09:00:22+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Auditor Jefferson Valentin",
+     "categoria": "video",
+     "titulo": "A CBS é mais cara que o PIS/Cofins? A conta certa #shorts",
+     "url": "https://www.youtube.com/shorts/rLn8oI2cptE",
+     "data": "2026-12-15T09:00:22+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4488cd7e82",
+   "tipo": "noticia",
+   "titulo": "Cide-Digital, um tributo que já nasce inconstitucional",
+   "resumo": "Tributo aprovado pelo Congresso fere a EC 132, não tem natureza de Cide e deve parar no STF",
+   "editoria": "STF",
+   "reforma": true,
+   "citacoes": [
+    "EC 132"
+   ],
+   "data": "2026-12-15T08:30:12+00:00",
+   "atualizada": "2026-12-15T08:30:12+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Cide-Digital, um tributo que já nasce inconstitucional",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/cide-digital-um-tributo-que-ja-nasce-inconstitucional",
+     "data": "2026-12-15T08:30:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "308f30c2cd",
+   "tipo": "artigo",
+   "titulo": "Adiantamento de clientes no IBS e na CBS (parte 1 de 3)",
+   "resumo": "Por Adauto Lúcio S. Dutra. A antecipação na LC 214/25 e as mudanças do decreto 13.194/26.",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [
+    "Decreto 13.194/2026",
+    "LC 214/2025"
+   ],
+   "data": "2026-12-15T07:20:14-03:00",
+   "atualizada": "2026-12-15T07:20:14-03:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Adiantamento de clientes no IBS e na CBS (parte 1 de 3)",
+     "url": "https://www.migalhas.com.br/depeso/470528/adiantamento-de-clientes-no-ibs-e-na-cbs-parte-1-de-3",
+     "data": "2026-12-15T07:20:14-03:00"
+    }
+   ]
+  },
+  {
+   "id": "705f1e4c83",
+   "tipo": "noticia",
+   "titulo": "15.dez.2026 Escala 6x1: Gilmar acompanha Dino, mas destaca regimes diferenciados Ministro defendeu que a implementação da reforma considere as peculiaridades de cada atividade, sobretudo por meio da negociação coletiva.",
+   "resumo": "Ministro defendeu que a implementação da reforma considere as peculiaridades de cada atividade, sobretudo por meio da negociação coletiva.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-15T07:20:00-03:00",
+   "atualizada": "2026-12-15T07:20:00-03:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "15.dez.2026 Escala 6x1: Gilmar acompanha Dino, mas destaca regimes diferenciados Ministro defendeu que a implementação da reforma considere as peculiaridades de cada atividade, sobretudo por meio da negociação coletiva.",
+     "url": "https://www.migalhas.com.br/quentes/470550/escala-6x1-gilmar-acompanha-dino-mas-destaca-regimes-diferenciados",
+     "data": "2026-12-15T07:20:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "1f906856b2",
+   "tipo": "noticia",
+   "titulo": "Mães de Cabo Frio: Corte IDH julga responsabilidade do Brasil por morte de 96 bebês",
+   "resumo": "União admitiu falhas na fiscalização da clínica e estereótipos de gênero, mas alega falta de jurisdição temporal",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-14T23:58:23+00:00",
+   "atualizada": "2026-12-14T23:58:23+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Mães de Cabo Frio: Corte IDH julga responsabilidade do Brasil por morte de 96 bebês",
+     "url": "https://www.jota.info/coberturas-especiais/direitos-humanos/maes-de-cabo-frio-corte-idh-julga-responsabilidade-do-brasil-por-morte-de-96-bebes",
+     "data": "2026-12-14T23:58:23+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3e4c0cfc33",
+   "tipo": "video",
+   "titulo": "Valor de mercado como redutor: Ato Conjunto 11 | CBS na venda de imóvel #shorts",
+   "resumo": "Saiu o Ato Conjunto RFB/CGIBS nº 11 (09/12/2026): o valor de mercado do imóvel em 31/12/2026 pode virar o redutor de ajuste na venda. Para o contribuinte que já tem o imóvel em 31/12/2026, o redutor é o valor de aquisição atualizado ou, por opção, o valor de referência do Cadastro Imobiliário Brasileiro. Se o valor de ",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [
+    "Ato Conjunto 11",
+    "Decreto 12.955",
+    "LC 214"
+   ],
+   "data": "2026-12-11T11:44:32+00:00",
+   "atualizada": "2026-12-14T20:47:44+00:00",
+   "n_fontes": 2,
+   "itens": [
+    {
+     "fonte": "Auditor Jefferson Valentin",
+     "categoria": "video",
+     "titulo": "Valor de mercado como redutor: Ato Conjunto 11 | CBS na venda de imóvel #shorts",
+     "url": "https://www.youtube.com/shorts/3KspMFPaTwA",
+     "data": "2026-12-11T11:44:32+00:00"
+    },
+    {
+     "fonte": "Flávia Holanda Gaeta",
+     "categoria": "video",
+     "titulo": "IBS | CBS NA VENDA DO IMÓVEL - VALOR DEM MERCADO EM 31/12/2026: PRECISO DE LAUDO?",
+     "url": "https://www.youtube.com/watch?v=Wn_wMrdTqP0",
+     "data": "2026-12-14T20:47:44+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e600fbb5d2",
+   "tipo": "video",
+   "titulo": "Vendeu imóvel? Agora tem nota fiscal: NF-e ABI #shorts",
+   "resumo": "O Ato Conjunto RFB/CGIBS nº 12/2026 criou a NF-e ABI, a nota fiscal eletrônica de alienação de bens imóveis. Veja o que é (art. 180), em quais operações vale (art. 183), quem emite (arts. 185 e 186), o prazo (até o 5º dia do mês seguinte, art. 186, § 6º) e o início (fatos a partir de 1º/03/2027, Ato nº 4/2026 com a red",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-12-14T20:00:12+00:00",
+   "atualizada": "2026-12-14T20:00:12+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Auditor Jefferson Valentin",
+     "categoria": "video",
+     "titulo": "Vendeu imóvel? Agora tem nota fiscal: NF-e ABI #shorts",
+     "url": "https://www.youtube.com/shorts/V_-jP7JTGoE",
+     "data": "2026-12-14T20:00:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f6f1eba489",
+   "tipo": "noticia",
+   "titulo": "Lula 4 corre risco de se tornar Dilma 2 com aproximação ao mercado e povo distante",
+   "resumo": "Pacote fiscal revela possível estelionato eleitoral e começo de ambiente de conflagração social",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-14T19:52:22+00:00",
+   "atualizada": "2026-12-14T19:52:22+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Lula 4 corre risco de se tornar Dilma 2 com aproximação ao mercado e povo distante",
+     "url": "https://www.jota.info/opiniao-e-analise/colunas/democracia-em-transe/lula-4-corre-risco-de-se-tornar-dilma-2-com-aproximacao-ao-mercado-e-povo-distante",
+     "data": "2026-12-14T19:52:22+00:00"
+    }
+   ]
+  },
   {
    "id": "2c3edb3386",
    "tipo": "noticia",
@@ -516,6 +847,136 @@
    ]
   },
   {
+   "id": "3a89f281f0",
+   "tipo": "noticia",
+   "titulo": "Mendonça vê risco de ‘enxurrada de processos’ com a reforma tributária",
+   "resumo": "André Mendonça fala em enxurrada de processos de milhões de empresas por falta de definições na transição da reforma tributária",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "data": "2026-12-14T12:00:00+00:00",
+   "atualizada": "2026-12-14T12:00:00+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Mendonça vê risco de ‘enxurrada de processos’ com a reforma tributária",
+     "url": "https://conjur.com.br/2026-dez-14/mendonca-fala-em-risco-de-enxurrada-de-processos-com-a-reforma-tributaria/",
+     "data": "2026-12-14T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "cdd569f91b",
+   "tipo": "noticia",
+   "titulo": "Tema 1.348 definiu quem é imune ao ITBI, mas não quanto",
+   "resumo": "Tema 1.348 definiu quem é imune. Falta dizer, em Plenário, que o limite dessa imunidade é o capital que os sócios efetivamente integralizam",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "Tema 1.348"
+   ],
+   "data": "2026-12-14T12:00:00+00:00",
+   "atualizada": "2026-12-14T12:00:00+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Tema 1.348 definiu quem é imune ao ITBI, mas não quanto",
+     "url": "https://conjur.com.br/2026-dez-14/tema-1-348-definiu-quem-e-imune-ao-itbi-mas-nao-quanto/",
+     "data": "2026-12-14T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "217423251a",
+   "tipo": "noticia",
+   "titulo": "STJ autoriza tributar crédito por imposto pago a mais antes da compensação",
+   "resumo": "O valor pago a mais de forma indevida a título de tributos e reconhecido judicialmente gera renda para o contribuinte antes da compensação.",
+   "editoria": "STJ",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-14T12:00:00+00:00",
+   "atualizada": "2026-12-14T12:00:00+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "STJ autoriza tributar crédito por imposto pago a mais antes da compensação",
+     "url": "https://conjur.com.br/2026-dez-14/stj-autoriza-receita-a-tributar-valores-pagos-a-mais-antes-de-serem-compensados/",
+     "data": "2026-12-14T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "55ca4eed23",
+   "tipo": "noticia",
+   "titulo": "CMO eleva em mais R$ 15,1 bilhões previsão de receita para 2027",
+   "resumo": "A previsão de receitas primárias da União para 2027 ficou R$ 15,1 bilhões maior, principalmente por causa da contribuição sobre plataformas digitais criada pelo projeto de ajuste fiscal. A revisão foi aprovada nesta segunda-feira (14) pela Comissão Mista de Orçamento (CMO). Com ela, a estimativa supera em R$ 52,2 bilhõ",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "PL 24/2026"
+   ],
+   "data": "2026-12-14T12:00:00+00:00",
+   "atualizada": "2026-12-14T12:00:00+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Agência Senado",
+     "categoria": "oficial",
+     "titulo": "CMO eleva em mais R$ 15,1 bilhões previsão de receita para 2027",
+     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/14/cmo-eleva-em-mais-r-15-1-bilhoes-previsao-de-receita-para-2027",
+     "data": "2026-12-14T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5714a9c5f1",
+   "tipo": "noticia",
+   "titulo": "Em nota, Davi destaca legado de coragem do cacique Raoni",
+   "resumo": "O presidente do Senado, Davi Alcolumbre, lamentou nesta segunda-feira (14) a morte do cacique Raoni Metuktire, aos 94 anos. Um dos maiores líderes indígenas do Brasil, Raoni estava em cuidados paliativos desde setembro, quando foi diagnosticado com câncer no aparelho digestivo.",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-14T12:00:00+00:00",
+   "atualizada": "2026-12-14T12:00:00+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Agência Senado",
+     "categoria": "oficial",
+     "titulo": "Em nota, Davi destaca legado de coragem do cacique Raoni",
+     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/14/em-nota-davi-destaca-legado-de-coragem-do-cacique-raoni",
+     "data": "2026-12-14T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7bb8e550e9",
+   "tipo": "noticia",
+   "titulo": "Confúcio Moura relembra vítimas da ditadura e defende democracia",
+   "resumo": "O senador Confúcio Moura (MDB-RO) defendeu a democracia e criticou regimes autoritários durante pronunciamento no Plenário nesta segunda-feira (14). Ao recordar episódios da ditadura militar (1964-1985), o parlamentar prestou homenagem ao ex-deputado estadual por Goiás José Porfírio, líder de trabalhadores rurais que f",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-14T12:00:00+00:00",
+   "atualizada": "2026-12-14T12:00:00+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Agência Senado",
+     "categoria": "oficial",
+     "titulo": "Confúcio Moura relembra vítimas da ditadura e defende democracia",
+     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/14/confucio-moura-relembra-vitimas-da-ditadura-e-defende-democracia",
+     "data": "2026-12-14T12:00:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "a6a9282aa3",
    "tipo": "video",
    "titulo": "O Imposto Seletivo na Reforma Tributária: incidência e fato gerador (parte 3)",
@@ -816,36 +1277,6 @@
    ]
   },
   {
-   "id": "481a646aed",
-   "tipo": "noticia",
-   "titulo": "Cide-Digital entre taxa, imposto e contribuição",
-   "resumo": "Senado aprovou a Proposta de Emenda à Constituição do ajuste fiscal e o Projeto de Lei 6.155/2026, que institui a Cide-Digital",
-   "editoria": "Legislativo",
-   "reforma": false,
-   "citacoes": [
-    "Lei 6.155/2026"
-   ],
-   "data": "2026-12-10T20:51:17+00:00",
-   "atualizada": "2026-12-13T12:00:00+00:00",
-   "n_fontes": 2,
-   "itens": [
-    {
-     "fonte": "Flávia Holanda Gaeta",
-     "categoria": "video",
-     "titulo": "CIDE DIGITAL PARA MARKETPLACES",
-     "url": "https://www.youtube.com/shorts/nywLhA9cipg",
-     "data": "2026-12-10T20:51:17+00:00"
-    },
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Cide-Digital entre taxa, imposto e contribuição",
-     "url": "https://conjur.com.br/2026-dez-13/cide-digital-entre-taxa-imposto-e-contribuicao/",
-     "data": "2026-12-13T12:00:00+00:00"
-    }
-   ]
-  },
-  {
    "id": "70034fef93",
    "tipo": "noticia",
    "titulo": "Reforma tributária: fúria arrecadatória e legitimidade democrática",
@@ -883,6 +1314,29 @@
      "categoria": "imprensa",
      "titulo": "Juízes e desembargadores ainda não sabem quem vai julgar os novos impostos",
      "url": "https://conjur.com.br/2026-dez-13/2003305/",
+     "data": "2026-12-13T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "97dab14fa7",
+   "tipo": "noticia",
+   "titulo": "Cide-Digital entre taxa, imposto e contribuição",
+   "resumo": "Senado aprovou a Proposta de Emenda à Constituição do ajuste fiscal e o Projeto de Lei 6.155/2026, que institui a Cide-Digital",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [
+    "Lei 6.155/2026"
+   ],
+   "data": "2026-12-13T12:00:00+00:00",
+   "atualizada": "2026-12-13T12:00:00+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Cide-Digital entre taxa, imposto e contribuição",
+     "url": "https://conjur.com.br/2026-dez-13/cide-digital-entre-taxa-imposto-e-contribuicao/",
      "data": "2026-12-13T12:00:00+00:00"
     }
    ]
@@ -1307,29 +1761,6 @@
    ]
   },
   {
-   "id": "3e4c0cfc33",
-   "tipo": "video",
-   "titulo": "Valor de mercado como redutor: Ato Conjunto 11 | CBS na venda de imóvel #shorts",
-   "resumo": "Saiu o Ato Conjunto RFB/CGIBS nº 11 (09/12/2026): o valor de mercado do imóvel em 31/12/2026 pode virar o redutor de ajuste na venda. Para o contribuinte que já tem o imóvel em 31/12/2026, o redutor é o valor de aquisição atualizado ou, por opção, o valor de referência do Cadastro Imobiliário Brasileiro. Se o valor de ",
-   "editoria": "Normas e Fisco",
-   "reforma": true,
-   "citacoes": [
-    "Ato Conjunto 11"
-   ],
-   "data": "2026-12-11T11:44:32+00:00",
-   "atualizada": "2026-12-11T11:44:32+00:00",
-   "n_fontes": 1,
-   "itens": [
-    {
-     "fonte": "Auditor Jefferson Valentin",
-     "categoria": "video",
-     "titulo": "Valor de mercado como redutor: Ato Conjunto 11 | CBS na venda de imóvel #shorts",
-     "url": "https://www.youtube.com/shorts/3KspMFPaTwA",
-     "data": "2026-12-11T11:44:32+00:00"
-    }
-   ]
-  },
-  {
    "id": "aa4506a44c",
    "tipo": "video",
    "titulo": "3 medidas que vão mexer no seu bolso em 2027",
@@ -1350,6 +1781,27 @@
      "titulo": "3 medidas que vão mexer no seu bolso em 2027",
      "url": "https://www.youtube.com/shorts/IXKV2sS9ml0",
      "data": "2026-12-11T09:30:39+00:00"
+    }
+   ]
+  },
+  {
+   "id": "481a646aed",
+   "tipo": "video",
+   "titulo": "CIDE DIGITAL PARA MARKETPLACES",
+   "resumo": "",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-12-10T20:51:17+00:00",
+   "atualizada": "2026-12-10T20:51:17+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "Flávia Holanda Gaeta",
+     "categoria": "video",
+     "titulo": "CIDE DIGITAL PARA MARKETPLACES",
+     "url": "https://www.youtube.com/shorts/nywLhA9cipg",
+     "data": "2026-12-10T20:51:17+00:00"
     }
    ]
   },
@@ -2404,7 +2856,9 @@
      "data": "2026-11-17T12:00:11+00:00"
     }
    ]
-  },
+  }
+ ],
+ "historico": [
   {
    "id": "a7237b19f3",
    "tipo": "video",
@@ -2448,9 +2902,7 @@
      "data": "2026-11-14T21:56:48+00:00"
     }
    ]
-  }
- ],
- "historico": [
+  },
   {
    "id": "a44e36f5f5",
    "tipo": "video",
@@ -2820,6 +3272,34 @@
    ]
   },
   {
+   "id": "f85f4cec7f",
+   "tipo": "video",
+   "titulo": "Dia 1 - Painel 2 -O estado das relações tributárias internacionais ORIGINAL",
+   "resumo": "",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-10-01T22:00:26+00:00",
+   "atualizada": "2026-10-01T22:00:36+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "IBDT",
+     "categoria": "video",
+     "titulo": "Dia 1 - Painel 2 -O estado das relações tributárias internacionais ORIGINAL",
+     "url": "https://www.youtube.com/watch?v=cgprJqUuwkw",
+     "data": "2026-10-01T22:00:26+00:00"
+    },
+    {
+     "fonte": "IBDT",
+     "categoria": "video",
+     "titulo": "Dia 1 - Painel 2 -O estado das relações tributárias internacionais ING",
+     "url": "https://www.youtube.com/watch?v=ny5i61nuKlE",
+     "data": "2026-10-01T22:00:36+00:00"
+    }
+   ]
+  },
+  {
    "id": "a8e1f49cc8",
    "tipo": "video",
    "titulo": "Dia 1 - Painel 4 -Tributação Internacional de Pessoas Físicas de Alta Renda e Heranças PT",
@@ -2828,7 +3308,7 @@
    "reforma": false,
    "citacoes": [],
    "data": "2026-10-01T21:59:32+00:00",
-   "atualizada": "2026-10-01T22:00:36+00:00",
+   "atualizada": "2026-10-01T21:59:55+00:00",
    "n_fontes": 1,
    "itens": [
     {
@@ -2851,20 +3331,6 @@
      "titulo": "Dia 1 - Painel 4 -Tributação Internacional de Pessoas Físicas de Alta Renda e Heranças ING",
      "url": "https://www.youtube.com/watch?v=-R07rM1JDTU",
      "data": "2026-10-01T21:59:55+00:00"
-    },
-    {
-     "fonte": "IBDT",
-     "categoria": "video",
-     "titulo": "Dia 1 - Painel 2 -O estado das relações tributárias internacionais ORIGINAL",
-     "url": "https://www.youtube.com/watch?v=cgprJqUuwkw",
-     "data": "2026-10-01T22:00:26+00:00"
-    },
-    {
-     "fonte": "IBDT",
-     "categoria": "video",
-     "titulo": "Dia 1 - Painel 2 -O estado das relações tributárias internacionais ING",
-     "url": "https://www.youtube.com/watch?v=ny5i61nuKlE",
-     "data": "2026-10-01T22:00:36+00:00"
     }
    ]
   },
@@ -2893,6 +3359,27 @@
      "titulo": "Dia 3 - Painel 5 -Antigos e novos critérios de conexão para a tributação internacional PT",
      "url": "https://www.youtube.com/watch?v=hb02gvCqYVg",
      "data": "2026-10-01T21:58:44+00:00"
+    }
+   ]
+  },
+  {
+   "id": "08bc683a12",
+   "tipo": "video",
+   "titulo": "Dia 2 - Painel 1 -Controvérsias em Preços de Transferência, MAP e APA ORIGINAL",
+   "resumo": "",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "data": "2026-10-01T21:58:22+00:00",
+   "atualizada": "2026-10-01T21:58:22+00:00",
+   "n_fontes": 1,
+   "itens": [
+    {
+     "fonte": "IBDT",
+     "categoria": "video",
+     "titulo": "Dia 2 - Painel 1 -Controvérsias em Preços de Transferência, MAP e APA ORIGINAL",
+     "url": "https://www.youtube.com/watch?v=yqXxvAoL0WA",
+     "data": "2026-10-01T21:58:22+00:00"
     }
    ]
   },
@@ -3350,8 +3837,10 @@
     "a6a9282aa3",
     "8f5181c547",
     "a7c07709f0",
+    "3e4c0cfc33",
     "50ec8ab24b",
-    "fdcc3aff21"
+    "fdcc3aff21",
+    "308f30c2cd"
    ]
   },
   {
@@ -3359,7 +3848,8 @@
    "rotulo": "EC 132/2023",
    "pautas": [
     "50216ef8ce",
-    "a6a9282aa3"
+    "a6a9282aa3",
+    "4488cd7e82"
    ]
   },
   {
@@ -3379,11 +3869,19 @@
    ]
   },
   {
-   "chave": "lei 6155",
-   "rotulo": "Lei 6.155/2026",
+   "chave": "decreto 12955",
+   "rotulo": "Decreto 12.955/2026",
    "pautas": [
-    "481a646aed",
-    "3486d17fdd"
+    "a7c07709f0",
+    "3e4c0cfc33"
+   ]
+  },
+  {
+   "chave": "decreto 13194",
+   "rotulo": "Decreto 13.194/2026",
+   "pautas": [
+    "a7c07709f0",
+    "308f30c2cd"
    ]
   },
   {
@@ -3392,6 +3890,14 @@
    "pautas": [
     "aa4506a44c",
     "7b2e5c5a49"
+   ]
+  },
+  {
+   "chave": "lei 6155",
+   "rotulo": "Lei 6.155/2026",
+   "pautas": [
+    "97dab14fa7",
+    "3486d17fdd"
    ]
   }
  ]
