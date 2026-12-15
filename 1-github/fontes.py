@@ -103,6 +103,34 @@ FONTES = [
         "peso": 4,
         "categoria": "oficial",
     },
+    # ---------- Minas Gerais ----------
+    {
+        "nome": "SEF/MG",
+        "tipo": "html",
+        "url": "https://www.fazenda.mg.gov.br/noticias/",
+        "padrao": r"fazenda\.mg\.gov\.br/noticias/\d{4}/\d{4}\.\d{2}\.\d{2}_",
+        # campanhas e prêmios da Nota Fiscal Mineira não são Direito Tributário
+        "excluir": r"\b(premio|premiad\w*|sorteio|sorteados?|ganhador\w*|revista comemorativa|aniversario|135 anos)\b",
+        "peso": 4,
+        "categoria": "oficial",
+    },
+    {
+        "nome": "TJMG",
+        "tipo": "html",
+        "url": "https://www.tjmg.jus.br/portal-tjmg/noticias/",
+        "padrao": r"tjmg\.jus\.br/portal-tjmg/noticias/[^/]+\.htm",
+        "peso": 4,
+        "categoria": "oficial",
+    },
+    {
+        "nome": "ALMG",
+        "tipo": "html",
+        "url": "https://www.almg.gov.br/comunicacao/noticias/",
+        "padrao": r"almg\.gov\.br/comunicacao/noticias/arquivos/",
+        "historico": {"tipo": "paginas", "url": "https://www.almg.gov.br/comunicacao/noticias/index.html?reloaded&sort=instancedate_dt+desc&page={n}", "inicio": 2},
+        "peso": 3,
+        "categoria": "oficial",
+    },
 ]
 
 # Palavras que fazem uma matéria contar como tributária (sem acento, minúsculas).
@@ -161,4 +189,10 @@ REVISTAS = [
      "oai": "https://revista.ibdt.org.br/index.php/RDTA/oai"},
     {"sigla": "RDTI-Atual", "nome": "Revista de Direito Tributário Internacional Atual",
      "oai": "https://revista.ibdt.org.br/index.php/RDTIAtual/oai"},
+    {"sigla": "RFPTD", "nome": "Revista de Finanças Públicas, Tributação e Desenvolvimento (UERJ)",
+     "oai": "https://www.e-publicacoes.uerj.br/index.php/rfptd/oai"},
+    {"sigla": "RDTF", "nome": "Revista de Direito Tributário e Financeiro (CONPEDI)",
+     "oai": "https://www.indexlaw.org/index.php/direitotributario/oai"},
+    {"sigla": "RDT-APET", "nome": "Revista de Direito Tributário da APET",
+     "oai": "https://revistas.apet.org.br/index.php/rdta/oai"},
 ]

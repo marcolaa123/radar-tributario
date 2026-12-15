@@ -187,6 +187,9 @@ def data_pela_url(url):
     m = re.search(r"/(\d{4})-([a-z]{3})-(\d{2})/", url)          # Conjur: /2026-dez-10/
     if m and m.group(2) in MESES:
         return datetime(int(m.group(1)), MESES[m.group(2)], int(m.group(3)), 12, tzinfo=timezone.utc)
+    m = re.search(r"/(\d{4})\.(\d{2})\.(\d{2})_", url)              # SEF/MG: /2026.12.15_
+    if m:
+        return datetime(int(m.group(1)), int(m.group(2)), int(m.group(3)), 12, tzinfo=timezone.utc)
     m = re.search(r"/(\d{4})/(\d{2})/(\d{2})/", url)             # Senado: /2026/12/09/
     if m:
         return datetime(int(m.group(1)), int(m.group(2)), int(m.group(3)), 12, tzinfo=timezone.utc)

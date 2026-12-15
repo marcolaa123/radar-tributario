@@ -70,7 +70,7 @@ mark{background:#F7E3B5;color:inherit;padding:0 1px}
 .secoes{position:sticky;top:0;z-index:30;background:#fff;border-top:1px solid var(--cin);border-bottom:3px solid var(--nav)}
 .secoes .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
 .secoes .wrap::-webkit-scrollbar{display:none}
-.secoes a{flex:none;padding:14px 12px 12px;font-size:16px;font-weight:600;color:var(--nav);border-bottom:3px solid transparent;margin-bottom:-3px}
+.secoes a{flex:none;padding:14px 10px 12px;font-size:16px;font-weight:600;color:var(--nav);border-bottom:3px solid transparent;margin-bottom:-3px}
 .secoes a:hover{color:var(--vin)}
 .secoes a.on{color:var(--vin);border-bottom-color:var(--vin)}
 </style>
@@ -109,11 +109,12 @@ main{padding:28px 0 72px;min-height:60vh}
 .chip small{color:var(--txt);font-size:13px}
 /* fotos das notícias */
 .item.cf{grid-template-columns:96px minmax(0,1fr) 200px}
-.foto{position:relative;display:block;aspect-ratio:3/2;background:var(--cin);overflow:hidden}
-.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.foto{position:relative;display:block;aspect-ratio:1.91/1;background:var(--cla);overflow:hidden;align-self:start}
+.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.foto.conter img,.pfoto.conter img{object-fit:contain;object-position:center}
 .foto .cred{position:absolute;right:0;bottom:0;background:rgba(9,49,69,.75);color:#fff;font-size:11px;padding:2px 6px}
-.foto.grande{aspect-ratio:16/9;margin-bottom:16px}.foto.media{aspect-ratio:16/9;margin-bottom:10px}
-.pfoto{margin:0 0 22px}.pfoto img{width:100%;max-height:440px;object-fit:cover;display:block;background:var(--cin)}
+.foto.grande{margin-bottom:16px}.foto.media{margin-bottom:10px}
+.pfoto{margin:0 0 22px}.pfoto img{width:100%;aspect-ratio:1.91/1;object-fit:cover;display:block;background:var(--cla)}
 .pfoto figcaption{font-size:13px;color:var(--txt);margin-top:6px}
 @media(max-width:600px){.item.cf{grid-template-columns:minmax(0,1fr)}.item.cf .foto{order:-1;margin-bottom:6px}}
 /* busca */
@@ -158,6 +159,8 @@ main{padding:28px 0 72px;min-height:60vh}
 .ajuda{margin-top:18px}.ajuda ul{padding-left:18px;font-size:14px;margin:10px 0 0}.ajuda li{margin-bottom:8px}
 .ajuda code,.ajuda kbd{background:var(--cla);border:1px solid var(--cin);padding:0 5px;font-size:13px;white-space:nowrap}
 .sugtit{font:700 12px var(--sans);text-transform:uppercase;letter-spacing:.04em;color:var(--txt);padding:10px 14px 4px}
+.player{position:relative;aspect-ratio:16/9;background:#000}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .chip.nrm{font-size:14px;min-height:32px;padding:4px 10px;border-color:#B9C6CC;background:var(--cla)}
 .cita{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 22px;font-size:14px;color:var(--txt)}
 .ementa{border-left:4px solid var(--cin);padding:6px 0 6px 18px;margin:0 0 24px;font:400 19px/1.55 var(--serif);color:var(--nav)}
@@ -339,7 +342,7 @@ const PARADAS = new Set('a o as os um uma de do da dos das em no na nos nas por 
 const toks = s => norm(s).split(/[^a-z0-9]+/).filter(w => w && !PARADAS.has(w));
 const raiz = w => w.length > 5 ? w.slice(0, w.length > 8 ? 7 : 5) : w;
 const curto = (t, n) => { t = String(t || ''); return t.length <= n ? t : t.slice(0, n).replace(/\s+\S*$/, '') + '…'; };
-const REV = {'RDTA':'Revista Direito Tributário Atual','RDTI-Atual':'Revista de Direito Tributário Internacional Atual'};
+const REV = {'RDTA':'Revista Direito Tributário Atual','RDTI-Atual':'Revista de Direito Tributário Internacional Atual','RFPTD':'Revista de Finanças Públicas, Tributação e Desenvolvimento','RDTF':'Revista de Direito Tributário e Financeiro','RDT-APET':'Revista de Direito Tributário da APET'};
 const autor = a => { const [sob, nome] = String(a).split(/,\s*/); return nome ? nome + ' ' + sob : sob; };
 
 /* ================= dados ================= */
@@ -362,7 +365,11 @@ const VIDS = D.pautas.flatMap(p => videosDe(p).map(v => ({...v, pauta:p}))).sort
 const ytId = u => (String(u).match(/(?:[?&]v=|\/shorts\/|youtu\.be\/)([\w-]{11})/) || [])[1];
 const ED = [['reforma','Reforma tributária',p => p.reforma],['stf','STF',p => p.editoria==='STF'],['stj','STJ',p => p.editoria==='STJ'],
   ['carf','CARF e administrativo',p => p.editoria==='Contencioso administrativo'],['legislativo','Legislativo',p => p.editoria==='Legislativo'],
-  ['normas','Normas e Fisco',p => p.editoria==='Normas e Fisco'],['mercado','Mercado e setores',p => p.editoria==='Mercado e setores']];
+  ['normas','Normas e Fisco',p => p.editoria==='Normas e Fisco'],['mercado','Mercado e setores',p => p.editoria==='Mercado e setores'],
+  ['mg','Minas Gerais',p => ehMG(p)]];
+const FONTES_MG = ['SEF/MG','TJMG','ALMG'];
+function ehMG(p){ if (p.itens.some(i => FONTES_MG.includes(i.fonte))) return true;
+  const t = norm(p.titulo + ' ' + (p.resumo || '')); return /\b(minas gerais|tjmg|sef ?\/? ?mg|almg|mineir[oa]s?|belo horizonte|uberlandia)\b/.test(t); }
 const ED_ROT = {'Contencioso administrativo':'CARF e administrativo'};
 const edRot = p => ED_ROT[p.editoria] || p.editoria;
 const AE = $('artigosDados').textContent.trim();
@@ -386,7 +393,7 @@ const ger = dt(D.gerado_em);
 $('atual').innerHTML = `Atualizado em ${data(ger)}, às ${esc(hora(ger))}`;
 $('amostraTxt').hidden = !(D.amostra || D.aviso);
 if (D.aviso) $('amostraTxt').textContent = D.aviso;
-const NAV = [['inicio','Últimas'],...ED.slice(0,6).map(e => ['ed-' + e[0], e[1]]),['temas','Temas'],['artigos','Artigos'],['videos','Vídeos']];
+const NAV = [['inicio','Últimas notícias'],...['reforma','stf','stj','mg','carf','legislativo','normas'].map(k => ED.find(e => e[0] === k)).map(e => ['ed-' + e[0], ({carf:'CARF', mg:'Minas Gerais'})[e[0]] || e[1]]),['temas','Temas'],['artigos','Artigos'],['videos','Vídeos']];
 $('secoes').innerHTML = NAV.map(([h,t]) => `<a href="#${h}" data-nav="${h}">${esc(t)}</a>`).join('');
 const marcarNav = h => document.querySelectorAll('[data-nav]').forEach(a => a.classList.toggle('on', a.dataset.nav === h));
 
@@ -407,7 +414,7 @@ function linhaFontes(p){
 const urlPauta = p => '#pauta-' + p.id;
 const chipNorma = ch => { const n = NORMAS[ch]; return n ? `<a class="chip nrm" href="#norma-${normaSlug(ch)}" title="${esc(n.nome)}">${esc(n.rotulo)}</a>` : ''; };
 const chipsNormas = chs => chs.filter(ch => NORMAS[ch]).map(chipNorma).join('');
-const foto = (p, cls = 'foto') => p.imagem && p.imagem.src ? `<a class="${cls}" href="${urlPauta(p)}" tabindex="-1" aria-hidden="true"><img src="${esc(p.imagem.src)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"><span class="cred">Foto: via ${esc(p.imagem.fonte)}</span></a>` : '';
+const foto = (p, cls = 'foto') => p.imagem && p.imagem.src ? `<a class="${cls}" href="${urlPauta(p)}" tabindex="-1" aria-hidden="true"><img src="${esc(p.imagem.src)}" alt="" loading="lazy" referrerpolicy="no-referrer" onload="if(this.naturalWidth/this.naturalHeight<1.6)this.parentNode.classList.add('conter')" onerror="this.parentNode.remove()"><span class="cred">Foto: via ${esc(p.imagem.fonte)}</span></a>` : '';
 function itemPauta(p, termos){
   const d = dt(p.atualizada), f = foto(p);
   return `<li class="item${f ? ' cf' : ''}"><time><b>${diaMes(d)}</b>${esc(hora(d))}</time><div>${kicker(p)}
@@ -423,14 +430,14 @@ function itemArtigo(a, termos){
 function itemVideo(v, termos){
   const id = ytId(v.url), d = dt(v.data);
   return `<li class="item"><time><b>${diaMes(d)}</b>vídeo</time><div class="vmini" style="grid-template-columns:160px minmax(0,1fr)">
-    <a class="thumb" href="${esc(v.url)}" target="_blank" rel="noopener" aria-label="Assistir"><span class="alt">${esc(v.fonte)}</span>${id ? `<img src="https://i.ytimg.com/vi/${id}/mqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">` : ''}<span class="play"></span></a>
-    <div><div class="kick">${esc(v.fonte)}</div><h3 style="font-size:19px"><a href="${esc(v.url)}" target="_blank" rel="noopener">${marca(v.titulo, termos)}</a></h3>
+    <a class="thumb" href="#video-${id}" aria-label="Assistir"><span class="alt">${esc(v.fonte)}</span>${id ? `<img src="https://i.ytimg.com/vi/${id}/mqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">` : ''}<span class="play"></span></a>
+    <div><div class="kick">${esc(v.fonte)}</div><h3 style="font-size:19px"><a href="#video-${id}">${marca(v.titulo, termos)}</a></h3>
     ${v.pauta.tipo !== 'video' ? `<div class="fts">Notícia relacionada: <a class="v" href="${urlPauta(v.pauta)}">${esc(v.pauta.titulo)}</a></div>` : ''}</div></div></li>`;
 }
 function cardVideo(v){
   const id = ytId(v.url);
-  return `<article class="vid"><a class="thumb" href="${esc(v.url)}" target="_blank" rel="noopener" aria-label="Assistir: ${esc(v.titulo)}"><span class="alt">${esc(v.fonte)}</span>${id ? `<img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">` : ''}<span class="play"></span></a>
-    <div class="k" style="margin-top:10px">${esc(v.fonte)} · ${data(dt(v.data))}</div><h3><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.titulo)}</a></h3>
+  return `<article class="vid"><a class="thumb" href="#video-${id}" aria-label="Assistir: ${esc(v.titulo)}"><span class="alt">${esc(v.fonte)}</span>${id ? `<img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">` : ''}<span class="play"></span></a>
+    <div class="k" style="margin-top:10px">${esc(v.fonte)} · ${data(dt(v.data))}</div><h3><a href="#video-${id}">${esc(v.titulo)}</a></h3>
     ${v.pauta.tipo !== 'video' ? `<p class="rel">Notícia relacionada: <a href="${urlPauta(v.pauta)}">${esc(v.pauta.titulo)}</a></p>` : ''}</article>`;
 }
 function fichaHtml(t, comLink){
@@ -446,7 +453,7 @@ function ladoPadrao(){
   return `<aside class="lado">
     <section><div class="tit-sec"><h2>Mais repercutidas</h2></div><ol class="rank">${maisRep().slice(0,5).map(p => `<li><div><a href="${urlPauta(p)}">${esc(p.titulo)}</a><small>${esc(edRot(p))} · ${p.n_fontes} fontes</small></div></li>`).join('')}</ol></section>
     <section><div class="tit-sec"><h2>Artigos recentes</h2><a href="#artigos">Ver todos</a></div><ul class="mini" id="ladoArt"><li><small>Carregando…</small></li></ul></section>
-    ${VIDS.length ? `<section><div class="tit-sec"><h2>Vídeos</h2><a href="#videos">Ver todos</a></div><ul class="mini">${VIDS.slice(0,3).map(v => { const id = ytId(v.url); return `<li class="vmini"><a class="thumb" href="${esc(v.url)}" target="_blank" rel="noopener" aria-label="Assistir"><span class="alt">${esc(v.fonte)}</span>${id ? `<img src="https://i.ytimg.com/vi/${id}/mqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">` : ''}<span class="play"></span></a><div><span class="k">${esc(v.fonte)}</span><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.titulo)}</a></div></li>`; }).join('')}</ul></section>` : ''}
+    ${VIDS.length ? `<section><div class="tit-sec"><h2>Vídeos</h2><a href="#videos">Ver todos</a></div><ul class="mini">${VIDS.slice(0,3).map(v => { const id = ytId(v.url); return `<li class="vmini"><a class="thumb" href="#video-${id}" aria-label="Assistir"><span class="alt">${esc(v.fonte)}</span>${id ? `<img src="https://i.ytimg.com/vi/${id}/mqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">` : ''}<span class="play"></span></a><div><span class="k">${esc(v.fonte)}</span><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.titulo)}</a></div></li>`; }).join('')}</ul></section>` : ''}
   </aside>`;
 }
 function preencherLadoArt(){
@@ -617,7 +624,7 @@ function paginaPauta(id){
   const rel = NOT.filter(x => x.id !== p.id && x.editoria === p.editoria).slice(0, 4);
   V.innerHTML = `<p class="trilha"><a href="#inicio">Início</a> › <a href="#ed-${(ED.find(e => e[2](p) && e[0] !== 'reforma') || ED[0])[0]}">${esc(edRot(p))}</a></p>
     <div class="cols"><article>${kicker(p)}<h1 class="pg-tit">${esc(p.titulo)}</h1>
-      ${p.imagem && p.imagem.src ? `<figure class="pfoto"><img src="${esc(p.imagem.src)}" alt="" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"><figcaption>Imagem reproduzida de ${esc(p.imagem.fonte)}</figcaption></figure>` : ''}
+      ${p.imagem && p.imagem.src ? `<figure class="pfoto"><img src="${esc(p.imagem.src)}" alt="" referrerpolicy="no-referrer" onload="if(this.naturalWidth/this.naturalHeight<1.6)this.parentNode.classList.add('conter')" onerror="this.parentNode.remove()"><figcaption>Imagem reproduzida de ${esc(p.imagem.fonte)}</figcaption></figure>` : ''}
       <p class="trilha">${data(dt(p.data))}${p.atualizada !== p.data ? ' · atualizado em ' + data(dt(p.atualizada)) : ''} · ${txt.length} ${txt.length === 1 ? 'matéria' : 'matérias'} de ${fontesDe(p).length} ${fontesDe(p).length === 1 ? 'fonte' : 'fontes'}${vs.length ? ' · ' + vs.length + ' vídeo' + (vs.length > 1 ? 's' : '') : ''}</p>
       ${chavesDe(p).some(ch => NORMAS[ch]) ? `<div class="cita">Cita: ${chipsNormas(chavesDe(p))}</div>` : ''}
       ${p.resumo_ia ? `<div class="ia"><h3>✦ Resumo por IA</h3><p>${esc(p.resumo_ia)}</p><p class="aviso">Gerado a partir dos títulos e trechos das matérias abaixo. Confira nas fontes.</p></div>` : `<p class="pg-sub">${esc(fechar(p.resumo))}</p>`}
@@ -644,7 +651,7 @@ function paginaNorma(s){
     V.innerHTML = `<p class="trilha"><a href="#inicio">Início</a> › Normas e processos</p>
     <div class="cols"><article><div class="kick">${esc(n.tipo)}<span class="r">${esc(n.rotulo)}</span></div>
       <h1 class="pg-tit" style="margin-bottom:4px">${esc(n.nome)}</h1>${n.data ? `<p class="pa-sub">de ${esc(n.data)}</p>` : '<div style="height:14px"></div>'}
-      ${n.link ? `<a class="btn-p" href="${esc(n.link)}" target="_blank" rel="noopener" style="margin-right:10px">Texto oficial${n.fonte_link ? ' · ' + esc(n.fonte_link) : ''} ↗</a>` : '<p class="trilha">O link oficial ainda não está disponível para este tipo de norma ou processo.</p>'}
+      ${n.link ? `<a class="btn-p" href="${esc(n.link)}" target="_blank" rel="noopener" style="margin-right:10px">${n.sigla === 'Tema' ? 'Página oficial do tema' : 'Texto oficial'}${n.fonte_link ? ' · ' + esc(n.fonte_link) : ''} ↗</a>` : '<p class="trilha">O link oficial ainda não está disponível para este tipo de norma ou processo.</p>'}
       ${n.ementa ? `<p class="ementa"><small>Ementa oficial</small>${esc(n.ementa)}</p>` : ''}
       ${n.ia && (n.ia.simples || n.ia.discussao) ? `<div class="ia"><dl>${n.ia.simples ? `<div><dt>✦ Em linguagem simples</dt><dd>${esc(n.ia.simples)}</dd></div>` : ''}${n.ia.discussao ? `<div><dt>✦ Em discussão nas notícias</dt><dd>${esc(n.ia.discussao)}</dd></div>` : ''}</dl>
         <p class="aviso">Gerado por IA a partir da ementa oficial e das notícias abaixo. Confira no texto oficial.</p></div>` : ''}
@@ -676,7 +683,8 @@ function paginaTema(s){
   V.innerHTML = `<p class="trilha"><a href="#inicio">Início</a> › <a href="#temas">Temas</a></p>
     <div class="cols"><article><div class="kick">${esc(t.rotulo)}</div><h1 class="pg-tit">${esc(t.nome)}</h1>
       <p class="trilha">${t.ps.length} notícias de ${data(dt(t.ps[0].data))} a ${data(dt(t.ultima))}</p>
-      ${NORMAS[t.chave] ? `<div class="cita">Norma principal: ${chipNorma(t.chave)}</div>` : ''}
+      ${NORMAS[t.chave] ? `<div class="cita">${NORMAS[t.chave].sigla === 'Tema' ? 'Processo' : 'Norma principal'}: ${chipNorma(t.chave)}
+        ${NORMAS[t.chave].link ? `<a class="lnk" href="${esc(NORMAS[t.chave].link)}" target="_blank" rel="noopener">${NORMAS[t.chave].fonte_link ? 'Página oficial no ' + esc(NORMAS[t.chave].fonte_link) : 'Texto oficial'} ↗</a>` : ''}</div>` : ''}
       ${fichaHtml(t, false)}
       <div class="bloco"><div class="tit-sec"><h2>Linha do tempo</h2></div><ol class="linha-tempo" style="margin-top:18px">${t.ps.map(p => `<li><time>${data(dt(p.data))}</time><a href="${urlPauta(p)}">${esc(p.titulo)}</a><small>${esc(edRot(p))} · ${esc(fontesDe(p).join(', ') || videosDe(p).map(v => v.fonte).join(', '))}</small></li>`).join('')}</ol></div>
       ${vs.length ? `<div class="bloco"><div class="tit-sec"><h2>Vídeos</h2></div><div class="vgrade">${vs.map(cardVideo).join('')}</div></div>` : ''}
@@ -709,7 +717,7 @@ function paginaArtigo(id){
         <p class="aviso" style="margin-top:8px">Resumo reproduzido da ${esc(nome)}, com crédito ${a.autores.length > 1 ? 'aos autores' : a.autores.length ? 'ao(à) autor(a)' : 'à revista'}. A licença de uso está indicada na página do artigo.</p></section>` : '<p class="pg-sub">A revista não informou resumo para este artigo.</p>'}
       ${a.palavras.length || temas.length || (a.chaves||[]).some(ch => NORMAS[ch]) ? `<section class="bloco"><div class="tit-sec"><h2>Palavras-chave, temas e normas</h2></div><div class="kws" style="gap:8px">${temas.map(t => `<a class="chip on" href="#tema-${t.slug}">Tema: ${esc(t.nome)}</a>`).join('')}${chipsNormas(a.chaves || [])}${a.palavras.map(k => `<button class="chip" data-busca="${esc(k)}">${esc(k)}</button>`).join('')}</div></section>` : ''}
     </article>
-    <aside class="lado"><div class="pa-capa"><b>${esc(a.revista)}</b><span>${esc(nome)}</span><span>${esc(a.edicao)}</span><small>Instituto Brasileiro de Direito Tributário (IBDT)</small></div>
+    <aside class="lado"><div class="pa-capa"><b>${esc(a.revista)}</b><span>${esc(nome)}</span><span>${esc(a.edicao)}</span><small>${esc(({"RDTA":"Instituto Brasileiro de Direito Tributário (IBDT)","RDTI-Atual":"Instituto Brasileiro de Direito Tributário (IBDT)","RFPTD":"Universidade do Estado do Rio de Janeiro (UERJ)","RDTF":"Conselho Nacional de Pesquisa e Pós-Graduação em Direito (CONPEDI)","RDT-APET":"Associação Paulista de Estudos Tributários (APET)"})[a.revista] || "")}</small></div>
       ${ed.length ? `<section><div class="tit-sec"><h2>Nesta edição</h2></div><ul class="mini">${ed.map(x => `<li><a href="#artigo-${x.id}">${esc(x.titulo)}</a><small>${esc(x.autores.slice(0,2).map(autor).join(', '))}</small>${x.ia && x.ia.simples ? `<span class="s">✦ ${esc(curto(x.ia.simples, 140))}</span>` : ''}</li>`).join('')}</ul></section>` : ''}</aside></div>`;
     const b = $('paMais'); if (b) b.onclick = () => { const r = $('paRes'), f = r.classList.toggle('fechado'); b.textContent = f ? 'Ver resumo completo' : 'Mostrar menos'; b.setAttribute('aria-expanded', !f); };
   });
@@ -717,7 +725,7 @@ function paginaArtigo(id){
 const fa = {q:'', rev:'', ano:'', n:15};
 function paginaArtigos(){
   V.innerHTML = `<p class="trilha"><a href="#inicio">Início</a> › Artigos</p><h1 class="pg-tit">Artigos e doutrina</h1>
-    <p class="pg-sub">Artigos científicos da Revista Direito Tributário Atual (RDTA) e da Revista de Direito Tributário Internacional Atual (RDTI-Atual), do IBDT. Cada título abre a página do artigo na revista, com o texto completo.</p>
+    <p class="pg-sub">Artigos científicos de revistas de Direito Tributário de acesso aberto: RDTA e RDTI-Atual (IBDT), Revista de Finanças Públicas, Tributação e Desenvolvimento (UERJ), Revista de Direito Tributário e Financeiro (CONPEDI) e Revista de Direito Tributário da APET. Cada título abre a página do artigo na revista, com o texto completo.</p>
     <div class="cols"><section><div class="filtros"><input type="search" id="fq" placeholder="Filtrar por título, autor ou palavra-chave" aria-label="Filtrar artigos" value="${esc(fa.q)}"><select id="frev" aria-label="Revista"><option value="">Todas as revistas</option></select><select id="fano" aria-label="Ano"><option value="">Todos os anos</option></select><select id="ftipo" aria-label="Tipo de texto"><option value="">Artigos</option><option value="inst">Institucionais (discursos, homenagens, notas)</option></select></div>
       <p class="trilha" id="fcont">Carregando o acervo…</p><ul class="lista" id="lista"></ul><button class="mais" id="maisLista" hidden>Carregar mais artigos</button></section>
       <aside class="lado"><section><div class="tit-sec"><h2>Temas em acompanhamento</h2></div><ul class="mini">${TEMAS.slice(0,6).map(x => `<li><span class="k">${esc(x.rotulo)}</span><a href="#tema-${x.slug}">${esc(x.nome)}</a></li>`).join('')}</ul></section></aside></div>`;
@@ -740,6 +748,31 @@ function paginaArtigos(){
     $('ftipo').onchange = ev => { fa.tipo = ev.target.value; fa.n = 15; desenhar(); };
     $('maisLista').onclick = () => { fa.n += 15; desenhar(); };
     desenhar();
+  });
+}
+/* página do vídeo: assiste aqui mesmo e vê o que tem relação */
+function paginaVideo(id){
+  V.innerHTML = '<p class="trilha">Carregando…</p>';
+  Promise.all([carregarArtigos(), carregarHistorico()]).then(() => {
+    const todosV = todas.flatMap(p => videosDe(p).map(v => ({...v, pauta: p})));
+    const v = todosV.find(x => ytId(x.url) === id);
+    if (!v){ V.innerHTML = '<p class="vazio">Vídeo não encontrado.</p>'; return; }
+    // relacionados: a notícia a que o vídeo se juntou, mais o que a busca acha com as palavras do título
+    const q = toks(v.titulo).filter(w => w.length > 3 && !/^(video|aula|live|parte|episodio|programa|canal)$/.test(w)).slice(0, 8).join(' ');
+    const achados = q ? buscarAvancado(q.split(' ').slice(0, 4).join(' OU ')).res : [];
+    const ligada = v.pauta.tipo !== 'video' ? v.pauta : null;
+    const noticias = [ligada, ...achados.filter(r => r.tipo === 'n').map(r => r.obj)].filter((p, i, a) => p && a.indexOf(p) === i).slice(0, 6);
+    const artigos = achados.filter(r => r.tipo === 'a').map(r => r.obj).slice(0, 4);
+    const outros = [...todosV.filter(x => x.fonte === v.fonte && x.url !== v.url)].sort((a, b) => dt(b.data) - dt(a.data)).slice(0, 4);
+    V.innerHTML = `<p class="trilha"><a href="#inicio">Início</a> › <a href="#videos">Vídeos</a> › ${esc(v.fonte)}</p>
+    <div class="cols"><article><div class="kick">${esc(v.fonte)}</div><h1 class="pg-tit">${esc(v.titulo)}</h1><p class="trilha">${data(dt(v.data))}</p>
+      <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/${id}" title="${esc(v.titulo)}" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+      <p style="margin:10px 0 26px"><a class="lnk" href="${esc(v.url)}" target="_blank" rel="noopener">Abrir no YouTube ↗</a></p>
+      ${chavesDe(v.pauta).some(ch => NORMAS[ch]) ? `<div class="cita">Cita: ${chipsNormas(chavesDe(v.pauta))}</div>` : ''}
+      ${noticias.length ? `<section class="bloco"><div class="tit-sec"><h2>Notícias relacionadas</h2></div><ul class="lista">${noticias.map(p => itemPauta(p)).join('')}</ul></section>` : ''}
+      ${artigos.length ? `<section class="bloco"><div class="tit-sec"><h2>Artigos relacionados</h2></div><ul class="lista">${artigos.map(a => itemArtigo(a)).join('')}</ul></section>` : ''}
+    </article>
+    <aside class="lado"><section><div class="tit-sec"><h2>Mais de ${esc(v.fonte)}</h2></div><div class="vgrade" style="grid-template-columns:1fr">${outros.map(cardVideo).join('') || '<p class="vazio" style="font-size:15px">Nenhum outro vídeo deste canal.</p>'}</div></section></aside></div>`;
   });
 }
 function paginaVideos(){
@@ -1086,6 +1119,7 @@ function rotear(){
   else if (h.startsWith('tema-')) { marcarNav('temas'); paginaTema(h.slice(5)); }
   else if (h.startsWith('artigo-')) { marcarNav('artigos'); paginaArtigo(h.slice(7)); }
   else if (h.startsWith('norma-')) { marcarNav(''); paginaNorma(h.slice(6)); }
+  else if (h.startsWith('video-')) { marcarNav('videos'); paginaVideo(h.slice(6)); }
   else if (h.startsWith('ed-')) { marcarNav(h); paginaEditoria(h.slice(3)); }
   else if (h === 'temas') { marcarNav(h); paginaTemas(); }
   else if (h === 'artigos') { marcarNav(h); paginaArtigos(); }

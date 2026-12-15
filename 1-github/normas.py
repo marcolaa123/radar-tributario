@@ -8,7 +8,8 @@ Para cada citação (ex.: "LC 214/2025"), monta:
   (Planalto: lê a página da norma; Câmara: API de Dados Abertos);
 - a lista das pautas que citam a norma.
 
-Temas e processos de tribunais (Tema, ADI, RE, REsp...) ficam sem link por enquanto:
+Temas do STJ (recursos repetitivos) ganham o link da página oficial do tema; o tribunal é deduzido das notícias.
+Os demais processos de tribunais (temas do STF, ADI, RE, REsp...) ficam sem link por enquanto:
 os portais do STF e do STJ bloqueiam acesso automático e não deu para confirmar
 o formato dos endereços.
 """
@@ -167,6 +168,7 @@ def montar_normas(db, pautas, buscar=True):
             por_chave.setdefault(ch, []).append(p["id"])
             if ch not in rotulo or ("/" in rot and "/" not in rotulo[ch]):
                 rotulo[ch] = rot
+    por_id = {p["id"]: p for p in pautas}
     normas = {}
     for ch in sorted(por_chave, key=lambda c: -len(por_chave[c])):      # as mais citadas buscam primeiro
         rot = rotulo[ch]
@@ -175,7 +177,41 @@ def montar_normas(db, pautas, buscar=True):
         normas[ch] = {"chave": ch, "rotulo": rot, "sigla": sigla, "tipo": NOMES.get(sigla, sigla),
                       "nome": nome_extenso(rot), "data": of.get("data", ""), "ementa": of.get("ementa", ""),
                       "link": of.get("link"), "fonte_link": of.get("fonte", ""), "pautas": por_chave[ch]}
+        if sigla == "Tema":
+            trib = tribunal_do_tema([por_id[i] for i in por_chave[ch] if i in por_id])
+            n = normas[ch]
+            if trib == "STJ":
+                n.update(nome=f"Tema {num} dos Recursos Repetitivos do STJ", tipo="Tema repetitivo (STJ)",
+                         link=link_tema_stj(num), fonte_link="STJ")
+            elif trib == "STF":
+                n.update(nome=f"Tema {num} da Repercussão Geral do STF", tipo="Tema de repercussão geral (STF)")
     return normas
+
+
+def link_tema_stj(num):
+    n = re.sub(r"\D", "", str(num))
+    return ("https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T"
+            f"&cod_tema_inicial={n}&cod_tema_final={n}")
+
+
+def tribunal_do_tema(pautas):
+    """STJ (recurso repetitivo) ou STF (repercussão geral), pelo que as notícias dizem; None se não der para saber."""
+    stj = stf = 0
+    for p in pautas:
+        t = " " + _sem_acento(" ".join([p.get("titulo", ""), p.get("resumo") or ""] + [i.get("titulo", "") for i in p.get("itens", [])]).lower()) + " "
+        stj += sum(t.count(x) for x in (" stj", "superior tribunal de justica", "repetitivo", "primeira secao", "1a secao", " resp "))
+        stf += sum(t.count(x) for x in (" stf", "supremo", "repercussao geral", "plenario virtual", " re "))
+        stj += 2 * (p.get("editoria") == "STJ"); stf += 2 * (p.get("editoria") == "STF")
+    if stj > stf:
+        return "STJ"
+    if stf > stj:
+        return "STF"
+    return None
+
+
+def _sem_acento(t):
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFD", t) if unicodedata.category(c) != "Mn")
 
 
 def prompt_norma(n, pautas):
