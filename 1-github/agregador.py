@@ -60,6 +60,15 @@ def normalizar(t):
     t = unicodedata.normalize("NFKD", t or "").encode("ascii", "ignore").decode()
     return re.sub(r"\s+", " ", t.lower()).strip()
 
+def cortar(t, n=600):
+    """Corta no limite sem quebrar palavra; termina na última frase inteira quando possível."""
+    t = (t or "").strip()
+    if len(t) <= n:
+        return t
+    t = t[:n]
+    fim = max(t.rfind(". "), t.rfind("? "), t.rfind("! "))
+    return t[:fim + 1] if fim > n * 0.55 else t.rsplit(" ", 1)[0].rstrip(",;: ") + "…"
+
 def limpar_html(t):
     t = re.sub(r"<[^>]+>", " ", t or "")
     t = re.sub(r"&nbsp;|&#160;", " ", t)
@@ -214,7 +223,7 @@ def ler_pagina(sessao, url):
     img = meta("og:image", "og:image:url", "twitter:image", "twitter:image:src")
     titulo = meta("og:title", "twitter:title") or (s.title.get_text(" ", strip=True) if s.title else "")
     titulo = re.sub(r"\s*[|\-–]\s*(JOTA|Migalhas|Conjur|Consultor Jur[ií]dico)[^|\-–]*$", "", titulo, flags=re.I).strip()
-    return {"titulo": limpar_html(titulo), "data": data, "resumo": limpar_html(meta("og:description", "description"))[:600],
+    return {"titulo": limpar_html(titulo), "data": data, "resumo": cortar(limpar_html(meta("og:description", "description"))),
             "imagem": urljoin(url, img) if img.startswith(("http", "/")) else ""}
 
 def coletar_rss(sessao, f):
@@ -226,7 +235,7 @@ def coletar_rss(sessao, f):
         quando = e.get("published_parsed") or e.get("updated_parsed")
         saida.append({
             "url": e.get("link", ""), "titulo": limpar_html(e.get("title", "")),
-            "resumo": limpar_html(e.get("summary", ""))[:600],
+            "resumo": cortar(limpar_html(e.get("summary", ""))),
             "data": datetime(*quando[:6], tzinfo=timezone.utc) if quando else None,
             "imagem": imagem_do_feed(e),
         })
@@ -252,7 +261,7 @@ def completar_imagens(db, sessao, max_por_vez=40):
         _, desc, img = ler_metadados(sessao, u)
         db.execute("UPDATE itens SET imagem=? WHERE url=?", (img or "", u))
         if desc:
-            db.execute("UPDATE itens SET resumo=? WHERE url=? AND (resumo IS NULL OR resumo='')", (desc[:600], u))
+            db.execute("UPDATE itens SET resumo=? WHERE url=? AND (resumo IS NULL OR resumo='')", (cortar(desc), u))
         achadas += bool(img)
         time.sleep(1)
     db.commit()
@@ -275,7 +284,7 @@ def coletar_html(sessao, f, ja_tenho, max_novas=30):
         if url not in ja_tenho and len(saida) < max_novas:
             data, desc, img = ler_metadados(sessao, url)
             item["data"] = item["data"] or data
-            item["resumo"] = desc[:600]
+            item["resumo"] = cortar(desc)
             item["imagem"] = img
             time.sleep(1)                   # educação com o site
         saida.append(item)
@@ -501,7 +510,7 @@ def coletar_historico(sessao, db, f, so_testar=False):
                 print(f"OK   {nome + ' (API)':<22} {len(lista):>3} posts por página"); return
             if not lista:
                 completo = True; break
-            itens = [{"url": x["link"], "titulo": limpar_html(x["title"]["rendered"]), "resumo": limpar_html(x["excerpt"]["rendered"])[:600],
+            itens = [{"url": x["link"], "titulo": limpar_html(x["title"]["rendered"]), "resumo": cortar(limpar_html(x["excerpt"]["rendered"])),
                       "data": _quando(x["date_gmt"] + "+00:00")} for x in lista]
             n += guardar(db, {**f, "filtrar": False}, itens)     # a categoria já é Tributário
             antes = min(x["date"] for x in lista)
@@ -778,7 +787,7 @@ def coletar_youtube(sessao, db, canal):
         quando = e.get("published_parsed")
         desc = e.get("media_description") or e.get("summary") or ""
         saida.append({"url": e.get("link", ""), "titulo": limpar_html(e.get("title", "")),
-                      "resumo": limpar_html(desc)[:600],
+                      "resumo": cortar(limpar_html(desc)),
                       "data": datetime(*quando[:6], tzinfo=timezone.utc) if quando else None})
     return saida
 
