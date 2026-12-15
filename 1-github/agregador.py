@@ -200,6 +200,49 @@ def ler_metadados(sessao, url):
     p = ler_pagina(sessao, url)
     return (p["data"], p["resumo"], p["imagem"]) if p else (None, "", None)
 
+BRT = timezone(timedelta(hours=-3))
+RE_DATA_TEXTO = re.compile(r"\b(\d{1,2})/(\d{1,2})/(20\d{2})(?:\s*(?:-|–|,|às|as|\|)?\s*(\d{1,2})[:h](\d{2}))?")
+
+def _iso(txt):
+    try:
+        d = datetime.fromisoformat(txt.strip().replace("Z", "+00:00"))
+        return d if d.tzinfo else d.replace(tzinfo=BRT)
+    except (ValueError, AttributeError):
+        return None
+
+def achar_data(s, meta):
+    """Data de publicação da matéria, na ordem do mais confiável para o menos:
+    meta tags -> dados estruturados (JSON-LD) -> <time datetime> -> data escrita no texto (08/12/2026 - 07:40)."""
+    for n in ("article:published_time", "og:article:published_time", "datePublished", "publish-date", "date",
+              "DC.date.issued", "dc.date", "dcterms.created", "sailthru.date", "parsely-pub-date"):
+        d = _iso(meta(n))
+        if d:
+            return d
+    t = s.find(attrs={"itemprop": "datePublished"})
+    if t and (t.get("content") or t.get("datetime")):
+        d = _iso(t.get("content") or t.get("datetime"))
+        if d:
+            return d
+    for js in s.find_all("script", type="application/ld+json"):
+        m = re.search(r'"datePublished"\s*:\s*"([^"]+)"', js.string or js.get_text() or "")
+        if m and _iso(m.group(1)):
+            return _iso(m.group(1))
+    t = s.find("time", attrs={"datetime": True})
+    if t and _iso(t["datetime"]):
+        return _iso(t["datetime"])
+    # data escrita na página: procura primeiro no corpo da matéria, antes de cair no resto
+    area = s.find("article") or s.find("main") or s.body or s
+    for bloco in (area, s):
+        texto = bloco.get_text(" ", strip=True)[:6000]
+        m = RE_DATA_TEXTO.search(texto)
+        if m:
+            dia, mes, ano, hh, mm = m.groups()
+            try:
+                return datetime(int(ano), int(mes), int(dia), int(hh or 12), int(mm or 0), tzinfo=BRT)
+            except ValueError:
+                pass
+    return None
+
 def ler_pagina(sessao, url):
     """Abre a matéria e devolve título, data, descrição e imagem (meta tags). None se não abrir."""
     from bs4 import BeautifulSoup
@@ -216,13 +259,7 @@ def ler_pagina(sessao, url):
             if t and t.get("content"):
                 return t["content"].strip()
         return ""
-    bruta = meta("article:published_time", "og:article:published_time", "date", "DC.date.issued")
-    data = None
-    if bruta:
-        try:
-            data = datetime.fromisoformat(bruta.replace("Z", "+00:00"))
-        except ValueError:
-            pass
+    data = achar_data(s, meta)
     img = meta("og:image", "og:image:url", "twitter:image", "twitter:image:src")
     titulo = meta("og:title", "twitter:title") or (s.title.get_text(" ", strip=True) if s.title else "")
     titulo = re.sub(r"\s*[|\-–]\s*(JOTA|Migalhas|Conjur|Consultor Jur[ií]dico)[^|\-–]*$", "", titulo, flags=re.I).strip()
@@ -253,6 +290,33 @@ def imagem_do_feed(e):
         if l.get("rel") == "enclosure" and "image" in l.get("type", ""):
             return l.get("href")
     return None
+
+def conferir_datas(db, sessao, max_por_vez=60):
+    """Matérias cuja data ficou igual à hora da coleta (a página não informava a data nas meta tags):
+    abre de novo e procura a data no texto. Corrige as já guardadas com data errada."""
+    suspeitas = []
+    for u, d, c in db.execute("SELECT url, data, coletado_em FROM itens WHERE categoria != 'video' "
+                              "AND (data_conferida IS NULL OR data_conferida = 0) ORDER BY coletado_em DESC"):
+        try:
+            if abs((datetime.fromisoformat(d) - datetime.fromisoformat(c)).total_seconds()) < 1800:
+                suspeitas.append(u)
+            else:
+                db.execute("UPDATE itens SET data_conferida=1 WHERE url=?", (u,))
+        except (TypeError, ValueError):
+            suspeitas.append(u)
+        if len(suspeitas) >= max_por_vez:
+            break
+    corrigidas = 0
+    for u in suspeitas:
+        p = ler_pagina(sessao, u)
+        if p and p["data"]:
+            db.execute("UPDATE itens SET data=?, data_conferida=1 WHERE url=?", (p["data"].isoformat(), u)); corrigidas += 1
+        else:
+            db.execute("UPDATE itens SET data_conferida=2 WHERE url=?", (u,))   # 2 = página não informa a data
+        time.sleep(1)
+    db.commit()
+    if suspeitas:
+        print(f"Datas: {len(suspeitas)} conferidas, {corrigidas} corrigidas")
 
 def completar_imagens(db, sessao, max_por_vez=40):
     """Abre as matérias recentes que ainda não têm imagem e lê a og:image. '' = a página não tem."""
@@ -302,9 +366,14 @@ def abrir_banco():
         titulo TEXT, resumo TEXT, data TEXT, coletado_em TEXT)""")
     if "imagem" not in [c[1] for c in db.execute("PRAGMA table_info(itens)")]:
         db.execute("ALTER TABLE itens ADD COLUMN imagem TEXT")     # NULL = ainda não procurada
+    if "data_conferida" not in [c[1] for c in db.execute("PRAGMA table_info(itens)")]:
+        db.execute("ALTER TABLE itens ADD COLUMN data_conferida INT")   # NULL/0 = data pode ser a hora da coleta
     return db
 
 def guardar(db, fonte, itens):
+    for col, tipo in (("imagem", "TEXT"), ("data_conferida", "INT")):
+        if col not in [c[1] for c in db.execute("PRAGMA table_info(itens)")]:
+            db.execute(f"ALTER TABLE itens ADD COLUMN {col} {tipo}")
     novos = 0
     agora = datetime.now(timezone.utc)
     for it in itens:
@@ -319,13 +388,14 @@ def guardar(db, fonte, itens):
             continue
         if it["data"] and it["data"].isoformat() < ARQUIVO_DESDE:
             continue                                   # mais antigo que o arquivo do site
+        sem_data = it["data"] is None
         data = (it["data"] or agora).isoformat()
         img = None if fonte["categoria"] == "video" else it.get("imagem")
         cat = "analise" if any(sec in it["url"] for sec in fonte.get("secoes_analise", [])) else fonte["categoria"]
-        cur = db.execute("INSERT OR IGNORE INTO itens(url,fonte,categoria,peso,titulo,resumo,data,coletado_em,imagem) "
-                         "VALUES (?,?,?,?,?,?,?,?,?)",
+        cur = db.execute("INSERT OR IGNORE INTO itens(url,fonte,categoria,peso,titulo,resumo,data,coletado_em,imagem,data_conferida) "
+                         "VALUES (?,?,?,?,?,?,?,?,?,?)",
                          (it["url"], fonte["nome"], cat, fonte["peso"],
-                          it["titulo"], it["resumo"], data, agora.isoformat(), img))
+                          it["titulo"], it["resumo"], data, agora.isoformat(), img, 0 if sem_data else 1))
         novos += cur.rowcount
     db.commit()
     return novos
@@ -372,6 +442,7 @@ def coletar_tudo(db, so_testar=False):
             print(f"FALHA {rev['sigla']:<21} {type(e).__name__}: {str(e)[:90]}")
     if not so_testar:
         try:
+            conferir_datas(db, sessao)
             completar_imagens(db, sessao)
         except Exception as e:
             print(f"FALHA imagens {type(e).__name__}: {str(e)[:90]}")

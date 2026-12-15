@@ -152,5 +152,18 @@ _comp = dict(_db2.execute("SELECT fonte, completo FROM historico"))
 assert _comp.get("Conjur") == 1 and _comp.get("Agência Câmara") == 1 and _comp.get("Migalhas") == 1, _comp
 print("ok Histórico: Conjur (API), Câmara (páginas), Fazenda (arquivo mensal), Migalhas (mapas); só tributário e desde 2023")
 
+# ---- datas: página sem meta tag de data -> data lida no texto; datas erradas já guardadas são corrigidas
+class _D:
+    def get(self, url, **k):
+        return _RR(b"", '<html><body><header>Terça, 15/12/2026</header><article><h1>Comissão debate reforma</h1>'
+                         '<p>08/12/2026 - 07:40</p><p>Texto da matéria.</p></article></body></html>')
+_db3 = _sq.connect(":memory:"); _ag.abrir_banco.__globals__  # só para usar a mesma estrutura
+_db3.execute("CREATE TABLE itens(url TEXT PRIMARY KEY, fonte TEXT, categoria TEXT, peso INT, titulo TEXT, resumo TEXT, data TEXT, coletado_em TEXT, imagem TEXT, data_conferida INT)")
+_db3.execute("INSERT INTO itens VALUES ('https://www.camara.leg.br/noticias/1-comissao','Agência Câmara','oficial',3,'Comissão debate','', '2026-12-15T16:00:00+00:00','2026-12-15T16:00:05+00:00','',NULL)")
+_ag.conferir_datas(_db3, _D())
+_d = _db3.execute("SELECT data FROM itens").fetchone()[0]
+assert _d.startswith("2026-12-08T07:40"), _d
+print("ok Datas: lida no texto da página e data errada já guardada corrigida")
+
 print("\n" + ("Tudo certo." if not erros else f"{len(erros)} problema(s)."))
 sys.exit(1 if erros else 0)
