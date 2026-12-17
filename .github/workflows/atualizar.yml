@@ -34,4 +34,9 @@ jobs:
           git config user.email "radar-bot@users.noreply.github.com"
           git add noticias.db publico/
           git diff --cached --quiet || git commit -m "Atualiza noticias"
-          git push
+          for tentativa in 1 2 3; do
+            git pull --rebase -X theirs origin main && git push && exit 0
+            echo "Alguém gravou no meio do caminho; tentando de novo ($tentativa)"
+            sleep 10
+          done
+          exit 1
