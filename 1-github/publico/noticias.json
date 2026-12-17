@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-17T21:04:30.692013+00:00",
+ "gerado_em": "2026-12-17T22:34:48.662575+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -116,6 +116,110 @@
      "titulo": "Quem aluga imóvel vai ter que emitir nota fiscal em 2027? #shorts",
      "url": "https://www.youtube.com/shorts/f2elOsy5vrA",
      "data": "2026-12-17T20:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "13c8c1f257",
+   "tipo": "noticia",
+   "titulo": "Receita Federal esclarece regras cadastrais para produtores rurais de São Paulo e Alagoas",
+   "resumo": "Produtores rurais pessoas físicas já inscritos no CNPJ e enquadrados como contribuintes obrigatórios do IBS e da CBS não precisam atualizar seus dados cadastrais em razão das novas funcionalidades.",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-17T18:43:08-03:00",
+   "atualizada": "2026-12-17T18:43:08-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-esclarece-regras-cadastrais-para-produtores-rurais-de-sao-paulo-e-alagoas/rtv-banner-site.png/@@images/5778b61e-36ff-4828-a41d-75ae5339cd71.png",
+    "fonte": "Receita Federal"
+   },
+   "itens": [
+    {
+     "fonte": "Receita Federal",
+     "categoria": "oficial",
+     "titulo": "Receita Federal esclarece regras cadastrais para produtores rurais de São Paulo e Alagoas",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-esclarece-regras-cadastrais-para-produtores-rurais-de-sao-paulo-e-alagoas",
+     "data": "2026-12-17T18:43:08-03:00"
+    }
+   ]
+  },
+  {
+   "id": "9db41d01f7",
+   "tipo": "noticia",
+   "titulo": "Receita Federal amplia lista de benefícios tributários da Dirbi",
+   "resumo": "Atualização inclui 38 novos itens na declaração, contempla a Contribuição sobre Bens e Serviços (CBS) e estabelece novas obrigações a partir de janeiro de 2027.",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-17T18:37:06-03:00",
+   "atualizada": "2026-12-17T18:37:06-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-lista-de-beneficios-tributarios-da-dirbi/banner-norma.jpg/@@images/3789fe76-f5d6-47e7-86c8-48d277a875e1.jpeg",
+    "fonte": "Receita Federal"
+   },
+   "itens": [
+    {
+     "fonte": "Receita Federal",
+     "categoria": "oficial",
+     "titulo": "Receita Federal amplia lista de benefícios tributários da Dirbi",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-lista-de-beneficios-tributarios-da-dirbi",
+     "data": "2026-12-17T18:37:06-03:00"
+    }
+   ]
+  },
+  {
+   "id": "40bf832fac",
+   "tipo": "noticia",
+   "titulo": "TJ/RJ mantém honorários contra Estado por cobrar ICMS já pago",
+   "resumo": "Estado não contestou o pagamento que fundamentou a sentença e deverá arcar com honorários da defesa do contribuinte.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-17T18:15:05-03:00",
+   "atualizada": "2026-12-17T18:15:05-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__MIGA__SL__imagens__SL__2026__SL__12__SL__15__SL__cropped_0rjl32tm.341.png._PROC_CP75CCH31622400.png?v=20261217183252",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "TJ/RJ mantém honorários contra Estado por cobrar ICMS já pago",
+     "url": "https://www.migalhas.com.br/quentes/470834/tj-rj-mantem-honorarios-contra-estado-por-cobrar-icms-ja-pago",
+     "data": "2026-12-17T18:15:05-03:00"
+    }
+   ]
+  },
+  {
+   "id": "3a12780459",
+   "tipo": "noticia",
+   "titulo": "Carf aprova oito novas súmulas sobre matéria tributária; veja os enunciados",
+   "resumo": "Enunciados tratam de compensação de tributos, aproveitamento de créditos fiscais e incidência de IPI, IOF e Cide.",
+   "editoria": "Contencioso administrativo",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-17T18:01:00-03:00",
+   "atualizada": "2026-12-17T18:01:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__12__SL__17__SL__cropped_yfka1co5.lma.png._PROC_CP75CCH31622400.png?v=20261217164549",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Carf aprova oito novas súmulas sobre matéria tributária; veja os enunciados",
+     "url": "https://www.migalhas.com.br/quentes/470776/carf-aprova-oito-novas-sumulas-sobre-materia-tributaria",
+     "data": "2026-12-17T18:01:00-03:00"
     }
    ]
   },
@@ -242,7 +346,8 @@
      "url": "https://www.camara.leg.br/noticias/1331116-comissao-mista-de-orcamento-aprova-lei-orcamentaria-de-2027-texto-sera-votado-agora-pelo-plenario-do-congresso-nacional",
      "data": "2026-12-17T15:36:00-03:00"
     }
-   ]
+   ],
+   "resumo_ia": "A Comissão Mista de Orçamento (CMO) aprovou a proposta do Orçamento de 2027, com despesas de 7,5 trilhões de reais e salário-mínimo de 1.741 reais, enviando o texto para votação no Plenário do Congresso Nacional. O projeto prevê receitas superiores às despesas em 108,5 bilhões de reais, superando a meta fiscal. Na prática, a medida estabelece os limites de gastos do governo e o piso de pagamento dos trabalhadores."
   },
   {
    "id": "357090f536",
@@ -441,9 +546,16 @@
      "titulo": "Receita Federal comenta nesta sexta-feira a arrecadação do mês de novembro",
      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-comenta-nesta-sexta-feira-a-arrecadacao-do-mes-de-novembro",
      "data": "2026-12-17T13:35:00-03:00"
+    },
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Receita Federal comenta nesta sexta-feira (18/12) a arrecadação do mês de novembro",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-comenta-nesta-sexta-feira-18-12-a-arrecadacao-do-mes-de-novembro",
+     "data": "2026-12-17T13:35:00-03:00"
     }
    ],
-   "resumo_ia": "A Receita Federal comentará a arrecadação do mês de novembro em entrevista coletiva nesta sexta-feira, 18 de dezembro, às 11h, com transmissão ao vivo pelo YouTube. Na prática, a apresentação permite ao público acompanhar pela internet as informações oficiais sobre os valores arrecadados no período. Os textos trazem os mesmos dados, embora apenas um registre explicitamente a data de 18 de dezembro."
+   "resumo_ia": "A Receita Federal fará uma coletiva nesta sexta-feira, às 11h, para comentar a arrecadação do mês de novembro. A transmissão será ao vivo pelo YouTube, o que permite ao público acompanhar de forma simples a apresentação dos dados. Duas fontes mencionam o dia 18 de dezembro, enquanto uma cita apenas a sexta-feira."
   },
   {
    "id": "f14d4834f1",
@@ -1091,7 +1203,8 @@
      "url": "https://www.migalhas.com.br/depeso/469659/pro-labore-na-advocacia-o-que-a-nova-exigencia-do-pgdas-d-revela",
      "data": "2026-12-16T16:00:32-03:00"
     }
-   ]
+   ],
+   "resumo_ia": "A Receita Federal informou mudanças no Programa Gerador do Documento de Arrecadação do Simples Nacional (PGDAS-D), sistema usado para que empresas prestem contas à fiscalização. Na prática, a medida ajusta o envio de declarações de impostos às regras da reforma tributária a partir de fevereiro de 2027. As fontes divergem sobre a data desse anúncio, mencionando divulgações em novembro e em dezembro de 2026."
   },
   {
    "id": "4bd0b87eb1",
@@ -1336,7 +1449,8 @@
      "url": "https://conjur.com.br/2026-dez-16/toffoli-nega-adiamento-da-reforma-tributaria-e-pede-sessao-extraordinaria/",
      "data": "2026-12-16T12:00:00+00:00"
     }
-   ]
+   ],
+   "resumo_ia": "A Confederação Nacional de Serviços (CNS) pediu ao Supremo Tribunal Federal (STF) o adiamento da cobrança da Contribuição sobre Bens e Serviços (CBS) para março, defendendo o cumprimento de noventa dias após a alíquota ser fixada. Porém, o ministro Toffoli negou o pedido, decidindo que dispensar esse prazo de espera para iniciar a nova tributação não viola a garantia constitucional."
   },
   {
    "id": "ccb6ddc0e9",
@@ -1369,7 +1483,8 @@
      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/16/sancionada-taxacao-de-big-techs-e-de-investimentos-hoje-isentos",
      "data": "2026-12-16T12:00:00+00:00"
     }
-   ]
+   ],
+   "resumo_ia": "O presidente da República em exercício sancionou uma lei de ajuste fiscal destinada a equilibrar as contas públicas de 2027. Na prática, a medida passa a cobrar 5% de imposto sobre grandes empresas de tecnologia e sobre rendimentos de investimentos antes isentos, como letras de crédito. Além disso, a alíquota da Contribuição Social sobre o Lucro Líquido (CSLL) cobrada dos bancos aumenta de 20% para 25%."
   },
   {
    "id": "8abcd2b76e",
@@ -2035,7 +2150,8 @@
      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro",
      "data": "2026-12-15T17:40:00-03:00"
     }
-   ]
+   ],
+   "resumo_ia": "Microempresas e empresas de pequeno porte têm até domingo, dia 20 de dezembro, para cancelar ou rever a opção pelo seu regime de tributação, como o Simples Nacional. Na prática, isso significa que esses pequenos negócios podem mudar a forma como vão pagar seus impostos a partir de janeiro de 2027. As fontes publicadas apresentam as mesmas informações sobre o assunto."
   },
   {
    "id": "e3a62bde8e",
@@ -2236,7 +2352,8 @@
      "url": "https://www.camara.leg.br/noticias/1328250-cancelado-debate-sobre-transicao-da-reforma-tributaria-e-impacto-na-base-de-calculo-do-icms",
      "data": "2026-12-15T13:51:00-03:00"
     }
-   ]
+   ],
+   "resumo_ia": "O Projeto de Lei Complementar (PLP) 16/25 propõe excluir o Imposto sobre Bens e Serviços (IBS) e a Contribuição sobre Bens e Serviços (CBS) da base de cálculo do Imposto sobre Circulação de Mercadorias e Serviços (ICMS). A medida evita a cobrança de tributo sobre tributo, impedindo o aumento artificial da carga tributária durante a transição da reforma. Contudo, as fontes divergem se o debate na Câmara dos Deputados ocorreu ou foi cancelado."
   },
   {
    "id": "d09ef1fd45",
@@ -2529,7 +2646,8 @@
      "url": "https://www.jota.info/opiniao-e-analise/artigos/cide-digital-um-tributo-que-ja-nasce-inconstitucional",
      "data": "2026-12-15T08:30:12+00:00"
     }
-   ]
+   ],
+   "resumo_ia": "O Congresso aprovou o Projeto de Lei (PL) nº 6.155/2026, enviado para sanção presidencial, que aumenta a tributação sobre bancos, grandes empresas de tecnologia e investimentos antes isentos do Imposto de Renda (IR). Na prática, a medida exigirá o pagamento de mais impostos por essas empresas e investidores. Contudo, as fontes divergem sobre a validade da norma, citando falhas técnicas e inconstitucionalidade."
   },
   {
    "id": "308f30c2cd",
@@ -2702,7 +2820,8 @@
      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-participa-dos-preparativos-para-a-copa-do-mundo-feminina-de-2027",
      "data": "2026-12-14T16:26:28-03:00"
     }
-   ]
+   ],
+   "resumo_ia": "A Câmara dos Deputados aprovou um projeto que atende à Copa do Mundo de Futebol Feminino de 2027 concedendo isenção tributária a prestadores licenciados e fornecedores específicos. Na prática, essas empresas pagarão menos impostos ao prestar serviços no evento. O texto segue para o Senado, enquanto a Receita Federal (RF) alinhou procedimentos aduaneiros com a Federação Internacional de Futebol (Fifa)."
   },
   {
    "id": "05666184f4",
@@ -2872,7 +2991,8 @@
      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-comunicado-sobre-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs",
      "data": "2026-12-14T12:43:00-03:00"
     }
-   ]
+   ],
+   "resumo_ia": "A Receita Federal divulgou orientações operacionais para a devolução personalizada da Contribuição sobre Bens e Serviços (CBS), no formato de desconto. Na prática, a medida orienta empresas de energia elétrica, água, esgoto, gás e telecomunicações a aplicarem o benefício diretamente aos consumidores desses serviços. Esse mecanismo de cashback foi inserido no texto constitucional pela reforma tributária do consumo."
   },
   {
    "id": "889130bbbf",
@@ -3066,7 +3186,8 @@
      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
      "data": "2026-12-14T11:11:00-03:00"
     }
-   ]
+   ],
+   "resumo_ia": "A Receita Federal e o Comitê Gestor do Imposto sobre Bens e Serviços (IBS) unificaram em um único texto as regras de 18 documentos fiscais eletrônicos. Na prática, a medida garante mais segurança jurídica e preserva o trabalho de adaptação que as empresas já realizaram para a implementação da Reforma Tributária do Consumo."
   },
   {
    "id": "8d10b1aeb3",
@@ -3332,7 +3453,8 @@
      "url": "https://www.jota.info/tributos/stj-nega-credito-de-pis-cofins-por-insumos-comprados-com-aliquota-zero",
      "data": "2026-12-13T10:20:40+00:00"
     }
-   ]
+   ],
+   "resumo_ia": "O Superior Tribunal de Justiça (STJ) decidiu que empresas não podem obter créditos do Programa de Integração Social (PIS) e da Contribuição para o Financiamento da Seguridade Social (Cofins) ao adquirirem insumos com alíquota zero. Na prática, isso significa que não é possível usar essas compras sem tributação para abater impostos futuros, pois falta previsão em lei. Todas as matérias relatam o mesmo entendimento da Corte."
   },
   {
    "id": "fdcc3aff21",
@@ -4012,7 +4134,8 @@
      "url": "https://conjur.com.br/2026-dez-11/cirurgias-odontologicas-sao-hospitalares-para-fins-de-tributacao-diz-stj/",
      "data": "2026-12-11T12:00:00+00:00"
     }
-   ]
+   ],
+   "resumo_ia": "A Primeira Seção do Superior Tribunal de Justiça (STJ) entendeu que cirurgias odontológicas em clínicas são serviços hospitalares. Na prática, isso reduz os impostos pagos sobre esses procedimentos, diminuindo as alíquotas do Imposto de Renda da Pessoa Jurídica (IRPJ) e da Contribuição Social sobre o Lucro Líquido (CSLL). Consultas e tratamentos odontológicos simples continuam sujeitos ao percentual de presunção de lucro de 32%."
   },
   {
    "id": "fefe074fa7",
@@ -4357,7 +4480,8 @@
      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-bid-e-usp-lancam-obra-sobre-sigilo-fiscal-e-transparencia",
      "data": "2026-12-10T19:04:00-03:00"
     }
-   ]
+   ],
+   "resumo_ia": "A Receita Federal, o Banco Interamericano de Desenvolvimento (BID) e a Universidade de São Paulo (USP) lançaram uma publicação em dois volumes sobre sigilo fiscal e transparência. Na prática, qualquer pessoa pode baixar o material gratuitamente para ler sobre o tema. Há divergência sobre o local de acesso: a Receita cita seu próprio site, e o Ministério da Fazenda indica a internet."
   },
   {
    "id": "533a0bd6a2",
@@ -5089,7 +5213,8 @@
      "url": "https://conjur.com.br/2026-dez-09/comissao-do-senado-fixa-aliquota-de-referencia-da-cbs-em-105-para-2027/",
      "data": "2026-12-09T17:03:50+00:00"
     }
-   ]
+   ],
+   "resumo_ia": "A Comissão de Assuntos Econômicos (CAE) do Senado aprovou a alíquota da Contribuição sobre Bens e Serviços (CBS) em 10,5% para 2027. A decisão reduz o percentual de 11,3% calculado anteriormente pelo Tribunal de Contas da União (TCU). Na prática, a medida garante a cobrança de um imposto menor a ser pago nesse período."
   },
   {
    "id": "37574578d3",
@@ -5532,7 +5657,8 @@
      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-ate-domingo-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos",
      "data": "2026-12-08T17:14:00-03:00"
     }
-   ]
+   ],
+   "resumo_ia": "A Receita Federal prorrogou até domingo, 13 de dezembro de 2026, a consulta pública sobre a regulamentação da tributação das altas rendas e dos lucros e dividendos. Na prática, isso garante mais tempo para que os interessados enviem contribuições com sugestões sobre as regras desses impostos. O encaminhamento do material poderá ser feito até essa nova data limite."
   },
   {
    "id": "8f6d1d55e7",
@@ -5591,7 +5717,8 @@
      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-prorroga-consulta-publica-sobre-produtos-da-zona-franca-para-definicao-das-aliquotas-do-ipi",
      "data": "2026-12-08T17:00:52-03:00"
     }
-   ]
+   ],
+   "resumo_ia": "A Receita Federal prorrogou a consulta pública sobre os produtos da Zona Franca de Manaus, estendendo o prazo final de 9 para 14 de dezembro de 2026. Na prática, a decisão garante mais tempo para a sociedade enviar sugestões que ajudarão a definir a cobrança do Imposto sobre Produtos Industrializados (IPI) aplicável a essa região a partir de 2027."
   },
   {
    "id": "cbb7797b33",
@@ -5641,19 +5768,19 @@
   },
   {
    "id": "66c4543dba",
-   "tipo": "artigo",
-   "titulo": "A reforma tributária vai ser adiada?",
-   "resumo": "Por Edison Carlos Fernandes. A implementação da reforma tributária em 2027 deve avançar mesmo com lacunas regulatórias, exigindo planejamento antecipado das empresas para adaptação.",
+   "tipo": "noticia",
+   "titulo": "Votação em Plenário de isenção para Copa do Mundo Feminina é adiada para terça",
+   "resumo": "Brasil sediará o evento no ano que vem",
    "editoria": "Mercado e setores",
    "reforma": true,
    "citacoes": [],
    "chaves": [],
    "data": "2026-12-03T14:25:29-03:00",
    "atualizada": "2026-12-08T16:48:58+00:00",
-   "n_fontes": 2,
+   "n_fontes": 3,
    "imagem": {
-    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC469801AT1AP11.jpg?v=20261203140931",
-    "fonte": "Migalhas de Peso"
+    "src": "https://www.camara.leg.br/midias/image/2026/12/img20261203142049577-768x473.jpg",
+    "fonte": "Agência Câmara"
    },
    "itens": [
     {
@@ -5664,13 +5791,21 @@
      "data": "2026-12-03T14:25:29-03:00"
     },
     {
+     "fonte": "Agência Câmara",
+     "categoria": "oficial",
+     "titulo": "Votação em Plenário de isenção para Copa do Mundo Feminina é adiada para terça",
+     "url": "https://www.camara.leg.br/noticias/1325701-votacao-em-plenario-de-isencao-para-copa-do-mundo-feminina-e-adiada-para-terca",
+     "data": "2026-12-03T15:36:00-03:00"
+    },
+    {
      "fonte": "Flávia Holanda Gaeta",
      "categoria": "video",
      "titulo": "CBS ADIADA",
      "url": "https://www.youtube.com/shorts/JhvzGWRR3_Q",
      "data": "2026-12-08T16:48:58+00:00"
     }
-   ]
+   ],
+   "resumo_ia": "A implementação da reforma tributária prevista para 2027 deve avançar apesar de lacunas regulatórias, exigindo planejamento antecipado das empresas. Na prática, isso significa que as companhias precisam se preparar com antecedência para as novas regras de cobrança de impostos, mesmo sem todas as normas esclarecidas. Além disso, a votação da isenção fiscal para a Copa do Mundo Feminina, que será sediada no Brasil no ano que vem, foi adiada para terça-feira pela Câmara dos Deputados."
   },
   {
    "id": "cb1ea2dbf4",
@@ -5785,7 +5920,8 @@
      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-opcoes-de-negociacao-e-simplifica-procedimentos-da-transacao-tributaria",
      "data": "2026-12-08T14:30:00-03:00"
     }
-   ]
+   ],
+   "resumo_ia": "O Ministério da Fazenda e a Receita Federal informaram, em oito de dezembro de dois mil e vinte e seis, a ampliação das opções de negociação de dívidas com o Fisco e a simplificação de procedimentos. Na prática, as novas medidas oferecem caminhos mais fáceis e flexíveis para que cidadãos e empresas possam quitar seus débitos e regularizar sua situação fiscal com maior segurança jurídica. As fontes consultadas não apresentam divergências entre si."
   },
   {
    "id": "cbd1a3bf8d",
@@ -6278,7 +6414,8 @@
      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-padroniza-procedimentos-para-habilitacao-a-regimes-especiais-e-beneficios-fiscais",
      "data": "2026-12-07T18:37:55-03:00"
     }
-   ]
+   ],
+   "resumo_ia": "A Receita Federal padronizou os procedimentos para que empresas possam solicitar habilitação a regimes especiais e benefícios fiscais, por meio da Instrução Normativa RFB nº 2.352/2026. Na prática, a medida unifica as regras para conseguir vantagens tributárias, facilitando o processo para os contribuintes. As fontes consultadas não apresentam divergências sobre o assunto."
   },
   {
    "id": "af805f6e28",
@@ -6389,7 +6526,8 @@
      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-passa-a-ter-novo-modelo-com-regras-da-reforma-tributaria",
      "data": "2026-12-07T16:55:30-03:00"
     }
-   ]
+   ],
+   "resumo_ia": "A partir desta segunda-feira, sete de dezembro de dois mil e vinte e seis, a Nota Fiscal de Serviço Nacional (NFS-e) ganha um novo modelo com regras da reforma tributária, passando a incluir aluguéis e condomínios. Na prática, isso significa que a emissão desses documentos para esses setores será atualizada e uma calculadora oficial ajudará a calcular os novos tributos. As fontes concordam que a novidade entra em vigor nesta data, embora a Receita Federal mencione que o Serviço Federal de Processamento de Dados (Serpro) opera a plataforma."
   },
   {
    "id": "031dc417db",
@@ -6478,7 +6616,8 @@
      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-formaliza-contratacao-da-fgv-para-realizacao-do-concurso-da-carreira-tributaria-e-aduaneira",
      "data": "2026-12-07T16:44:08-03:00"
     }
-   ]
+   ],
+   "resumo_ia": "A Receita Federal formalizou a contratação da Fundação Getulio Vargas (FGV) para organizar um concurso público com 146 vagas para os cargos de auditor-fiscal e analista-tributário. Na prática, o processo seletivo servirá para contratar novos profissionais que vão reforçar a equipe de fiscalização e arrecadação de tributos. A próxima etapa consiste na elaboração do edital e no planejamento das fases da seleção."
   },
   {
    "id": "f01e389f75",
@@ -6587,7 +6726,8 @@
      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-orienta-contribuintes-sobre-direitos-de-sustentacao-oral-ou-retirada-de-pauta-de-processos-em-julgamento",
      "data": "2026-12-07T15:06:21-03:00"
     }
-   ]
+   ],
+   "resumo_ia": "A Receita Federal e o Ministério da Fazenda orientaram que os contribuintes podem pedir a retirada de pauta de processos fiscais incluídos em sessões de julgamento entre 20 de dezembro e 20 de janeiro. Na prática, isso significa que quem tem uma disputa de impostos marcada para esse período de fim de ano e férias pode adiar o julgamento para ter mais tempo para se preparar ou apresentar seus argumentos. As fontes não apresentam divergências sobre o assunto."
   },
   {
    "id": "dbe1902d01",
@@ -6624,7 +6764,8 @@
      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-atualiza-o-perguntas-e-respostas-do-adicional-da-contribuicao-social-sobre-o-lucro-liquido",
      "data": "2026-12-07T14:29:46-03:00"
     }
-   ]
+   ],
+   "resumo_ia": "A Receita Federal atualizou o documento de perguntas e respostas sobre o Adicional da Contribuição Social sobre o Lucro Líquido (CSLL). Na prática, o órgão publicou explicações mais fáceis para ajudar as empresas a entenderem e seguirem novas regras sobre esse imposto. As fontes consultadas não apresentam divergências entre si."
   },
   {
    "id": "6df1c908c1",
@@ -7022,7 +7163,8 @@
      "url": "https://www.jota.info/tributos/stj-da-aval-a-tributacao-menor-para-obras-de-concessionarias-de-energia-eletrica",
      "data": "2026-12-06T07:12:22-03:00"
     }
-   ]
+   ],
+   "resumo_ia": "O Superior Tribunal de Justiça (STJ) definiu que as empresas que prestam serviços de transmissão de energia elétrica devem pagar impostos menores sobre as receitas de obras relacionadas a essa atividade. Na prática, a decisão impede a cobrança de uma alíquota de 32% sobre esses serviços, mantendo os percentuais reduzidos de 8% para o Imposto de Renda da Pessoa Jurídica (IRPJ) e de 12% para a Contribuição Social sobre o Lucro Líquido (CSLL). Não há divergências entre as fontes fornecidas."
   },
   {
    "id": "6eef4d53b7",
@@ -7059,7 +7201,8 @@
      "url": "https://www.jota.info/opiniao-e-analise/colunas/pauta-fiscal/a-suspensao-do-credito-tributario-via-seguro-garantia-e-fianca-bancaria-pos-lc-236",
      "data": "2026-12-06T05:00:44-03:00"
     }
-   ]
+   ],
+   "resumo_ia": "A Lei Complementar (LC) nº 236/2026 alterou as regras para suspender a cobrança de dívidas com o governo ao incluir o aceite de uma proposta de transação pela Administração Pública como motivo de suspensão. Na prática, isso significa que, quando o Fisco aceita um acordo proposto pelo devedor, a cobrança do imposto fica temporariamente paralisada. Há divergência entre as fontes quanto aos detalhes adicionais, pois uma menciona apenas a aceitação da proposta enquanto a outra aponta a necessidade de um aceite expresso do Fisco e de regulamentação própria dos entes envolvidos."
   },
   {
    "id": "a99b5a5a79",
@@ -7099,7 +7242,8 @@
      "url": "https://www.youtube.com/watch?v=dgNQhROHLqE",
      "data": "2026-12-05T23:12:17+00:00"
     }
-   ]
+   ],
+   "resumo_ia": "Um ato conjunto da Receita Federal e do Comitê Gestor do IBS regulamentou o Programa Nacional de Conformidade Tributária para o ano de 2027. Na prática, a medida perdoa multas por erros de interpretação em declarações e documentos fiscais para quem agir com boa-fé durante a transição da reforma tributária. As fontes fornecidas não apresentam divergências entre si sobre o fato."
   },
   {
    "id": "4aa11fd091",
@@ -7486,7 +7630,8 @@
      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-da-receita-amplia-flexibilidade-para-implementacao-da-reforma-tributaria",
      "data": "2026-12-04T18:28:00-03:00"
     }
-   ]
+   ],
+   "resumo_ia": "A Receita Federal e o Ministério da Fazenda publicaram, em 4 de dezembro de 2026, uma Nota Técnica que amplia a flexibilidade na implementação da Reforma Tributária. A medida atualiza as regras da Nota Fiscal eletrônica com o objetivo de permitir que os sistemas empresariais se adaptem de forma gradual antes queecam a valer as validações mais rigorosas. Na prática, isso dá mais tempo e facilidade para as empresas ajustarem seus programas de computador à nova lei, evitando multas ou travamentos imediatos nas vendas."
   },
   {
    "id": "5e018958fd",
@@ -7848,10 +7993,7 @@
    "data": "2026-12-04T05:00:30-03:00",
    "atualizada": "2026-12-04T05:00:30-03:00",
    "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2025/12/closeup-shot-person-putting-some-cash-pocket-his-coat-scaled.jpg",
-    "fonte": "JOTA"
-   },
+   "imagem": null,
    "itens": [
     {
      "fonte": "JOTA",
@@ -7986,32 +8128,6 @@
      "titulo": "Comissão aprova proposta que permite usar créditos do IBS para incentivar a cultura e o esporte",
      "url": "https://www.camara.leg.br/noticias/1325744-comissao-aprova-proposta-que-permite-usar-creditos-do-ibs-para-incentivar-a-cultura-e-o-esporte",
      "data": "2026-12-03T17:06:00-03:00"
-    }
-   ]
-  },
-  {
-   "id": "957295a051",
-   "tipo": "noticia",
-   "titulo": "Votação em Plenário de isenção para Copa do Mundo Feminina é adiada para terça",
-   "resumo": "Brasil sediará o evento no ano que vem",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-03T15:36:00-03:00",
-   "atualizada": "2026-12-03T15:36:00-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://www.camara.leg.br/midias/image/2026/12/img20261203142049577-768x473.jpg",
-    "fonte": "Agência Câmara"
-   },
-   "itens": [
-    {
-     "fonte": "Agência Câmara",
-     "categoria": "oficial",
-     "titulo": "Votação em Plenário de isenção para Copa do Mundo Feminina é adiada para terça",
-     "url": "https://www.camara.leg.br/noticias/1325701-votacao-em-plenario-de-isencao-para-copa-do-mundo-feminina-e-adiada-para-terca",
-     "data": "2026-12-03T15:36:00-03:00"
     }
    ]
   },
@@ -8414,7 +8530,8 @@
      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/fazenda-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-facilitar-implementacao-da-reforma-tributaria",
      "data": "2026-12-02T18:24:00-03:00"
     }
-   ]
+   ],
+   "resumo_ia": "O Ministério da Fazenda e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) atualizaram as regras da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS). A medida busca dar mais segurança jurídica, explicar o funcionamento prático e preparar os sistemas computacionais para a chegada do novo modelo tributário. Na prática, as mudanças servem para deixar as leis mais claras e facilitar a adaptação das empresas e do governo às novas cobranças."
   },
   {
    "id": "3694fdc6c0",
@@ -8571,7 +8688,8 @@
      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-apresenta-ferramenta-de-inteligencia-artificial-generativa-para-orientar-cidadaos-sobre-compras-internacionais-em-linguagem-simples",
      "data": "2026-12-02T14:14:00-03:00"
     }
-   ]
+   ],
+   "resumo_ia": "A Receita Federal (RF) lançou uma inteligência artificial generativa chamada IA Compras Internacionais para orientar cidadãos sobre regras de importação. Na prática, a nova ferramenta serve para tirar dúvidas e explicar o passo a passo das compras usando uma linguagem simples baseada nas normas oficiais. Como as fontes fornecidas são idênticas, não há divergências entre elas."
   },
   {
    "id": "898664c339",
@@ -10431,10 +10549,7 @@
    "data": "2026-11-27T15:21:37-03:00",
    "atualizada": "2026-11-27T15:21:37-03:00",
    "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2025/11/heap-wealth-success-growth-generated-by-ai-scaled.jpg",
-    "fonte": "JOTA"
-   },
+   "imagem": null,
    "itens": [
     {
      "fonte": "JOTA",
@@ -16609,10 +16724,7 @@
    "data": "2026-10-09T05:10:13-03:00",
    "atualizada": "2026-10-09T05:10:13-03:00",
    "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2025/04/reforma-tributaria-contencioso-judicial-stj.jpg",
-    "fonte": "JOTA"
-   },
+   "imagem": null,
    "itens": [
     {
      "fonte": "JOTA",
@@ -20649,6 +20761,36 @@
    ]
   },
   {
+   "id": "1ee8171d99",
+   "tipo": "artigo",
+   "titulo": "ITBI, a lei complementar 227/26 e o Tema repetitivo 1.113",
+   "resumo": "Por Gustavo Vecchietti. A LC 227/26 não superou, mas reforçou o Tema repetitivo 1.113 do STJ, exigindo, inclusive, processo administrativo para alterar a base de cálculo do ITBI.",
+   "editoria": "STJ",
+   "reforma": false,
+   "citacoes": [
+    "LC 227/2026"
+   ],
+   "chaves": [
+    "lc 227"
+   ],
+   "data": "2026-07-22T15:43:32-03:00",
+   "atualizada": "2026-07-22T15:43:32-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC460596AT1AP11.jpg?v=20260722153259",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "ITBI, a lei complementar 227/26 e o Tema repetitivo 1.113",
+     "url": "https://www.migalhas.com.br/depeso/460596/itbi-a-lei-complementar-227-26-e-o-tema-repetitivo-1-113",
+     "data": "2026-07-22T15:43:32-03:00"
+    }
+   ]
+  },
+  {
    "id": "f999b5e54f",
    "tipo": "noticia",
    "titulo": "Receita muda rito para devedor contumaz e afasta julgamento pelo Carf",
@@ -20820,6 +20962,36 @@
      "titulo": "IBS e CBS: a não-cumulatividade é realmente plena na LC 214/25?",
      "url": "https://conjur.com.br/2026-jul-15/ibs-e-cbs-a-nao-cumulatividade-e-realmente-plena-na-lc-214-25-2/",
      "data": "2026-07-15T11:00:49+00:00"
+    }
+   ]
+  },
+  {
+   "id": "03b64a58e4",
+   "tipo": "artigo",
+   "titulo": "Isenção de IR e cegueira monocular",
+   "resumo": "A isenção do Imposto de Renda em favor de portadores de moléstia grave nasce de uma escolha deliberada do legislador: preservar a renda de quem, na inatividade, precisa suportar os custos do próprio adoecimento. Entre as hipóteses arroladas no art.",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [
+    "Lei 7.713/1988"
+   ],
+   "chaves": [
+    "lei 7713"
+   ],
+   "data": "2026-07-15T10:10:45-03:00",
+   "atualizada": "2026-07-15T10:10:45-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC460116AT1AP11.jpg?v=20260715093031",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Isenção de IR e cegueira monocular",
+     "url": "https://www.migalhas.com.br/depeso/460116/isencao-de-ir-e-cegueira-monocular",
+     "data": "2026-07-15T10:10:45-03:00"
     }
    ]
   },
@@ -21019,6 +21191,36 @@
    ]
   },
   {
+   "id": "06f671a97d",
+   "tipo": "artigo",
+   "titulo": "Lucro presumido não é benefício fiscal: A falsa premissa da LC 224/25",
+   "resumo": "Por Patricia Vargas Fabris. O artigo discute a majoração de 10% nos percentuais de presunção do IRPJ e da CSLL trazida pela LC 224/25.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "LC 224/2025"
+   ],
+   "chaves": [
+    "lc 224"
+   ],
+   "data": "2026-07-10T14:50:03-03:00",
+   "atualizada": "2026-07-10T14:50:03-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC459956AT1AP11.jpg?v=20260710142103",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Lucro presumido não é benefício fiscal: A falsa premissa da LC 224/25",
+     "url": "https://www.migalhas.com.br/depeso/459956/lucro-presumido-nao-e-beneficio-fiscal-a-falsa-premissa-da-lc-224-25",
+     "data": "2026-07-10T14:50:03-03:00"
+    }
+   ]
+  },
+  {
    "id": "3a21993be3",
    "tipo": "artigo",
    "titulo": "O paradoxo da interposição fraudulenta e cessão de nome no Carf",
@@ -21121,10 +21323,7 @@
    "data": "2026-07-08T05:30:20-03:00",
    "atualizada": "2026-07-08T05:30:20-03:00",
    "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2025/12/closeup-shot-person-putting-some-cash-pocket-his-coat-scaled.jpg",
-    "fonte": "JOTA"
-   },
+   "imagem": null,
    "itens": [
     {
      "fonte": "JOTA",
@@ -23385,10 +23584,10 @@
    ]
   },
   {
-   "id": "96070ff833",
+   "id": "51a12de3fd",
    "tipo": "noticia",
-   "titulo": "Liminar suspende majoração de 10% sobre base de cálculo de empresa do lucro presumido",
-   "resumo": "Decisão da Justiça Federal de Montes Claros afasta aplicação de trechos da Lei Complementar 224/2025, que buscou reduzir benefícios fiscais",
+   "titulo": "TRF-3 mantém suspensão de majoração no lucro presumido para advogados",
+   "resumo": "Majoração de 10% nos percentuais de presunção do IRPJ e da CSLL, prevista na LC 224/25 para sociedades de advogados no lucro presumido, segue com exigibilidade suspensa.",
    "editoria": "Mercado e setores",
    "reforma": false,
    "citacoes": [
@@ -23397,14 +23596,21 @@
    "chaves": [
     "lc 224"
    ],
-   "data": "2026-04-21T09:34:04-03:00",
+   "data": "2026-04-20T18:56:57-03:00",
    "atualizada": "2026-04-21T09:34:04-03:00",
-   "n_fontes": 1,
+   "n_fontes": 2,
    "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2026/04/microsoft-365-oubzu87d1gc-unsplash-scaled.jpg",
-    "fonte": "JOTA"
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__MIGA__SL__imagens__SL__2026__SL__01__SL__06__SL__cropped_4zihrq2d.qz2.jpeg._PROC_CP75CCH31622400.jpeg?v=20260420194040",
+    "fonte": "Migalhas"
    },
    "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "TRF-3 mantém suspensão de majoração no lucro presumido para advogados",
+     "url": "https://www.migalhas.com.br/quentes/454277/trf-3-mantem-suspensao-de-majoracao-no-lucro-presumido-para-advogados",
+     "data": "2026-04-20T18:56:57-03:00"
+    },
     {
      "fonte": "JOTA",
      "categoria": "imprensa",
@@ -23893,10 +24099,7 @@
    "data": "2026-04-08T05:20:26-03:00",
    "atualizada": "2026-04-08T05:20:26-03:00",
    "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2025/04/reforma-tributaria-contencioso-judicial-stj.jpg",
-    "fonte": "JOTA"
-   },
+   "imagem": null,
    "itens": [
     {
      "fonte": "JOTA",
@@ -24166,10 +24369,7 @@
    "data": "2026-03-28T07:11:28-03:00",
    "atualizada": "2026-03-28T07:11:28-03:00",
    "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2025/09/carf-operacao-alavancada.jpg",
-    "fonte": "JOTA"
-   },
+   "imagem": null,
    "itens": [
     {
      "fonte": "JOTA",
@@ -26832,6 +27032,33 @@
    ]
   },
   {
+   "id": "61adfd55a8",
+   "tipo": "noticia",
+   "titulo": "LC 227 cria sistema híbrido de contagem de prazos. Carf estuda possíveis ajustes",
+   "resumo": "Nova norma prevê a contagem de prazos em dias úteis para tributos e atos específicos, sem afastar a regra geral de contagem em dias corridos",
+   "editoria": "Contencioso administrativo",
+   "reforma": false,
+   "citacoes": [
+    "LC 227"
+   ],
+   "chaves": [
+    "lc 227"
+   ],
+   "data": "2026-01-21T06:43:19-03:00",
+   "atualizada": "2026-01-21T06:43:19-03:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "LC 227 cria sistema híbrido de contagem de prazos. Carf estuda possíveis ajustes",
+     "url": "https://www.jota.info/tributos/lc-227-cria-sistema-hibrido-de-contagem-de-prazos-carf-estuda-possiveis-ajustes",
+     "data": "2026-01-21T06:43:19-03:00"
+    }
+   ]
+  },
+  {
    "id": "d8ce04d3d5",
    "tipo": "noticia",
    "titulo": "Conceito de simulação tributária: equívocos do veto à inclusão do artigo 341-F, § 2º, III, na reforma",
@@ -26857,6 +27084,33 @@
      "titulo": "Conceito de simulação tributária: equívocos do veto à inclusão do artigo 341-F, § 2º, III, na reforma",
      "url": "https://conjur.com.br/2026-jan-19/conceito-de-simulacao-tributaria-equivocos-do-veto-a-inclusao-do-artigo-341-f-%c2%a7-2o-iii-na-reforma-2/",
      "data": "2026-01-19T18:15:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1212091d68",
+   "tipo": "artigo",
+   "titulo": "Vetos presidenciais da LC 227 são contrários à justiça tributária",
+   "resumo": "Reforma tributária: Veto à redução de alíquota para bebidas vegetais na sanção da LC 227 teve condão político e não jurídico",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [
+    "LC 227"
+   ],
+   "chaves": [
+    "lc 227"
+   ],
+   "data": "2026-01-19T15:40:31-03:00",
+   "atualizada": "2026-01-19T15:40:31-03:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Vetos presidenciais da LC 227 são contrários à justiça tributária",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/vetos-presidenciais-da-lc-227-sao-contrarios-a-justica-tributaria",
+     "data": "2026-01-19T15:40:31-03:00"
     }
    ]
   },
@@ -26973,6 +27227,100 @@
    ]
   },
   {
+   "id": "090e51c997",
+   "tipo": "noticia",
+   "titulo": "CNI aciona STF contra dispositivos da lei que reduz benefícios fiscais",
+   "resumo": "Confederação questionou artigos da LC 224/25 que trazem data limite para aprovação de projetos entre o Poder Público e empresas",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "LC 224/2025"
+   ],
+   "chaves": [
+    "lc 224"
+   ],
+   "data": "2026-01-16T06:40:34-03:00",
+   "atualizada": "2026-01-16T06:40:34-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2026/01/serious-elder-senior-greyhaired-grandpa-using-calculator-counting-bank-loan-payment-holding-papers-home-focused-mature-old-man-doing-paperwork-calculating-bills-managing-finances-sit-sofa-scaled.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "CNI aciona STF contra dispositivos da lei que reduz benefícios fiscais",
+     "url": "https://www.jota.info/tributos/cni-aciona-stf-contra-dispositivos-da-lei-que-reduz-beneficios-fiscais",
+     "data": "2026-01-16T06:40:34-03:00"
+    }
+   ]
+  },
+  {
+   "id": "57b810e9a6",
+   "tipo": "noticia",
+   "titulo": "Desembargador suspende taxa do Ibama com base em novo Código do Contribuinte",
+   "resumo": "A administração tributária deve presumir a boa-fé do contribuinte nos âmbitos judicial e extrajudicial. Tal princípio é previsto no recém-aprovado Código de Defesa do Contribuinte — a Lei Complementar 225/2026, que ficou conhecida como Lei do Devedor Contumaz.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "LC 225/2026"
+   ],
+   "chaves": [
+    "lc 225"
+   ],
+   "data": "2026-01-13T22:41:14+00:00",
+   "atualizada": "2026-01-15T07:01:52-03:00",
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2026/01/calculadora-codigo-do-contribuinte.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Desembargador suspende taxa do Ibama com base em novo Código do Contribuinte",
+     "url": "https://conjur.com.br/2026-jan-13/desembargador-suspende-taxa-do-ibama-com-base-em-novo-codigo-do-contribuinte/",
+     "data": "2026-01-13T22:41:14+00:00"
+    },
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Desembargador suspende cobrança de taxa do Ibama com base em Código do Contribuinte",
+     "url": "https://www.jota.info/tributos/desembargador-suspende-cobranca-de-taxa-do-ibama-com-base-em-codigo-do-contribuinte",
+     "data": "2026-01-15T07:01:52-03:00"
+    }
+   ]
+  },
+  {
+   "id": "8a108e069a",
+   "tipo": "artigo",
+   "titulo": "Entre os bons e maus contribuintes há uma grande distância",
+   "resumo": "Aprovação do PLP 125/2022 inaugura uma nova forma de tratamento aos diferentes devedores de tributos",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [
+    "PLP 125/2022"
+   ],
+   "chaves": [
+    "plp 125"
+   ],
+   "data": "2026-01-15T05:30:34-03:00",
+   "atualizada": "2026-01-15T05:30:34-03:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Entre os bons e maus contribuintes há uma grande distância",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/entre-os-bons-e-maus-contribuintes-ha-uma-grande-distancia",
+     "data": "2026-01-15T05:30:34-03:00"
+    }
+   ]
+  },
+  {
    "id": "f81c907d8e",
    "tipo": "noticia",
    "titulo": "Utilização de prejuízo fiscal e base de cálculo negativa não configura benefício fiscal e tampouco renúncia de receita",
@@ -27083,33 +27431,6 @@
    ]
   },
   {
-   "id": "57b810e9a6",
-   "tipo": "noticia",
-   "titulo": "Desembargador suspende taxa do Ibama com base em novo Código do Contribuinte",
-   "resumo": "A administração tributária deve presumir a boa-fé do contribuinte nos âmbitos judicial e extrajudicial. Tal princípio é previsto no recém-aprovado Código de Defesa do Contribuinte — a Lei Complementar 225/2026, que ficou conhecida como Lei do Devedor Contumaz.",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [
-    "LC 225/2026"
-   ],
-   "chaves": [
-    "lc 225"
-   ],
-   "data": "2026-01-13T22:41:14+00:00",
-   "atualizada": "2026-01-13T22:41:14+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Desembargador suspende taxa do Ibama com base em novo Código do Contribuinte",
-     "url": "https://conjur.com.br/2026-jan-13/desembargador-suspende-taxa-do-ibama-com-base-em-novo-codigo-do-contribuinte/",
-     "data": "2026-01-13T22:41:14+00:00"
-    }
-   ]
-  },
-  {
    "id": "1a5fe0c8e9",
    "tipo": "noticia",
    "titulo": "LC 225 e o recrudescimento penal: restrições à suspensão da pretensão punitiva ante o parcelamento do tributo",
@@ -27139,6 +27460,36 @@
    ]
   },
   {
+   "id": "626b0ace42",
+   "tipo": "noticia",
+   "titulo": "Regulamentação prevista no PLP 128 definirá alcance de exceções no corte de benefícios",
+   "resumo": "Para tributaristas, é difícil saber com exatidão quais benefícios devem ser reduzidos e quais devem continuar como estão",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [
+    "PLP 128"
+   ],
+   "chaves": [
+    "plp 128"
+   ],
+   "data": "2026-01-13T06:58:05-03:00",
+   "atualizada": "2026-01-13T06:58:05-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2025/12/unnamed-2-1.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Regulamentação prevista no PLP 128 definirá alcance de exceções no corte de benefícios",
+     "url": "https://www.jota.info/tributos/regulamentacao-prevista-no-plp-128-definira-alcance-de-excecoes-no-corte-de-beneficios",
+     "data": "2026-01-13T06:58:05-03:00"
+    }
+   ]
+  },
+  {
    "id": "3d25d0a7f4",
    "tipo": "noticia",
    "titulo": "PIS/Cofins: cana-de-açúcar e o crédito presumido (parte 1)",
@@ -27162,6 +27513,33 @@
      "titulo": "PIS/Cofins: cana-de-açúcar e o crédito presumido (parte 1)",
      "url": "https://conjur.com.br/2026-jan-09/pis-cofins-cana-de-acucar-e-o-credito-presumido-parte-1/",
      "data": "2026-01-09T18:15:02+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a269f9a090",
+   "tipo": "artigo",
+   "titulo": "Lucro presumido após LC 224: majoração e atenuantes",
+   "resumo": "Análise pode se tornar mais complexa caso CBS e IBS passem a compor a base de ICMS e ISS",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [
+    "LC 224"
+   ],
+   "chaves": [
+    "lc 224"
+   ],
+   "data": "2026-01-09T05:20:41-03:00",
+   "atualizada": "2026-01-09T05:20:41-03:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Lucro presumido após LC 224: majoração e atenuantes",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/lucro-presumido-apos-lc-224-majoracao-e-atenuantes",
+     "data": "2026-01-09T05:20:41-03:00"
     }
    ]
   },
@@ -27357,6 +27735,33 @@
    ]
   },
   {
+   "id": "f41bba5109",
+   "tipo": "noticia",
+   "titulo": "Governo regulamenta cortes de incentivos fiscais sem detalhar alcance de exceções",
+   "resumo": "Texto operacionaliza os cortes previstos na LC 224/2025, reproduz as regras para bets e transfere à Receita a responsabilidade por novas orientações",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "LC 224/2025"
+   ],
+   "chaves": [
+    "lc 224"
+   ],
+   "data": "2026-01-03T07:30:19-03:00",
+   "atualizada": "2026-01-03T07:30:19-03:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Governo regulamenta cortes de incentivos fiscais sem detalhar alcance de exceções",
+     "url": "https://www.jota.info/tributos/governo-regulamenta-cortes-de-incentivos-fiscais-sem-detalhar-alcance-de-excecoes",
+     "data": "2026-01-03T07:30:19-03:00"
+    }
+   ]
+  },
+  {
    "id": "cf9f75012b",
    "tipo": "noticia",
    "titulo": "Lei Complementar nº 224/2025 e a institucionalização da insegurança tributária",
@@ -27411,6 +27816,33 @@
    ]
   },
   {
+   "id": "c3f9daf4bd",
+   "tipo": "artigo",
+   "titulo": "Devedor contumaz e a vedação à extinção da punibilidade",
+   "resumo": "A imperiosa necessidade do veto ao art. 54 do PLP 125/2022",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [
+    "PLP 125/2022"
+   ],
+   "chaves": [
+    "plp 125"
+   ],
+   "data": "2026-01-02T04:08:21-03:00",
+   "atualizada": "2026-01-02T04:08:21-03:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Devedor contumaz e a vedação à extinção da punibilidade",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/devedor-contumaz-e-a-vedacao-a-extincao-da-punibilidade",
+     "data": "2026-01-02T04:08:21-03:00"
+    }
+   ]
+  },
+  {
    "id": "8bf75dc979",
    "tipo": "noticia",
    "titulo": "Mandado de segurança e os limites para a compensação tributária: análise do ARE 1.525.254",
@@ -27438,6 +27870,36 @@
    ]
   },
   {
+   "id": "9dacad8201",
+   "tipo": "noticia",
+   "titulo": "Regulamentação da reforma tributária traz clareza sobre ITCMD, dizem especialistas",
+   "resumo": "Texto do PLP 108 consolida regras para o imposto cobrado sobre heranças e doações, incluindo a progressividade e alíquota única",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "PLP 108"
+   ],
+   "chaves": [
+    "plp 108"
+   ],
+   "data": "2025-12-29T20:38:32-03:00",
+   "atualizada": "2025-12-29T20:38:32-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2025/04/irpf-em-doacoes-que-antecipam-heranca.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Regulamentação da reforma tributária traz clareza sobre ITCMD, dizem especialistas",
+     "url": "https://www.jota.info/tributos/regulamentacao-da-reforma-tributaria-traz-clareza-sobre-itcmd-dizem-especialistas",
+     "data": "2025-12-29T20:38:32-03:00"
+    }
+   ]
+  },
+  {
    "id": "1d86de92b5",
    "tipo": "noticia",
    "titulo": "Mudança em incentivos fiscais é necessária e arriscada para o produtor",
@@ -27461,6 +27923,66 @@
      "titulo": "Mudança em incentivos fiscais é necessária e arriscada para o produtor",
      "url": "https://conjur.com.br/2025-dez-29/o-plp-no-128-2025-e-a-nova-era-dos-incentivos-fiscais-no-brasil-uma-guinada-necessaria-porem-arriscada-para-quem-produz-e-investe/",
      "data": "2025-12-29T16:24:44+00:00"
+    }
+   ]
+  },
+  {
+   "id": "766a515895",
+   "tipo": "noticia",
+   "titulo": "Carf decide que Tema 1293 não abrange multa de perdimento por interposição com alcance penal",
+   "resumo": "Esta é uma das primeiras decisões do Carf após o trânsito em julgado do Tema 1293 do Superior Tribunal de Justiça",
+   "editoria": "STJ",
+   "reforma": false,
+   "citacoes": [
+    "Tema 1.293"
+   ],
+   "chaves": [
+    "tema 1293"
+   ],
+   "data": "2025-12-29T07:42:19-03:00",
+   "atualizada": "2025-12-29T07:42:19-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2025/06/unnamed-2.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Carf decide que Tema 1293 não abrange multa de perdimento por interposição com alcance penal",
+     "url": "https://www.jota.info/tributos/carf-decide-que-tema-1293-nao-abrange-multa-de-perdimento-por-interposicao-com-alcance-penal",
+     "data": "2025-12-29T07:42:19-03:00"
+    }
+   ]
+  },
+  {
+   "id": "238167117b",
+   "tipo": "artigo",
+   "titulo": "A nova Lei 15.270/2025: pontos sensíveis da reforma da tributação da renda",
+   "resumo": "Mudanças evidenciam importância de planejamento tributário assegurando a observância rigorosa das novas regras fiscais de pessoas físicas e jurídicas",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "Lei 15.270/2025"
+   ],
+   "chaves": [
+    "lei 15270"
+   ],
+   "data": "2025-12-29T02:58:22-03:00",
+   "atualizada": "2025-12-29T02:58:22-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2025/02/reforma-tributaria-5.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "A nova Lei 15.270/2025: pontos sensíveis da reforma da tributação da renda",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/a-nova-lei-15-270-2025-pontos-sensiveis-da-reforma-da-tributacao-da-renda",
+     "data": "2025-12-29T02:58:22-03:00"
     }
    ]
   },
@@ -27600,10 +28122,10 @@
    ]
   },
   {
-   "id": "3bc613a7b1",
+   "id": "b4beead867",
    "tipo": "noticia",
-   "titulo": "OAB aciona STF para contestar impacto da reforma tributária no Simples Nacional",
-   "resumo": "O Conselho Federal da Ordem dos Advogados do Brasil protocolou, no Supremo Tribunal Federal, uma ação direta de inconstitucionalidade para contestar dispositivos da reforma tributária relacionados a empresas optantes do Simples Nacional.",
+   "titulo": "CNC questiona no Supremo tributação de lucros e dividendos em nova lei do IR",
+   "resumo": "A confederação também alega a inconstitucionalidade de parte da Lei 15.270/2025 que institui a tributação mensal e anual sobre altas rendas",
    "editoria": "STF",
    "reforma": true,
    "citacoes": [
@@ -27612,11 +28134,21 @@
    "chaves": [
     "lei 15270"
    ],
-   "data": "2025-12-22T21:30:25+00:00",
+   "data": "2025-12-19T05:29:53-03:00",
    "atualizada": "2025-12-24T00:45:31+00:00",
-   "n_fontes": 1,
-   "imagem": null,
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2024/08/distribuicao-de-lucros-e-dividendos.jpg",
+    "fonte": "JOTA"
+   },
    "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "CNC questiona no Supremo tributação de lucros e dividendos em nova lei do IR",
+     "url": "https://www.jota.info/stf/do-supremo/cnc-questiona-no-supremo-tributacao-de-lucros-e-dividendos-em-nova-lei-do-ir",
+     "data": "2025-12-19T05:29:53-03:00"
+    },
     {
      "fonte": "Conjur",
      "categoria": "imprensa",
@@ -27769,6 +28301,50 @@
    ]
   },
   {
+   "id": "ee10eeb917",
+   "tipo": "noticia",
+   "titulo": "Câmara aprova PLP 128, que reduz benefícios fiscais e taxa fintechs, bets e JCP",
+   "resumo": "Texto segue para o Senado e precisa ser aprovado ainda nesta semana para viabilizar a análise do Orçamento da União de 2026",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [
+    "PLP 128"
+   ],
+   "chaves": [
+    "plp 128"
+   ],
+   "data": "2025-12-17T14:43:56-03:00",
+   "atualizada": "2025-12-18T11:46:28-03:00",
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2025/12/img20251217014710641med.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Câmara aprova PLP 128, que reduz benefícios fiscais e taxa fintechs, bets e JCP",
+     "url": "https://www.jota.info/tributos/camara-aprova-plp-128-que-reduz-beneficios-fiscais-e-taxa-fintechs-bets-e-jcp",
+     "data": "2025-12-17T14:43:56-03:00"
+    },
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Senado aprova redução de incentivos fiscais e maior tributação para bets e fintechs",
+     "url": "https://conjur.com.br/2025-dez-18/senado-aprova-reducao-de-incentivos-fiscais-e-maior-tributacao-para-bets-e-fintechs/",
+     "data": "2025-12-18T13:43:48+00:00"
+    },
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Senado aprova PLP 128, que reduz benefícios fiscais e taxa fintechs, bets e JCP",
+     "url": "https://www.jota.info/tributos/senado-aprova-plp-128-que-reduz-beneficios-fiscais-e-taxa-fintechs-bets-e-jcp",
+     "data": "2025-12-18T11:46:28-03:00"
+    }
+   ]
+  },
+  {
    "id": "99d9efef24",
    "tipo": "noticia",
    "titulo": "Cuidados para impedir a tributação do estoque de lucros de sociedades limitadas",
@@ -27792,6 +28368,36 @@
      "titulo": "Cuidados para impedir a tributação do estoque de lucros de sociedades limitadas",
      "url": "https://conjur.com.br/2025-dez-17/cuidados-para-impedir-a-tributacao-do-estoque-de-lucros-de-sociedades-limitadas/",
      "data": "2025-12-18T00:21:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "16224bb552",
+   "tipo": "noticia",
+   "titulo": "Reforma tributária: Câmara vota os destaques do PLP 108 e envia texto para sanção",
+   "resumo": "Texto mantém alíquota zero para medicamentos definidos por categorias e derruba limitação do IS sobre bebidas açucaradas",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "PLP 108"
+   ],
+   "chaves": [
+    "plp 108"
+   ],
+   "data": "2025-12-17T14:49:27-03:00",
+   "atualizada": "2025-12-17T14:49:27-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2025/12/img20251216185030469-scaled.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Reforma tributária: Câmara vota os destaques do PLP 108 e envia texto para sanção",
+     "url": "https://www.jota.info/tributos/reforma-tributaria-camara-vota-os-destaques-do-plp-108-e-envia-texto-para-sancao",
+     "data": "2025-12-17T14:49:27-03:00"
     }
    ]
   },
@@ -50440,9 +51046,12 @@
    "pautas": [
     "63cbc066b7",
     "cf9f75012b",
+    "f41bba5109",
     "bd0d8ca9d8",
     "8c6fffa136",
     "73583cea36",
+    "a269f9a090",
+    "090e51c997",
     "7ec93c9aec",
     "38b6eddd51",
     "fb9ae3222a",
@@ -50468,8 +51077,8 @@
     "c4c9e8ece6",
     "71a5979372",
     "e7d2c964cc",
+    "51a12de3fd",
     "d6f4f50894",
-    "96070ff833",
     "fb41e0953b",
     "5bf20bd352",
     "ce4c6ef35b",
@@ -50479,6 +51088,7 @@
     "c2e30b0564",
     "c437330e11",
     "c04150d05c",
+    "06f671a97d",
     "83fef4b23e",
     "bc8de610d2",
     "dc5f447e1d",
@@ -50514,7 +51124,9 @@
    "rotulo": "LC 227/2026",
    "pautas": [
     "59e6b39742",
+    "1212091d68",
     "d8ce04d3d5",
+    "61adfd55a8",
     "0b9c8a0c72",
     "16b41002c6",
     "6504773bab",
@@ -50550,6 +51162,7 @@
     "9658b8a7e7",
     "3be6c8508b",
     "bb2fddd064",
+    "1ee8171d99",
     "e1e743afa3",
     "d7c450e302",
     "74496a7555",
@@ -50793,9 +51406,10 @@
     "aef959db4a",
     "701d7a8a6c",
     "99d9efef24",
-    "3bc613a7b1",
+    "b4beead867",
     "39d24e01e2",
     "615e410254",
+    "238167117b",
     "8fc9d5c0b4",
     "686756ac88",
     "26bc49f8ac",
@@ -50895,6 +51509,43 @@
    "n_artigos": 2
   },
   {
+   "chave": "plp 108",
+   "rotulo": "PLP 108/2024",
+   "pautas": [
+    "8dd09c96bc",
+    "2e9d5046fb",
+    "0133715379",
+    "c10a3e3bac",
+    "eae0cca936",
+    "bc3400c328",
+    "fd378d0f81",
+    "02593c5051",
+    "9214e47e4c",
+    "40e8d165e8",
+    "1076287199",
+    "ea5312c6dd",
+    "42113dc44f",
+    "2986859220",
+    "76221813a1",
+    "87fbef46b2",
+    "d6ca7dfc33",
+    "746f129cee",
+    "5d70bc4029",
+    "d13991b9c9",
+    "1150326192",
+    "074cf81272",
+    "16224bb552",
+    "9dacad8201"
+   ],
+   "n_artigos": 3,
+   "ficha": {
+    "nome": "Regras para cobrança de impostos",
+    "o_que_e": "O Projeto de Lei Complementar (PLP) nº 108/2024 disciplina a atuação do Comitê Gestor do Imposto sobre Bens e Serviços (CG-IBS) e o processo de cobrança administrativa. Na prática, a proposta busca definir o momento da incidência do Imposto sobre a Transmissão de Bens Imóveis (ITBI) e prevê a cobrança do Imposto sobre Transmissão Causa Mortis e Doação (ITCMD) sobre planos de previdência privada e dividendos desproporcionais.",
+    "discussao": "A Câmara dos Deputados concluiu a votação da matéria, que desperta controvérsias sobre a constitucionalidade do rito sumário de julgamento e a legalidade das novas exigências tributárias.",
+    "recente": "Em 13 de maio de 2025, foram analisadas as controvérsias entre as regras do projeto e a jurisprudência do Supremo Tribunal Federal (STF) sobre a incidência do ITBI."
+   }
+  },
+  {
    "chave": "tema 69",
    "rotulo": "Tema 69",
    "pautas": [
@@ -50927,41 +51578,6 @@
     "nome": "Exclusão de tributo do faturamento",
     "o_que_e": "O Supremo Tribunal Federal (STF) definiu que o Imposto sobre Circulação de Mercadorias e Serviços (ICMS) destacado na nota fiscal não integra o faturamento das empresas. Com essa decisão, o valor desse imposto estadual deve ser retirado do cálculo de contribuições federais sobre a receita. Na prática, os contribuintes reduzem a cobrança periódica desses tributos e evitam pagamentos considerados indevidos pela Justiça.",
     "discussao": "O debate envolve a aplicação da tese a outros tributos, além da possibilidade de a União usar ações rescisórias para adequar sentenças anteriores à modulação temporal fixada pelo Supremo Tribunal Federal (STF)."
-   }
-  },
-  {
-   "chave": "plp 108",
-   "rotulo": "PLP 108/2024",
-   "pautas": [
-    "8dd09c96bc",
-    "2e9d5046fb",
-    "0133715379",
-    "c10a3e3bac",
-    "eae0cca936",
-    "bc3400c328",
-    "fd378d0f81",
-    "02593c5051",
-    "9214e47e4c",
-    "40e8d165e8",
-    "1076287199",
-    "ea5312c6dd",
-    "42113dc44f",
-    "2986859220",
-    "76221813a1",
-    "87fbef46b2",
-    "d6ca7dfc33",
-    "746f129cee",
-    "5d70bc4029",
-    "d13991b9c9",
-    "1150326192",
-    "074cf81272"
-   ],
-   "n_artigos": 3,
-   "ficha": {
-    "nome": "Regras para cobrança de impostos",
-    "o_que_e": "O Projeto de Lei Complementar (PLP) nº 108/2024 disciplina a atuação do Comitê Gestor do Imposto sobre Bens e Serviços (CG-IBS) e o processo de cobrança administrativa. Na prática, a proposta busca definir o momento da incidência do Imposto sobre a Transmissão de Bens Imóveis (ITBI) e prevê a cobrança do Imposto sobre Transmissão Causa Mortis e Doação (ITCMD) sobre planos de previdência privada e dividendos desproporcionais.",
-    "discussao": "A Câmara dos Deputados concluiu a votação da matéria, que desperta controvérsias sobre a constitucionalidade do rito sumário de julgamento e a legalidade das novas exigências tributárias.",
-    "recente": "Em 13 de maio de 2025, foram analisadas as controvérsias entre as regras do projeto e a jurisprudência do Supremo Tribunal Federal (STF) sobre a incidência do ITBI."
    }
   },
   {
@@ -51478,6 +52094,22 @@
    "n_artigos": 0
   },
   {
+   "chave": "plp 125",
+   "rotulo": "PLP 125/2022",
+   "pautas": [
+    "5b475dbff3",
+    "f779561f8a",
+    "282db02284",
+    "28ffce69c7",
+    "c3f9daf4bd",
+    "ae750f354f",
+    "1a5fe0c8e9",
+    "69d7107b74",
+    "8a108e069a"
+   ],
+   "n_artigos": 0
+  },
+  {
    "chave": "lc 208",
    "rotulo": "LC 208/2024",
    "pautas": [
@@ -51642,6 +52274,20 @@
    "n_artigos": 5
   },
   {
+   "chave": "lei 7713",
+   "rotulo": "Lei 7.713/1988",
+   "pautas": [
+    "803e5dd037",
+    "c9bb07f4a8",
+    "52ac87a843",
+    "d1e710f1d4",
+    "03b64a58e4",
+    "c2c6873223",
+    "0767f6d4bb"
+   ],
+   "n_artigos": 3
+  },
+  {
    "chave": "lc 190",
    "rotulo": "LC 190/2022",
    "pautas": [
@@ -51694,20 +52340,6 @@
     "76a566f5a6",
     "42d626a100",
     "9d608c5667"
-   ],
-   "n_artigos": 0
-  },
-  {
-   "chave": "plp 125",
-   "rotulo": "PLP 125/2022",
-   "pautas": [
-    "5b475dbff3",
-    "f779561f8a",
-    "282db02284",
-    "28ffce69c7",
-    "ae750f354f",
-    "1a5fe0c8e9",
-    "69d7107b74"
    ],
    "n_artigos": 0
   },
@@ -51778,19 +52410,6 @@
     "36a3f9a7fe"
    ],
    "n_artigos": 0
-  },
-  {
-   "chave": "lei 7713",
-   "rotulo": "Lei 7.713/1988",
-   "pautas": [
-    "803e5dd037",
-    "c9bb07f4a8",
-    "52ac87a843",
-    "d1e710f1d4",
-    "c2c6873223",
-    "0767f6d4bb"
-   ],
-   "n_artigos": 3
   },
   {
    "chave": "lc 160",
@@ -52277,6 +52896,17 @@
     "87f5347e69",
     "5fd510e10c",
     "3d594cdd8a"
+   ],
+   "n_artigos": 0
+  },
+  {
+   "chave": "plp 128",
+   "rotulo": "PLP 128/2025",
+   "pautas": [
+    "ee10eeb917",
+    "1d86de92b5",
+    "bd0d8ca9d8",
+    "626b0ace42"
    ],
    "n_artigos": 0
   },
@@ -53405,6 +54035,15 @@
    "n_artigos": 2
   },
   {
+   "chave": "tema 1293",
+   "rotulo": "Tema 1.293",
+   "pautas": [
+    "a148195413",
+    "766a515895"
+   ],
+   "n_artigos": 0
+  },
+  {
    "chave": "lei 9779",
    "rotulo": "Lei 9.779/1999",
    "pautas": [
@@ -53536,15 +54175,6 @@
    "pautas": [
     "c55d4087d1",
     "e6f0eabf1c"
-   ],
-   "n_artigos": 0
-  },
-  {
-   "chave": "plp 128",
-   "rotulo": "PLP 128/2025",
-   "pautas": [
-    "1d86de92b5",
-    "bd0d8ca9d8"
    ],
    "n_artigos": 0
   },
@@ -53835,8 +54465,11 @@
     "3d7d0545e1",
     "300d91b609",
     "f0ee66fba8",
+    "73555ffe07",
+    "6ec8c50e28",
     "92e3145710",
     "e61f1f1fcd",
+    "41cce46141",
     "f2409c6e5b",
     "4185b0609f",
     "92741ef0df",
@@ -53914,12 +54547,14 @@
     "41b484b97c",
     "bb85b9540d",
     "66d34fbc79",
+    "76505ef91a",
     "627bcab650",
     "b8457ff366",
     "423bb8076b",
     "38023329f1",
     "6ae78fc154",
     "2c45def6fa",
+    "325954135a",
     "40c3e17e05",
     "198bb91eb0",
     "e08c028098",
@@ -54372,6 +55007,86 @@
     "4ac5eac9df"
    ]
   },
+  "lc 224": {
+   "chave": "lc 224",
+   "rotulo": "LC 224/2025",
+   "sigla": "LC",
+   "tipo": "Lei Complementar",
+   "nome": "Lei Complementar nº 224/2025",
+   "data": "",
+   "ementa": "Dispõe sobre a redução e os critérios de",
+   "link": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp224.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "4fad824094",
+    "9cce0af4df",
+    "ddc910b2c1",
+    "916ee3c248",
+    "4cb74e3b65",
+    "db1ed558b2",
+    "4ca8cf737e",
+    "614d33ecf7",
+    "90d8f52d45",
+    "78bd0f7947",
+    "9a03139697",
+    "480795e6f3",
+    "b33913c168",
+    "e25c8b47c9",
+    "e8f8f8ae91",
+    "003aca7138",
+    "bafde701ed",
+    "b3894cee8c",
+    "dc5f447e1d",
+    "bc8de610d2",
+    "83fef4b23e",
+    "06f671a97d",
+    "c04150d05c",
+    "c437330e11",
+    "c2e30b0564",
+    "4a80f6048c",
+    "f0139cb168",
+    "05b968db09",
+    "ce4c6ef35b",
+    "5bf20bd352",
+    "fb41e0953b",
+    "51a12de3fd",
+    "d6f4f50894",
+    "e7d2c964cc",
+    "71a5979372",
+    "c4c9e8ece6",
+    "b0882de34f",
+    "d08672ab85",
+    "57345cd2b1",
+    "dd05930162",
+    "7ea44f785e",
+    "e4257b6f13",
+    "c2193d55b5",
+    "cbf1ade2d0",
+    "e5617bf473",
+    "4853397e56",
+    "db9e0299ad",
+    "de9f785443",
+    "c9400d968b",
+    "8a2443e6c6",
+    "ff279e91fc",
+    "88524998eb",
+    "557e162c65",
+    "5873f088f2",
+    "fb9ae3222a",
+    "091baf059e",
+    "38b6eddd51",
+    "7ec93c9aec",
+    "090e51c997",
+    "a269f9a090",
+    "73583cea36",
+    "8c6fffa136",
+    "bd0d8ca9d8",
+    "f41bba5109",
+    "cf9f75012b",
+    "63cbc066b7"
+   ]
+  },
   "pec 45": {
    "chave": "pec 45",
    "rotulo": "PEC 45/2019",
@@ -54452,82 +55167,6 @@
     "b5039957d3"
    ]
   },
-  "lc 224": {
-   "chave": "lc 224",
-   "rotulo": "LC 224/2025",
-   "sigla": "LC",
-   "tipo": "Lei Complementar",
-   "nome": "Lei Complementar nº 224/2025",
-   "data": "",
-   "ementa": "Dispõe sobre a redução e os critérios de",
-   "link": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp224.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "4fad824094",
-    "9cce0af4df",
-    "ddc910b2c1",
-    "916ee3c248",
-    "4cb74e3b65",
-    "db1ed558b2",
-    "4ca8cf737e",
-    "614d33ecf7",
-    "90d8f52d45",
-    "78bd0f7947",
-    "9a03139697",
-    "480795e6f3",
-    "b33913c168",
-    "e25c8b47c9",
-    "e8f8f8ae91",
-    "003aca7138",
-    "bafde701ed",
-    "b3894cee8c",
-    "dc5f447e1d",
-    "bc8de610d2",
-    "83fef4b23e",
-    "c04150d05c",
-    "c437330e11",
-    "c2e30b0564",
-    "4a80f6048c",
-    "f0139cb168",
-    "05b968db09",
-    "ce4c6ef35b",
-    "5bf20bd352",
-    "fb41e0953b",
-    "96070ff833",
-    "d6f4f50894",
-    "e7d2c964cc",
-    "71a5979372",
-    "c4c9e8ece6",
-    "b0882de34f",
-    "d08672ab85",
-    "57345cd2b1",
-    "dd05930162",
-    "7ea44f785e",
-    "e4257b6f13",
-    "c2193d55b5",
-    "cbf1ade2d0",
-    "e5617bf473",
-    "4853397e56",
-    "db9e0299ad",
-    "de9f785443",
-    "c9400d968b",
-    "8a2443e6c6",
-    "ff279e91fc",
-    "88524998eb",
-    "557e162c65",
-    "5873f088f2",
-    "fb9ae3222a",
-    "091baf059e",
-    "38b6eddd51",
-    "7ec93c9aec",
-    "73583cea36",
-    "8c6fffa136",
-    "bd0d8ca9d8",
-    "cf9f75012b",
-    "63cbc066b7"
-   ]
-  },
   "lc 227": {
    "chave": "lc 227",
    "rotulo": "LC 227/2026",
@@ -54562,6 +55201,7 @@
     "74496a7555",
     "d7c450e302",
     "e1e743afa3",
+    "1ee8171d99",
     "bb2fddd064",
     "3be6c8508b",
     "9658b8a7e7",
@@ -54597,7 +55237,9 @@
     "6504773bab",
     "16b41002c6",
     "0b9c8a0c72",
+    "61adfd55a8",
     "d8ce04d3d5",
+    "1212091d68",
     "59e6b39742"
    ]
   },
@@ -54757,10 +55399,54 @@
     "0b69abdaca",
     "fc95ac1e94",
     "bc51ccc208",
-    "c8a7090d4e",
     "57b810e9a6",
+    "c8a7090d4e",
     "1a5fe0c8e9",
     "8a069717c4"
+   ]
+  },
+  "lei 15270": {
+   "chave": "lei 15270",
+   "rotulo": "Lei 15.270/2025",
+   "sigla": "Lei",
+   "tipo": "Lei",
+   "nome": "Lei nº 15.270/2025",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15270.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "cc309319ef",
+    "5b7f07a457",
+    "c70ef5cdcc",
+    "d342d95cec",
+    "8160d97cae",
+    "6e8a75ffe3",
+    "1ef9f5e5c5",
+    "bf508a6b76",
+    "327fcd434d",
+    "cc0bdbd9bb",
+    "ee73a1182e",
+    "63d7024dc0",
+    "077cbeb880",
+    "1f8730a355",
+    "791d84a217",
+    "bf06afe977",
+    "879bcb41a1",
+    "26bc49f8ac",
+    "686756ac88",
+    "8fc9d5c0b4",
+    "238167117b",
+    "615e410254",
+    "b4beead867",
+    "39d24e01e2",
+    "99d9efef24",
+    "701d7a8a6c",
+    "aef959db4a",
+    "d851d465bb",
+    "c06b182af5",
+    "06a36814ca"
    ]
   },
   "lei 13988": {
@@ -54805,49 +55491,6 @@
     "6a4cdca895",
     "2daca4a2d6",
     "28ed47ee52"
-   ]
-  },
-  "lei 15270": {
-   "chave": "lei 15270",
-   "rotulo": "Lei 15.270/2025",
-   "sigla": "Lei",
-   "tipo": "Lei",
-   "nome": "Lei nº 15.270/2025",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15270.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "cc309319ef",
-    "5b7f07a457",
-    "c70ef5cdcc",
-    "d342d95cec",
-    "8160d97cae",
-    "6e8a75ffe3",
-    "1ef9f5e5c5",
-    "bf508a6b76",
-    "327fcd434d",
-    "cc0bdbd9bb",
-    "ee73a1182e",
-    "63d7024dc0",
-    "077cbeb880",
-    "1f8730a355",
-    "791d84a217",
-    "bf06afe977",
-    "879bcb41a1",
-    "26bc49f8ac",
-    "686756ac88",
-    "8fc9d5c0b4",
-    "615e410254",
-    "3bc613a7b1",
-    "39d24e01e2",
-    "99d9efef24",
-    "701d7a8a6c",
-    "aef959db4a",
-    "d851d465bb",
-    "c06b182af5",
-    "06a36814ca"
    ]
   },
   "lei 14789": {
@@ -54927,6 +55570,44 @@
     "ec32971aab"
    ]
   },
+  "plp 108": {
+   "chave": "plp 108",
+   "rotulo": "PLP 108/2024",
+   "sigla": "PLP",
+   "tipo": "Projeto de Lei Complementar",
+   "nome": "Projeto de Lei Complementar nº 108/2024",
+   "data": "",
+   "ementa": "Institui o Comitê Gestor do Imposto sobre Bens e Serviços - CG-IBS, dispõe sobre o processo administrativo tributário relativo ao lançamento de ofício do Imposto sobre Bens e Serviços - IBS, sobre a distribuição para os entes federativos do produto da arrecadação do IBS, e sobre o Imposto sobre TransmissãoCausa mortis e Doação de Quaisquer Bens ou Direitos - ITCMD, e dá outras providências.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2438459",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "direto",
+   "pautas": [
+    "9dacad8201",
+    "16224bb552",
+    "074cf81272",
+    "1150326192",
+    "d13991b9c9",
+    "5d70bc4029",
+    "746f129cee",
+    "d6ca7dfc33",
+    "87fbef46b2",
+    "76221813a1",
+    "2986859220",
+    "42113dc44f",
+    "ea5312c6dd",
+    "1076287199",
+    "40e8d165e8",
+    "9214e47e4c",
+    "02593c5051",
+    "fd378d0f81",
+    "bc3400c328",
+    "eae0cca936",
+    "c10a3e3bac",
+    "0133715379",
+    "2e9d5046fb",
+    "8dd09c96bc"
+   ]
+  },
   "tema 69": {
    "chave": "tema 69",
    "rotulo": "Tema 69",
@@ -54962,42 +55643,6 @@
     "4fcfb92085",
     "3a74019bb9",
     "59c517bb6e"
-   ]
-  },
-  "plp 108": {
-   "chave": "plp 108",
-   "rotulo": "PLP 108/2024",
-   "sigla": "PLP",
-   "tipo": "Projeto de Lei Complementar",
-   "nome": "Projeto de Lei Complementar nº 108/2024",
-   "data": "",
-   "ementa": "Institui o Comitê Gestor do Imposto sobre Bens e Serviços - CG-IBS, dispõe sobre o processo administrativo tributário relativo ao lançamento de ofício do Imposto sobre Bens e Serviços - IBS, sobre a distribuição para os entes federativos do produto da arrecadação do IBS, e sobre o Imposto sobre TransmissãoCausa mortis e Doação de Quaisquer Bens ou Direitos - ITCMD, e dá outras providências.",
-   "link": "https://www.camara.leg.br/propostas-legislativas/2438459",
-   "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
-   "pautas": [
-    "074cf81272",
-    "1150326192",
-    "d13991b9c9",
-    "5d70bc4029",
-    "746f129cee",
-    "d6ca7dfc33",
-    "87fbef46b2",
-    "76221813a1",
-    "2986859220",
-    "42113dc44f",
-    "ea5312c6dd",
-    "1076287199",
-    "40e8d165e8",
-    "9214e47e4c",
-    "02593c5051",
-    "fd378d0f81",
-    "bc3400c328",
-    "eae0cca936",
-    "c10a3e3bac",
-    "0133715379",
-    "2e9d5046fb",
-    "8dd09c96bc"
    ]
   },
   "lei 12973": {
@@ -55712,6 +56357,29 @@
     "c4cd714cc8"
    ]
   },
+  "plp 125": {
+   "chave": "plp 125",
+   "rotulo": "PLP 125/2022",
+   "sigla": "PLP",
+   "tipo": "Projeto de Lei Complementar",
+   "nome": "Projeto de Lei Complementar nº 125/2022",
+   "data": "",
+   "ementa": "Institui o Código de Defesa do Contribuinte.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2559194",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "direto",
+   "pautas": [
+    "8a108e069a",
+    "69d7107b74",
+    "1a5fe0c8e9",
+    "ae750f354f",
+    "c3f9daf4bd",
+    "28ffce69c7",
+    "282db02284",
+    "f779561f8a",
+    "5b475dbff3"
+   ]
+  },
   "re 574706": {
    "chave": "re 574706",
    "rotulo": "RE 574.706",
@@ -55930,6 +56598,27 @@
     "939f6edf37"
    ]
   },
+  "lei 7713": {
+   "chave": "lei 7713",
+   "rotulo": "Lei 7.713/1988",
+   "sigla": "Lei",
+   "tipo": "Lei",
+   "nome": "Lei nº 7.713/1988",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/leis/l7713.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "0767f6d4bb",
+    "c2c6873223",
+    "03b64a58e4",
+    "d1e710f1d4",
+    "52ac87a843",
+    "c9bb07f4a8",
+    "803e5dd037"
+   ]
+  },
   "tema 1113": {
    "chave": "tema 1113",
    "rotulo": "Tema 1.113",
@@ -56056,27 +56745,6 @@
     "a162538acb"
    ]
   },
-  "plp 125": {
-   "chave": "plp 125",
-   "rotulo": "PLP 125/2022",
-   "sigla": "PLP",
-   "tipo": "Projeto de Lei Complementar",
-   "nome": "Projeto de Lei Complementar nº 125/2022",
-   "data": "",
-   "ementa": "Institui o Código de Defesa do Contribuinte.",
-   "link": "https://www.camara.leg.br/propostas-legislativas/2559194",
-   "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
-   "pautas": [
-    "69d7107b74",
-    "1a5fe0c8e9",
-    "ae750f354f",
-    "28ffce69c7",
-    "282db02284",
-    "f779561f8a",
-    "5b475dbff3"
-   ]
-  },
   "lei 8981": {
    "chave": "lei 8981",
    "rotulo": "Lei 8.981/2095",
@@ -56116,26 +56784,6 @@
     "6c619f9613",
     "6a8d6947a3",
     "ddc910b2c1"
-   ]
-  },
-  "lei 7713": {
-   "chave": "lei 7713",
-   "rotulo": "Lei 7.713/1988",
-   "sigla": "Lei",
-   "tipo": "Lei",
-   "nome": "Lei nº 7.713/1988",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/leis/l7713.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "0767f6d4bb",
-    "c2c6873223",
-    "d1e710f1d4",
-    "52ac87a843",
-    "c9bb07f4a8",
-    "803e5dd037"
    ]
   },
   "tema 1184": {
@@ -56686,6 +57334,24 @@
     "7c97bf63f0",
     "5b475dbff3",
     "5507bf3d26"
+   ]
+  },
+  "plp 128": {
+   "chave": "plp 128",
+   "rotulo": "PLP 128/2025",
+   "sigla": "PLP",
+   "tipo": "Projeto de Lei Complementar",
+   "nome": "Projeto de Lei Complementar nº 128/2025",
+   "data": "",
+   "ementa": "Altera a Lei Complementar nº 200, de 30 de agosto de 2023, para reduzir os benefícios federais de natureza tributária, financeira e creditícia em, no mínimo, 10% (dez por cento).",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2520670",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "direto",
+   "pautas": [
+    "626b0ace42",
+    "bd0d8ca9d8",
+    "1d86de92b5",
+    "ee10eeb917"
    ]
   },
   "mp 1303": {
@@ -58411,22 +59077,6 @@
     "c870bb675d"
    ]
   },
-  "plp 128": {
-   "chave": "plp 128",
-   "rotulo": "PLP 128/2025",
-   "sigla": "PLP",
-   "tipo": "Projeto de Lei Complementar",
-   "nome": "Projeto de Lei Complementar nº 128/2025",
-   "data": "",
-   "ementa": "Altera a Lei Complementar nº 200, de 30 de agosto de 2023, para reduzir os benefícios federais de natureza tributária, financeira e creditícia em, no mínimo, 10% (dez por cento).",
-   "link": "https://www.camara.leg.br/propostas-legislativas/2520670",
-   "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
-   "pautas": [
-    "bd0d8ca9d8",
-    "1d86de92b5"
-   ]
-  },
   "are 1525254": {
    "chave": "are 1525254",
    "rotulo": "ARE 1.525.254",
@@ -58441,6 +59091,22 @@
    "pautas": [
     "8bf75dc979",
     "1b48324ff8"
+   ]
+  },
+  "tema 1293": {
+   "chave": "tema 1293",
+   "rotulo": "Tema 1.293",
+   "sigla": "Tema",
+   "tipo": "Tema repetitivo (STJ)",
+   "nome": "Tema 1.293 dos Recursos Repetitivos do STJ",
+   "data": "",
+   "ementa": "",
+   "link": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1293&cod_tema_final=1293",
+   "fonte_link": "STJ",
+   "tipo_link": "direto",
+   "pautas": [
+    "766a515895",
+    "a148195413"
    ]
   },
   "in 2288": {
@@ -60612,6 +61278,21 @@
     "5b35f339ea"
    ]
   },
+  "portaria 2061": {
+   "chave": "portaria 2061",
+   "rotulo": "Portaria 2.061/2026",
+   "sigla": "Portaria",
+   "tipo": "Portaria",
+   "nome": "Portaria nº 2.061/2026",
+   "data": "",
+   "ementa": "",
+   "link": "http://normas.receita.fazenda.gov.br/sijut2consulta/consulta.action",
+   "fonte_link": "Receita Federal (Sijut)",
+   "tipo_link": "busca",
+   "pautas": [
+    "16bda0ff74"
+   ]
+  },
   "solução de consulta 84": {
    "chave": "solução de consulta 84",
    "rotulo": "Solução de Consulta 84",
@@ -60657,21 +61338,6 @@
     "982aaeb0a1"
    ]
   },
-  "pl 3204": {
-   "chave": "pl 3204",
-   "rotulo": "PL 3.204/2024",
-   "sigla": "PL",
-   "tipo": "Projeto de Lei",
-   "nome": "Projeto de Lei nº 3.204/2024",
-   "data": "",
-   "ementa": "Dispõe sobre a criação e fiscalização de campanhas solidárias, voltadas à arrecadação de recursos junto ao público para fins não lucrativos.",
-   "link": "https://www.camara.leg.br/propostas-legislativas/2453623",
-   "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
-   "pautas": [
-    "2327d3ee4a"
-   ]
-  },
   "tema 1465": {
    "chave": "tema 1465",
    "rotulo": "Tema 1.465",
@@ -60685,6 +61351,36 @@
    "tipo_link": "busca",
    "pautas": [
     "f1b560d453"
+   ]
+  },
+  "re 1424015": {
+   "chave": "re 1424015",
+   "rotulo": "RE 1.424.015",
+   "sigla": "RE",
+   "tipo": "Recurso Extraordinário",
+   "nome": "Recurso Extraordinário nº 1.424.015",
+   "data": "",
+   "ementa": "",
+   "link": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=RE&numeroProcesso=1424015",
+   "fonte_link": "STF",
+   "tipo_link": "direto",
+   "pautas": [
+    "f1b560d453"
+   ]
+  },
+  "pl 3204": {
+   "chave": "pl 3204",
+   "rotulo": "PL 3.204/2024",
+   "sigla": "PL",
+   "tipo": "Projeto de Lei",
+   "nome": "Projeto de Lei nº 3.204/2024",
+   "data": "",
+   "ementa": "Dispõe sobre a criação e fiscalização de campanhas solidárias, voltadas à arrecadação de recursos junto ao público para fins não lucrativos.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2453623",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "direto",
+   "pautas": [
+    "2327d3ee4a"
    ]
   },
   "resp 1221170": {
@@ -61470,6 +62166,21 @@
     "c77c212d4b"
    ]
   },
+  "plp 508": {
+   "chave": "plp 508",
+   "rotulo": "PLP 508/2024",
+   "sigla": "PLP",
+   "tipo": "Projeto de Lei Complementar",
+   "nome": "Projeto de Lei Complementar nº 508/2024",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PLP+508%2F2024",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "busca",
+   "pautas": [
+    "76505ef91a"
+   ]
+  },
   "lei 14375": {
    "chave": "lei 14375",
    "rotulo": "Lei 14.375/2022",
@@ -61630,7 +62341,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+1078%2F2025",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "75bff6d900"
    ]
@@ -62080,7 +62791,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PEC+66",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "2b078675a0"
    ]
@@ -62595,24 +63306,6 @@
     "e4af647314"
    ]
   },
-  "tema 1293": {
-   "chave": "tema 1293",
-   "rotulo": "Tema 1.293",
-   "sigla": "Tema",
-   "tipo": "Tema",
-   "nome": "Tema 1.293",
-   "data": "",
-   "ementa": "",
-   "link": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1293&cod_tema_final=1293",
-   "fonte_link": "STJ",
-   "tipo_link": "direto",
-   "pautas": [
-    "a148195413"
-   ],
-   "link2": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
-   "fonte_link2": "STF",
-   "tipo_link2": "busca"
-  },
   "lei 7990": {
    "chave": "lei 7990",
    "rotulo": "Lei 7.990/1989",
@@ -62785,7 +63478,7 @@
    "tipo": "Emenda Constitucional",
    "nome": "Emenda Constitucional nº 135/2024",
    "data": "",
-   "ementa": "",
+   "ementa": "37, 163, 165, 212-A e 239 da Constituição Federal e o Ato das Disposições",
    "link": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc135.htm",
    "fonte_link": "Planalto",
    "tipo_link": "direto",
