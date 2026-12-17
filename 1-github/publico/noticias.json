@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-17T17:37:29.936034+00:00",
+ "gerado_em": "2026-12-17T19:06:44.501902+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,117 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "0298bede95",
+   "tipo": "noticia",
+   "titulo": "Brasileiros estão mais otimistas com a situação familiar do que com a economia em 2027",
+   "resumo": "Otimismo com a economia chega a 54% entre lulistas e petistas, mas cai para 31% entre eleitores de Flávio Bolsonaro",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-17T17:52:48+00:00",
+   "atualizada": "2026-12-17T17:52:48+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2026/12/orcamento-calculo-magnific-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Brasileiros estão mais otimistas com a situação familiar do que com a economia em 2027",
+     "url": "https://www.jota.info/tributos-e-empresas/mercado/brasileiros-estao-mais-otimistas-com-a-situacao-familiar-do-que-com-a-economia-em-2027",
+     "data": "2026-12-17T17:52:48+00:00"
+    }
+   ]
+  },
+  {
+   "id": "cf854ad062",
+   "tipo": "noticia",
+   "titulo": "Comissão Mista de Orçamento aprova Lei Orçamentária de 2027; texto será votado agora pelo Plenário do Congresso Nacional",
+   "resumo": "Proposta prevê despesas de R$ 7,5 trilhões e salário-mínimo de R$ 1.741",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-17T15:36:00-03:00",
+   "atualizada": "2026-12-17T15:36:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://www.camara.leg.br/midias/image/2026/12/img20261217132716827-768x473.jpeg",
+    "fonte": "Agência Câmara"
+   },
+   "itens": [
+    {
+     "fonte": "Agência Câmara",
+     "categoria": "oficial",
+     "titulo": "Comissão Mista de Orçamento aprova Lei Orçamentária de 2027; texto será votado agora pelo Plenário do Congresso Nacional",
+     "url": "https://www.camara.leg.br/noticias/1331116-comissao-mista-de-orcamento-aprova-lei-orcamentaria-de-2027-texto-sera-votado-agora-pelo-plenario-do-congresso-nacional",
+     "data": "2026-12-17T15:36:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "357090f536",
+   "tipo": "noticia",
+   "titulo": "Juiz nega excluir IBS e CBS da base de cálculo do ICMS",
+   "resumo": "Magistrado entendeu que exclusão dos novos tributos depende de previsão legal expressa.",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-17T13:01:00-03:00",
+   "atualizada": "2026-12-17T15:01:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__12__SL__17__SL__cropped_aitfjnfu.dle.jpg._PROC_CP75CCH31622400.jpg?v=20261217123903",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Juiz nega excluir IBS e CBS da base de cálculo do ICMS",
+     "url": "https://www.migalhas.com.br/quentes/470791/juiz-nega-excluir-ibs-e-cbs-da-base-de-calculo-do-icms",
+     "data": "2026-12-17T13:01:00-03:00"
+    },
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Por ausência de previsão legal, Justiça exclui IBS e CBS da base de cálculo do ICMS",
+     "url": "https://www.migalhas.com.br/quentes/470802/justica-exclui-ibs-e-cbs-da-base-de-calculo-do-icms",
+     "data": "2026-12-17T15:01:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "cfd2c077fc",
+   "tipo": "artigo",
+   "titulo": "Da proteção da família à proteção do indivíduo: 38 anos para o fim das imunidades penais patrimoniais",
+   "resumo": "Por Daniel Burg, Mariana Libman. STF afasta a isenção de pena para crimes patrimoniais entre familiares e reforça a proteção dos direitos individuais nas relações domésticas.",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-17T14:40:40-03:00",
+   "atualizada": "2026-12-17T14:40:40-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC470758AT1AP11.jpg?v=20261217141912",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Da proteção da família à proteção do indivíduo: 38 anos para o fim das imunidades penais patrimoniais",
+     "url": "https://www.migalhas.com.br/depeso/470758/da-protecao-da-familia-ao-individuo-38-anos-para-o-fim-das-imunidades",
+     "data": "2026-12-17T14:40:40-03:00"
+    }
+   ]
+  },
   {
    "id": "cda6ce4413",
    "tipo": "noticia",
@@ -154,33 +265,8 @@
      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-comenta-nesta-sexta-feira-a-arrecadacao-do-mes-de-novembro",
      "data": "2026-12-17T13:35:00-03:00"
     }
-   ]
-  },
-  {
-   "id": "357090f536",
-   "tipo": "noticia",
-   "titulo": "Juiz nega excluir IBS e CBS da base de cálculo do ICMS",
-   "resumo": "Magistrado entendeu que exclusão dos novos tributos depende de previsão legal expressa.",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-17T13:01:00-03:00",
-   "atualizada": "2026-12-17T13:01:00-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__12__SL__17__SL__cropped_aitfjnfu.dle.jpg._PROC_CP75CCH31622400.jpg?v=20261217123903",
-    "fonte": "Migalhas"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas",
-     "categoria": "imprensa",
-     "titulo": "Juiz nega excluir IBS e CBS da base de cálculo do ICMS",
-     "url": "https://www.migalhas.com.br/quentes/470791/juiz-nega-excluir-ibs-e-cbs-da-base-de-calculo-do-icms",
-     "data": "2026-12-17T13:01:00-03:00"
-    }
-   ]
+   ],
+   "resumo_ia": "A Receita Federal comentará a arrecadação do mês de novembro em entrevista coletiva nesta sexta-feira, 18 de dezembro, às 11h, com transmissão ao vivo pelo YouTube. Na prática, a apresentação permite ao público acompanhar pela internet as informações oficiais sobre os valores arrecadados no período. Os textos trazem os mesmos dados, embora apenas um registre explicitamente a data de 18 de dezembro."
   },
   {
    "id": "f14d4834f1",
@@ -234,7 +320,8 @@
      "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/receita-regulamenta-como-sera-o-uso-de-creditos-de-pis-cofins-para-abater-cbs",
      "data": "2026-12-17T12:58:55+00:00"
     }
-   ]
+   ],
+   "resumo_ia": "A Receita Federal publicou uma Instrução Normativa (IN) que cria o Pedido de Utilização de Créditos (PUC) para permitir a compensação de débitos da Contribuição sobre Bens e Serviços (CBS) com saldos credores de Programa de Integração Social (PIS) e Contribuição para o Financiamento da Seguridade Social (Cofins). Na prática, as empresas poderão abater dívidas do novo tributo usando créditos acumulados dos impostos antigos. Não há divergência factual entre as fontes."
   },
   {
    "id": "331d204ec5",
@@ -5425,19 +5512,19 @@
   },
   {
    "id": "66c4543dba",
-   "tipo": "noticia",
-   "titulo": "Votação em Plenário de isenção para Copa do Mundo Feminina é adiada para terça",
-   "resumo": "Brasil sediará o evento no ano que vem",
+   "tipo": "artigo",
+   "titulo": "A reforma tributária vai ser adiada?",
+   "resumo": "Por Edison Carlos Fernandes. A implementação da reforma tributária em 2027 deve avançar mesmo com lacunas regulatórias, exigindo planejamento antecipado das empresas para adaptação.",
    "editoria": "Mercado e setores",
    "reforma": true,
    "citacoes": [],
    "chaves": [],
    "data": "2026-12-03T14:25:29-03:00",
    "atualizada": "2026-12-08T16:48:58+00:00",
-   "n_fontes": 3,
+   "n_fontes": 2,
    "imagem": {
-    "src": "https://www.camara.leg.br/midias/image/2026/12/img20261203142049577-768x473.jpg",
-    "fonte": "Agência Câmara"
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC469801AT1AP11.jpg?v=20261203140931",
+    "fonte": "Migalhas de Peso"
    },
    "itens": [
     {
@@ -5446,13 +5533,6 @@
      "titulo": "A reforma tributária vai ser adiada?",
      "url": "https://www.migalhas.com.br/depeso/469801/a-reforma-tributaria-vai-ser-adiada",
      "data": "2026-12-03T14:25:29-03:00"
-    },
-    {
-     "fonte": "Agência Câmara",
-     "categoria": "oficial",
-     "titulo": "Votação em Plenário de isenção para Copa do Mundo Feminina é adiada para terça",
-     "url": "https://www.camara.leg.br/noticias/1325701-votacao-em-plenario-de-isencao-para-copa-do-mundo-feminina-e-adiada-para-terca",
-     "data": "2026-12-03T15:36:00-03:00"
     },
     {
      "fonte": "Flávia Holanda Gaeta",
@@ -7777,6 +7857,32 @@
      "titulo": "Comissão aprova proposta que permite usar créditos do IBS para incentivar a cultura e o esporte",
      "url": "https://www.camara.leg.br/noticias/1325744-comissao-aprova-proposta-que-permite-usar-creditos-do-ibs-para-incentivar-a-cultura-e-o-esporte",
      "data": "2026-12-03T17:06:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "957295a051",
+   "tipo": "noticia",
+   "titulo": "Votação em Plenário de isenção para Copa do Mundo Feminina é adiada para terça",
+   "resumo": "Brasil sediará o evento no ano que vem",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-03T15:36:00-03:00",
+   "atualizada": "2026-12-03T15:36:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://www.camara.leg.br/midias/image/2026/12/img20261203142049577-768x473.jpg",
+    "fonte": "Agência Câmara"
+   },
+   "itens": [
+    {
+     "fonte": "Agência Câmara",
+     "categoria": "oficial",
+     "titulo": "Votação em Plenário de isenção para Copa do Mundo Feminina é adiada para terça",
+     "url": "https://www.camara.leg.br/noticias/1325701-votacao-em-plenario-de-isencao-para-copa-do-mundo-feminina-e-adiada-para-terca",
+     "data": "2026-12-03T15:36:00-03:00"
     }
    ]
   },
@@ -13486,7 +13592,7 @@
    "id": "eafcbd31fd",
    "tipo": "noticia",
    "titulo": "Os custos da mão de obra na reforma tributária",
-   "resumo": "A implementação do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS) traz desafios para o setor de serviços, sobretudo para empresas cuja estrutura de custos está concentrada na contratação de mão de obra. Embora a reforma tributária busque eliminar a cumulatividade e conferir maior neutralidade à tributação do consumo, […]",
+   "resumo": "Reforma traz desafios para o setor de serviços e para empresas cuja estrutura de custos está concentrada na contratação de mão de obra",
    "editoria": "Mercado e setores",
    "reforma": true,
    "citacoes": [],
@@ -13512,7 +13618,7 @@
    "id": "ae64fa7c89",
    "tipo": "noticia",
    "titulo": "Execução de honorários deve aguardar compensação tributária, decide STJ",
-   "resumo": "A execução dos honorários de sucumbência fixados na fase de conhecimento do processo precisa aguardar a conclusão do procedimento administrativo de compensação do crédito quando a parte vencedora escolhe essa forma de satisfação. Com esse entendimento, a 1ª Turma do Superior Tribunal de Justiça deu provimento ao recurso especial da Fazenda para sobrestar a execução […]",
+   "resumo": "1ª Turma do STJ decidiu que o pagamento dos honorários de sucumbência precisa aguardar a conclusão a compensação do crédito.",
    "editoria": "STJ",
    "reforma": false,
    "citacoes": [],
@@ -13538,7 +13644,7 @@
    "id": "27b95a894f",
    "tipo": "noticia",
    "titulo": "O resultado fiscal e o dever de revelação do custo integral",
-   "resumo": "O cumprimento das metas fiscais constitui instrumento relevante de planejamento e responsabilidade na gestão das finanças públicas. As metas estabelecem parâmetros para a execução orçamentária, permitem acompanhar os resultados e contribuem para a avaliação da trajetória fiscal. Sua observância, entretanto, não esgota a análise da situação financeira do Estado. A verificação da sustentabilidade financeira exige […]",
+   "resumo": "Metas estabelecem parâmetros para a execução orçamentária, permitem acompanhar os resultados e contribuem para avaliar a trajetória fiscal",
    "editoria": "Mercado e setores",
    "reforma": false,
    "citacoes": [],
@@ -13607,7 +13713,7 @@
    "id": "9ebdc83b7b",
    "tipo": "noticia",
    "titulo": "Posição de sócio não basta para condenação por sonegação fiscal",
-   "resumo": "A mera posição formal de sócio ou diretor de uma empresa não é suficiente para responsabilizar alguém por crimes contra a ordem tributária. Com esse fundamento, o juiz Américo Bedê Freire Júnior, da 2ª Vara Federal Criminal de Vitória, absolveu dois réus denunciados por sonegação fiscal. O Ministério Público Federal acusou os administradores e responsáveis […]",
+   "resumo": "Juiz absolveu réus que figuravam em atos societários, mas não tinham poder de gestão ou ingerência tributária",
    "editoria": "Mercado e setores",
    "reforma": false,
    "citacoes": [],
@@ -13685,15 +13791,11 @@
    "id": "7873bb4781",
    "tipo": "noticia",
    "titulo": "Ponte, pedágio e caminhão: obra pública diante da reforma tributária",
-   "resumo": "Imagine o engenheiro de orçamento de uma autarquia rodoviária que precisa precificar a conservação de estradas em 30 municípios. Enquanto vigorou apenas o ISS, a alíquota de cada município ficava entre 2% e 5% (artigos 8º, II, e 8º-A da Lei Complementar nº 116/2003), e a diferença entre elas cabia no arredondamento do BDI. Com […]",
+   "resumo": "Com o IBS e a CBS, o tributo devido pela obra passa a depender do lugar em que a operação se considera ocorrida",
    "editoria": "Mercado e setores",
    "reforma": true,
-   "citacoes": [
-    "LC 116/2003"
-   ],
-   "chaves": [
-    "lc 116"
-   ],
+   "citacoes": [],
+   "chaves": [],
    "data": "2026-11-18T16:21:32+00:00",
    "atualizada": "2026-11-18T16:21:32+00:00",
    "n_fontes": 1,
@@ -13952,7 +14054,7 @@
    "id": "8786a75641",
    "tipo": "noticia",
    "titulo": "Cooperação sem contribuinte? Ato Técnico Conjunto RFB/CGIBS nº 9/26",
-   "resumo": "Em 26 de outubro, o Diário Oficial da União publicou o Ato Técnico Conjunto RFB/CGIBS nº 9/2026. O texto organiza o trabalho conjunto da Receita Federal e da Diretoria Executiva do Comitê Gestor do IBS na implementação da reforma tributária do consumo. A palavra que o define aparece logo no artigo 1º: “cooperação”. É uma […]",
+   "resumo": "Ato técnico organiza o trabalho conjunto da Receita e da Diretoria Executiva do Comitê Gestor do IBS na implementação da reforma tributária",
    "editoria": "Normas e Fisco",
    "reforma": true,
    "citacoes": [],
@@ -13978,7 +14080,7 @@
    "id": "e70ccf0322",
    "tipo": "noticia",
    "titulo": "Saga da reforma tributária: agora o ISS é o novo susto dos contribuintes?",
-   "resumo": "De acordo com o Dicionário Houaiss da Língua Portuguesa, a palavra saga significa, em sua origem latina, bruxa, feiticeira e, também, mágica. Ao longo do tempo saga passou a referir-se a narrativas e canções medievais envolvendo heróis lendários e, mais recentemente, narrativas fecundas em todo o tipo de incidentes, desde dramas pessoais até passagens recheadas […]",
+   "resumo": "Saga da reforma é cheia de lances e sustos que a torna comparável mais a uma comédia de erros do que a uma narração de feitos heroicos",
    "editoria": "Mercado e setores",
    "reforma": true,
    "citacoes": [],
@@ -14004,7 +14106,7 @@
    "id": "b919c43d36",
    "tipo": "noticia",
    "titulo": "Sexto aniversário na ConJur : ITR em terrenos ocupados",
-   "resumo": "Existem coincidências que são grandes demais para assim serem rotuladas [1]. A coluna de hoje, publicada neste 18 de novembro de 2026, marca com exatidão seis anos da minha coluna de ingresso, publicada por esta memorável revista eletrônica Consultor Jurídico também num 18 de novembro, só que de 2020 (aqui). Naquela época disse que “[n]ão […]",
+   "resumo": "A coluna de hoje, publicada neste 18 de novembro de 2026, marca com exatidão seis anos da minha coluna de ingresso na ConJur",
    "editoria": "Mercado e setores",
    "reforma": false,
    "citacoes": [],
@@ -14056,7 +14158,7 @@
    "id": "4f2cac4ca5",
    "tipo": "noticia",
    "titulo": "O quinto virou algoritmo: da Casa de Fundição ao split payment",
-   "resumo": "Em 1719, a Coroa portuguesa decidiu que o ouro de Minas só poderia circular depois de passar por um forno oficial. A lei de 11 de fevereiro daquele ano mandou instalar as casas de fundição: o minerador entregava o ouro em pó, a quinta parte ficava retida para o rei e o restante voltava em […]",
+   "resumo": "O quinto foi o experimento mais longo que o Brasil já fez com arrecadação no ponto de circulação da riqueza",
    "editoria": "Mercado e setores",
    "reforma": true,
    "citacoes": [],
@@ -14108,7 +14210,7 @@
    "id": "1fea55432f",
    "tipo": "noticia",
    "titulo": "Em busca do tempo perdido: o que é ativo e passivo fiscal diferido para advogados",
-   "resumo": "Em Busca do Tempo Perdido, de Marcel Proust, tem no episódio da madalena, o bolinho que o narrador molha no chá e que lhe devolve a infância em Combray, a síntese da sobrevivência do passado no presente, pois, quando mais nada subsiste de um passado remoto, “o odor e o sabor permanecem ainda por muito […]",
+   "resumo": "Em Busca do Tempo Perdido, de Marcel Proust, tem no episódio da madalena, a síntese da sobrevivência do passado no presente",
    "editoria": "Mercado e setores",
    "reforma": false,
    "citacoes": [],
@@ -14339,15 +14441,11 @@
    "id": "4c7698ff4e",
    "tipo": "noticia",
    "titulo": "Rio institui transação tributária com descontos de até 70% e prazo de 145 meses",
-   "resumo": "Sancionada nesta terça-feira (17/11), a Lei Complementar 233/2026 institui a transação tributária e não tributária no Estado do Rio de Janeiro. Inspirada na legislação federal, a norma autoriza a Procuradoria-Geral do Estado a firmar acordos extrajudiciais para encerrar litígios e recuperar créditos públicos, oferecendo abatimentos sobre encargos e parcelamento estendido, sem redução no valor principal. […]",
-   "editoria": "Normas e Fisco",
+   "resumo": "Lei sancionada nesta terça (17/11) beneficia pessoas físicas e microempresas, empresas de pequeno porte, em recuperação judicial ou falência",
+   "editoria": "Mercado e setores",
    "reforma": false,
-   "citacoes": [
-    "LC 233/2026"
-   ],
-   "chaves": [
-    "lc 233"
-   ],
+   "citacoes": [],
+   "chaves": [],
    "data": "2026-11-17T19:03:05+00:00",
    "atualizada": "2026-11-17T19:03:05+00:00",
    "n_fontes": 1,
@@ -14362,84 +14460,6 @@
      "titulo": "Rio institui transação tributária com descontos de até 70% e prazo de 145 meses",
      "url": "https://conjur.com.br/2026-nov-17/rio-institui-transacao-tributaria-com-descontos-de-ate-70-e-prazo-de-145-meses/",
      "data": "2026-11-17T19:03:05+00:00"
-    }
-   ]
-  },
-  {
-   "id": "8945d820ac",
-   "tipo": "noticia",
-   "titulo": "STJ analisa início do prazo de decadência do ITCMD em inventário",
-   "resumo": "Ministros divergem sobre se os cinco anos para lançar a diferença do imposto começam no trânsito em julgado da sentença que homologou a partilha ou no primeiro dia do ano seguinte ao da homologação.",
-   "editoria": "STJ",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-17T18:43:00-03:00",
-   "atualizada": "2026-11-17T18:43:00-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__11__SL__17__SL__cropped_uopsr1rc.jtk.png._PROC_CP75CCH31622400.png?v=20261117185039",
-    "fonte": "Migalhas"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas",
-     "categoria": "imprensa",
-     "titulo": "STJ analisa início do prazo de decadência do ITCMD em inventário",
-     "url": "https://www.migalhas.com.br/quentes/468815/stj-analisa-inicio-do-prazo-de-decadencia-do-itcmd-em-inventario",
-     "data": "2026-11-17T18:43:00-03:00"
-    }
-   ]
-  },
-  {
-   "id": "c23e1af9dd",
-   "tipo": "noticia",
-   "titulo": "STJ discute dedução de passivo previdenciário no IRPJ e na CSLL",
-   "resumo": "2ª turma analisa se o Banrisul poderia deduzir, de uma só vez, cerca de R$ 525 milhões em 1998, e se a operação estava sujeita ao limite de 20% previsto em lei.",
-   "editoria": "STJ",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-17T18:33:00-03:00",
-   "atualizada": "2026-11-17T18:33:00-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__11__SL__17__SL__cropped_graj1jo0.lzj.png._PROC_CP75CCH31622400.png?v=20261117183116",
-    "fonte": "Migalhas"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas",
-     "categoria": "imprensa",
-     "titulo": "STJ discute dedução de passivo previdenciário no IRPJ e na CSLL",
-     "url": "https://www.migalhas.com.br/quentes/468804/stj-discute-deducao-de-passivo-previdenciario-no-irpj-e-na-csll",
-     "data": "2026-11-17T18:33:00-03:00"
-    }
-   ]
-  },
-  {
-   "id": "8937e7bdc8",
-   "tipo": "artigo",
-   "titulo": "Reforma tributária e venda de imóveis: Por que 31 de dezembro de 2026",
-   "resumo": "Por Remo Higashi Battaglia. A titularidade do imóvel pode alterar o valor do redutor de ajuste e a tributação pelo IBS e pela CBS na venda por holdings.",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-17T17:40:48-03:00",
-   "atualizada": "2026-11-17T17:40:48-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC468760AT1AP11.jpg?v=20261117172131",
-    "fonte": "Migalhas de Peso"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas de Peso",
-     "categoria": "analise",
-     "titulo": "Reforma tributária e venda de imóveis: Por que 31 de dezembro de 2026",
-     "url": "https://www.migalhas.com.br/depeso/468760/reforma-tributaria-e-venda-de-imoveis-por-que-31-de-dezembro-de-2026",
-     "data": "2026-11-17T17:40:48-03:00"
     }
    ]
   }
@@ -14552,7 +14572,7 @@
    ],
    "data": "2026-11-05T08:50:00-03:00",
    "atualizada": "2026-11-17T11:00:32+00:00",
-   "n_fontes": 5,
+   "n_fontes": 6,
    "imagem": {
     "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__11__SL__05__SL__cropped_to25zab4.bjx.jpg._PROC_CP75CCH31622400.jpg?v=20261105085017",
     "fonte": "Migalhas"
@@ -14578,6 +14598,13 @@
      "titulo": "Lula assina MP que define alíquotas do Imposto Seletivo para 2027",
      "url": "https://conjur.com.br/2026-nov-05/lula-assina-mp-que-define-aliquotas-do-imposto-seletivo-para-2027/",
      "data": "2026-11-05T13:36:28+00:00"
+    },
+    {
+     "fonte": "Agência Câmara",
+     "categoria": "oficial",
+     "titulo": "Medida provisória regulamenta o Imposto Seletivo para 2027",
+     "url": "https://www.camara.leg.br/noticias/1316363-medida-provisoria-regulamenta-o-imposto-seletivo-para-2027",
+     "data": "2026-11-05T12:16:00-03:00"
     },
     {
      "fonte": "JOTA",
@@ -16782,45 +16809,6 @@
    ]
   },
   {
-   "id": "f3e05d270e",
-   "tipo": "noticia",
-   "titulo": "O devedor contumaz e a recuperação judicial: o que a decisão do STF significa para a empresa em crise",
-   "resumo": "Em agosto de 2026, ao encerrar o julgamento virtual da ADI 7.943, o Supremo Tribunal Federal validou, por unanimidade, a regra que impede o chamado “devedor contumaz” de propor recuperação judicial ou de prosseguir com o processo já em curso.",
-   "editoria": "STF",
-   "reforma": false,
-   "citacoes": [
-    "ADI 7.943",
-    "LC 225/2026"
-   ],
-   "chaves": [
-    "adi 7943",
-    "lc 225"
-   ],
-   "data": "2026-10-01T23:13:19+00:00",
-   "atualizada": "2026-10-05T14:50:32-03:00",
-   "n_fontes": 2,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC465473AT1AP11.jpg?v=20261005143644",
-    "fonte": "Migalhas de Peso"
-   },
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "O devedor contumaz e a recuperação judicial: o que a decisão do STF significa para a empresa em crise",
-     "url": "https://conjur.com.br/2026-out-01/o-devedor-contumaz-e-a-recuperacao-judicial-o-que-a-decisao-do-stf-significa-para-a-empresa-em-crise/",
-     "data": "2026-10-01T23:13:19+00:00"
-    },
-    {
-     "fonte": "Migalhas de Peso",
-     "categoria": "analise",
-     "titulo": "O devedor contumaz e recuperação judicial, o que a decisão do STF muda",
-     "url": "https://www.migalhas.com.br/depeso/465473/o-devedor-contumaz-e-recuperacao-judicial-o-que-a-decisao-do-stf-muda",
-     "data": "2026-10-05T14:50:32-03:00"
-    }
-   ]
-  },
-  {
    "id": "695fd9ab58",
    "tipo": "noticia",
    "titulo": "Seguro garantia no artigo 151 do CTN: a chave da suspensão ficou com o credor",
@@ -16993,6 +16981,35 @@
      "titulo": "Arbitragem tributária e o futuro da solução de controvérsias",
      "url": "https://conjur.com.br/2026-out-02/arbitragem-tributaria-e-o-futuro-da-solucao-de-controversias/",
      "data": "2026-10-02T09:01:53+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f3e05d270e",
+   "tipo": "noticia",
+   "titulo": "O devedor contumaz e a recuperação judicial: o que a decisão do STF significa para a empresa em crise",
+   "resumo": "Em agosto de 2026, ao encerrar o julgamento virtual da ADI 7.943, o Supremo Tribunal Federal validou, por unanimidade, a regra que impede o chamado “devedor contumaz” de propor recuperação judicial ou de prosseguir com o processo já em curso.",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "ADI 7.943",
+    "LC 225/2026"
+   ],
+   "chaves": [
+    "adi 7943",
+    "lc 225"
+   ],
+   "data": "2026-10-01T23:13:19+00:00",
+   "atualizada": "2026-10-01T23:13:19+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "O devedor contumaz e a recuperação judicial: o que a decisão do STF significa para a empresa em crise",
+     "url": "https://conjur.com.br/2026-out-01/o-devedor-contumaz-e-a-recuperacao-judicial-o-que-a-decisao-do-stf-significa-para-a-empresa-em-crise/",
+     "data": "2026-10-01T23:13:19+00:00"
     }
    ]
   },
@@ -19364,6 +19381,40 @@
    ]
   },
   {
+   "id": "d5606e15a5",
+   "tipo": "artigo",
+   "titulo": "Reforma tributária e condomínios: Zonas cinzentas de IBS e CBS",
+   "resumo": "A reforma tributária, materializada pela EC 132/23 e regulamentada pela LC 214/25 e pela LC 227/26, promoveu a mais profunda alteração do sistema de tributação sobre o consumo no Brasil desde a Constituição de 1988.",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [
+    "EC 132/2023",
+    "LC 214/2025",
+    "LC 227/2026"
+   ],
+   "chaves": [
+    "ec 132",
+    "lc 214",
+    "lc 227"
+   ],
+   "data": "2026-08-21T14:05:00-03:00",
+   "atualizada": "2026-08-21T14:05:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC462410AT1AP11.jpg?v=20260821140016",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Reforma tributária e condomínios: Zonas cinzentas de IBS e CBS",
+     "url": "https://www.migalhas.com.br/depeso/462410/reforma-tributaria-e-condominios-zonas-cinzentas-de-ibs-e-cbs",
+     "data": "2026-08-21T14:05:00-03:00"
+    }
+   ]
+  },
+  {
    "id": "dc8e093e67",
    "tipo": "noticia",
    "titulo": "STJ: alíquota zero de PIS/Cofins na importação de aeronaves vale desde a lei",
@@ -19452,6 +19503,96 @@
    ]
   },
   {
+   "id": "8069c255ee",
+   "tipo": "artigo",
+   "titulo": "A doação sob a LC 227/26: A última janela de economia tributária",
+   "resumo": "O planejamento sucessório costuma ser reduzido, no debate público, à figura da holding patrimonial. A simplificação é imprecisa. A holding é apenas uma das ferramentas de um gênero mais amplo - a organização patrimonial e sucessória -, que se vale igualmente da doação, do testamento, da escolha do regime de bens, do…",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "LC 227/2026"
+   ],
+   "chaves": [
+    "lc 227"
+   ],
+   "data": "2026-08-20T14:55:04-03:00",
+   "atualizada": "2026-08-20T14:55:04-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC462842AT1AP11.jpg?v=20260820145152",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "A doação sob a LC 227/26: A última janela de economia tributária",
+     "url": "https://www.migalhas.com.br/depeso/462842/a-doacao-sob-a-lc-227-26-a-ultima-janela-de-economia-tributaria",
+     "data": "2026-08-20T14:55:04-03:00"
+    }
+   ]
+  },
+  {
+   "id": "5c9adcad75",
+   "tipo": "artigo",
+   "titulo": "Tema 1.210 do STJ e a relação com as dívidas tributárias",
+   "resumo": "Por Felipe Bueno Matt. O STJ ao julgar o Tema 1.210, reforçou a proteção à autonomia patrimonial das empresas. O entendimento, no entanto, não se aplica ao Fisco.",
+   "editoria": "STJ",
+   "reforma": false,
+   "citacoes": [
+    "Tema 1.210"
+   ],
+   "chaves": [
+    "tema 1210"
+   ],
+   "data": "2026-08-20T08:40:00-03:00",
+   "atualizada": "2026-08-20T08:40:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC462353AT1AP11.jpg?v=20260819183219",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Tema 1.210 do STJ e a relação com as dívidas tributárias",
+     "url": "https://www.migalhas.com.br/depeso/462353/tema-1-210-do-stj-e-a-relacao-com-as-dividas-tributarias",
+     "data": "2026-08-20T08:40:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "9edd4c873b",
+   "tipo": "artigo",
+   "titulo": "Devedor contumaz e a restrição de acesso ao CARF",
+   "resumo": "A portaria RFB 702/26 alterou o contencioso administrativo tributário federal para adequá-lo à lei complementar 225/26, a chamada 'lei do devedor contumaz'. Na prática, a norma cria um rito recursal próprio para contribuintes qualificados como devedores contumazes, excluindo-os da competência do CARF.",
+   "editoria": "Contencioso administrativo",
+   "reforma": false,
+   "citacoes": [
+    "LC 225/2026"
+   ],
+   "chaves": [
+    "lc 225"
+   ],
+   "data": "2026-08-19T18:00:00-03:00",
+   "atualizada": "2026-08-19T18:00:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC462720AT1AP11.jpg?v=20260819175003",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Devedor contumaz e a restrição de acesso ao CARF",
+     "url": "https://www.migalhas.com.br/depeso/462720/devedor-contumaz-e-a-restricao-de-acesso-ao-carf",
+     "data": "2026-08-19T18:00:00-03:00"
+    }
+   ]
+  },
+  {
    "id": "026eaff16d",
    "tipo": "noticia",
    "titulo": "Tributação dos descontos e bonificações e o Tema 1.412 do STJ",
@@ -19475,6 +19616,36 @@
      "titulo": "Tributação dos descontos e bonificações e o Tema 1.412 do STJ",
      "url": "https://conjur.com.br/2026-ago-19/tributacao-dos-descontos-e-bonificacoes-e-o-tema-1-412-do-stj/",
      "data": "2026-08-19T09:09:23+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c2c6873223",
+   "tipo": "artigo",
+   "titulo": "Aposentados e pensionistas com Alzheimer: Isenção do IR e restituição",
+   "resumo": "Por Tatiana Bittencourt Pachêco. A lei 7.713/1988 admite o enquadramento do Alzheimer como alienação mental.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "Lei 7.713/1988"
+   ],
+   "chaves": [
+    "lei 7713"
+   ],
+   "data": "2026-08-18T15:20:25-03:00",
+   "atualizada": "2026-08-18T15:20:25-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC462105AT1AP11.jpg?v=20260818150907",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Aposentados e pensionistas com Alzheimer: Isenção do IR e restituição",
+     "url": "https://www.migalhas.com.br/depeso/462105/aposentados-e-pensionistas-com-alzheimer-isencao-do-ir-e-restituicao",
+     "data": "2026-08-18T15:20:25-03:00"
     }
    ]
   },
@@ -19536,6 +19707,36 @@
    ]
   },
   {
+   "id": "cc0bdbd9bb",
+   "tipo": "artigo",
+   "titulo": "O fim das doações incentivadas para o contribuinte de alta renda?",
+   "resumo": "A lei 15.270/25, parte importante da reforma tributária sobre a renda, vem sendo amplamente discutida desde a sua concepção. Após entrar em vigor, a tributação de lucros e dividendos, o prazo para deliberação sobre a distribuição, os efeitos sobre optantes de diferentes regimes tributários e a arquitetura da própria…",
+   "editoria": "STF",
+   "reforma": true,
+   "citacoes": [
+    "Lei 15.270/2025"
+   ],
+   "chaves": [
+    "lei 15270"
+   ],
+   "data": "2026-08-13T10:01:30-03:00",
+   "atualizada": "2026-08-13T10:01:30-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC461959AT1AP11.jpg?v=20260813092434",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "O fim das doações incentivadas para o contribuinte de alta renda?",
+     "url": "https://www.migalhas.com.br/depeso/461959/o-fim-das-doacoes-incentivadas-para-o-contribuinte-de-alta-renda",
+     "data": "2026-08-13T10:01:30-03:00"
+    }
+   ]
+  },
+  {
    "id": "b33913c168",
    "tipo": "noticia",
    "titulo": "Justiça mantém percentuais originais de IRPJ e CSLL no lucro presumido",
@@ -19562,6 +19763,36 @@
      "titulo": "Justiça mantém percentuais originais de IRPJ e CSLL no lucro presumido",
      "url": "https://www.migalhas.com.br/quentes/462188/justica-mantem-percentuais-originais-de-irpj-e-csll-no-lucro-presumido",
      "data": "2026-08-12T12:19:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "004db82fad",
+   "tipo": "artigo",
+   "titulo": "Devedor contumaz: Não pagar tributo deixa de ser dívida e vira crime",
+   "resumo": "Por Luciano Santos Lopes, Alessandra Machado Brandão Teixeira. A LC 225/26 define o inadimplente habitual, diferencia situações e amplia as consequências criminais do não pagamento de tributos.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "LC 225/2026"
+   ],
+   "chaves": [
+    "lc 225"
+   ],
+   "data": "2026-08-12T09:41:40-03:00",
+   "atualizada": "2026-08-12T09:41:40-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC462164AT1AP11.jpg?v=20260812093901",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Devedor contumaz: Não pagar tributo deixa de ser dívida e vira crime",
+     "url": "https://www.migalhas.com.br/depeso/462164/devedor-contumaz-nao-pagar-tributo-deixa-de-ser-divida-e-vira-crime",
+     "data": "2026-08-12T09:41:40-03:00"
     }
    ]
   },
@@ -20116,6 +20347,36 @@
    ]
   },
   {
+   "id": "f999b5e54f",
+   "tipo": "noticia",
+   "titulo": "Receita muda rito para devedor contumaz e afasta julgamento pelo Carf",
+   "resumo": "Portaria RFB 702/26 adapta o contencioso administrativo à LC 225/26 e atribui à DRJ-R o julgamento em segunda e última instância.",
+   "editoria": "Contencioso administrativo",
+   "reforma": false,
+   "citacoes": [
+    "LC 225/2026"
+   ],
+   "chaves": [
+    "lc 225"
+   ],
+   "data": "2026-07-20T15:12:19-03:00",
+   "atualizada": "2026-07-20T15:12:19-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__07__SL__20__SL__cropped_vmn0q3jb.teq.jpeg._PROC_CP75CCH31622400.jpeg?v=20260720152954",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Receita muda rito para devedor contumaz e afasta julgamento pelo Carf",
+     "url": "https://www.migalhas.com.br/quentes/460672/receita-muda-rito-para-devedor-contumaz-e-afasta-julgamento-pelo-carf",
+     "data": "2026-07-20T15:12:19-03:00"
+    }
+   ]
+  },
+  {
    "id": "bb2fddd064",
    "tipo": "noticia",
    "titulo": "IBS e CBS não compõem a base do IRPJ e da CSLL no lucro presumido",
@@ -20284,6 +20545,36 @@
      "titulo": "Prazo do mandado de segurança e a indevida extinção com resolução do mérito",
      "url": "https://conjur.com.br/2026-jul-14/prazo-do-mandado-de-seguranca-e-a-sua-indevida-extincao-com-resolucao-do-merito-artigo-487-ii-do-cpc-2/",
      "data": "2026-07-14T16:20:27+00:00"
+    }
+   ]
+  },
+  {
+   "id": "dc5f447e1d",
+   "tipo": "noticia",
+   "titulo": "Juíza suspende regra que vedava créditos de PIS/Cofins a cooperativa",
+   "resumo": "Dispositivo da LC 224/25 mantém vedação ao creditamento de PIS/Cofins mesmo após a retomada da tributação de operações antes sujeitas à alíquota zero.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "LC 224/2025"
+   ],
+   "chaves": [
+    "lc 224"
+   ],
+   "data": "2026-07-14T12:01:00-03:00",
+   "atualizada": "2026-07-14T12:01:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__MIGA__SL__imagens__SL__2024__SL__07__SL__25__SL__cropped_unaxg2nh.pyo.jpg._PROC_CP75CCH31622400.jpg?v=20260714115215",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Juíza suspende regra que vedava créditos de PIS/Cofins a cooperativa",
+     "url": "https://www.migalhas.com.br/quentes/460305/juiza-suspende-regra-que-vedava-creditos-de-pis-cofins-a-cooperativa",
+     "data": "2026-07-14T12:01:00-03:00"
     }
    ]
   },
@@ -21257,10 +21548,10 @@
    ]
   },
   {
-   "id": "e75f203dc4",
+   "id": "5fd510e10c",
    "tipo": "noticia",
-   "titulo": "LC 192/2022 não deu crédito de PIS e Cofins a varejistas de combustível, decide STJ",
-   "resumo": "O comerciante varejista de combustíveis não tem direito a créditos de PIS e Cofins mesmo após a edição da Lei Complementar 192/2022, que criou um regime jurídico excepcional. A conclusão é da 1ª Seção do Superior Tribunal de Justiça, que fixou tese vinculante no julgamento do Tema 1.339 dos recursos repetitivos, nesta…",
+   "titulo": "STJ nega créditos de PIS/Cofins a postos de combustíveis",
+   "resumo": "1ª seção concluiu que leis editadas em 2022 não criaram direito ao creditamento para comerciantes submetidos ao regime monofásico.",
    "editoria": "STJ",
    "reforma": false,
    "citacoes": [
@@ -21271,14 +21562,21 @@
     "lc 192",
     "tema 1339"
    ],
-   "data": "2026-06-11T21:51:39+00:00",
+   "data": "2026-06-11T18:01:00-03:00",
    "atualizada": "2026-06-16T06:09:46-03:00",
-   "n_fontes": 2,
+   "n_fontes": 3,
    "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2026/06/view-woman-with-car-gas-station-scaled.jpg",
-    "fonte": "JOTA"
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__06__SL__11__SL__cropped_bkgszfk2.gwk.jpg._PROC_CP75CCH31622400.jpg?v=20260611161621",
+    "fonte": "Migalhas"
    },
    "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "STJ nega créditos de PIS/Cofins a postos de combustíveis",
+     "url": "https://www.migalhas.com.br/quentes/457966/stj-nega-creditos-de-pis-cofins-a-postos-de-combustiveis",
+     "data": "2026-06-11T18:01:00-03:00"
+    },
     {
      "fonte": "Conjur",
      "categoria": "imprensa",
@@ -23511,6 +23809,36 @@
    ]
   },
   {
+   "id": "7251579b58",
+   "tipo": "noticia",
+   "titulo": "Carf afasta multas em cobrança de CSLL de empresa com decisão judicial garantindo imunidade",
+   "resumo": "Carf aplica entendimento do Tema 825 do STF e afasta multas isoladas e regulamentares, apesar de contribuinte ter aderido à autorregularização da cobrança principal",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "Tema 825"
+   ],
+   "chaves": [
+    "tema 825"
+   ],
+   "data": "2026-03-28T07:11:28-03:00",
+   "atualizada": "2026-03-28T07:11:28-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2025/09/carf-operacao-alavancada.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Carf afasta multas em cobrança de CSLL de empresa com decisão judicial garantindo imunidade",
+     "url": "https://www.jota.info/tributos/carf-afasta-multas-em-cobranca-de-csll-de-empresa-com-decisao-judicial-garantindo-imunidade",
+     "data": "2026-03-28T07:11:28-03:00"
+    }
+   ]
+  },
+  {
    "id": "b0882de34f",
    "tipo": "noticia",
    "titulo": "Lei Complementar nº 224: redução de ‘incentivos’ e o Funrural",
@@ -23552,8 +23880,11 @@
    ],
    "data": "2026-03-25T00:37:13+00:00",
    "atualizada": "2026-03-26T23:57:45+00:00",
-   "n_fontes": 1,
-   "imagem": null,
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2026/03/3610.jpg",
+    "fonte": "JOTA"
+   },
    "itens": [
     {
      "fonte": "Conjur",
@@ -23561,6 +23892,13 @@
      "titulo": "TRF-4 afasta majoração do lucro presumido prevista na LC 224/2025",
      "url": "https://conjur.com.br/2026-mar-24/trf-4-afasta-majoracao-do-lucro-presumido-prevista-na-lc-224-2025-2/",
      "data": "2026-03-25T00:37:13+00:00"
+    },
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Juíza federal suspende adicional de 10% no IRPJ e na CSLL a advogados paulistas",
+     "url": "https://www.jota.info/tributos/juiza-federal-suspende-adicional-de-10-no-irpj-e-na-csll-a-advogados-paulistas",
+     "data": "2026-03-26T07:25:13-03:00"
     },
     {
      "fonte": "Conjur",
@@ -23900,6 +24238,66 @@
    ]
   },
   {
+   "id": "6c70ff4667",
+   "tipo": "noticia",
+   "titulo": "Carf aplica Tema 372 do STF sobre PIS/Cofins em receitas financeiras",
+   "resumo": "Por unanimidade, Conselho decidiu que receitas financeiras são operacionais e integram a base de cálculo do PIS e da Cofins",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "Tema 372"
+   ],
+   "chaves": [
+    "tema 372"
+   ],
+   "data": "2026-03-16T07:25:38-03:00",
+   "atualizada": "2026-03-16T07:25:38-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2026/01/24460.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Carf aplica Tema 372 do STF sobre PIS/Cofins em receitas financeiras",
+     "url": "https://www.jota.info/tributos/carf-aplica-tema-372-do-stf-sobre-pis-cofins-em-receitas-financeiras",
+     "data": "2026-03-16T07:25:38-03:00"
+    }
+   ]
+  },
+  {
+   "id": "c06546d2d7",
+   "tipo": "artigo",
+   "titulo": "ICMS e Tema 1258 do STF: créditos nas saídas interestaduais de combustíveis",
+   "resumo": "Se há arrecadação no destino, estorno na origem onera cadeia de consumo",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "Tema 1.258"
+   ],
+   "chaves": [
+    "tema 1258"
+   ],
+   "data": "2026-03-16T05:30:25-03:00",
+   "atualizada": "2026-03-16T05:30:25-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2026/03/car-refueling-fuel-station-scaled.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "ICMS e Tema 1258 do STF: créditos nas saídas interestaduais de combustíveis",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/icms-e-tema-1258-do-stf-creditos-nas-saidas-interestaduais-de-combustiveis",
+     "data": "2026-03-16T05:30:25-03:00"
+    }
+   ]
+  },
+  {
    "id": "c2193d55b5",
    "tipo": "noticia",
    "titulo": "Novo conceito de devedor contumaz abre debate sobre limites da atuação do Fisco",
@@ -23952,6 +24350,36 @@
      "titulo": "STJ debate se entidades parafiscais podem arrecadar e cobrar contribuições",
      "url": "https://conjur.com.br/2026-mar-14/stj-decide-se-entidades-parafiscais-podem-arrecadar-e-defender-contribuicoes-2/",
      "data": "2026-03-14T12:51:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "523c098525",
+   "tipo": "artigo",
+   "titulo": "Os impactos da reforma tributária nos benefícios trabalhistas",
+   "resumo": "Como a Lei Complementar nº 227/2026 altera a lógica do creditamento sobre benefícios aos empregados no novo sistema de IVA dualDouglas Mota",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [
+    "LC 227/2026"
+   ],
+   "chaves": [
+    "lc 227"
+   ],
+   "data": "2026-03-13T12:00:34-03:00",
+   "atualizada": "2026-03-13T12:00:34-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2026/03/side-view-woman-working-as-economist-scaled.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Os impactos da reforma tributária nos benefícios trabalhistas",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/os-impactos-da-reforma-tributaria-nos-beneficios-trabalhistas",
+     "data": "2026-03-13T12:00:34-03:00"
     }
    ]
   },
@@ -31088,6 +31516,33 @@
      "titulo": "Isenção para empresas do Simples Nacional não se restringe a contribuições sociais",
      "url": "https://conjur.com.br/2025-abr-21/isencao-para-empresas-do-simples-nacional-nao-se-restringe-a-contribuicoes-sociais-2/",
      "data": "2025-04-21T11:45:03+00:00"
+    }
+   ]
+  },
+  {
+   "id": "acf9e3a46d",
+   "tipo": "noticia",
+   "titulo": "PIS e Cofins das instituições financeiras: perspectivas após o julgamento do Tema 372",
+   "resumo": "Nos últimos 30 anos, o conceito de faturamento e suas repercussões foram tema abundante tanto na doutrina quanto na jurisprudência, em diversos níveis, e repercutiu em uma série de controvérsias envolvendo a tributação das instituições financeiras.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "Tema 372"
+   ],
+   "chaves": [
+    "tema 372"
+   ],
+   "data": "2025-04-20T16:15:22+00:00",
+   "atualizada": "2025-04-20T16:15:22+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "PIS e Cofins das instituições financeiras: perspectivas após o julgamento do Tema 372",
+     "url": "https://conjur.com.br/2025-abr-20/pis-e-cofins-das-instituicoes-financeiras-perspectivas-apos-o-julgamento-do-tema-372/",
+     "data": "2025-04-20T16:15:22+00:00"
     }
    ]
   },
@@ -49355,6 +49810,7 @@
     "c04150d05c",
     "83fef4b23e",
     "bc8de610d2",
+    "dc5f447e1d",
     "b3894cee8c",
     "bafde701ed",
     "003aca7138",
@@ -49403,6 +49859,7 @@
     "492b705e40",
     "49c43ba46b",
     "128b5b8c19",
+    "523c098525",
     "65cc6896d3",
     "ac4b13fd9d",
     "9614343222",
@@ -49421,6 +49878,8 @@
     "bb2fddd064",
     "e1e743afa3",
     "d7c450e302",
+    "8069c255ee",
+    "d5606e15a5",
     "ba1eaf8851",
     "0e612e2545",
     "105e178fe9",
@@ -49580,8 +50039,11 @@
     "2b32609a7f",
     "c674df504a",
     "569bf6a420",
+    "f999b5e54f",
     "767ca984c5",
     "df6ddadb46",
+    "004db82fad",
+    "9edd4c873b",
     "53728fd81d",
     "3215c0c82c",
     "c4a57dfa1d",
@@ -49668,6 +50130,7 @@
     "077cbeb880",
     "63d7024dc0",
     "ee73a1182e",
+    "cc0bdbd9bb",
     "327fcd434d",
     "bf508a6b76",
     "1ef9f5e5c5",
@@ -50121,24 +50584,6 @@
    "n_artigos": 2
   },
   {
-   "chave": "lc 116",
-   "rotulo": "LC 116/2003",
-   "pautas": [
-    "53082f4a8a",
-    "5bb3b643c3",
-    "176fe19edb",
-    "09c721bdf3",
-    "a183f11c87",
-    "6172647413",
-    "f4d33dec18",
-    "0c2d362b77",
-    "59335ce17b",
-    "022ddc3644",
-    "7873bb4781"
-   ],
-   "n_artigos": 14
-  },
-  {
    "chave": "lei 14754",
    "rotulo": "Lei 14.754/2023",
    "pautas": [
@@ -50155,6 +50600,23 @@
     "d07759e9b0"
    ],
    "n_artigos": 3
+  },
+  {
+   "chave": "lc 116",
+   "rotulo": "LC 116/2003",
+   "pautas": [
+    "53082f4a8a",
+    "5bb3b643c3",
+    "176fe19edb",
+    "09c721bdf3",
+    "a183f11c87",
+    "6172647413",
+    "f4d33dec18",
+    "0c2d362b77",
+    "59335ce17b",
+    "022ddc3644"
+   ],
+   "n_artigos": 14
   },
   {
    "chave": "lc 194",
@@ -50596,6 +51058,19 @@
    "n_artigos": 0
   },
   {
+   "chave": "lei 7713",
+   "rotulo": "Lei 7.713/1988",
+   "pautas": [
+    "803e5dd037",
+    "c9bb07f4a8",
+    "52ac87a843",
+    "d1e710f1d4",
+    "c2c6873223",
+    "0767f6d4bb"
+   ],
+   "n_artigos": 3
+  },
+  {
    "chave": "lc 160",
    "rotulo": "LC 160/2017",
    "pautas": [
@@ -50620,6 +51095,19 @@
     "7c4bc05d56"
    ],
    "n_artigos": 6
+  },
+  {
+   "chave": "tema 1258",
+   "rotulo": "Tema 1.258",
+   "pautas": [
+    "b37ddbe951",
+    "cec9aca537",
+    "6bcb03df12",
+    "c06546d2d7",
+    "cf3bff0798",
+    "13b59de914"
+   ],
+   "n_artigos": 0
   },
   {
    "chave": "lc 204",
@@ -50773,18 +51261,6 @@
    "n_artigos": 3
   },
   {
-   "chave": "lei 7713",
-   "rotulo": "Lei 7.713/1988",
-   "pautas": [
-    "803e5dd037",
-    "c9bb07f4a8",
-    "52ac87a843",
-    "d1e710f1d4",
-    "0767f6d4bb"
-   ],
-   "n_artigos": 3
-  },
-  {
    "chave": "pl 2384",
    "rotulo": "PL 2.384/2023",
    "pautas": [
@@ -50793,18 +51269,6 @@
     "ec6e014798",
     "41c9426f43",
     "c650bee694"
-   ],
-   "n_artigos": 0
-  },
-  {
-   "chave": "tema 1258",
-   "rotulo": "Tema 1.258",
-   "pautas": [
-    "b37ddbe951",
-    "cec9aca537",
-    "6bcb03df12",
-    "cf3bff0798",
-    "13b59de914"
    ],
    "n_artigos": 0
   },
@@ -51045,6 +51509,17 @@
    "n_artigos": 0
   },
   {
+   "chave": "tema 825",
+   "rotulo": "Tema 825",
+   "pautas": [
+    "905f50a6d6",
+    "7be3abdf0d",
+    "7251579b58",
+    "d7c450e302"
+   ],
+   "n_artigos": 2
+  },
+  {
    "chave": "tema 677",
    "rotulo": "Tema 677",
    "pautas": [
@@ -51116,7 +51591,7 @@
    "pautas": [
     "749456a622",
     "87f5347e69",
-    "e75f203dc4",
+    "5fd510e10c",
     "3d594cdd8a"
    ],
    "n_artigos": 0
@@ -51321,16 +51796,6 @@
     "c51a276331"
    ],
    "n_artigos": 0
-  },
-  {
-   "chave": "tema 825",
-   "rotulo": "Tema 825",
-   "pautas": [
-    "905f50a6d6",
-    "7be3abdf0d",
-    "d7c450e302"
-   ],
-   "n_artigos": 2
   },
   {
    "chave": "lei 12846",
@@ -52246,6 +52711,15 @@
    "n_artigos": 3
   },
   {
+   "chave": "tema 372",
+   "rotulo": "Tema 372",
+   "pautas": [
+    "acf9e3a46d",
+    "6c70ff4667"
+   ],
+   "n_artigos": 0
+  },
+  {
    "chave": "tema 1153",
    "rotulo": "Tema 1.153",
    "pautas": [
@@ -52456,7 +52930,7 @@
    "chave": "tema 1339",
    "rotulo": "Tema 1.339",
    "pautas": [
-    "e75f203dc4",
+    "5fd510e10c",
     "de3ccfc6c0"
    ],
    "n_artigos": 0
@@ -52485,6 +52959,15 @@
    "pautas": [
     "30ebf2ca7b",
     "e95e8ee86c"
+   ],
+   "n_artigos": 0
+  },
+  {
+   "chave": "tema 1210",
+   "rotulo": "Tema 1.210",
+   "pautas": [
+    "5c9adcad75",
+    "59cd9c5a3d"
    ],
    "n_artigos": 0
   },
@@ -52627,6 +53110,9 @@
     "739cec45c4",
     "ebdf0c316f",
     "ba1eaf8851",
+    "d5606e15a5",
+    "efc2f56d89",
+    "8ff7f88746",
     "a0fa5ade19",
     "bcfab854ee",
     "bdedddee2d",
@@ -53007,9 +53493,15 @@
     "d0069ebf60",
     "f23aaf91a4",
     "03a9c9c6a0",
+    "d5606e15a5",
+    "033577436e",
+    "068fdee69d",
+    "c0d075b804",
     "210a69b55b",
     "1467761333",
+    "b8aaf76c6b",
     "c4a2804b0f",
+    "8ff7f88746",
     "a027326571",
     "bcfab854ee",
     "bdedddee2d",
@@ -53273,6 +53765,7 @@
     "003aca7138",
     "bafde701ed",
     "b3894cee8c",
+    "dc5f447e1d",
     "bc8de610d2",
     "83fef4b23e",
     "c04150d05c",
@@ -53344,6 +53837,8 @@
     "105e178fe9",
     "0e612e2545",
     "ba1eaf8851",
+    "d5606e15a5",
+    "8069c255ee",
     "d7c450e302",
     "e1e743afa3",
     "bb2fddd064",
@@ -53362,6 +53857,7 @@
     "9614343222",
     "ac4b13fd9d",
     "65cc6896d3",
+    "523c098525",
     "128b5b8c19",
     "49c43ba46b",
     "492b705e40",
@@ -53515,8 +54011,11 @@
     "c4a57dfa1d",
     "53728fd81d",
     "3215c0c82c",
+    "9edd4c873b",
+    "004db82fad",
     "df6ddadb46",
     "767ca984c5",
+    "f999b5e54f",
     "569bf6a420",
     "c674df504a",
     "2b32609a7f",
@@ -53604,6 +54103,7 @@
     "1ef9f5e5c5",
     "bf508a6b76",
     "327fcd434d",
+    "cc0bdbd9bb",
     "ee73a1182e",
     "63d7024dc0",
     "077cbeb880",
@@ -54130,31 +54630,6 @@
     "fddce91612"
    ]
   },
-  "lc 116": {
-   "chave": "lc 116",
-   "rotulo": "LC 116/2003",
-   "sigla": "LC",
-   "tipo": "Lei Complementar",
-   "nome": "Lei Complementar nº 116/2003",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp116.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "7873bb4781",
-    "022ddc3644",
-    "59335ce17b",
-    "0c2d362b77",
-    "f4d33dec18",
-    "6172647413",
-    "a183f11c87",
-    "09c721bdf3",
-    "176fe19edb",
-    "5bb3b643c3",
-    "53082f4a8a"
-   ]
-  },
   "lei 11101": {
    "chave": "lei 11101",
    "rotulo": "Lei 11.101/2005",
@@ -54299,6 +54774,30 @@
     "23f963871d",
     "e498d5692b",
     "2bfb2ea790"
+   ]
+  },
+  "lc 116": {
+   "chave": "lc 116",
+   "rotulo": "LC 116/2003",
+   "sigla": "LC",
+   "tipo": "Lei Complementar",
+   "nome": "Lei Complementar nº 116/2003",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp116.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "022ddc3644",
+    "59335ce17b",
+    "0c2d362b77",
+    "f4d33dec18",
+    "6172647413",
+    "a183f11c87",
+    "09c721bdf3",
+    "176fe19edb",
+    "5bb3b643c3",
+    "53082f4a8a"
    ]
   },
   "lc 123": {
@@ -54867,6 +55366,26 @@
     "939f6edf37"
    ]
   },
+  "lei 7713": {
+   "chave": "lei 7713",
+   "rotulo": "Lei 7.713/1988",
+   "sigla": "Lei",
+   "tipo": "Lei",
+   "nome": "Lei nº 7.713/1988",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/leis/l7713.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "0767f6d4bb",
+    "c2c6873223",
+    "d1e710f1d4",
+    "52ac87a843",
+    "c9bb07f4a8",
+    "803e5dd037"
+   ]
+  },
   "tema 1184": {
    "chave": "tema 1184",
    "rotulo": "Tema 1.184",
@@ -54885,6 +55404,26 @@
     "b24b45d8ee",
     "8d5a747f95",
     "4078a1735e"
+   ]
+  },
+  "tema 1258": {
+   "chave": "tema 1258",
+   "rotulo": "Tema 1.258",
+   "sigla": "Tema",
+   "tipo": "Tema de repercussão geral (STF)",
+   "nome": "Tema 1.258 da Repercussão Geral do STF",
+   "data": "",
+   "ementa": "",
+   "link": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
+   "fonte_link": "STF",
+   "tipo_link": "busca",
+   "pautas": [
+    "13b59de914",
+    "cf3bff0798",
+    "c06546d2d7",
+    "6bcb03df12",
+    "cec9aca537",
+    "b37ddbe951"
    ]
   },
   "lc 160": {
@@ -55046,25 +55585,6 @@
     "0626b5dfed"
    ]
   },
-  "lei 7713": {
-   "chave": "lei 7713",
-   "rotulo": "Lei 7.713/1988",
-   "sigla": "Lei",
-   "tipo": "Lei",
-   "nome": "Lei nº 7.713/1988",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/leis/l7713.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "0767f6d4bb",
-    "d1e710f1d4",
-    "52ac87a843",
-    "c9bb07f4a8",
-    "803e5dd037"
-   ]
-  },
   "tema 843": {
    "chave": "tema 843",
    "rotulo": "Tema 843",
@@ -55082,25 +55602,6 @@
     "c96709a2ca",
     "b30882b9dd",
     "9b207f5f91"
-   ]
-  },
-  "tema 1258": {
-   "chave": "tema 1258",
-   "rotulo": "Tema 1.258",
-   "sigla": "Tema",
-   "tipo": "Tema de repercussão geral (STF)",
-   "nome": "Tema 1.258 da Repercussão Geral do STF",
-   "data": "",
-   "ementa": "",
-   "link": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
-   "fonte_link": "STF",
-   "tipo_link": "busca",
-   "pautas": [
-    "13b59de914",
-    "cf3bff0798",
-    "6bcb03df12",
-    "cec9aca537",
-    "b37ddbe951"
    ]
   },
   "lei 8212": {
@@ -55395,9 +55896,27 @@
    "tipo_link": "direto",
    "pautas": [
     "3d594cdd8a",
-    "e75f203dc4",
+    "5fd510e10c",
     "87f5347e69",
     "749456a622"
+   ]
+  },
+  "tema 825": {
+   "chave": "tema 825",
+   "rotulo": "Tema 825",
+   "sigla": "Tema",
+   "tipo": "Tema de repercussão geral (STF)",
+   "nome": "Tema 825 da Repercussão Geral do STF",
+   "data": "",
+   "ementa": "",
+   "link": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
+   "fonte_link": "STF",
+   "tipo_link": "busca",
+   "pautas": [
+    "d7c450e302",
+    "7251579b58",
+    "7be3abdf0d",
+    "905f50a6d6"
    ]
   },
   "tema 914": {
@@ -55978,23 +56497,6 @@
     "bcde1ee03f"
    ]
   },
-  "tema 825": {
-   "chave": "tema 825",
-   "rotulo": "Tema 825",
-   "sigla": "Tema",
-   "tipo": "Tema de repercussão geral (STF)",
-   "nome": "Tema 825 da Repercussão Geral do STF",
-   "data": "",
-   "ementa": "",
-   "link": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
-   "fonte_link": "STF",
-   "tipo_link": "busca",
-   "pautas": [
-    "d7c450e302",
-    "7be3abdf0d",
-    "905f50a6d6"
-   ]
-  },
   "lei 13606": {
    "chave": "lei 13606",
    "rotulo": "Lei 13.606/2018",
@@ -56532,6 +57034,22 @@
     "332308523b"
    ]
   },
+  "tema 1210": {
+   "chave": "tema 1210",
+   "rotulo": "Tema 1.210",
+   "sigla": "Tema",
+   "tipo": "Tema repetitivo (STJ)",
+   "nome": "Tema 1.210 dos Recursos Repetitivos do STJ",
+   "data": "",
+   "ementa": "",
+   "link": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1210&cod_tema_final=1210",
+   "fonte_link": "STJ",
+   "tipo_link": "direto",
+   "pautas": [
+    "59cd9c5a3d",
+    "5c9adcad75"
+   ]
+  },
   "tema 1428": {
    "chave": "tema 1428",
    "rotulo": "Tema 1.428",
@@ -56769,7 +57287,7 @@
    "tipo_link": "direto",
    "pautas": [
     "de3ccfc6c0",
-    "e75f203dc4"
+    "5fd510e10c"
    ]
   },
   "tema 745": {
@@ -57026,6 +57544,22 @@
    "pautas": [
     "d55b70f0e4",
     "2f85fee0e5"
+   ]
+  },
+  "tema 372": {
+   "chave": "tema 372",
+   "rotulo": "Tema 372",
+   "sigla": "Tema",
+   "tipo": "Tema de repercussão geral (STF)",
+   "nome": "Tema 372 da Repercussão Geral do STF",
+   "data": "",
+   "ementa": "",
+   "link": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
+   "fonte_link": "STF",
+   "tipo_link": "busca",
+   "pautas": [
+    "6c70ff4667",
+    "acf9e3a46d"
    ]
   },
   "lei 11457": {
@@ -58438,21 +58972,6 @@
     "fe0a44dcce"
    ]
   },
-  "tema 1210": {
-   "chave": "tema 1210",
-   "rotulo": "Tema 1.210",
-   "sigla": "Tema",
-   "tipo": "Tema repetitivo (STJ)",
-   "nome": "Tema 1.210 dos Recursos Repetitivos do STJ",
-   "data": "",
-   "ementa": "",
-   "link": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1210&cod_tema_final=1210",
-   "fonte_link": "STJ",
-   "tipo_link": "direto",
-   "pautas": [
-    "59cd9c5a3d"
-   ]
-  },
   "solução de consulta 218": {
    "chave": "solução de consulta 218",
    "rotulo": "Solução de Consulta 218/2026",
@@ -58481,21 +59000,6 @@
    "tipo_link": "direto",
    "pautas": [
     "4f71a91433"
-   ]
-  },
-  "lc 233": {
-   "chave": "lc 233",
-   "rotulo": "LC 233/2026",
-   "sigla": "LC",
-   "tipo": "Lei Complementar",
-   "nome": "Lei Complementar nº 233/2026",
-   "data": "",
-   "ementa": "Altera a Lei Complementar nº 79, de 7 de",
-   "link": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp233.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "4c7698ff4e"
    ]
   },
   "tema 1500": {
@@ -59251,6 +59755,21 @@
     "9f8f1c92eb"
    ]
   },
+  "portaria 702": {
+   "chave": "portaria 702",
+   "rotulo": "Portaria 702",
+   "sigla": "Portaria",
+   "tipo": "Portaria",
+   "nome": "Portaria nº 702",
+   "data": "",
+   "ementa": "",
+   "link": "http://normas.receita.fazenda.gov.br/sijut2consulta/consulta.action",
+   "fonte_link": "Receita Federal (Sijut)",
+   "tipo_link": "busca",
+   "pautas": [
+    "58489e8721"
+   ]
+  },
   "eresp 1898532": {
    "chave": "eresp 1898532",
    "rotulo": "EREsp 1.898.532",
@@ -59323,7 +59842,7 @@
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
-    "90fc14cba8"
+    "60afd2c9ad"
    ]
   },
   "pl 4308": {
@@ -59603,10 +60122,10 @@
    "tipo": "Proposta de Emenda à Constituição",
    "nome": "Proposta de Emenda à Constituição nº 221/2019",
    "data": "",
-   "ementa": "",
-   "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PEC+221%2F2019",
+   "ementa": "Altera o Art. 7º inciso XII da constituição Federal, reduzindo a jornada de trabalho a 36 horas semanais em 10 anos.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2233802",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "e7d419bb47"
    ]
@@ -59633,10 +60152,10 @@
    "tipo": "Projeto de Lei",
    "nome": "Projeto de Lei nº 2.791/2022",
    "data": "",
-   "ementa": "",
-   "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+2791%2F2022",
+   "ementa": "Dispõe sobre a arbitragem em matéria tributária e aduaneira.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2338627",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "7c936b22ea"
    ]
@@ -61098,24 +61617,6 @@
    "pautas": [
     "83fc293ecf"
    ]
-  },
-  "tema 372": {
-   "chave": "tema 372",
-   "rotulo": "Tema 372",
-   "sigla": "Tema",
-   "tipo": "Tema",
-   "nome": "Tema 372",
-   "data": "",
-   "ementa": "",
-   "link": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=372&cod_tema_final=372",
-   "fonte_link": "STJ",
-   "tipo_link": "direto",
-   "pautas": [
-    "acf9e3a46d"
-   ],
-   "link2": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
-   "fonte_link2": "STF",
-   "tipo_link2": "busca"
   },
   "lei 8218": {
    "chave": "lei 8218",
