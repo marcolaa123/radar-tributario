@@ -127,7 +127,7 @@ class _H:
 <url><loc>https://www.migalhas.com.br/quentes/468000/tribunal-julga-caso-de-familia</loc><lastmod>2026-10-01</lastmod></url></urlset>""")
             return _RR(b"""<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://www.migalhas.com.br/quentes/100/x-icms</loc><lastmod>2010-01-01</lastmod></url></urlset>""")
         slug = url.rstrip("/").rsplit("/", 1)[-1]
-        data = "2022-05-01T10:00:00-03:00" if "velha" in slug else "2024-06-16T10:00:00-03:00"
+        data = "2022-05-01T10:00:00-03:00" if "velha" in slug else ("2025-03-01T10:00:00-03:00" if "depeso" in url else "2024-06-16T10:00:00-03:00")
         return _RR(b"", f'<html><head><meta property="og:title" content="{slug.replace("-", " ")}"><meta property="article:published_time" content="{data}"></head></html>')
 import re
 _ag.PAGINAS_POR_RODADA = 3

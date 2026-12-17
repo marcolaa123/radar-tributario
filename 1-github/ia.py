@@ -132,16 +132,22 @@ def prompt_pauta(p, resumos_por_url):
 
 
 def prompt_tema(rotulo, pautas, artigos):
+    """pautas em ordem de data. Vão as 2 mais antigas (contexto) e as 10 mais recentes (situação atual)."""
+    escolhidas = pautas if len(pautas) <= 12 else pautas[:2] + pautas[-10:]
     linhas = _linhas([{"fonte": ", ".join(sorted({i["fonte"] for i in p["itens"]}))[:60], "data": p["data"],
-                       "titulo": p["titulo"], "resumo": p.get("resumo", "")} for p in pautas], 10)
+                       "titulo": p["titulo"], "resumo": p.get("resumo", "")} for p in escolhidas], 12)
     doutr = "\n".join(f"- {a['titulo']} ({a['revista']}, {a['edicao']})" for a in artigos[:5])
     return (f"Você escreve a ficha de um tema acompanhado por um portal de notícias tributárias. "
             f"O tema reúne tudo o que cita: {rotulo}. {REGRAS}\n"
             f"Responda exatamente em 4 linhas, cada uma começando com o rótulo indicado:\n"
             f"Nome: (de 2 a 6 palavras, o assunto em linguagem simples, ex.: 'Devedor contumaz')\n"
             f"O que é: (2 a 3 frases: o que a norma ou o fato faz e qual o efeito prático para quem é atingido)\n"
-            f"Onde está a discussão: (1 a 2 frases)\nMais recente: (1 frase, com a data)\n"
-            f"Total de até 160 palavras.\n\nNotícias do tema, da mais antiga para a mais recente:\n{linhas}"
+            f"Onde está a discussão: (1 a 2 frases: os pontos em disputa e quem discute)\n"
+            f"Situação atual: (1 a 2 frases sobre o estado do assunto hoje, a partir das notícias MAIS RECENTES da lista; "
+            f"comece pelo fato, com sujeito claro, ex.: 'O Senado aprovou…', 'O STJ ainda vai julgar…'; não comece pela data "
+            f"e não descreva o que uma análise ou um artigo 'apontou')\n"
+            f"Total de até 170 palavras.\n\nNotícias do tema, da mais antiga para a mais recente"
+            f"{' (as 2 primeiras e as 10 últimas)' if len(pautas) > 12 else ''}:\n{linhas}"
             + (f"\n\nArtigos de revista que tratam do tema:\n{doutr}" if doutr else ""))
 
 
@@ -149,7 +155,7 @@ def ler_ficha(txt):
     """Transforma as 4 linhas da ficha do tema em campos. Tolera variações pequenas."""
     campos = {}
     for chave, rot in (("nome", r"nome"), ("o_que_e", r"o que [eé]"), ("discussao", r"onde est[aá] a discuss[aã]o"),
-                       ("recente", r"mais recente")):
+                       ("recente", r"(?:situa[cç][aã]o atual|mais recente)")):
         m = re.search(rf"^\s*{rot}\s*:\s*(.+)$", txt or "", re.I | re.M)
         if m:
             campos[chave] = m.group(1).strip().strip("'\"")

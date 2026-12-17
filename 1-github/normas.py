@@ -14,6 +14,7 @@ os portais do STF e do STJ bloqueiam acesso automático e não deu para confirma
 o formato dos endereços.
 """
 import os, re, time
+from urllib.parse import quote, quote_plus
 from datetime import datetime, timedelta, timezone
 
 NOMES = {"LC": "Lei Complementar", "Lei": "Lei", "EC": "Emenda Constitucional", "MP": "Medida Provisória",
@@ -57,19 +58,98 @@ def periodo(ano):
     return None
 
 
+# primeiro número de lei, MP e decreto de cada ano (aproximado: o robô confere o ano de antes e o de depois)
+PRIMEIRO_NUM = {
+    "Lei": [(2003, 10621), (2004, 10840), (2005, 11097), (2006, 11265), (2007, 11441), (2008, 11650), (2009, 11893),
+            (2010, 12202), (2011, 12376), (2012, 12587), (2013, 12788), (2014, 12966), (2015, 13087), (2016, 13243),
+            (2017, 13410), (2018, 13586), (2019, 13793), (2020, 13979), (2021, 14118), (2022, 14290), (2023, 14510),
+            (2024, 14791), (2025, 15078), (2026, 15320)],
+    "MP": [(2019, 868), (2020, 914), (2021, 1026), (2022, 1089), (2023, 1154), (2024, 1202), (2025, 1280), (2026, 1330)],
+    "Decreto": [(2019, 9660), (2020, 10200), (2021, 10600), (2022, 10930), (2023, 11300), (2024, 11870), (2025, 12320), (2026, 12780)],
+}
+
+
+def ano_provavel(sigla, num):
+    """Ano mais provável de uma lei/MP/decreto citado sem ano, pelo número."""
+    tabela = PRIMEIRO_NUM.get(sigla)
+    try:
+        n = int(num.replace(".", ""))
+    except ValueError:
+        return None
+    if not tabela or n < tabela[0][1]:
+        return None
+    ano = None
+    for a, primeiro in tabela:
+        if n >= primeiro:
+            ano = a
+    return str(ano)
+
+
+def anos_candidatos(sigla, num, ano):
+    if ano:
+        return [ano]
+    a = ano_provavel(sigla, num)
+    if not a:
+        return [None]
+    a = int(a)
+    return [str(x) for x in (a, a - 1, a + 1) if x <= datetime.now().year]
+
+
 def link_planalto(sigla, num, ano):
     n = num.replace(".", "")
     if sigla == "LC":
         return f"{PLANALTO}/leis/lcp/lcp{n}.htm"
     if sigla == "EC":
         return f"{PLANALTO}/constituicao/emendas/emc/emc{n}.htm"
-    if not ano or not periodo(ano):
+    a = int(ano) if ano else None
+    if sigla == "Lei":
+        if a is None:
+            # sem ano: as leis até a 10.6xx (2002) ficam na pasta geral; acima disso não dá para saber a pasta
+            return f"{PLANALTO}/leis/l{n}.htm" if int(n) < 10650 and int(n) >= 5000 else None
+        if a <= 1969:
+            return f"{PLANALTO}/leis/1950-1969/l{n}.htm" if a >= 1950 else None
+        if a <= 2002:
+            return f"{PLANALTO}/leis/l{n}.htm"
+        if a == 2003:
+            return f"{PLANALTO}/leis/2003/l{n}.htm"
+    if sigla == "Decreto" and a is not None:
+        if a <= 2002:
+            return f"{PLANALTO}/decreto/d{n}.htm"
+        if a == 2003:
+            return f"{PLANALTO}/decreto/2003/d{n}.htm"
+    if not a or not periodo(ano):
         return None
     pasta = {"Lei": "lei", "Decreto": "decreto", "MP": "mpv"}.get(sigla)
     if not pasta:
         return None
     arq = {"Lei": f"l{n}", "Decreto": f"d{n}", "MP": f"mpv{n}"}[sigla]
     return f"{PLANALTO}/_ato{periodo(ano)}/{ano}/{pasta}/{arq}.htm"
+
+
+CLASSES_STF = {"ADI", "ADC", "ADO", "ADPF", "RE", "ARE", "Rcl", "MS", "AI"}
+CLASSES_STJ = {"REsp", "AREsp", "EREsp", "RMS", "AgInt", "EDcl", "CC"}
+ATOS_RECEITA = {"IN", "Portaria", "Portaria Conjunta", "Ato Conjunto", "Solução de Consulta", "Ato Declaratório"}
+
+
+def link_oficial(sigla, num, ano):
+    """(link, fonte, tipo) do lugar oficial: 'direto' abre o próprio ato/processo; 'busca' abre a pesquisa oficial."""
+    n = num.replace(".", "")
+    if sigla in ("LC", "EC", "Lei", "Decreto", "MP"):
+        url = link_planalto(sigla, num, ano or ano_provavel(sigla, num))
+        if url:
+            return url, "Planalto", "direto"
+        # a pesquisa do LexML só acha bem pelo número puro (com "nº" e ponto não acha nada)
+        return f"https://www.lexml.gov.br/busca/search?keyword={n}", "LexML", "busca"
+    if sigla in CLASSES_STF:
+        return f"https://portal.stf.jus.br/processos/listarProcessos.asp?classe={sigla}&numeroProcesso={n}", "STF", "direto"
+    if sigla in CLASSES_STJ:
+        # a consulta processual nova do STJ (nov/2026) ainda não aceita o número no endereço: abre a consulta e o site avisa o número
+        return "https://consulta-processo.web.stj.jus.br/", "STJ", "busca"
+    if sigla in ATOS_RECEITA:
+        return "http://normas.receita.fazenda.gov.br/sijut2consulta/consulta.action", "Receita Federal (Sijut)", "busca"
+    if sigla in ("PL", "PLP", "PEC"):
+        return f"https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q={quote_plus(sigla + ' ' + n + (('/' + ano) if ano else ''))}", "Câmara dos Deputados", "busca"
+    return None, "", ""
 
 
 RE_TITULO = re.compile(r"^(LEI COMPLEMENTAR|LEI|EMENDA CONSTITUCIONAL|DECRETO|MEDIDA PROVIS[ÓO]RIA)\s+N[º°O.]*\s*[\d.]+", re.I)
@@ -100,12 +180,20 @@ def buscar_oficial(sessao, rotulo):
     sigla, num, ano = partes(rotulo)
     n = num.replace(".", "")
     if sigla in ("LC", "EC", "Lei", "Decreto", "MP"):
-        url = link_planalto(sigla, num, ano)
+        r = url = None
+        for a in anos_candidatos(sigla, num, ano):       # sem ano citado: tenta o ano provável, o de antes e o de depois
+            u = link_planalto(sigla, num, a)
+            if not u:
+                continue
+            for tentativa in dict.fromkeys([u, re.sub(r"/([ld]|mpv)(\d+\.htm)$", lambda m: "/" + m.group(1).upper() + m.group(2), u)]):
+                r = sessao.get(tentativa, headers=UA, timeout=40)
+                if r.status_code == 200:
+                    url = tentativa
+                    break
+            if url:
+                break
         if not url:
-            return None
-        r = sessao.get(url, headers=UA, timeout=40)
-        if r.status_code != 200:
-            return {"link": None, "ementa": "", "data": "", "fonte": "Planalto"}
+            return {"link": None, "ementa": "", "data": "", "fonte": "Planalto"} if r is not None else None
         if not r.encoding or r.encoding.lower() in ("iso-8859-1", "ascii"):
             r.encoding = r.apparent_encoding
         data, ementa = ler_planalto(r.text)
@@ -134,15 +222,20 @@ def dados_oficiais(db, sessao, chave, rotulo, cota):
     linha = db.execute("SELECT link, ementa, data, fonte, buscado_em, ok FROM normas_oficiais WHERE chave=?", (chave,)).fetchone()
     agora = datetime.now(timezone.utc)
     if linha and (linha[5] or agora - datetime.fromisoformat(linha[4]) < timedelta(days=7)):
-        return {"link": linha[0], "ementa": linha[1], "data": linha[2], "fonte": linha[3]}
+        if linha[0]:
+            return {"link": linha[0], "ementa": linha[1], "data": linha[2], "fonte": linha[3], "tipo_link": "direto"}
+        lk, fte, tp = link_oficial(*partes(rotulo))          # a busca direta falhou: fica ao menos a pesquisa oficial
+        return {"link": lk, "ementa": linha[1], "data": linha[2], "fonte": fte, "tipo_link": tp}
     sigla = partes(rotulo)[0]
-    fixo = {"link": link_planalto(*partes(rotulo)) if sigla in ("LC", "EC", "Lei", "Decreto", "MP") else None,
-            "ementa": "", "data": "", "fonte": "Planalto" if sigla in ("LC", "EC", "Lei", "Decreto", "MP") else ""}
+    lk, fte, tp = link_oficial(*partes(rotulo))
+    fixo = {"link": lk, "ementa": "", "data": "", "fonte": fte, "tipo_link": tp}
     if sessao is None or cota[0] <= 0 or sigla not in ("LC", "EC", "Lei", "Decreto", "MP", "PL", "PLP", "PEC"):
         return fixo
     cota[0] -= 1
     try:
         res = buscar_oficial(sessao, rotulo) or fixo
+        if res is not fixo:
+            res = {**res, "tipo_link": "direto"} if res.get("link") else {**fixo, "ementa": res.get("ementa", "")}
         ok = 1 if res.get("ementa") else 0
     except Exception as e:
         print(f"Normas: falhou {rotulo}: {type(e).__name__}: {str(e)[:100]} (tenta de novo na próxima rodada)")
@@ -176,16 +269,24 @@ def montar_normas(db, pautas, buscar=True):
         of = dados_oficiais(db, sessao, ch, rot, cota)
         normas[ch] = {"chave": ch, "rotulo": rot, "sigla": sigla, "tipo": NOMES.get(sigla, sigla),
                       "nome": nome_extenso(rot), "data": of.get("data", ""), "ementa": of.get("ementa", ""),
-                      "link": of.get("link"), "fonte_link": of.get("fonte", ""), "pautas": por_chave[ch]}
+                      "link": of.get("link"), "fonte_link": of.get("fonte", ""), "tipo_link": of.get("tipo_link", "direto" if of.get("link") else ""),
+                      "pautas": por_chave[ch]}
         if sigla == "Tema":
             trib = tribunal_do_tema([por_id[i] for i in por_chave[ch] if i in por_id])
             n = normas[ch]
             if trib == "STJ":
                 n.update(nome=f"Tema {num} dos Recursos Repetitivos do STJ", tipo="Tema repetitivo (STJ)",
-                         link=link_tema_stj(num), fonte_link="STJ")
+                         link=link_tema_stj(num), fonte_link="STJ", tipo_link="direto")
             elif trib == "STF":
-                n.update(nome=f"Tema {num} da Repercussão Geral do STF", tipo="Tema de repercussão geral (STF)")
+                n.update(nome=f"Tema {num} da Repercussão Geral do STF", tipo="Tema de repercussão geral (STF)",
+                         link=LINK_TEMAS_STF, fonte_link="STF", tipo_link="busca")
+            else:                                        # não deu para saber o tribunal: oferece os dois
+                n.update(link=link_tema_stj(num), fonte_link="STJ", tipo_link="direto",
+                         link2=LINK_TEMAS_STF, fonte_link2="STF", tipo_link2="busca")
     return normas
+
+
+LINK_TEMAS_STF = "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp"
 
 
 def link_tema_stj(num):

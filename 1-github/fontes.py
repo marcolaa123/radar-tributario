@@ -50,6 +50,7 @@ FONTES = [
         "tipo": "html",
         "url": "https://www.migalhas.com.br/depeso",
         "padrao": r"migalhas\.com\.br/depeso/\d+/",
+        "desde": "2025-01-01",          # artigos de opinião: só de 2025 em diante
         "peso": 2,
         "categoria": "analise",
     },

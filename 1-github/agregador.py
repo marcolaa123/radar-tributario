@@ -51,7 +51,7 @@ LIMIAR_LEI_AMPLA = 0.30  # leis amplas (LC 214, EC 132...) aparecem em muita coi
 AMPLAS = {"lc", "ec", "lei"}
 DIAS_NO_SITE = 30      # quantos dias de pautas vão para o JSON
 ARQUIVO_DESDE = "2023-01-01"   # o site guarda (e a busca alcança) tudo desde esta data; nada mais antigo entra
-FILA_POR_RODADA = 100          # quantas matérias antigas abrir por rodada, somando todas as fontes (1 s de pausa entre elas)
+FILA_POR_RODADA = 200          # quantas matérias antigas abrir por rodada, somando todas as fontes (1 s de pausa entre elas)
 PAGINAS_POR_RODADA = 8         # páginas de listagem/arquivo por fonte por rodada, no histórico
 
 # ------------------------------------------------------------------ texto
@@ -243,6 +243,39 @@ def achar_data(s, meta):
                 pass
     return None
 
+RE_LIGA = re.compile(r"\s(a|o|as|os|e|ou|de|da|do|das|dos|em|na|no|nas|nos|ao|aos|à|às|um|uma|uns|umas|que|para|pra|por|pela|pelo|"
+                     r"com|sem|sobre|entre|seu|sua|se|mais|menos|como|mas|nem|já)$", re.I)
+
+def cortado(t):
+    """O resumo veio cortado pelo site? Termina com reticências, ou para numa palavra que pede continuação ("…base de cálculo da").
+    Frase completa sem ponto final (comum nos subtítulos do gov.br) NÃO conta como cortada."""
+    t = (t or "").strip()
+    if not t:
+        return False
+    if t.endswith(("...", "…", "[...]", "[…]")):
+        return True
+    return not re.search(r"[.!?\"”)]$", t) and bool(RE_LIGA.search(" " + t))
+
+RE_NAO_LIDE = re.compile(r"(?i)^(foto|imagem|crédito|leia também|assine|compartilhe)|cookies?|política de privacidade|"
+                         r"termos de uso|navegador|javascript|todos os direitos|newsletter|cadastre-se")
+
+def lide(s):
+    """Primeiro parágrafo de verdade da matéria (o 'lide'). Procura no corpo do texto, não em menus ou avisos."""
+    d = s.select_one(".documentDescription, .description, .linha-fina, .subtitle, .g-artigo__descricao")
+    if d:
+        t = re.sub(r"\s+", " ", d.get_text(" ", strip=True))
+        if len(t) >= 60 and not cortado(t):
+            return t
+    for area in [s.select_one(sel) for sel in ("[itemprop=articleBody]", "#parent-fieldname-text", "#content-core", ".entry-content",
+                                                ".post-content", ".materia-conteudo", ".g-artigo__texto", "article", "main")] + [s.body]:
+        if not area:
+            continue
+        for p in area.find_all("p"):
+            t = re.sub(r"\s+", " ", p.get_text(" ", strip=True))
+            if len(t) >= 80 and not RE_DATA_TEXTO.match(t) and not RE_NAO_LIDE.search(t):
+                return t
+    return ""
+
 def ler_pagina(sessao, url):
     """Abre a matéria e devolve título, data, descrição e imagem (meta tags). None se não abrir."""
     from bs4 import BeautifulSoup
@@ -263,7 +296,10 @@ def ler_pagina(sessao, url):
     img = meta("og:image", "og:image:url", "twitter:image", "twitter:image:src")
     titulo = meta("og:title", "twitter:title") or (s.title.get_text(" ", strip=True) if s.title else "")
     titulo = re.sub(r"\s*[|\-–]\s*(JOTA|Migalhas|Conjur|Consultor Jur[ií]dico)[^|\-–]*$", "", titulo, flags=re.I).strip()
-    return {"titulo": limpar_html(titulo), "data": data, "resumo": cortar(limpar_html(meta("og:description", "description"))),
+    resumo = limpar_html(meta("og:description", "description"))
+    if cortado(resumo):
+        resumo = lide(s) or resumo                     # descrição cortada pelo site: usa o 1º parágrafo da matéria
+    return {"titulo": limpar_html(titulo), "data": data, "resumo": cortar(resumo),
             "imagem": urljoin(url, img) if img.startswith(("http", "/")) else ""}
 
 def coletar_rss(sessao, f):
@@ -318,6 +354,26 @@ def conferir_datas(db, sessao, max_por_vez=60):
     if suspeitas:
         print(f"Datas: {len(suspeitas)} conferidas, {corrigidas} corrigidas")
 
+def completar_resumos(db, sessao, max_por_vez=40):
+    """Resumos que o site entregou cortados ('…na base de cálculo da'): abre a matéria e usa o 1º parágrafo."""
+    limite = (datetime.now(timezone.utc) - timedelta(days=DIAS_NO_SITE)).isoformat()
+    lista = [(u, r) for u, r in db.execute("SELECT url, resumo FROM itens WHERE categoria != 'video' AND data >= ? "
+                                           "AND (resumo_conferido IS NULL OR resumo_conferido = 0) ORDER BY data DESC", (limite,))]
+    feitos = 0
+    for u, r in lista:
+        if not cortado(r):
+            db.execute("UPDATE itens SET resumo_conferido=1 WHERE url=?", (u,)); continue
+        if feitos >= max_por_vez:
+            break
+        p = ler_pagina(sessao, u); feitos += 1
+        if p and p["resumo"] and not cortado(p["resumo"]):
+            db.execute("UPDATE itens SET resumo=? WHERE url=?", (p["resumo"], u))
+        db.execute("UPDATE itens SET resumo_conferido=1 WHERE url=?", (u,))
+        time.sleep(1)
+    db.commit()
+    if feitos:
+        print(f"Resumos: {feitos} resumos cortados conferidos")
+
 def completar_imagens(db, sessao, max_por_vez=40):
     """Abre as matérias recentes que ainda não têm imagem e lê a og:image. '' = a página não tem."""
     limite = (datetime.now(timezone.utc) - timedelta(days=DIAS_NO_SITE)).isoformat()
@@ -327,8 +383,9 @@ def completar_imagens(db, sessao, max_por_vez=40):
     for u in urls:
         _, desc, img = ler_metadados(sessao, u)
         db.execute("UPDATE itens SET imagem=? WHERE url=?", (img or "", u))
-        if desc:
-            db.execute("UPDATE itens SET resumo=? WHERE url=? AND (resumo IS NULL OR resumo='')", (cortar(desc), u))
+        atual = (db.execute("SELECT resumo FROM itens WHERE url=?", (u,)).fetchone() or [""])[0] or ""
+        if desc and (not atual or (cortado(atual) and not cortado(desc))):
+            db.execute("UPDATE itens SET resumo=? WHERE url=?", (cortar(desc), u))
         achadas += bool(img)
         time.sleep(1)
     db.commit()
@@ -368,10 +425,12 @@ def abrir_banco():
         db.execute("ALTER TABLE itens ADD COLUMN imagem TEXT")     # NULL = ainda não procurada
     if "data_conferida" not in [c[1] for c in db.execute("PRAGMA table_info(itens)")]:
         db.execute("ALTER TABLE itens ADD COLUMN data_conferida INT")   # NULL/0 = data pode ser a hora da coleta
+    if "resumo_conferido" not in [c[1] for c in db.execute("PRAGMA table_info(itens)")]:
+        db.execute("ALTER TABLE itens ADD COLUMN resumo_conferido INT")
     return db
 
 def guardar(db, fonte, itens):
-    for col, tipo in (("imagem", "TEXT"), ("data_conferida", "INT")):
+    for col, tipo in (("imagem", "TEXT"), ("data_conferida", "INT"), ("resumo_conferido", "INT")):
         if col not in [c[1] for c in db.execute("PRAGMA table_info(itens)")]:
             db.execute(f"ALTER TABLE itens ADD COLUMN {col} {tipo}")
     novos = 0
@@ -386,8 +445,8 @@ def guardar(db, fonte, itens):
         integral = any(sec in it["url"] for sec in fonte.get("secoes_integrais", []))
         if not integral and fonte.get("filtrar", True) and not eh_tributaria(it["titulo"] + " " + it["resumo"]):
             continue
-        if it["data"] and it["data"].isoformat() < ARQUIVO_DESDE:
-            continue                                   # mais antigo que o arquivo do site
+        if it["data"] and it["data"].isoformat() < max(ARQUIVO_DESDE, fonte.get("desde", "")):
+            continue                                   # mais antigo que o arquivo do site (ou que o limite da fonte)
         sem_data = it["data"] is None
         data = (it["data"] or agora).isoformat()
         img = None if fonte["categoria"] == "video" else it.get("imagem")
@@ -443,6 +502,7 @@ def coletar_tudo(db, so_testar=False):
     if not so_testar:
         try:
             conferir_datas(db, sessao)
+            completar_resumos(db, sessao)
             completar_imagens(db, sessao)
         except Exception as e:
             print(f"FALHA imagens {type(e).__name__}: {str(e)[:90]}")
@@ -505,6 +565,8 @@ def _salvar_estado(db, nome, cursor, completo=False):
 
 def enfileirar(db, f, url, lastmod="", ja=None):
     if ja is not None and url in ja:
+        return 0
+    if lastmod and f.get("desde") and lastmod[:10] < f["desde"] and lastmod[:4] > "2004":
         return 0
     return db.execute("INSERT OR IGNORE INTO fila(url,fonte,lastmod) VALUES (?,?,?)", (url, f["nome"], lastmod)).rowcount
 
@@ -569,27 +631,38 @@ def coletar_historico(sessao, db, f, so_testar=False):
     if not h:
         return
     cursor, completo = _estado(db, nome)
-    if completo and h["tipo"] != "arquivo_mensal":
+    if completo and h["tipo"] != "arquivo_mensal" and not (h["tipo"] == "wp_api" and not (cursor or "").startswith("v2|")):
         return
     n = 0
     if h["tipo"] == "wp_api":
         # API do WordPress: lista de 100 em 100, da mais nova para a mais antiga; já traz título e resumo
-        antes = cursor or datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S")
+        # "v2|": versão que também completa os resumos cortados; quem estava na versão antiga recomeça do início (rápido: 100 por chamada)
+        if not (cursor or "").startswith("v2|"):
+            cursor, completo = None, False
+        antes = cursor[3:] if cursor else datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S")
         for _ in range(1 if so_testar else PAGINAS_POR_RODADA):
             r = sessao.get(h["url"], headers=UA, timeout=30, params={"categories": h["categoria"], "after": ARQUIVO_DESDE + "T00:00:00",
-                           "before": antes, "per_page": 100, "orderby": "date", "order": "desc", "_fields": "link,title,excerpt,date,date_gmt"})
+                           "before": antes, "per_page": 100, "orderby": "date", "order": "desc", "_fields": "link,title,excerpt,content,date,date_gmt"})
             r.raise_for_status()
             lista = r.json()
             if so_testar:
                 print(f"OK   {nome + ' (API)':<22} {len(lista):>3} posts por página"); return
             if not lista:
                 completo = True; break
-            itens = [{"url": x["link"], "titulo": limpar_html(x["title"]["rendered"]), "resumo": cortar(limpar_html(x["excerpt"]["rendered"])),
-                      "data": _quando(x["date_gmt"] + "+00:00")} for x in lista]
+            from bs4 import BeautifulSoup
+            itens = []
+            for x in lista:
+                resumo = limpar_html(x["excerpt"]["rendered"])
+                if cortado(resumo) and x.get("content", {}).get("rendered"):
+                    resumo = lide(BeautifulSoup(x["content"]["rendered"], "html.parser")) or resumo   # o resumo da Conjur vem cortado: usa o 1º parágrafo
+                itens.append({"url": x["link"], "titulo": limpar_html(x["title"]["rendered"]), "resumo": cortar(resumo),
+                              "data": _quando(x["date_gmt"] + "+00:00")})
+                # já guardada com resumo cortado? troca pelo completo
+                db.execute("UPDATE itens SET resumo=? WHERE url=? AND resumo != ?", (cortar(resumo), x["link"], cortar(resumo))) if not cortado(resumo) else None
             n += guardar(db, {**f, "filtrar": False}, itens)     # a categoria já é Tributário
             antes = min(x["date"] for x in lista)
             time.sleep(1)
-        _salvar_estado(db, nome, antes, completo)
+        _salvar_estado(db, nome, "v2|" + antes, completo)
     elif h["tipo"] == "paginas":
         # páginas de "últimas notícias" numeradas: lê o título no link; só vai para a fila o que for tributário
         pag = int(cursor or h.get("inicio", 2))
@@ -672,6 +745,10 @@ def _num_da_url(u):
 def processar_fila(sessao, db):
     """Abre as matérias da fila (título, data, resumo, foto), dividindo a cota entre as fontes."""
     _tabelas_historico(db)
+    for f in FONTES:
+        if f.get("desde"):
+            db.execute("DELETE FROM fila WHERE fonte=? AND lastmod != '' AND substr(lastmod,1,4) > '2004' AND substr(lastmod,1,10) < ?",
+                       (f["nome"], f["desde"]))
     tamanhos = dict(db.execute("SELECT fonte, COUNT(*) FROM fila GROUP BY fonte").fetchall())
     if not tamanhos:
         return
@@ -687,7 +764,7 @@ def processar_fila(sessao, db):
         for (u,) in db.execute("SELECT url FROM fila WHERE fonte=? ORDER BY lastmod DESC, url DESC LIMIT ?", (nome, cotas[nome])).fetchall():
             p = ler_pagina(sessao, u); abertas += 1
             if p and p["titulo"]:
-                if p["data"] and p["data"].isoformat() < ARQUIVO_DESDE:
+                if p["data"] and p["data"].isoformat() < max(ARQUIVO_DESDE, f.get("desde", "")):
                     # mais antiga que o arquivo: tira da fila esta e as de número menor (mais antigas) da mesma fonte
                     lim = _num_da_url(u)
                     if lim:
@@ -921,6 +998,13 @@ def agrupar(itens):
 
 def montar_pauta(grupo):
     grupo.sort(key=lambda x: x["_dt"])
+    # a mesma matéria guardada duas vezes pela mesma fonte (endereços diferentes): fica só uma
+    vistos, unicos = set(), []
+    for x in grupo:
+        k = (x["fonte"], normalizar(x["titulo"]))
+        if k not in vistos:
+            vistos.add(k); unicos.append(x)
+    grupo[:] = unicos
     noticias = [x for x in grupo if x["categoria"] not in ("analise", "video")]
     textos = [x for x in grupo if x["categoria"] != "video"]
     # título da pauta: fonte de maior peso entre as notícias; depois análises; vídeo só se não houver texto
@@ -980,7 +1064,7 @@ def aplicar_ia(db, itens, pautas, visiveis, dossies, artigos, normas=None):
         print("IA: desligada (sem GEMINI_API_KEY)")
     resumos = {i["url"]: i["resumo"] for i in itens}
     por_id = {p["id"]: p for p in pautas}
-    for d in dossies:                                   # 1º os temas (são poucos)
+    for d in sorted(dossies, key=lambda d: d.get("ultima", ""), reverse=True):   # 1º os temas, os mais movimentados primeiro
         ps = sorted((por_id[i] for i in d["pautas"] if i in por_id), key=lambda p: p["data"])
         arts = [a for a in artigos if d["chave"] in a.get("chaves", [])]
         d["n_artigos"] = len(arts)

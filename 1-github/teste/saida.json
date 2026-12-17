@@ -1,0 +1,600 @@
+{
+ "gerado_em": "2026-12-17T16:03:28.955922+00:00",
+ "amostra": true,
+ "fontes": [
+  "ALMG",
+  "Agência Câmara",
+  "Agência Senado",
+  "Conjur",
+  "JOTA",
+  "Migalhas",
+  "Migalhas de Peso",
+  "Ministério da Fazenda",
+  "Receita Federal",
+  "SEF/MG",
+  "TJMG"
+ ],
+ "pautas": [
+  {
+   "id": "b5722c4651",
+   "tipo": "noticia",
+   "titulo": "Justificativa contra inclusão de devedor contumaz deve ser aprimorada, diz PGFN",
+   "resumo": "PGFN comenta defesas apresentadas por contribuintes no procedimento de qualificação como devedor contumaz da LC 225/2026.",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [
+    "LC 225/2026"
+   ],
+   "chaves": [
+    "lc 225"
+   ],
+   "data": "2026-12-10T12:12:06-03:00",
+   "atualizada": "2026-12-10T18:00:00-03:00",
+   "n_fontes": 2,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Justificativa contra inclusão de devedor contumaz deve ser aprimorada, diz PGFN",
+     "url": "https://www.jota.info/tributos/justificativa-contra-inclusao-de-devedor-contumaz-deve-ser-aprimorada-diz-pgfn",
+     "data": "2026-12-10T12:12:06-03:00"
+    },
+    {
+     "fonte": "Prof. Gabriel Quintanilha",
+     "categoria": "video",
+     "titulo": "Devedor contumaz: como funciona a defesa na qualificação pela PGFN",
+     "url": "https://www.youtube.com/@ProfessorGabrielQuintanilha",
+     "data": "2026-12-10T18:00:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "e2027126c8",
+   "tipo": "noticia",
+   "titulo": "Reforma tributária vai pressionar caixa da indústria de defensivos no Brasil",
+   "resumo": "Setor de defensivos agrícolas projeta impacto de caixa com a transição para CBS e IBS.",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-10T12:03:01-03:00",
+   "atualizada": "2026-12-10T12:03:01-03:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Reforma tributária vai pressionar caixa da indústria de defensivos no Brasil",
+     "url": "https://www.jota.info/coberturas-especiais/reforma-tributaria-vai-pressionar-caixa-da-industria-de-defensivos-no-brasil",
+     "data": "2026-12-10T12:03:01-03:00"
+    }
+   ]
+  },
+  {
+   "id": "a5c9eb463c",
+   "tipo": "artigo",
+   "titulo": "Devedor contumaz e recuperação judicial: o limite que faltava",
+   "resumo": "Nos embargos na ADIn 7.943/26, o STF afirmou que a qualificação de devedor contumaz pelo Fisco não leva sozinha à falência; LC 225/26.",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "ADI 7.943/2026",
+    "LC 225/2026"
+   ],
+   "chaves": [
+    "adi 7943",
+    "lc 225"
+   ],
+   "data": "2026-12-10T09:39:00-03:00",
+   "atualizada": "2026-12-10T09:39:00-03:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Devedor contumaz e recuperação judicial: o limite que faltava",
+     "url": "https://www.migalhas.com.br/depeso/470238/devedor-contumaz-e-recuperacao-judicial-o-limite-que-faltava",
+     "data": "2026-12-10T09:39:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "7a14029b49",
+   "tipo": "noticia",
+   "titulo": "Câmara incorpora regras do Imposto Seletivo de 2027 ao pacote fiscal",
+   "resumo": "Projeto do pacote fiscal aprovado pelos deputados absorve alíquotas e regras da MP 1.399/2026; texto vai ao Senado.",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "MP 1.399/2026"
+   ],
+   "chaves": [
+    "mp 1399"
+   ],
+   "data": "2026-12-10T09:00:00-03:00",
+   "atualizada": "2026-12-10T09:00:00-03:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Contábeis",
+     "categoria": "imprensa",
+     "titulo": "Câmara incorpora regras do Imposto Seletivo de 2027 ao pacote fiscal",
+     "url": "https://www.contabeis.com.br/noticias/81678/imposto-seletivo-camara-incorpora-regras-para-2027/",
+     "data": "2026-12-10T09:00:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "00e853ef1e",
+   "tipo": "noticia",
+   "titulo": "Receita Federal e Comitê Gestor do IBS postergam pagamento de CBS e IBS sobre importações por remessas internacionais",
+   "resumo": "Ato conjunto de 8/12 autoriza adiar o pagamento de CBS e IBS na importação por remessas internacionais do RTS.",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-10T08:00:00-03:00",
+   "atualizada": "2026-12-10T08:00:00-03:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "reformatributaria.com",
+     "categoria": "imprensa",
+     "titulo": "Receita Federal e Comitê Gestor do IBS postergam pagamento de CBS e IBS sobre importações por remessas internacionais",
+     "url": "https://www.reformatributaria.com/iva/receita-federal-e-comite-gestor-do-ibs-postergam-pagamento-de-cbs-e-ibs-sobre-importacoes-por-remessas-internacionais",
+     "data": "2026-12-10T08:00:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "b85571d4dc",
+   "tipo": "noticia",
+   "titulo": "Comissão do Senado aprova Contribuição sobre Bens e Serviços de 10,5% para 2027",
+   "resumo": "CAE aprovou alíquota de referência da CBS de 10,5% em 2027, abaixo dos 11,3% calculados pelo TCU.",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-09T18:00:00-03:00",
+   "atualizada": "2026-12-09T20:48:00-03:00",
+   "n_fontes": 2,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Agência Senado",
+     "categoria": "oficial",
+     "titulo": "Comissão do Senado aprova Contribuição sobre Bens e Serviços de 10,5% para 2027",
+     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/comissao-do-senado-aprova-contribuicao-sobre-bens-e-servicos-de-10-5-para-2027",
+     "data": "2026-12-09T18:00:00-03:00"
+    },
+    {
+     "fonte": "Agência Brasil",
+     "categoria": "imprensa",
+     "titulo": "Reforma tributária: Senado aprova CBS de 10,5% para 2027",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027",
+     "data": "2026-12-09T20:48:00-03:00"
+    }
+   ],
+   "resumo_ia": "A Comissão de Assuntos Econômicos do Senado aprovou, em 9 de dezembro, alíquota de referência de 10,5% para a CBS em 2027, abaixo dos 11,3% calculados pelo TCU. O relatório também diminui o redutor aplicado às compras governamentais. A Agência Brasil noticiou o fato como aprovação do Senado; a Agência Senado especifica que a votação foi na comissão."
+  },
+  {
+   "id": "649d23247b",
+   "tipo": "video",
+   "titulo": "Aula: créditos de CBS e IBS na prática para empresas do lucro real",
+   "resumo": "Vídeo de exemplo: aula sobre apropriação de créditos na não cumulatividade plena.",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-09T20:00:00-03:00",
+   "atualizada": "2026-12-09T20:00:00-03:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Aula: créditos de CBS e IBS na prática para empresas do lucro real",
+     "url": "https://www.youtube.com/@agorafiscal",
+     "data": "2026-12-09T20:00:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "10fec21c9b",
+   "tipo": "artigo",
+   "titulo": "Tema 1.348 do STF: A imunidade incondicionada tem aplicabilidade imediata?",
+   "resumo": "Sobre a imunidade do ITBI na integralização de capital fixada no Tema 1.348 e o efeito vinculante desde a proclamação do resultado.",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "Tema 1.348"
+   ],
+   "chaves": [
+    "tema 1348"
+   ],
+   "data": "2026-12-08T10:00:00-03:00",
+   "atualizada": "2026-12-08T10:00:00-03:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Tema 1.348 do STF: A imunidade incondicionada tem aplicabilidade imediata?",
+     "url": "https://www.migalhas.com.br/depeso/469080/tema-1-348-do-stf-a-imunidade-incondicionada-tem-aplicabilidade",
+     "data": "2026-12-08T10:00:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "36ec1daef6",
+   "tipo": "noticia",
+   "titulo": "Fazenda e CGIBS aperfeiçoam regulamento da CBS e do IBS para facilitar implementação da Reforma Tributária",
+   "resumo": "Decreto nº 13.194/2026 e Resolução CGIBS nº 23/2026 alteram os regulamentos da CBS e do IBS, com ajustes em documentos fiscais e obrigações acessórias.",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [
+    "Decreto 13.194/2026",
+    "Resolução CGIBS 23/2026"
+   ],
+   "chaves": [
+    "decreto 13194",
+    "resolução cgibs 23"
+   ],
+   "data": "2026-12-02T17:00:00-03:00",
+   "atualizada": "2026-12-07T11:00:00-03:00",
+   "n_fontes": 7,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Fazenda e CGIBS aperfeiçoam regulamento da CBS e do IBS para facilitar implementação da Reforma Tributária",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/fazenda-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-facilitar-implementacao-da-reforma-tributaria",
+     "data": "2026-12-02T17:00:00-03:00"
+    },
+    {
+     "fonte": "Receita Federal",
+     "categoria": "oficial",
+     "titulo": "MF e CGIBS aperfeiçoam regulamento da CBS e do IBS para ampliar segurança jurídica e facilitar implementação da reforma tributária",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria",
+     "data": "2026-12-02T17:32:00-03:00"
+    },
+    {
+     "fonte": "Jornal Contábil",
+     "categoria": "imprensa",
+     "titulo": "IBS e CBS: governo muda regras e empresas precisam se adaptar",
+     "url": "https://jornalcontabil.com.br/noticia/ibs-e-cbs-governo-muda-regras-e-empresas-precisam-se-adaptar/",
+     "data": "2026-12-03T08:12:00-03:00"
+    },
+    {
+     "fonte": "IBET",
+     "categoria": "video",
+     "titulo": "Decreto 13.194/2026: o que mudou nos regulamentos da CBS e do IBS",
+     "url": "https://www.youtube.com/@IBETBRASIL",
+     "data": "2026-12-04T19:00:00-03:00"
+    },
+    {
+     "fonte": "CRC-MA",
+     "categoria": "oficial",
+     "titulo": "Governo publica alterações nos regulamentos do IBS e da CBS",
+     "url": "https://crcma.org.br/noticias/governo-publica-alteracoes-nos-regulamentos-do-ibs-e-da-cbs",
+     "data": "2026-12-05T10:00:00-03:00"
+    },
+    {
+     "fonte": "BMA Advogados",
+     "categoria": "analise",
+     "titulo": "Reforma Tributária: Governo Federal e CGIBS revisam os regulamentos da CBS e do IBS",
+     "url": "https://www.bmalaw.com.br/conteudo/direito-tributario/publicacoes/reforma-tributaria-decreto-13194-2026-regulamentos-cbs-ibs",
+     "data": "2026-12-07T09:00:00-03:00"
+    },
+    {
+     "fonte": "Contábeis",
+     "categoria": "imprensa",
+     "titulo": "Reforma tributária: prazos importantes do IBS e CBS para empresas",
+     "url": "https://www.contabeis.com.br/noticias/81517/reforma-tributaria-prazos-importantes-do-ibs-e-cbs-para-empresas/",
+     "data": "2026-12-07T11:00:00-03:00"
+    }
+   ],
+   "resumo_ia": "O Ministério da Fazenda e o Comitê Gestor do IBS publicaram, em 2 de dezembro, o Decreto 13.194/2026 e a Resolução CGIBS 23/2026, que alteram os regulamentos da CBS e do IBS. As mudanças tratam de documentos fiscais, obrigações acessórias, prazos de recolhimento e eventos da DeRE. Segundo o Contábeis, cooperativas têm até 15/12 para optar pelo regime específico."
+  },
+  {
+   "id": "70fd64b0ad",
+   "tipo": "noticia",
+   "titulo": "Confederações pedem ao STF adiamento da etapa de 2027 da reforma tributária",
+   "resumo": "CNA, CNC e CNT alegam falta de regras e sistemas para cálculo da CBS e do IBS.",
+   "editoria": "STF",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-11-30T07:30:00-03:00",
+   "atualizada": "2026-11-30T07:30:00-03:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Confederações pedem ao STF adiamento da etapa de 2027 da reforma tributária",
+     "url": "https://www.migalhas.com.br/amanhecidas/469463/migalhas-n-6-485",
+     "data": "2026-11-30T07:30:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "5d483d8f23",
+   "tipo": "noticia",
+   "titulo": "STF julgará, em dezembro, proposta contra \"pautas-bomba\" no Congresso",
+   "resumo": "Plenário virtual analisa a partir de 11/12 súmula vinculante proposta por Gilmar Mendes sobre benefícios fiscais e despesas obrigatórias sem estimativa de impacto.",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-11-29T10:00:00-03:00",
+   "atualizada": "2026-11-29T10:00:00-03:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "STF julgará, em dezembro, proposta contra \"pautas-bomba\" no Congresso",
+     "url": "https://www.migalhas.com.br/quentes/469458/stf-julgara-em-dezembro-proposta-contra-pautas-bomba-no-congresso",
+     "data": "2026-11-29T10:00:00-03:00"
+    }
+   ]
+  }
+ ],
+ "historico": [
+  {
+   "id": "df963341b7",
+   "tipo": "noticia",
+   "titulo": "MP 1.399/2026 institui Imposto Seletivo para 2027 com alíquotas de até 66,7% e redução da referência da CBS",
+   "resumo": "Cobrança a partir de 2 de fevereiro de 2027 sobre veículos, fumígenos, bebidas, minerais e apostas.",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [
+    "MP 1.399/2026"
+   ],
+   "chaves": [
+    "mp 1399"
+   ],
+   "data": "2026-11-10T10:00:00-03:00",
+   "atualizada": "2026-11-11T10:00:00-03:00",
+   "n_fontes": 2,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Comsefaz",
+     "categoria": "oficial",
+     "titulo": "MP 1.399/2026 institui Imposto Seletivo para 2027 com alíquotas de até 66,7% e redução da referência da CBS",
+     "url": "https://comsefaz.org.br/novo/mp-1-399-2026-institui-imposto-seletivo-para-2027-com-aliquotas-de-ate-667-e-reducao-da-referencia-da-cbs/",
+     "data": "2026-11-10T10:00:00-03:00"
+    },
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "MP do imposto seletivo: O espelho do IPI e o relógio de 31 de dezembro",
+     "url": "https://www.migalhas.com.br/depeso/468048/mp-do-imposto-seletivo-o-espelho-do-ipi-e-o-relogio-de-31-de-dezembro",
+     "data": "2026-11-11T10:00:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "a3af389feb",
+   "tipo": "artigo",
+   "titulo": "Imposto Seletivo: MP define alíquotas para 2027 e traz novas regras de transição",
+   "resumo": "A Medida Provisória nº 1.399, de 4 de novembro de 2026, fixa alíquotas do Imposto Seletivo para 2027.",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [
+    "MP 1.399"
+   ],
+   "chaves": [
+    "mp 1399"
+   ],
+   "data": "2026-11-05T10:00:00-03:00",
+   "atualizada": "2026-11-05T10:00:00-03:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Mattos Filho",
+     "categoria": "analise",
+     "titulo": "Imposto Seletivo: MP define alíquotas para 2027 e traz novas regras de transição",
+     "url": "https://www.mattosfilho.com.br/unico/imposto-seletivo-mp-2027/",
+     "data": "2026-11-05T10:00:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "e881b8edce",
+   "tipo": "noticia",
+   "titulo": "Governo regulamenta lei do devedor contumaz",
+   "resumo": "PGFN e Receita regulamentam a Lei Complementar nº 225/2026 por portaria conjunta.",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [
+    "LC 225/2026",
+    "Portaria Conjunta 6/2026"
+   ],
+   "chaves": [
+    "lc 225",
+    "portaria conjunta 6"
+   ],
+   "data": "2026-03-30T10:00:00-03:00",
+   "atualizada": "2026-03-31T10:00:00-03:00",
+   "n_fontes": 2,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Castro Barros",
+     "categoria": "analise",
+     "titulo": "Portaria Conjunta RFB/PGFN/MF nº 6/2026 regulamenta a qualificação e o tratamento do devedor contumaz",
+     "url": "https://castrobarros.com.br/noticias/portaria-conjunta-rfb-pgfn-mf-no-6-2026-regulamenta-a-qualificacao-e-o-tratamento-do-devedor-contumaz/",
+     "data": "2026-03-30T10:00:00-03:00"
+    },
+    {
+     "fonte": "Capital Aberto",
+     "categoria": "imprensa",
+     "titulo": "Governo regulamenta lei do devedor contumaz",
+     "url": "https://legislacaoemercados.capitalaberto.com.br/governo-regulamenta-lei-do-devedor-contumaz/",
+     "data": "2026-03-31T10:00:00-03:00"
+    }
+   ]
+  }
+ ],
+ "dossies": [
+  {
+   "chave": "lc 225",
+   "rotulo": "LC 225/2026",
+   "pautas": [
+    "e881b8edce",
+    "a5c9eb463c",
+    "b5722c4651"
+   ],
+   "n_artigos": 0,
+   "ficha": {
+    "nome": "Devedor contumaz",
+    "o_que_e": "A LC 225/2026 criou a figura do devedor contumaz, regulamentada pela Portaria Conjunta RFB/PGFN/MF 6/2026, que disciplina a qualificação e o tratamento desses contribuintes.",
+    "discussao": "A PGFN tem avaliado as defesas apresentadas no procedimento de qualificação; em embargos na ADI 7.943, o STF afirmou que a qualificação pelo Fisco não leva sozinha à falência.",
+    "recente": "Em 10/12/2026, a PGFN disse que as justificativas contra a inclusão como devedor contumaz devem ser aprimoradas."
+   }
+  },
+  {
+   "chave": "mp 1399",
+   "rotulo": "MP 1.399/2026",
+   "pautas": [
+    "a3af389feb",
+    "df963341b7",
+    "7a14029b49"
+   ],
+   "n_artigos": 0,
+   "ficha": {
+    "nome": "Imposto Seletivo em 2027",
+    "o_que_e": "A Medida Provisória 1.399/2026 fixa as alíquotas do Imposto Seletivo para 2027, com cobrança prevista a partir de fevereiro sobre veículos, fumígenos, bebidas, minerais e apostas.",
+    "discussao": "Para valer em 2027, a MP precisa ser convertida em lei até 31/12/2026; a Câmara incorporou as regras ao pacote fiscal, que segue para o Senado.",
+    "recente": "Em 10/12/2026, foi noticiado que a Câmara aprovou o pacote fiscal com as regras do Imposto Seletivo."
+   }
+  }
+ ],
+ "normas": {
+  "lc 225": {
+   "chave": "lc 225",
+   "rotulo": "LC 225/2026",
+   "sigla": "LC",
+   "tipo": "Lei Complementar",
+   "nome": "Lei Complementar nº 225/2026",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp225.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "b5722c4651",
+    "a5c9eb463c",
+    "e881b8edce"
+   ]
+  },
+  "mp 1399": {
+   "chave": "mp 1399",
+   "rotulo": "MP 1.399/2026",
+   "sigla": "MP",
+   "tipo": "Medida Provisória",
+   "nome": "Medida Provisória nº 1.399/2026",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1399.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "7a14029b49",
+    "df963341b7",
+    "a3af389feb"
+   ]
+  },
+  "adi 7943": {
+   "chave": "adi 7943",
+   "rotulo": "ADI 7.943/2026",
+   "sigla": "ADI",
+   "tipo": "Ação Direta de Inconstitucionalidade",
+   "nome": "Ação Direta de Inconstitucionalidade nº 7.943/2026",
+   "data": "",
+   "ementa": "",
+   "link": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADI&numeroProcesso=7943",
+   "fonte_link": "STF",
+   "tipo_link": "direto",
+   "pautas": [
+    "a5c9eb463c"
+   ]
+  },
+  "tema 1348": {
+   "chave": "tema 1348",
+   "rotulo": "Tema 1.348",
+   "sigla": "Tema",
+   "tipo": "Tema de repercussão geral (STF)",
+   "nome": "Tema 1.348 da Repercussão Geral do STF",
+   "data": "",
+   "ementa": "",
+   "link": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
+   "fonte_link": "STF",
+   "tipo_link": "busca",
+   "pautas": [
+    "10fec21c9b"
+   ]
+  },
+  "decreto 13194": {
+   "chave": "decreto 13194",
+   "rotulo": "Decreto 13.194/2026",
+   "sigla": "Decreto",
+   "tipo": "Decreto",
+   "nome": "Decreto nº 13.194/2026",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "36ec1daef6"
+   ],
+   "ia": {}
+  },
+  "resolução cgibs 23": {
+   "chave": "resolução cgibs 23",
+   "rotulo": "Resolução CGIBS 23/2026",
+   "sigla": "Resolução CGIBS",
+   "tipo": "Resolução do Comitê Gestor do IBS",
+   "nome": "Resolução do Comitê Gestor do IBS nº 23/2026",
+   "data": "",
+   "ementa": "",
+   "link": null,
+   "fonte_link": "",
+   "tipo_link": "",
+   "pautas": [
+    "36ec1daef6"
+   ],
+   "ia": {}
+  },
+  "portaria conjunta 6": {
+   "chave": "portaria conjunta 6",
+   "rotulo": "Portaria Conjunta 6/2026",
+   "sigla": "Portaria Conjunta",
+   "tipo": "Portaria Conjunta",
+   "nome": "Portaria Conjunta nº 6/2026",
+   "data": "",
+   "ementa": "",
+   "link": "http://normas.receita.fazenda.gov.br/sijut2consulta/consulta.action",
+   "fonte_link": "Receita Federal (Sijut)",
+   "tipo_link": "busca",
+   "pautas": [
+    "e881b8edce"
+   ]
+  }
+ }
+}
