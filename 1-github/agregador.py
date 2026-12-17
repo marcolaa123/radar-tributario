@@ -1064,25 +1064,40 @@ def aplicar_ia(db, itens, pautas, visiveis, dossies, artigos, normas=None):
         print("IA: desligada (sem GEMINI_API_KEY)")
     resumos = {i["url"]: i["resumo"] for i in itens}
     por_id = {p["id"]: p for p in pautas}
-    for d in sorted(dossies, key=lambda d: d.get("ultima", ""), reverse=True):   # 1º os temas, os mais movimentados primeiro
+    agora = datetime.now(timezone.utc)
+    def ultima(d):
+        return max((por_id[i]["atualizada"] for i in d["pautas"] if i in por_id), default="")
+    def ativo(d):                                # mesma regra da aba Temas: notícia nos últimos 60 dias e 3 ou mais notícias
+        u = ultima(d)
+        return len(d["pautas"]) >= 3 and bool(u) and (agora - datetime.fromisoformat(u.replace("Z", "+00:00"))).days <= 60
+    def fazer_tema(d):
         ps = sorted((por_id[i] for i in d["pautas"] if i in por_id), key=lambda p: p["data"])
         arts = [a for a in artigos if d["chave"] in a.get("chaves", [])]
         d["n_artigos"] = len(arts)
-        txt = ia.texto("tema:" + d["chave"], prompt_tema(d["rotulo"], ps, arts))
+        txt = ia.texto("tema:" + d["chave"], prompt_tema(d["rotulo"], ps, arts), marca=len(ps))
         if txt:
             d["ficha"] = ler_ficha(txt)
-    for n in sorted((normas or {}).values(), key=lambda n: -len(n["pautas"])):   # 2º as normas mais citadas
-        ps = [por_id[i] for i in n["pautas"] if i in por_id]
-        txt = ia.texto("norma:" + n["chave"], prompt_norma(n, ps))
-        if txt:
-            n["ia"] = ler_norma_ia(txt)
+    # 1º resumos das notícias com 2+ fontes que estão no site (o que todo mundo vê), as mais novas primeiro
     candidatas = [p for p in visiveis if len({i["fonte"] for i in p["itens"] if i["categoria"] != "video"}) >= 2]
     for p in sorted(candidatas, key=lambda p: p["atualizada"], reverse=True):
-        txt = ia.texto("pauta:" + p["id"], prompt_pauta(p, resumos))
+        txt = ia.texto("pauta:" + p["id"], prompt_pauta(p, resumos), lite=True)
         if txt:
             p["resumo_ia"] = txt
+    # 2º fichas dos temas ativos (os que aparecem na aba Temas), os mais movimentados primeiro
+    temas = sorted(dossies, key=ultima, reverse=True)
+    for d in [d for d in temas if ativo(d)]:
+        fazer_tema(d)
+    # 3º as normas mais citadas
+    for n in sorted((normas or {}).values(), key=lambda n: -len(n["pautas"])):
+        ps = [por_id[i] for i in n["pautas"] if i in por_id]
+        txt = ia.texto("norma:" + n["chave"], prompt_norma(n, ps), marca=len(ps))
+        if txt:
+            n["ia"] = ler_norma_ia(txt)
+    # 4º os temas parados
+    for d in [d for d in temas if not ativo(d)]:
+        fazer_tema(d)
     if ia.ativa:
-        print(f"IA: {ia.feitas} textos novos nesta rodada" + (f", {ia.erros} falhas" if ia.erros else ""))
+        print(f"IA: {ia.feitas} textos novos nesta rodada" + (f", {ia.erros} falhas" if ia.erros else "") + (f", {ia.descartados} descartados pela conferência" if getattr(ia, "descartados", 0) else ""))
 
 def gerar_json(db, saida, dias=DIAS_NO_SITE, amostra=False):
     limite = ARQUIVO_DESDE

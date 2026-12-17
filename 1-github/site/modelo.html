@@ -237,7 +237,7 @@ main{padding:28px 0 72px;min-height:60vh}
 .reti:hover .pop,.reti:focus .pop,.reti:focus-within .pop{display:block}
 .pop-lk{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:10px;padding-top:8px;border-top:1px solid var(--cin)}
 .pop-lk a{color:var(--vin);font-weight:700;font-size:14px}.pop-lk a:hover{text-decoration:underline}
-@media(max-width:600px){.item p{display:block;-webkit-line-clamp:unset;overflow:visible}.reti .pop{position:fixed;left:12px;right:12px;bottom:12px;top:auto;width:auto;max-height:60vh;overflow:auto}.reti .pop::before{display:none}}
+@media(max-width:600px),(hover:none){.item p{display:block;-webkit-line-clamp:unset;overflow:visible}.reti{background:none;color:inherit;font-weight:400;padding:0;cursor:default;pointer-events:none}.reti .pop{display:none!important}}
 .lks-of{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.lks-of .btn-p{margin-bottom:22px}
 .chip.nrm{font-size:14px;min-height:32px;padding:4px 10px;border-color:#B9C6CC;background:var(--cla)}
 .cita{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 22px;font-size:14px;color:var(--txt)}
@@ -1104,6 +1104,14 @@ function passa(r, e, ignorar){
   } else if (e.canal && !e.fonte && !e.rev) return false;
   return true;
 }
+/* contagem com opções marcadas: marcada = quantos dela aparecem; não marcada = quantos ela acrescentaria */
+function contarSel(lista, chave, sel){
+  if (!sel.length) return contar(lista, chave);
+  const c = {};
+  lista.forEach(r => { const ks = [].concat(chave(r)).filter(Boolean), ja = ks.some(k => sel.includes(k));
+    ks.forEach(k => { c[k] = (c[k] || 0) + (sel.includes(k) || !ja ? 1 : 0); }); });
+  return Object.entries(c).sort((a,b) => b[1] - a[1]);
+}
 function contar(lista, chave){ const c = {}; lista.forEach(r => [].concat(chave(r)).forEach(k => { if (k) c[k] = (c[k] || 0) + 1; })); return Object.entries(c).sort((a,b) => b[1] - a[1]); }
 
 function nomeFonte(nf){
@@ -1170,11 +1178,11 @@ function paginaBusca(){
     const ms = Math.max(1, Math.round(performance.now() - t0));
     const quis = !corrigida && res.length < 3 ? quisDizer(q) : null;
 
-    const facEd = contar(res.filter(r => r.tipo === 'n' && passa(r, e, 'ed')), r => ED.filter(x => x[2](r.obj)).map(x => x[0]));
-    const facFonte = contar(res.filter(r => r.tipo === 'n' && passa(r, e, 'fonte')), r => fontesDe(r.obj));
-    const facRev = contar(res.filter(r => r.tipo === 'a' && passa(r, e, 'rev')), r => r.obj.revista);
-    const facAno = contar(res.filter(r => r.tipo === 'a' && passa(r, e, 'ano')), r => (r.obj.data || '').slice(0,4)).sort((a,b) => b[0].localeCompare(a[0]));
-    const facCanal = contar(res.filter(r => r.tipo === 'v' && passa(r, e, 'canal')), r => r.obj.fonte);
+    const facEd = contarSel(res.filter(r => r.tipo === 'n' && passa(r, e, 'ed')), r => ED.filter(x => x[2](r.obj)).map(x => x[0]), lst(e.ed));
+    const facFonte = contarSel(res.filter(r => r.tipo === 'n' && passa(r, e, 'fonte')), r => fontesDe(r.obj), lst(e.fonte));
+    const facRev = contarSel(res.filter(r => r.tipo === 'a' && passa(r, e, 'rev')), r => r.obj.revista, lst(e.rev));
+    const facAno = contarSel(res.filter(r => r.tipo === 'a' && passa(r, e, 'ano')), r => (r.obj.data || '').slice(0,4), lst(e.ano)).sort((a,b) => b[0].localeCompare(a[0]));
+    const facCanal = contarSel(res.filter(r => r.tipo === 'v' && passa(r, e, 'canal')), r => r.obj.fonte, lst(e.canal));
     const ativos = [];
     const rotPer = (PERIODOS.find(x => x[0] === e.per) || [])[1];
     if (e.per) ativos.push(['per', rotPer]);
@@ -1220,7 +1228,7 @@ function paginaBusca(){
       if (!itens.length && !sel.length) return '';
       const marcados = sel.map(k => itens.find(([x]) => x === k) || [k, 0]), resto = itens.filter(([k]) => !sel.includes(k));
       const resumo = sel.length === 1 ? ' · ' + esc(rotulo(sel[0])) : sel.length > 1 ? ` · ${sel.length} marcadas` : '';
-      const li = ([k, n]) => `<li><button data-f="${chave}" data-v="${esc(k)}" class="${sel.includes(k) ? 'on' : ''}" aria-pressed="${sel.includes(k)}"><i class="cx" aria-hidden="true"></i><span>${esc(rotulo(k))}</span><small>${n}</small></button></li>`;
+      const li = ([k, n]) => `<li><button data-f="${chave}" data-v="${esc(k)}" class="${sel.includes(k) ? 'on' : ''}" aria-pressed="${sel.includes(k)}"><i class="cx" aria-hidden="true"></i><span>${esc(rotulo(k))}</span><small${sel.length && !sel.includes(k) ? ` title="Marcando, entram mais ${n}"` : ''}>${sel.length && !sel.includes(k) ? '+' + n : n}</small></button></li>`;
       return `<details class="fbloco fgr" data-g="${chave}"${sel.length ? ' open' : ''}><summary><h3>${tit}${resumo}</h3></summary><ul class="flista">${[...marcados, ...resto.slice(0, Math.max(0, 8 - marcados.length))].map(li).join('')}</ul>${resto.length > 8 - marcados.length ? `<details class="fmais" data-g="mais-${chave}"><summary>Ver mais ${resto.length - Math.max(0, 8 - marcados.length)}</summary><ul class="flista">${resto.slice(Math.max(0, 8 - marcados.length)).map(li).join('')}</ul></details>` : ''}${sel.length > 1 ? '' : ''}</details>`; };
     const filtrosHtml = `
       <section class="fbloco"><h3>Ordenar por</h3><select id="ord" aria-label="Ordenar resultados">
@@ -1298,16 +1306,16 @@ function ajudaBusca(aberta){
 document.addEventListener('keydown', ev => { if (ev.key === '/' && !/^(input|textarea|select)$/i.test((ev.target.tagName || ''))){ ev.preventDefault(); qIn.focus(); } });
 
 /* ================= rotas ================= */
-let rotaAnterior = '', manter = null;
+let rotaAnterior = '', qAnterior = null, manter = null;
 function rotear(){
   const h = (location.hash || '#inicio').slice(1);
-  const rota = h.split('?')[0];
+  const rota = h.split('?')[0], qAgora = new URLSearchParams(h.split('?')[1] || '').get('q') || '';
   // mudou só um filtro na mesma página (ex.: busca)? guarda a posição da tela e os blocos abertos, para não pular para o topo
-  manter = rota === rotaAnterior && rota === 'busca'
+  manter = rota === rotaAnterior && rota === 'busca' && qAgora === qAnterior     // palavra nova = tela nova
     ? {y: scrollY, abertos: [...document.querySelectorAll('details[data-g]')].filter(d => d.open).map(d => d.dataset.g),
        fechados: [...document.querySelectorAll('details[data-g]')].filter(d => !d.open).map(d => d.dataset.g)}
     : null;
-  rotaAnterior = rota;
+  rotaAnterior = rota; qAnterior = qAgora;
   nLista = 12;
   sug.hidden = true;
   if (h.startsWith('pauta-')) { marcarNav(''); paginaPauta(h.slice(6)); }

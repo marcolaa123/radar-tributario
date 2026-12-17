@@ -29,6 +29,18 @@ REGRAS = ("Use APENAS as informações fornecidas abaixo. Não invente números,
           "Escreva para quem tem pouco conhecimento do assunto: explique o efeito prático em palavras simples.")
 
 
+def _numeros(t):
+    """Números com 2+ dígitos de um texto (1.234 e 1234 contam igual)."""
+    return {re.sub(r"\D", "", n).lstrip("0") for n in re.findall(r"\d[\d.,]*\d", t)} - {""}
+
+
+def conferir(texto, prompt):
+    """Recusa o texto se ele trouxer algum número (lei, valor, data, %) que não está nas matérias enviadas."""
+    fonte = _numeros(prompt)
+    soltos = [n for n in _numeros(texto) if n not in fonte and not any(n in f for f in fonte)]
+    return soltos
+
+
 class IA:
     def __init__(self, db, chamador=None, pausa=None):
         self.db = db
@@ -37,6 +49,10 @@ class IA:
         self.pausa = PAUSA if pausa is None else pausa
         self.feitas = self.erros = 0
         db.execute("CREATE TABLE IF NOT EXISTS ia(chave TEXT PRIMARY KEY, assinatura TEXT, texto TEXT, gerado_em TEXT)")
+        if "marca" not in [c[1] for c in db.execute("PRAGMA table_info(ia)")]:
+            db.execute("ALTER TABLE ia ADD COLUMN marca INT")
+        self.esgotados = set()                  # modelos que bateram no limite do dia nesta rodada
+        self.sem_cota = False
 
     @property
     def ativa(self):
@@ -60,7 +76,10 @@ class IA:
         def nota(n):
             v = re.search(r"gemini-(\d+(?:\.\d+)?)", n)
             return (0 if "preview" in n else 1, 0 if "lite" in n else 1, float(v.group(1)) if v else 0, "latest" not in n)
-        bons = [n for n in nomes if "flash" in n and not ruins.search(n)]
+        def versao(n):
+            v = re.search(r"gemini-(\d+(?:\.\d+)?)", n)
+            return float(v.group(1)) if v else 0
+        bons = [n for n in nomes if "flash" in n and not ruins.search(n) and versao(n) >= 2.5]   # nada de modelo antigo
         return sorted(set(bons), key=nota, reverse=True)
 
     def _modelo(self, trocar=False):
@@ -74,30 +93,57 @@ class IA:
             print(f"IA: usando o modelo {self._atual}")
         return self._atual
 
+    def _proximo_modelo(self):
+        """Passa para o próximo modelo da lista que ainda tem cota (cada modelo tem a sua cota grátis)."""
+        if not getattr(self, "_escolhidos", None):
+            self._escolhidos = self._modelos()
+        livres = [m for m in self._escolhidos if m not in self.esgotados]
+        if not livres:
+            return None
+        self._atual = livres[0]
+        print(f"IA: usando o modelo {self._atual}")
+        return self._atual
+
     def _gemini(self, prompt):
         import requests
-        for tentativa in range(2):
-            r = requests.post(URL.format(m=self._modelo(trocar=tentativa > 0)), timeout=120,
+        modelo = self._modelo()
+        for _ in range(6):
+            r = requests.post(URL.format(m=modelo), timeout=120,
                               headers={"x-goog-api-key": self.chave, "Content-Type": "application/json"},
                               json={"contents": [{"parts": [{"text": prompt}]}],
                                     "generationConfig": {"temperature": 0.2, "maxOutputTokens": 4096}})
-            if r.status_code == 404 and tentativa == 0:
-                continue                        # modelo aposentado: escolhe outro na lista e tenta de novo
+            if r.status_code in (404, 429):     # aposentado ou sem cota hoje: tenta o próximo modelo
+                self.esgotados.add(modelo)
+                if r.status_code == 429:
+                    print(f"IA: {modelo} chegou ao limite grátis de hoje")
+                modelo = None if MODELO_FIXO else self._proximo_modelo()
+                if not modelo:
+                    self.sem_cota = True
+                    raise RuntimeError("todos os modelos chegaram ao limite grátis (429)")
+                if "lite" in modelo and not getattr(self, "_permitir_lite", True):
+                    raise RuntimeError("só o modelo Lite tem cota agora; este texto fica para a próxima rodada")
+                continue
             break
-        if r.status_code == 429:
-            raise RuntimeError("limite do nível gratuito atingido (429)")
         r.raise_for_status()
         partes = r.json()["candidates"][0]["content"]["parts"]
         return "".join(p.get("text", "") for p in partes)
 
-    def texto(self, chave, prompt):
+    def texto(self, chave, prompt, marca=None, lite=False):
+        """marca = quantas notícias o assunto tem; o texto só é refeito com 3 notícias novas ou após 7 dias."""
         assinatura = hashlib.sha1(prompt.encode()).hexdigest()
-        linha = self.db.execute("SELECT assinatura, texto FROM ia WHERE chave=?", (chave,)).fetchone()
+        linha = self.db.execute("SELECT assinatura, texto, gerado_em, marca FROM ia WHERE chave=?", (chave,)).fetchone()
         if linha and linha[0] == assinatura:
             return linha[1]
         antigo = linha[1] if linha else None
-        if not self.ativa or self.feitas >= MAX_POR_RODADA or self.erros >= 3:
+        if linha and marca is not None and linha[3] is not None and marca - linha[3] < 3:
+            idade = datetime.now(timezone.utc) - datetime.fromisoformat(linha[2])
+            if idade.days < 7:
+                return antigo                   # pouca novidade: guarda a cota para o que ainda não tem texto
+        if not self.ativa or self.feitas >= MAX_POR_RODADA or self.erros >= 3 or self.sem_cota:
             return antigo                       # sem cota nesta rodada: mantém o texto anterior
+        if not lite and "lite" in (getattr(self, "_atual", "") or ""):
+            return antigo                       # fichas de tema e norma só com o modelo principal; espera a cota do dia seguinte
+        self._permitir_lite = lite
         try:
             bruto = (self.chamador or self._gemini)(prompt)
         except Exception as e:
@@ -107,9 +153,14 @@ class IA:
         txt = re.sub(r"\*\*?|^#+\s*", "", (bruto or "").strip(), flags=re.M).strip()
         if not txt:
             return antigo
+        soltos = conferir(txt, prompt)
+        if soltos:
+            self.descartados = getattr(self, "descartados", 0) + 1
+            print(f"IA: descartei o texto de {chave}: traz número que não está nas matérias ({', '.join(soltos[:3])})")
+            return antigo
         self.feitas += 1
-        self.db.execute("INSERT OR REPLACE INTO ia VALUES (?,?,?,?)",
-                        (chave, assinatura, txt, datetime.now(timezone.utc).isoformat()))
+        self.db.execute("INSERT OR REPLACE INTO ia(chave, assinatura, texto, gerado_em, marca) VALUES (?,?,?,?,?)",
+                        (chave, assinatura, txt, datetime.now(timezone.utc).isoformat(), marca))
         self.db.commit()
         if self.pausa:
             time.sleep(self.pausa)
