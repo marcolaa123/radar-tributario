@@ -228,7 +228,7 @@ main{padding:28px 0 72px;min-height:60vh}
 .ck{font-size:14px;padding:3px 0}.ck input{width:15px!important;height:15px!important}
 .ajuda>summary{font:600 14px var(--sans);border-bottom:0;color:var(--vin);padding:8px 0}
 .ajuda>summary::after{display:none}
-.lermais{color:var(--vin);font-weight:700;font-size:14px;white-space:nowrap}.lermais:hover{text-decoration:underline}
+.lermais{color:var(--vin);font-weight:700;font-size:14px;white-space:nowrap}.lermais:hover{text-decoration:underline}.lermais.so-cel{display:none}
 .reti{position:relative;display:inline-block;padding:0 4px;margin-left:1px;border-radius:3px;background:var(--cla);color:var(--vin);font-weight:700;cursor:help;line-height:1.2}
 .reti:hover,.reti:focus{background:var(--vin);color:#fff;outline:none}
 .reti .pop{display:none;position:absolute;left:-40px;top:calc(100% + 8px);z-index:30;width:min(380px,82vw);padding:14px 16px;background:#fff;color:var(--txt);
@@ -237,7 +237,7 @@ main{padding:28px 0 72px;min-height:60vh}
 .reti:hover .pop,.reti:focus .pop,.reti:focus-within .pop{display:block}
 .pop-lk{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:10px;padding-top:8px;border-top:1px solid var(--cin)}
 .pop-lk a{color:var(--vin);font-weight:700;font-size:14px}.pop-lk a:hover{text-decoration:underline}
-@media(max-width:600px),(hover:none){.item p{display:block;-webkit-line-clamp:unset;overflow:visible}.reti{background:none;color:inherit;font-weight:400;padding:0;cursor:default;pointer-events:none}.reti .pop{display:none!important}}
+@media(max-width:600px),(hover:none){.item p{display:block;-webkit-line-clamp:unset;overflow:visible}.reti{background:none;color:inherit;font-weight:400;padding:0;cursor:default;pointer-events:none}.reti .pop{display:none!important}.lermais.so-cel{display:inline}}
 .lks-of{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.lks-of .btn-p{margin-bottom:22px}
 .chip.nrm{font-size:14px;min-height:32px;padding:4px 10px;border-color:#B9C6CC;background:var(--cla)}
 .cita{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 22px;font-size:14px;color:var(--txt)}
@@ -480,28 +480,41 @@ const kicker = p => `<div class="kick">${esc(edRot(p))}${p.reforma && p.editoria
 /* o resumo veio cortado pela fonte? (termina em "...", "[…]" ou numa palavra que pede continuação: "da", "que", "para"…) */
 const LIGA = /\s(a|o|as|os|e|ou|de|da|do|das|dos|em|na|no|nas|nos|ao|aos|à|às|um|uma|uns|umas|que|para|pra|por|pela|pelo|com|sem|sobre|entre|seu|sua|se|mais|menos|como|mas|nem|já)$/i;
 function cortadoTxt(t){ t = String(t || '').trim(); return /(\.\.\.|…|\[\.\.\.\]|\[…\])$/.test(t) || (!/[.!?"”)\]]$/.test(t) && LIGA.test(' ' + t)); }
+const _ent = document.createElement('textarea');
+const semEnt = t => { t = String(t || ''); if (!/&(#\d+|[a-z]+);/i.test(t)) return t; _ent.innerHTML = t; return _ent.value; };
 function fechar(t){
-  t = String(t || '').trim().replace(/\s*(\[\.\.\.\]|\[…\])$/, '…');
-  if (t.endsWith('…') || t.endsWith('...')) return t.replace(/\s*\.\.\.$/, '').replace(/[,;:\s]+$/, '') + '…';
+  t = semEnt(t).trim().replace(/\s*(\[\.\.\.\]|\[…\])$/, '…');
+  if (t.endsWith('…') || t.endsWith('...')){                       // tira também as palavras soltas antes das reticências ("compensação de…")
+    let r = t.replace(/\s*(\.\.\.|…)$/, '').replace(/[,;:\s]+$/, '');
+    while (LIGA.test(' ' + r)) r = r.replace(/\s+\S+$/, '');
+    return r.replace(/[,;:(\s]+$/, '') + '…';
+  }
   if (!t || /[.!?"”)\]]$/.test(t)) return t;
   if (!LIGA.test(' ' + t)) return t + '.';                          // frase completa sem ponto final (comum no gov.br): só fecha
   let r = t;                                                       // cortada no meio: tira as palavras soltas do fim
   while (LIGA.test(' ' + r)) r = r.replace(/\s+\S+$/, '');
   return r.replace(/[,;:\s]+$/, '') + '…';
 }
-const resumoDe = p => p.resumo_ia || fechar(p.resumo);
+function encurtar(t, n = 300){                                    // começo do resumo para a lista; o resto fica no "…"
+  t = String(t || '').trim(); if (t.length <= n + 40) return t;
+  const c = t.slice(0, n), fim = Math.max(c.lastIndexOf('. '), c.lastIndexOf('? '), c.lastIndexOf('! '));
+  return (fim > n * 0.55 ? c.slice(0, fim + 1) : c.replace(/\s+\S*$/, '').replace(/[,;:\s]+$/, '')) + ' …';
+}
+const resumoDe = p => p.resumo_ia || fechar(encurtar(semEnt(p.resumo)));
 /* resumo com "…": passar o mouse (ou tocar) nas reticências abre o texto todo que a fonte deu, com o link para a matéria */
 function resumoHtml(p, termos){
   const t = resumoDe(p);
   if (!t.endsWith('…')) return termos ? marca(t, termos) : esc(t);
   const completo = String(p.resumo || '').trim();
   const fontes = p.itens.filter(i => i.categoria !== 'video');
-  const corpo = completo.length > t.length - 1 ? completo.replace(/\s*(\[\.\.\.\]|\[…\]|\.\.\.)$/, '') + '…' : t;
+  const cheio = fechar(semEnt(completo));
+  const corpo = cheio.length > t.length ? cheio : t;
   if (corpo.length - t.length < 80)                 // não há mais texto guardado: em vez de repetir o mesmo, leva à matéria
     return (termos ? marca(t, termos) : esc(t)) + (fontes.length ? ` <a class="lermais" href="${esc(fontes[0].url)}" target="_blank" rel="noopener">ler na fonte ↗</a>` : '');
   return (termos ? marca(t.slice(0, -1), termos) : esc(t.slice(0, -1))) +
     `<span class="reti" tabindex="0" role="button" aria-label="Ler o resumo completo">…<span class="pop" role="tooltip">${esc(corpo)}` +
-    `${fontes.length ? `<span class="pop-lk">${fontes.slice(0, 3).map(i => `<a href="${esc(i.url)}" target="_blank" rel="noopener">Ler no ${esc(i.fonte)} ↗</a>`).join('')}</span>` : ''}</span></span>`;
+    `${fontes.length ? `<span class="pop-lk">${fontes.slice(0, 3).map(i => `<a href="${esc(i.url)}" target="_blank" rel="noopener">Ler no ${esc(i.fonte)} ↗</a>`).join('')}</span>` : ''}</span></span>` +
+    (fontes.length ? ` <a class="lermais so-cel" href="${esc(fontes[0].url)}" target="_blank" rel="noopener">ler na fonte ↗</a>` : '');
 }
 function linhaFontes(p){
   const fs = fontesDe(p), vs = videosDe(p);

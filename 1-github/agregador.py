@@ -18,7 +18,7 @@ Uso:
 
 Dependências: pip install feedparser requests beautifulsoup4
 """
-import argparse, hashlib, json, math, os, re, sqlite3, sys, time, unicodedata
+import argparse, hashlib, html, json, math, os, re, sqlite3, sys, time, unicodedata
 from collections import Counter, defaultdict
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -354,7 +354,39 @@ def conferir_datas(db, sessao, max_por_vez=60):
     if suspeitas:
         print(f"Datas: {len(suspeitas)} conferidas, {corrigidas} corrigidas")
 
-def completar_resumos(db, sessao, max_por_vez=40):
+def sem_entidades(t):
+    """'[&hellip;]' -> '[…]', '&#8220;' -> '“' (o Conjur e alguns blogs mandam o texto com códigos de HTML)."""
+    t = html.unescape(html.unescape(t or ""))
+    return re.sub(r"\s+", " ", t).strip()
+
+
+RE_DATA_TITULO = re.compile(r"^\s*(\d{1,2}[./ ]?[a-zç]{3,9}\.?[./ ]?\d{4}|\d{1,2}/\d{1,2}/\d{2,4})\s*[-–—|:]?\s*", re.I)
+
+
+def arrumar_titulo(t, r=""):
+    """Tira a data grudada no começo ('17.dez.2026 Juiz…', '24/11/2026 - Palestra…') e o subtítulo grudado no fim."""
+    t = RE_DATA_TITULO.sub("", sem_entidades(t), count=1)
+    r = sem_entidades(r)
+    if len(r) > 20 and t.endswith(r) and len(t) > len(r) + 10:
+        t = t[:-len(r)].strip()
+    return t.strip()
+
+
+def limpar_entidades(db):
+    """Conserta o que já está guardado com códigos de HTML e manda conferir de novo os resumos que ficaram cortados."""
+    n = 0
+    for url, tit, res in db.execute("SELECT url, titulo, resumo FROM itens").fetchall():
+        r2 = sem_entidades(res)
+        t2 = arrumar_titulo(tit, r2)
+        if (t2, r2) != (tit, res):
+            db.execute("UPDATE itens SET titulo=?, resumo=?, resumo_conferido=NULL WHERE url=?", (t2, r2, url))
+            n += 1
+    db.commit()
+    if n:
+        print(f"Textos: {n} títulos/resumos consertados (códigos de HTML, data ou subtítulo grudados)")
+
+
+def completar_resumos(db, sessao, max_por_vez=120):
     """Resumos que o site entregou cortados ('…na base de cálculo da'): abre a matéria e usa o 1º parágrafo."""
     limite = (datetime.now(timezone.utc) - timedelta(days=DIAS_NO_SITE)).isoformat()
     lista = [(u, r) for u, r in db.execute("SELECT url, resumo FROM itens WHERE categoria != 'video' AND data >= ? "
@@ -438,6 +470,8 @@ def guardar(db, fonte, itens):
     for it in itens:
         if not it["url"] or not it["titulo"]:
             continue
+        it["resumo"] = sem_entidades(it["resumo"])
+        it["titulo"] = arrumar_titulo(it["titulo"], it["resumo"])
         if fonte.get("so_secao") and not any(sec in it["url"] for sec in fonte["so_secao"]):
             continue
         if fonte.get("excluir") and re.search(fonte["excluir"], normalizar(it["titulo"] + " " + it["resumo"])):
@@ -502,6 +536,7 @@ def coletar_tudo(db, so_testar=False):
     if not so_testar:
         try:
             conferir_datas(db, sessao)
+            limpar_entidades(db)
             completar_resumos(db, sessao)
             completar_imagens(db, sessao)
         except Exception as e:
@@ -1017,7 +1052,7 @@ def montar_pauta(grupo):
         "id": hashlib.sha1(grupo[0]["url"].encode()).hexdigest()[:10],
         "tipo": "noticia" if noticias else ("artigo" if textos else "video"),
         "titulo": base["titulo"],
-        "resumo": (base["resumo"] or next((x["resumo"] for x in grupo if x["resumo"]), ""))[:320],
+        "resumo": cortar(base["resumo"] or next((x["resumo"] for x in grupo if x["resumo"]), ""), 700),   # corta sem quebrar palavra; o site mostra o começo e o "…" abre o resto
         "editoria": editoria(texto),
         "reforma": bool(RE_REFORMA.search(normalizar(texto))),
         "citacoes": sorted(cit.values()),
@@ -1125,6 +1160,8 @@ def gerar_json(db, saida, dias=DIAS_NO_SITE, amostra=False):
     aplicar_ia(db, itens, pautas, visiveis, dossies, artigos, normas)
     for p in pautas:
         p.pop("_cit", None)
+        if p["atualizada"] < corte:
+            p["resumo"] = cortar(p["resumo"], 320)      # notícias antigas: resumo curto, para o arquivo carregar rápido
     ids_tema = {i for d in dossies for i in d["pautas"]}
     arquivo = [p for p in pautas if p["atualizada"] < corte and p["id"] not in ids_tema]   # resto do arquivo: carregado só na busca
     dados = {"gerado_em": datetime.now(timezone.utc).isoformat(), "amostra": amostra,
