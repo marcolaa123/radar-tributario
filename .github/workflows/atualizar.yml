@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: atualizar-noticias
+  cancel-in-progress: false  
+
 defaults:
   run:
     working-directory: 1-github
