@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-18T20:50:43.890990+00:00",
+ "gerado_em": "2026-12-18T21:08:24.711476+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -183,6 +183,62 @@
    ]
   },
   {
+   "id": "07b163a9af",
+   "tipo": "artigo",
+   "titulo": "ICMS-RECALI em MG: Ilegalidade do DIFAL antecipado no Simples Nacional",
+   "resumo": "O art. 13, § 1º, XIII, \"g\", item 2, da LC 123/06, dispõe sobre a possibilidade de cobrança em apartado, isto é, fora do DAS-SN - Documento de Arrecadação do Simples Nacional, do diferencial de alíquota (alíq. interna de ICMS - alíq. interestadual) antecipado incidente sobre as aquisições interestaduais, que não finalizam a cadeia produtiva.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "LC 123/2006"
+   ],
+   "chaves": [
+    "lc 123"
+   ],
+   "data": "2026-12-18T17:34:01-03:00",
+   "atualizada": "2026-12-18T17:34:01-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC469910AT1AP11.jpg?v=20261218171812",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "ICMS-RECALI em MG: Ilegalidade do DIFAL antecipado no Simples Nacional",
+     "url": "https://www.migalhas.com.br/depeso/469910/icms-recali-em-mg-ilegalidade-do-difal-antecipado-no-simples-nacional",
+     "data": "2026-12-18T17:34:01-03:00"
+    }
+   ]
+  },
+  {
+   "id": "2a87279b53",
+   "tipo": "noticia",
+   "titulo": "Envio de dados fiscais ao MPE dispensa ordem judicial, define STF Corte reconheceu a licitude do compartilhamento de dados fiscais pela Receita Federal para apurar irregularidades em doações eleitorais, desde que observados requisitos de formalização do procedimento e preservação do sigilo.",
+   "resumo": "Por 7 votos a 3, o plenário do STF decidiu que é lícita a prova obtida mediante compartilhamento de dados fiscais entre a Receita Federal e o Ministério Público Eleitoral, sem prévia autorização judicial, para fiscalização dos limites legais de doações eleitorais, observados requisitos de formalização, delimitação da apuração e preservação do sigilo.",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-18T17:30:19-03:00",
+   "atualizada": "2026-12-18T17:30:19-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__MIGA__SL__imagens__SL__2026__SL__12__SL__18__SL__cropped_1taj10ds.siz.jpg._PROC_CP75CCH31622400.jpg?v=20261218163742",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Envio de dados fiscais ao MPE dispensa ordem judicial, define STF Corte reconheceu a licitude do compartilhamento de dados fiscais pela Receita Federal para apurar irregularidades em doações eleitorais, desde que observados requisitos de formalização do procedimento e preservação do sigilo.",
+     "url": "https://www.migalhas.com.br/quentes/470905/envio-de-dados-fiscais-ao-mpe-dispensa-ordem-judicial-define-stf",
+     "data": "2026-12-18T17:30:19-03:00"
+    }
+   ]
+  },
+  {
    "id": "7a1d0695fd",
    "tipo": "noticia",
    "titulo": "Receita Federal abre consulta ao lote residual de restituição do IRPF 2026 nesta terça-feira (22)",
@@ -213,33 +269,6 @@
      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-irpf-2026-na-terca-feira-22-12",
      "data": "2026-12-18T16:45:00-03:00"
     }
-   ],
-   "resumo_ia": "A Receita Federal abre na terça-feira (22) a consulta ao lote residual de restituição do Imposto de Renda da Pessoa Física (IRPF) de 2026. Na prática, os contribuintes com direito à devolução receberão o dinheiro no dia 30 de dezembro, totalizando R$ 498,5 milhões pagos. As fontes divergem ligeiramente sobre o volume de restituições, citado como 141.594 por uma publicação e 141 mil por outra."
-  },
-  {
-   "id": "c31269569f",
-   "tipo": "artigo",
-   "titulo": "Compensação tributária não é variável fiscal",
-   "resumo": "Diz o conto popular que a rã posta em água fria, sobre fogo brando, se acostuma ao calor crescente e não percebe o perigo a tempo de saltar, como faria se caísse direto na água fervente. Esta metáfora bem ilustra a situação do contribuinte diante das sucessivas restrições à compensação de créditos tributários federais, cujo mais recente capítulo pode representar o seu ponto de fervura.",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-18T16:35:02-03:00",
-   "atualizada": "2026-12-18T16:35:02-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC470875AT1AP11.jpg?v=20261218161518",
-    "fonte": "Migalhas de Peso"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas de Peso",
-     "categoria": "analise",
-     "titulo": "Compensação tributária não é variável fiscal",
-     "url": "https://www.migalhas.com.br/depeso/470875/compensacao-tributaria-nao-e-variavel-fiscal",
-     "data": "2026-12-18T16:35:02-03:00"
-    }
    ]
   },
   {
@@ -265,32 +294,6 @@
      "titulo": "Advogada aponta riscos em vedação à compensação de créditos da CBS",
      "url": "https://www.migalhas.com.br/quentes/470934/advogada-aponta-riscos-em-vedacao-a-compensacao-de-creditos-da-cbs",
      "data": "2026-12-18T16:19:05-03:00"
-    }
-   ]
-  },
-  {
-   "id": "6c7c739a46",
-   "tipo": "artigo",
-   "titulo": "O paradoxo da reforma tributária: IBS e CBS na base de cálculo do ICMS",
-   "resumo": "A reforma tributária foi concebida para superar distorções históricas do sistema tributário brasileiro, entre elas a incidência de tributos sobre tributos. Entretanto, a implementação gradual do novo modelo traz consigo uma controvérsia que parece contrariar essa finalidade: durante o período de coexistência entre o ICMS, o IBS e a CBS, seria juridicamente admissível incluir os valores dos novos tributos na base de cálculo do ICMS?",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-18T16:10:29-03:00",
-   "atualizada": "2026-12-18T16:10:29-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC470906AT1AP11.jpg?v=20261218155516",
-    "fonte": "Migalhas de Peso"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas de Peso",
-     "categoria": "analise",
-     "titulo": "O paradoxo da reforma tributária: IBS e CBS na base de cálculo do ICMS",
-     "url": "https://www.migalhas.com.br/depeso/470906/o-paradoxo-da-reforma-tributaria-ibs-e-cbs-na-base-de-calculo-do-icms",
-     "data": "2026-12-18T16:10:29-03:00"
     }
    ]
   },
@@ -351,7 +354,8 @@
      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-publica-edital-de-concurso-para-a-carreira-tributaria-e-aduaneira",
      "data": "2026-12-18T15:18:31-03:00"
     }
-   ]
+   ],
+   "resumo_ia": "A Receita Federal publicou o edital de um concurso público para a Carreira Tributária e Aduaneira. Na prática, a medida abre uma seleção oficial de trabalho para quem deseja ingressar no órgão. Ao todo, são disponibilizadas 146 vagas, sendo 30 para o cargo de Auditor-Fiscal e 116 para Analista-Tributário."
   },
   {
    "id": "42adab7922",
@@ -59589,6 +59593,32 @@
    "n_artigos": 2
   },
   {
+   "chave": "lc 123",
+   "rotulo": "LC 123/2006",
+   "pautas": [
+    "57f03a4052",
+    "f661626eda",
+    "8562befae2",
+    "b23506630d",
+    "d50e344942",
+    "aef959db4a",
+    "0448b5b4be",
+    "b1a1bdceda",
+    "86bdd86647",
+    "332308523b",
+    "d342d95cec",
+    "63566301bc",
+    "48b16fd099",
+    "07b163a9af"
+   ],
+   "n_artigos": 4,
+   "ficha": {
+    "nome": "Regras tributárias facilitadas para pequenas empresas",
+    "o_que_e": "A Lei Complementar (LC) nº 123/2006 institui um regime simplificado de arrecadação para a Microempresa (ME) e a Empresa de Pequeno Porte (EPP). Na prática, a norma reúne tributos em uma cobrança unificada, reduz a burocracia e traz garantias jurídicas para os negócios.",
+    "discussao": "Contribuintes questionam a retenção do Imposto de Renda (IR) sobre lucros distribuídos e a vedação de adesão para certos setores. Já a Segunda Turma do Superior Tribunal de Justiça (STJ) definiu que a isenção tributária alcança contribuições"
+   }
+  },
+  {
    "chave": "mp 1185",
    "rotulo": "MP 1.185/2023",
    "pautas": [
@@ -59629,31 +59659,6 @@
     "938f8bd2e8"
    ],
    "n_artigos": 1
-  },
-  {
-   "chave": "lc 123",
-   "rotulo": "LC 123/2006",
-   "pautas": [
-    "57f03a4052",
-    "f661626eda",
-    "8562befae2",
-    "b23506630d",
-    "d50e344942",
-    "aef959db4a",
-    "0448b5b4be",
-    "b1a1bdceda",
-    "86bdd86647",
-    "332308523b",
-    "d342d95cec",
-    "63566301bc",
-    "48b16fd099"
-   ],
-   "n_artigos": 4,
-   "ficha": {
-    "nome": "Regras tributárias facilitadas para pequenas empresas",
-    "o_que_e": "A Lei Complementar (LC) nº 123/2006 institui um regime simplificado de arrecadação para a Microempresa (ME) e a Empresa de Pequeno Porte (EPP). Na prática, a norma reúne tributos em uma cobrança unificada, reduz a burocracia e traz garantias jurídicas para os negócios.",
-    "discussao": "Contribuintes questionam a retenção do Imposto de Renda (IR) sobre lucros distribuídos e a vedação de adesão para certos setores. Já a Segunda Turma do Superior Tribunal de Justiça (STJ) definiu que a isenção tributária alcança contribuições"
-   }
   },
   {
    "chave": "plp 125",
@@ -64271,6 +64276,34 @@
     "8bd82c7ada",
     "bba969a2cc",
     "1eae7f1ac9"
+   ]
+  },
+  "lc 123": {
+   "chave": "lc 123",
+   "rotulo": "LC 123/2006",
+   "sigla": "LC",
+   "tipo": "Lei Complementar",
+   "nome": "Lei Complementar nº 123/2006",
+   "data": "14 de dezembro de 2006",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "07b163a9af",
+    "48b16fd099",
+    "63566301bc",
+    "d342d95cec",
+    "332308523b",
+    "86bdd86647",
+    "b1a1bdceda",
+    "0448b5b4be",
+    "aef959db4a",
+    "d50e344942",
+    "b23506630d",
+    "8562befae2",
+    "f661626eda",
+    "57f03a4052"
    ]
   },
   "lei 11101": {
