@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-18T15:07:39.299207+00:00",
+ "gerado_em": "2026-12-18T15:44:07.625611+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -190,32 +190,6 @@
      "titulo": "Integralização de imóveis: Risco de vácuo normativo no redutor de ajuste",
      "url": "https://www.migalhas.com.br/depeso/470673/integralizacao-de-imoveis-risco-de-vacuo-normativo-no-redutor",
      "data": "2026-12-18T10:32:34-03:00"
-    }
-   ]
-  },
-  {
-   "id": "b5cc7b2efa",
-   "tipo": "noticia",
-   "titulo": "Receita Federal terá ajuste em sua estrutura organizacional",
-   "resumo": "Novo regimento interno produz efeitos a partir de 30 de dezembro deste ano.",
-   "editoria": "Normas e Fisco",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-18T10:18:00-03:00",
-   "atualizada": "2026-12-18T10:18:00-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-tera-ajuste-em-sua-estrutura-organizacional/regimento-interno-da-rfb-1500-x-540.jpg/@@images/5d7dc385-46d1-482a-bda6-548ba952e83b.jpeg",
-    "fonte": "Receita Federal"
-   },
-   "itens": [
-    {
-     "fonte": "Receita Federal",
-     "categoria": "oficial",
-     "titulo": "Receita Federal terá ajuste em sua estrutura organizacional",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-tera-ajuste-em-sua-estrutura-organizacional",
-     "data": "2026-12-18T10:18:00-03:00"
     }
    ]
   },
@@ -14615,84 +14589,6 @@
      "titulo": "Receita Federal, Ministério Público e Polícia Federal miram grupo que movimentou R$ 11 bilhões em 2025",
      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-ministerio-publico-e-policia-federal-miram-grupo-que-movimentou-r-11-bilhoes-em-2025",
      "data": "2026-11-18T15:48:00-03:00"
-    }
-   ]
-  },
-  {
-   "id": "82a12ad17a",
-   "tipo": "artigo",
-   "titulo": "O tempo do Fisco e o tempo da recuperação judicial",
-   "resumo": "Por Cybelle Guedes Campos. O Fisco como credor, árbitro e controlador da recuperação judicial.",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-18T15:20:51-03:00",
-   "atualizada": "2026-11-18T15:20:51-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC468873AT1AP11.jpg?v=20261118150442",
-    "fonte": "Migalhas de Peso"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas de Peso",
-     "categoria": "analise",
-     "titulo": "O tempo do Fisco e o tempo da recuperação judicial",
-     "url": "https://www.migalhas.com.br/depeso/468873/o-tempo-do-fisco-e-o-tempo-da-recuperacao-judicial",
-     "data": "2026-11-18T15:20:51-03:00"
-    }
-   ]
-  },
-  {
-   "id": "56deab7726",
-   "tipo": "artigo",
-   "titulo": "Reforma tributária: Decisão da Justiça afasta IBS e CBS da base do ISS",
-   "resumo": "Por Luciana Portinari. Liminar permite afastar novos tributos do cálculo do ISS em 2027 e reforça a necessidade de planejamento tributário preventivo.",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-18T15:11:56-03:00",
-   "atualizada": "2026-11-18T15:11:56-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC468871AT1AP11.jpg?v=20261118150120",
-    "fonte": "Migalhas de Peso"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas de Peso",
-     "categoria": "analise",
-     "titulo": "Reforma tributária: Decisão da Justiça afasta IBS e CBS da base do ISS",
-     "url": "https://www.migalhas.com.br/depeso/468871/reforma-tributaria-decisao-da-justica-afasta-ibs-e-cbs-da-base-do-iss",
-     "data": "2026-11-18T15:11:56-03:00"
-    }
-   ]
-  },
-  {
-   "id": "ac9207e51c",
-   "tipo": "noticia",
-   "titulo": "Debatedores atribuem avanço do crime organizado nos mercados de bebidas e cigarros a impostos altos",
-   "resumo": "Baixa fiscalização e punições brandas também foram apontadas como causas do problema durante debate na Comissão Externa de Combate à Pirataria",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-18T15:02:00-03:00",
-   "atualizada": "2026-11-18T15:02:00-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://www.camara.leg.br/midias/image/2026/11/img20261117170005118-768x473.jpg",
-    "fonte": "Agência Câmara"
-   },
-   "itens": [
-    {
-     "fonte": "Agência Câmara",
-     "categoria": "oficial",
-     "titulo": "Debatedores atribuem avanço do crime organizado nos mercados de bebidas e cigarros a impostos altos",
-     "url": "https://www.camara.leg.br/noticias/1320671-debatedores-atribuem-avanco-do-crime-organizado-nos-mercados-de-bebidas-e-cigarros-a-impostos-altos",
-     "data": "2026-11-18T15:02:00-03:00"
     }
    ]
   }
@@ -59189,13 +59085,7 @@
     "4b32dddaf1",
     "283e1bd939"
    ],
-   "n_artigos": 4,
-   "ficha": {
-    "nome": "Sigilo bancário e dados tributários",
-    "o_que_e": "A Lei Complementar (LC) nº 105/2001 permite que a administração tributária obtenha dados bancários de contribuintes sem prévia autorização judicial caso haja procedimento fiscal instaurado. Na prática, a regra possibilita que os órgãos fiscais monitorem contas financeiras para cobrar impostos sem precisar pedir permissão prévia à Justiça.",
-    "discussao": "O Judiciário e instituições de pagamento discutem a legalidade da exigência de dados sobre movimentações financeiras e a anulação de autuações fiscais emitidas sem a prévia abertura de processo administrativo.",
-    "recente": "A Receita Federal do Brasil (RFB) recebe semestralmente a declaração e-Financeira com informações sobre saldos e montantes movimentados mensalmente pelos contribuintes nas instituições financeiras. O envio desses relatórios abrange fatos ocorridos desde dezembro de dois mil e quinze e deve ocorrer até o final de fevereiro e de agosto."
-   }
+   "n_artigos": 4
   },
   {
    "chave": "lei 12846",
