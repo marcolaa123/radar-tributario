@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-18T06:59:58.288908+00:00",
+ "gerado_em": "2026-12-18T08:35:36.474161+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,62 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "e6f71ad2f9",
+   "tipo": "artigo",
+   "titulo": "Data centers: o Brasil precisa de mais do que incentivos fiscais",
+   "resumo": "Incertezas ambientais, regulatórias e tributárias podem comprometer competitividade do país na disputa por investimentos em infraestrutura digital",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-18T08:10:44+00:00",
+   "atualizada": "2026-12-18T08:10:44+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2026/12/124557-1-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Data centers: o Brasil precisa de mais do que incentivos fiscais",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/data-centers-o-brasil-precisa-de-mais-do-que-incentivos-fiscais",
+     "data": "2026-12-18T08:10:44+00:00"
+    }
+   ]
+  },
+  {
+   "id": "871454863e",
+   "tipo": "artigo",
+   "titulo": "Reforma tributária e contratos públicos: o desafio do reequilíbrio",
+   "resumo": "LC 214/2025 fixa critérios e prazo de 90 dias para a revisão de contratos diante da reforma",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [
+    "LC 214/2025"
+   ],
+   "chaves": [
+    "lc 214"
+   ],
+   "data": "2026-12-18T08:00:48+00:00",
+   "atualizada": "2026-12-18T08:00:48+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2026/12/19612-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Reforma tributária e contratos públicos: o desafio do reequilíbrio",
+     "url": "https://www.jota.info/opiniao-e-analise/colunas/women-in-tax-brazil/reforma-tributaria-e-contratos-publicos-o-desafio-do-reequilibrio",
+     "data": "2026-12-18T08:00:48+00:00"
+    }
+   ]
+  },
   {
    "id": "5c71a9b33c",
    "tipo": "noticia",
@@ -14740,58 +14796,6 @@
      "data": "2026-11-18T08:50:00-03:00"
     }
    ]
-  },
-  {
-   "id": "c13f805ac5",
-   "tipo": "artigo",
-   "titulo": "Planejamento tributário na compra e venda de imóveis",
-   "resumo": "Por Claudinéia Pereira. A escolha da estrutura patrimonial e a análise de benefícios fiscais podem reduzir custos e evitar surpresas tributárias em operações imobiliárias.",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-18T07:30:21-03:00",
-   "atualizada": "2026-11-18T07:30:21-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC468773AT1AP11.jpg?v=20261117173447",
-    "fonte": "Migalhas de Peso"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas de Peso",
-     "categoria": "analise",
-     "titulo": "Planejamento tributário na compra e venda de imóveis",
-     "url": "https://www.migalhas.com.br/depeso/468773/planejamento-tributario-na-compra-e-venda-de-imoveis",
-     "data": "2026-11-18T07:30:21-03:00"
-    }
-   ]
-  },
-  {
-   "id": "8332c330e2",
-   "tipo": "noticia",
-   "titulo": "Atletas não podem receber só por cessão de uso de imagem, decide Carf",
-   "resumo": "Osasco havia pago atletas e integrantes da comissão técnica exclusivamente por meio de verbas por uso de imagem",
-   "editoria": "Contencioso administrativo",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-18T07:15:24-03:00",
-   "atualizada": "2026-11-18T07:15:24-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2026/07/jogadora-osasco-superliga.jpg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "Atletas não podem receber só por cessão de uso de imagem, decide Carf",
-     "url": "https://www.jota.info/tributos/atletas-nao-podem-receber-so-por-cessao-de-uso-de-imagem-decide-carf",
-     "data": "2026-11-18T07:15:24-03:00"
-    }
-   ]
   }
  ],
  "historico": [
@@ -24937,7 +24941,7 @@
    ],
    "data": "2026-04-20T18:56:57-03:00",
    "atualizada": "2026-04-21T09:34:04-03:00",
-   "n_fontes": 2,
+   "n_fontes": 3,
    "imagem": {
     "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__MIGA__SL__imagens__SL__2026__SL__01__SL__06__SL__cropped_4zihrq2d.qz2.jpeg._PROC_CP75CCH31622400.jpeg?v=20260420194040",
     "fonte": "Migalhas"
@@ -24951,38 +24955,18 @@
      "data": "2026-04-20T18:56:57-03:00"
     },
     {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "Liminar suspende majoração de 10% sobre base de cálculo de empresa do lucro presumido",
-     "url": "https://www.jota.info/tributos/liminar-suspende-majoracao-de-10-sobre-base-de-calculo-de-empresa-do-lucro-presumido",
-     "data": "2026-04-21T09:34:04-03:00"
-    }
-   ]
-  },
-  {
-   "id": "d6f4f50894",
-   "tipo": "noticia",
-   "titulo": "Lucro presumido não é benefício fiscal: o problema jurídico aberto pela LC 224/2025",
-   "resumo": "A Lei Complementar 224/2025 promoveu uma alteração sensível na tributação das pessoas jurídicas submetidas ao lucro presumido. Ao prever o acréscimo de 10% nos percentuais de presunção do IRPJ e da CSLL sobre a parcela da receita bruta anual que exceder R$ 5 milhões, a norma passou a interferir diretamente em um…",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [
-    "LC 224/2025"
-   ],
-   "chaves": [
-    "lc 224"
-   ],
-   "data": "2026-04-21T09:30:49+00:00",
-   "atualizada": "2026-04-21T09:30:49+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
      "fonte": "Conjur",
      "categoria": "imprensa",
      "titulo": "Lucro presumido não é benefício fiscal: o problema jurídico aberto pela LC 224/2025",
      "url": "https://conjur.com.br/2026-abr-21/lucro-presumido-nao-e-beneficio-fiscal-o-problema-juridico-aberto-pela-lc-224-2025/",
      "data": "2026-04-21T09:30:49+00:00"
+    },
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Liminar suspende majoração de 10% sobre base de cálculo de empresa do lucro presumido",
+     "url": "https://www.jota.info/tributos/liminar-suspende-majoracao-de-10-sobre-base-de-calculo-de-empresa-do-lucro-presumido",
+     "data": "2026-04-21T09:34:04-03:00"
     }
    ]
   },
@@ -25043,6 +25027,68 @@
    ]
   },
   {
+   "id": "d74f47cfe5",
+   "tipo": "artigo",
+   "titulo": "Afastamento do adicional de 10% no lucro presumido pelo TRF-3",
+   "resumo": "A edição da LC 224/25 abriu um dos debates mais relevantes do Direito Tributário brasileiro recente: a tentativa de reposicionar o regime do lucro presumido como se fosse um benefício fiscal passível de redução.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "LC 224/2025"
+   ],
+   "chaves": [
+    "lc 224"
+   ],
+   "data": "2026-04-15T12:16:01-03:00",
+   "atualizada": "2026-04-15T12:16:01-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC453577AT1AP11.jpg?v=20260415121101",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Afastamento do adicional de 10% no lucro presumido pelo TRF-3",
+     "url": "https://www.migalhas.com.br/depeso/453577/afastamento-do-adicional-de-10-no-lucro-presumido-pelo-trf-3",
+     "data": "2026-04-15T12:16:01-03:00"
+    }
+   ]
+  },
+  {
+   "id": "972c9b6d43",
+   "tipo": "artigo",
+   "titulo": "A reforma tributária e os créditos acumulados de ICMS",
+   "resumo": "Apesar de já existir na Constituição desde 1988, e ampliada pela lei Kandir – LC 87/1996, a não cumulatividade nunca foi integralmente cumprida pelos estados, e uma análise do texto constitucional da reforma tributária, através da EC 132/23, e ECs 214/25 e 227/26, nos leva a conclusão de que, ao contrário do…",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [
+    "EC 132/2023",
+    "LC 87/1996"
+   ],
+   "chaves": [
+    "ec 132",
+    "lc 87"
+   ],
+   "data": "2026-04-15T12:12:00-03:00",
+   "atualizada": "2026-04-15T12:12:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC453558AT1AP11.jpg?v=20260415120730",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "A reforma tributária e os créditos acumulados de ICMS",
+     "url": "https://www.migalhas.com.br/depeso/453558/a-reforma-tributaria-e-os-creditos-acumulados-de-icms",
+     "data": "2026-04-15T12:12:00-03:00"
+    }
+   ]
+  },
+  {
    "id": "2c42e59587",
    "tipo": "noticia",
    "titulo": "Solução de Consulta 28/26: tributação de VGBL e o princípio da não-surpresa",
@@ -25066,6 +25112,36 @@
      "titulo": "Solução de Consulta 28/26: tributação de VGBL e o princípio da não-surpresa",
      "url": "https://conjur.com.br/2026-abr-15/solucao-de-consulta-28-26-tributacao-de-vgbl-e-o-principio-da-nao-surpresa/",
      "data": "2026-04-15T09:30:16+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a9395589a8",
+   "tipo": "artigo",
+   "titulo": "Devedor contumaz e os limites constitucionais da intervenção estatal",
+   "resumo": "Por Allana Alarcon, Luísa Lacerda. LC 225/26 cria Código do Contribuinte, mas restrição à recuperação de devedor contumaz levanta debate sobre sanção política e constitucionalidade.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "LC 225/2026"
+   ],
+   "chaves": [
+    "lc 225"
+   ],
+   "data": "2026-04-15T07:25:22-03:00",
+   "atualizada": "2026-04-15T07:25:22-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC453922AT1AP11.jpg?v=20260414130431",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Devedor contumaz e os limites constitucionais da intervenção estatal",
+     "url": "https://www.migalhas.com.br/depeso/453922/devedor-contumaz-e-os-limites-constitucionais-da-intervencao-estatal",
+     "data": "2026-04-15T07:25:22-03:00"
     }
    ]
   },
@@ -25147,6 +25223,36 @@
      "titulo": "O devedor contumaz e a lei que erra o alvo",
      "url": "https://conjur.com.br/2026-abr-14/o-devedor-contumaz-e-a-lei-que-erra-o-alvo/",
      "data": "2026-04-14T12:26:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9d439b1d84",
+   "tipo": "artigo",
+   "titulo": "A bomba tributária dos dividendos",
+   "resumo": "A tributação de dividendos voltou ao centro do tabuleiro fiscal brasileiro - e não como um ajuste marginal, mas como um movimento estrutural de recomposição de base arrecadatória.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "Lei 15.270/2025"
+   ],
+   "chaves": [
+    "lei 15270"
+   ],
+   "data": "2026-04-14T09:48:00-03:00",
+   "atualizada": "2026-04-14T09:48:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC453024AT1AP11.jpg?v=20260414094401",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "A bomba tributária dos dividendos",
+     "url": "https://www.migalhas.com.br/depeso/453024/a-bomba-tributaria-dos-dividendos",
+     "data": "2026-04-14T09:48:00-03:00"
     }
    ]
   },
@@ -25311,7 +25417,7 @@
    ]
   },
   {
-   "id": "71a5979372",
+   "id": "afeebd7205",
    "tipo": "noticia",
    "titulo": "Lucro presumido não é incentivo ou benefício fiscal",
    "resumo": "Freepik A Lei Complementar nº 224, de 26 de dezembro de 2025 (LC nº 224/2025), promoveu a redução de incentivos e benefícios federais de natureza tributária, tendo enquadrado nessa definição o regime de apuração do lucro presumido.",
@@ -25323,17 +25429,87 @@
    "chaves": [
     "lc 224"
    ],
-   "data": "2026-04-09T16:26:12+00:00",
+   "data": "2026-04-07T10:41:36-03:00",
    "atualizada": "2026-04-09T16:26:12+00:00",
-   "n_fontes": 1,
-   "imagem": null,
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC452859AT1AP11.jpg?v=20260407103853",
+    "fonte": "Migalhas de Peso"
+   },
    "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Lucro presumido não é benefício: A fraude da LC 224/25",
+     "url": "https://www.migalhas.com.br/depeso/452859/lucro-presumido-nao-e-beneficio-a-fraude-da-lc-224-25",
+     "data": "2026-04-07T10:41:36-03:00"
+    },
     {
      "fonte": "Conjur",
      "categoria": "imprensa",
      "titulo": "Lucro presumido não é incentivo ou benefício fiscal",
      "url": "https://conjur.com.br/2026-abr-09/lucro-presumido-nao-e-incentivo-ou-beneficio-fiscal/",
      "data": "2026-04-09T16:26:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "444db5a9a6",
+   "tipo": "artigo",
+   "titulo": "Laudo CAPAG na transação tributária: A visão contábil",
+   "resumo": "A transação tributária consolidou-se como um dos principais instrumentos de regularização fiscal no Brasil, especialmente após a lei 13.988/20. No entanto, apesar da evolução normativa, ainda se observa um equívoco recorrente: Tratar a capacidade de pagamento como um dado automático, extraído exclusivamente dos…",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [
+    "Lei 13.988/2020"
+   ],
+   "chaves": [
+    "lei 13988"
+   ],
+   "data": "2026-04-09T13:57:22-03:00",
+   "atualizada": "2026-04-09T13:57:22-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC452409AT1AP11.jpg?v=20260409135722",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Laudo CAPAG na transação tributária: A visão contábil",
+     "url": "https://www.migalhas.com.br/depeso/452409/laudo-capag-na-transacao-tributaria-a-visao-contabil",
+     "data": "2026-04-09T13:57:22-03:00"
+    }
+   ]
+  },
+  {
+   "id": "0d23fb9574",
+   "tipo": "artigo",
+   "titulo": "A quarentena da transação tributária e a preservação da empresa",
+   "resumo": "Há uma tensão que não é nova, mas que continua sendo subavaliada, a que existe entre o regime fiscal brasileiro e o sistema de insolvência empresarial. Muito se avançou com a Lei 14.112/20, que trouxe ferramentas importantes para a regularização tributária das empresas em crise.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "Lei 14.112/2020"
+   ],
+   "chaves": [
+    "lei 14112"
+   ],
+   "data": "2026-04-09T13:43:05-03:00",
+   "atualizada": "2026-04-09T13:43:05-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC453550AT1AP11.jpg?v=20260409133251",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "A quarentena da transação tributária e a preservação da empresa",
+     "url": "https://www.migalhas.com.br/depeso/453550/a-quarentena-da-transacao-tributaria-e-a-preservacao-da-empresa",
+     "data": "2026-04-09T13:43:05-03:00"
     }
    ]
   },
@@ -28461,6 +28637,36 @@
    ]
   },
   {
+   "id": "ea809a9daa",
+   "tipo": "noticia",
+   "titulo": "Receita Federal publica Perguntas e Respostas sobre a redução de benefícios fiscais da LC 224/2025",
+   "resumo": "O documento orienta contribuintes sobre o novo regime de revisão estrutural de incentivos federais, detalhando critérios técnicos e exceções.",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [
+    "LC 224/2025"
+   ],
+   "chaves": [
+    "lc 224"
+   ],
+   "data": "2026-01-26T14:21:32-03:00",
+   "atualizada": "2026-01-26T14:21:32-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/janeiro/receita-federal-publica-perguntas-e-respostas-sobre-a-reducao-de-beneficios-fiscais-da-lc-224-2025/ben-fisc.png/@@images/0f518ea8-77f9-4094-be92-a08b522e270f.png",
+    "fonte": "Receita Federal"
+   },
+   "itens": [
+    {
+     "fonte": "Receita Federal",
+     "categoria": "oficial",
+     "titulo": "Receita Federal publica Perguntas e Respostas sobre a redução de benefícios fiscais da LC 224/2025",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/janeiro/receita-federal-publica-perguntas-e-respostas-sobre-a-reducao-de-beneficios-fiscais-da-lc-224-2025",
+     "data": "2026-01-26T14:21:32-03:00"
+    }
+   ]
+  },
+  {
    "id": "9a2b4d9f5e",
    "tipo": "noticia",
    "titulo": "LC 224 traz maior impacto tributário ao Funrural, alerta advogado",
@@ -31502,10 +31708,7 @@
    "data": "2025-11-04T10:51:17-03:00",
    "atualizada": "2025-11-04T10:51:17-03:00",
    "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2025/01/imposto-de-renda-2025.webp",
-    "fonte": "JOTA"
-   },
+   "imagem": null,
    "itens": [
     {
      "fonte": "JOTA",
@@ -31642,10 +31845,7 @@
    "data": "2025-10-29T05:46:16-03:00",
    "atualizada": "2025-10-29T05:46:16-03:00",
    "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2025/06/alta-do-iof-tributos-tributario.jpg",
-    "fonte": "JOTA"
-   },
+   "imagem": null,
    "itens": [
     {
      "fonte": "JOTA",
@@ -31758,10 +31958,7 @@
    "data": "2025-10-23T04:54:59-03:00",
    "atualizada": "2025-10-23T04:54:59-03:00",
    "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2025/05/tributos-1.jpg",
-    "fonte": "JOTA"
-   },
+   "imagem": null,
    "itens": [
     {
      "fonte": "JOTA",
@@ -33031,7 +33228,7 @@
    ],
    "data": "2025-09-10T12:06:33-03:00",
    "atualizada": "2025-09-15T05:10:36-03:00",
-   "n_fontes": 1,
+   "n_fontes": 2,
    "imagem": {
     "src": "https://images.jota.info/wp-content/uploads/2025/09/plp-108-reforma-tributaria-scaled.jpg",
     "fonte": "JOTA"
@@ -33043,6 +33240,13 @@
      "titulo": "PLP 108: novo texto traz solução para impasse sobre Comitê Gestor do IBS",
      "url": "https://www.jota.info/tributos/plp-108-novo-texto-traz-solucao-para-impasse-sobre-comite-gestor-do-ibs",
      "data": "2025-09-10T12:06:33-03:00"
+    },
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "PLP 108/24 traz regras da Reforma do Consumo e mudanças tributárias",
+     "url": "https://www.migalhas.com.br/quentes/440028/plp-108-24-traz-regras-da-reforma-do-consumo-e-mudancas-tributarias",
+     "data": "2025-09-12T12:19:00-03:00"
     },
     {
      "fonte": "JOTA",
@@ -34872,6 +35076,33 @@
    ]
   },
   {
+   "id": "073d54a0fd",
+   "tipo": "artigo",
+   "titulo": "O que realmente importa na discussão sobre Imposto de Renda",
+   "resumo": "PL 1087 pode ser oportunidade de efetivamente discutirmos a tributação (ou a falta dela) sobre altas rendas",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "PL 1.087"
+   ],
+   "chaves": [
+    "pl 1087"
+   ],
+   "data": "2025-06-16T13:30:29-03:00",
+   "atualizada": "2025-06-16T13:30:29-03:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "O que realmente importa na discussão sobre Imposto de Renda",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/o-que-realmente-importa-na-discussao-sobre-imposto-de-renda",
+     "data": "2025-06-16T13:30:29-03:00"
+    }
+   ]
+  },
+  {
    "id": "8767953423",
    "tipo": "noticia",
    "titulo": "Quais tributos/impostos podem ser excluídos do custo de aquisição",
@@ -34926,6 +35157,36 @@
    ]
   },
   {
+   "id": "dc2b8e75fc",
+   "tipo": "noticia",
+   "titulo": "PLP 108: Alcolumbre sai em defesa da FNP diante de impasse sobre Comitê Gestor do IBS",
+   "resumo": "Presidente do Senado diz que já havia sido estabelecido em acordo uma divisão consensual dos indicados para compor o Conselho",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "PLP 108"
+   ],
+   "chaves": [
+    "plp 108"
+   ],
+   "data": "2025-06-11T07:30:14-03:00",
+   "atualizada": "2025-06-11T07:30:14-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2025/04/54423139210-39897b1d60-k.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "PLP 108: Alcolumbre sai em defesa da FNP diante de impasse sobre Comitê Gestor do IBS",
+     "url": "https://www.jota.info/legislativo/plp-108-alcolumbre-sai-em-defesa-da-fnp-diante-de-impasse-sobre-comite-gestor-do-ibs",
+     "data": "2025-06-11T07:30:14-03:00"
+    }
+   ]
+  },
+  {
    "id": "bfda5fd17d",
    "tipo": "noticia",
    "titulo": "Quem desiste de ação para aderir a transação tributária não paga honorários, diz STJ",
@@ -34949,6 +35210,33 @@
      "titulo": "Quem desiste de ação para aderir a transação tributária não paga honorários, diz STJ",
      "url": "https://conjur.com.br/2025-jun-10/quem-desiste-de-acao-para-aderir-a-transacao-tributaria-nao-paga-honorarios-diz-stj/",
      "data": "2025-06-10T22:39:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "54a9c9e98a",
+   "tipo": "artigo",
+   "titulo": "Quais são as multas excluídas pelo voto de qualidade no Carf, afinal?",
+   "resumo": "Divergências no próprio governo sobre a Lei 14.689/23 têm gerado cobranças indevidas aos contribuintes que perderam no Carf",
+   "editoria": "Contencioso administrativo",
+   "reforma": false,
+   "citacoes": [
+    "Lei 14.689/2023"
+   ],
+   "chaves": [
+    "lei 14689"
+   ],
+   "data": "2025-06-10T05:10:30-03:00",
+   "atualizada": "2025-06-10T05:10:30-03:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Quais são as multas excluídas pelo voto de qualidade no Carf, afinal?",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/quais-sao-as-multas-excluidas-pelo-voto-de-qualidade-no-carf-afinal",
+     "data": "2025-06-10T05:10:30-03:00"
     }
    ]
   },
@@ -35068,6 +35356,35 @@
      "titulo": "Inconstitucionalidade da incidência do IOF nas operações de ‘risco sacado’",
      "url": "https://conjur.com.br/2025-jun-05/a-inconstitucionalidade-da-incidencia-do-iof-nas-operacoes-de-risco-sacado/",
      "data": "2025-06-05T21:26:15+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e2245a6cdf",
+   "tipo": "artigo",
+   "titulo": "A Súmula Carf 20 e a tese firmada no Tema 1247 do STJ",
+   "resumo": "A controvérsia acerca da abrangência do benefício fiscal instituído pelo art. 11 da Lei 9.779/99",
+   "editoria": "STJ",
+   "reforma": false,
+   "citacoes": [
+    "Lei 9.779/2099",
+    "Tema 1.247"
+   ],
+   "chaves": [
+    "lei 9779",
+    "tema 1247"
+   ],
+   "data": "2025-06-05T03:10:33-03:00",
+   "atualizada": "2025-06-05T03:10:33-03:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "A Súmula Carf 20 e a tese firmada no Tema 1247 do STJ",
+     "url": "https://www.jota.info/opiniao-e-analise/colunas/por-dentro-do-carf/a-sumula-carf-20-e-a-tese-firmada-no-tema-1247-do-stj",
+     "data": "2025-06-05T03:10:33-03:00"
     }
    ]
   },
@@ -35205,6 +35522,36 @@
      "titulo": "Tema nº 1.263/STJ e os desafios do seguro garantia",
      "url": "https://conjur.com.br/2025-mai-30/tema-no-1-263-stj-e-os-desafios-do-seguro-garantia/",
      "data": "2025-05-30T20:26:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c326004c02",
+   "tipo": "noticia",
+   "titulo": "Por risco de prescrição, Carf dará prioridade a casos parados há quase três anos",
+   "resumo": "O movimento ocorre após a decisão do STJ no Tema 1.293, que reconheceu a aplicação da prescrição intercorrente",
+   "editoria": "STJ",
+   "reforma": false,
+   "citacoes": [
+    "Tema 1.293"
+   ],
+   "chaves": [
+    "tema 1293"
+   ],
+   "data": "2025-05-27T06:04:42-03:00",
+   "atualizada": "2025-05-27T06:04:42-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2025/05/17300530326-3b06edb00e-k.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Por risco de prescrição, Carf dará prioridade a casos parados há quase três anos",
+     "url": "https://www.jota.info/tributos/por-risco-de-prescricao-carf-dara-prioridade-a-casos-parados-ha-quase-tres-anos",
+     "data": "2025-05-27T06:04:42-03:00"
     }
    ]
   },
@@ -41712,6 +42059,33 @@
      "titulo": "O Perse e a Lei 14.859/24: novas modificações no programa",
      "url": "https://conjur.com.br/2024-mai-31/o-perse-e-a-lei-14-859-24-novas-modificacoes-no-programa/",
      "data": "2024-05-31T16:22:02+00:00"
+    }
+   ]
+  },
+  {
+   "id": "96d82e7164",
+   "tipo": "noticia",
+   "titulo": "STJ discute creditamento de IPI para produtos finais não tributados",
+   "resumo": "​A 1ª Seção do Superior Tribunal de Justiça, por unanimidade, afetou os Recursos Especiais 1.976.618 e 1.995.220, de relatoria do ministro Mauro Campbell Marques, para julgamento pelo rito dos repetitivos.",
+   "editoria": "STJ",
+   "reforma": false,
+   "citacoes": [
+    "Tema 1.247"
+   ],
+   "chaves": [
+    "tema 1247"
+   ],
+   "data": "2024-05-31T13:31:52+00:00",
+   "atualizada": "2024-05-31T13:31:52+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "STJ discute creditamento de IPI para produtos finais não tributados",
+     "url": "https://conjur.com.br/2024-mai-31/repetitivo-discute-extensao-do-creditamento-de-ipi-para-produtos-finais-nao-tributados/",
+     "data": "2024-05-31T13:31:52+00:00"
     }
    ]
   },
@@ -54186,6 +54560,7 @@
     "a269f9a090",
     "090e51c997",
     "9a2b4d9f5e",
+    "ea809a9daa",
     "7ec93c9aec",
     "38b6eddd51",
     "fb9ae3222a",
@@ -54213,10 +54588,10 @@
     "57345cd2b1",
     "b0882de34f",
     "c4c9e8ece6",
-    "71a5979372",
+    "afeebd7205",
+    "d74f47cfe5",
     "e7d2c964cc",
     "51a12de3fd",
-    "d6f4f50894",
     "fb41e0953b",
     "a5818bb5dc",
     "5bf20bd352",
@@ -54338,9 +54713,9 @@
    "n_artigos": 6,
    "ficha": {
     "nome": "Regulamentação da reforma tributária",
-    "o_que_e": "A Lei Complementar (LC) nº 227/2026 regulamenta a reforma tributária e ajusta a cobrança de tributos municipais e estaduais. Na prática, a norma padroniza procedimentos administrativos e altera o cálculo de valores cobrados sobre doações, heranças e transferências imobiliárias.",
-    "discussao": "Municípios sustentam que a legislação superou entendimentos do Superior Tribunal de Justiça (STJ) sobre a tributação de imóveis, ponto em que tribunais divergem. Também são discutidos os impactos no aumento de impostos sobre quotas de empresas e regras para plataformas digitais.",
-    "recente": "A legislação determina que plataformas de hospedagem"
+    "o_que_e": "A Lei Complementar (LC) nº 227/2026 regulamenta rotinas do Imposto sobre Bens e Serviços (IBS) e altera a apuração de tributos sobre patrimônio. Na prática, a norma padroniza a cobrança de débitos por cidades, modifica o cálculo de impostos imobiliários e obriga serviços digitais a repassar dados de usuários ao fisco.",
+    "discussao": "Municípios e contribuintes divergem sobre a base de cálculo do Imposto sobre a Transmissão de Bens Imóveis (ITBI) em face de teses do Superior Tribunal de Justiça (STJ). Além disso, especialistas e empresas discutem os custos em doações empresariais e os limites da atuação fiscalizatória sobre plataformas.",
+    "recente": "As plataformas digitais informam operações ao fisco e só respondem conjuntamente com anfitriões em duas hipóteses legais. Ao mesmo tempo, a mudança na avaliação"
    }
   },
   {
@@ -54498,6 +54873,7 @@
     "964cd810e7",
     "a2e2d94b95",
     "9992fbee47",
+    "a9395589a8",
     "e3041fcaae",
     "0c07d94412",
     "dff03aafda",
@@ -54608,6 +54984,7 @@
     "791d84a217",
     "1f8730a355",
     "077cbeb880",
+    "9d439b1d84",
     "0d322f4c54",
     "63d7024dc0",
     "8032c0adcd",
@@ -54646,6 +55023,7 @@
     "9214e47e4c",
     "40e8d165e8",
     "1076287199",
+    "dc2b8e75fc",
     "e604f349f7",
     "ea5312c6dd",
     "42113dc44f",
@@ -54705,6 +55083,7 @@
     "f81c907d8e",
     "06384fc577",
     "898498068d",
+    "444db5a9a6",
     "71a1cb7f99",
     "0502f6b0b0",
     "19fac63683",
@@ -54822,6 +55201,7 @@
     "f5057456a9",
     "7bad1dd89a",
     "fd4c66f2a9",
+    "54a9c9e98a",
     "cf12b2ca13"
    ],
    "n_artigos": 2
@@ -54854,6 +55234,32 @@
    "n_artigos": 1
   },
   {
+   "chave": "pl 1087",
+   "rotulo": "PL 1.087/2025",
+   "pautas": [
+    "78a926d8b5",
+    "50060b9bc0",
+    "c66f52a41a",
+    "13db5d6f1c",
+    "e95bb38cb7",
+    "073d54a0fd",
+    "7b20caa0f8",
+    "3cff9a0239",
+    "0cc2e67a61",
+    "eaa9f1f653",
+    "2e898c2a1f",
+    "4bcbd33b68",
+    "01fc5a24bd",
+    "42d0f7f0e2",
+    "720ccf2782",
+    "75bff6d900",
+    "9d7a1c94c8",
+    "ff21926af4",
+    "6e8a75ffe3"
+   ],
+   "n_artigos": 2
+  },
+  {
    "chave": "lei 12973",
    "rotulo": "Lei 12.973/2014",
    "pautas": [
@@ -54877,31 +55283,6 @@
     "14dc541709"
    ],
    "n_artigos": 29
-  },
-  {
-   "chave": "pl 1087",
-   "rotulo": "PL 1.087/2025",
-   "pautas": [
-    "78a926d8b5",
-    "50060b9bc0",
-    "c66f52a41a",
-    "13db5d6f1c",
-    "e95bb38cb7",
-    "7b20caa0f8",
-    "3cff9a0239",
-    "0cc2e67a61",
-    "eaa9f1f653",
-    "2e898c2a1f",
-    "4bcbd33b68",
-    "01fc5a24bd",
-    "42d0f7f0e2",
-    "720ccf2782",
-    "75bff6d900",
-    "9d7a1c94c8",
-    "ff21926af4",
-    "6e8a75ffe3"
-   ],
-   "n_artigos": 2
   },
   {
    "chave": "lei 9430",
@@ -55871,6 +56252,18 @@
    "n_artigos": 3
   },
   {
+   "chave": "lc 87",
+   "rotulo": "LC 87/1996",
+   "pautas": [
+    "36f7f0ad49",
+    "db3c658039",
+    "1835bcad28",
+    "577de530c2",
+    "972c9b6d43"
+   ],
+   "n_artigos": 9
+  },
+  {
    "chave": "pl 2384",
    "rotulo": "PL 2.384/2023",
    "pautas": [
@@ -55915,6 +56308,18 @@
     "c96709a2ca",
     "b04b48ed34",
     "f7f32fe49d"
+   ],
+   "n_artigos": 0
+  },
+  {
+   "chave": "tema 1293",
+   "rotulo": "Tema 1.293",
+   "pautas": [
+    "a148195413",
+    "c326004c02",
+    "66bff7e49b",
+    "210f0b066e",
+    "766a515895"
    ],
    "n_artigos": 0
   },
@@ -56034,17 +56439,6 @@
    "n_artigos": 1
   },
   {
-   "chave": "lc 87",
-   "rotulo": "LC 87/1996",
-   "pautas": [
-    "36f7f0ad49",
-    "db3c658039",
-    "1835bcad28",
-    "577de530c2"
-   ],
-   "n_artigos": 9
-  },
-  {
    "chave": "lei 9532",
    "rotulo": "Lei 9.532/1997",
    "pautas": [
@@ -56109,6 +56503,17 @@
     "3efc8c7fc4"
    ],
    "n_artigos": 0
+  },
+  {
+   "chave": "lei 14112",
+   "rotulo": "Lei 14.112/2020",
+   "pautas": [
+    "a64399ac12",
+    "bd90a75661",
+    "1a25708d41",
+    "0d23fb9574"
+   ],
+   "n_artigos": 1
   },
   {
    "chave": "tema 1226",
@@ -56206,17 +56611,6 @@
     "e63d1579d3",
     "d9aeee7286",
     "b9fd7b17eb"
-   ],
-   "n_artigos": 0
-  },
-  {
-   "chave": "tema 1293",
-   "rotulo": "Tema 1.293",
-   "pautas": [
-    "a148195413",
-    "66bff7e49b",
-    "210f0b066e",
-    "766a515895"
    ],
    "n_artigos": 0
   },
@@ -56413,16 +56807,6 @@
    "n_artigos": 1
   },
   {
-   "chave": "lei 14112",
-   "rotulo": "Lei 14.112/2020",
-   "pautas": [
-    "a64399ac12",
-    "bd90a75661",
-    "1a25708d41"
-   ],
-   "n_artigos": 1
-  },
-  {
    "chave": "tema 1224",
    "rotulo": "Tema 1.224",
    "pautas": [
@@ -56503,6 +56887,16 @@
    "n_artigos": 0
   },
   {
+   "chave": "lei 9779",
+   "rotulo": "Lei 9.779/1999",
+   "pautas": [
+    "42dddf51a8",
+    "e2245a6cdf",
+    "74bb779e23"
+   ],
+   "n_artigos": 3
+  },
+  {
    "chave": "tema 1391",
    "rotulo": "Tema 1.391",
    "pautas": [
@@ -56566,7 +56960,13 @@
     "fe61c930bc",
     "301d84be08"
    ],
-   "n_artigos": 0
+   "n_artigos": 0,
+   "ficha": {
+    "nome": "Cobrança de tributo sobre tributo",
+    "o_que_e": "O Projeto de Lei Complementar (PLP) nº 16/2025 retira novos tributos da base de cálculo de outros impostos durante o período de transição da reforma tributária. A proposta busca a neutralidade fiscal e previne a tributação em cascata. Na prática, a regra impede que o cidadão pague imposto sobre imposto.",
+    "discussao": "Pernambuco defende que o Imposto sobre Bens e Serviços (IBS) e a Contribuição sobre Bens e Serviços (CBS) entrem no cálculo do Imposto sobre Circulação de Mercadorias e Serviços (ICMS). Especialistas apontam risco de judicialização caso o Congresso não avance com a proposta.",
+    "recente": "Uma comissão da Câmara debate a exclusão do IBS e da CBS da base de cálculo do ICMS."
+   }
   },
   {
    "chave": "pec 66",
@@ -56716,7 +57116,13 @@
     "3eb5fb02ef",
     "a6a9282aa3"
    ],
-   "n_artigos": 0
+   "n_artigos": 0,
+   "ficha": {
+    "nome": "Alíquotas do Imposto Seletivo",
+    "o_que_e": "A Medida Provisória (MP) nº 1.399/2026 regulamenta as alíquotas do Imposto Seletivo (IS), apelidado de imposto do pecado. Na prática, a regra define a cobrança que incidirá sobre itens como bebidas, cigarros e veículos.",
+    "discussao": "A disputa gira em torno da inconstitucionalidade de conceder competência ao Poder Executivo para reduzir alíquotas. Também se questiona a opção de usar a tributação de produtos industrializados como referência para preservar a carga fiscal.",
+    "recente": "O Congresso analisará a medida provisória que complementa"
+   }
   },
   {
    "chave": "decreto 11322",
@@ -57268,6 +57674,15 @@
    "n_artigos": 0
   },
   {
+   "chave": "tema 1247",
+   "rotulo": "Tema 1.247",
+   "pautas": [
+    "96d82e7164",
+    "e2245a6cdf"
+   ],
+   "n_artigos": 0
+  },
+  {
    "chave": "lei 13105",
    "rotulo": "Lei 13.105/2015",
    "pautas": [
@@ -57428,15 +57843,6 @@
     "342d340588"
    ],
    "n_artigos": 2
-  },
-  {
-   "chave": "lei 9779",
-   "rotulo": "Lei 9.779/1999",
-   "pautas": [
-    "42dddf51a8",
-    "74bb779e23"
-   ],
-   "n_artigos": 3
   },
   {
    "chave": "tema 372",
@@ -57917,7 +58323,10 @@
     "01e120cddb",
     "1d0f980a51",
     "779ba4083a",
+    "919c2ddc9c",
+    "99a3a5b436",
     "af03bf719d",
+    "972c9b6d43",
     "6f36f6a90b",
     "db194b4b67",
     "7cbd2d34b8",
@@ -58202,6 +58611,7 @@
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
+    "871454863e",
     "48b16fd099",
     "3e4c0cfc33",
     "bc1461a292",
@@ -58404,6 +58814,7 @@
     "1a0946847e",
     "7b0f7cd0cf",
     "c34f9fc0ca",
+    "9441affaef",
     "254b5dfe7b",
     "348cf33f62",
     "ac39d336d1",
@@ -58481,9 +58892,9 @@
     "a5818bb5dc",
     "fb41e0953b",
     "51a12de3fd",
-    "d6f4f50894",
     "e7d2c964cc",
-    "71a5979372",
+    "d74f47cfe5",
+    "afeebd7205",
     "c4c9e8ece6",
     "b0882de34f",
     "d08672ab85",
@@ -58511,6 +58922,7 @@
     "091baf059e",
     "38b6eddd51",
     "7ec93c9aec",
+    "ea809a9daa",
     "9a2b4d9f5e",
     "090e51c997",
     "a269f9a090",
@@ -58783,6 +59195,7 @@
     "dff03aafda",
     "0c07d94412",
     "e3041fcaae",
+    "a9395589a8",
     "9992fbee47",
     "964cd810e7",
     "a2e2d94b95",
@@ -58879,6 +59292,7 @@
     "8032c0adcd",
     "63d7024dc0",
     "0d322f4c54",
+    "9d439b1d84",
     "077cbeb880",
     "1f8730a355",
     "791d84a217",
@@ -58933,6 +59347,7 @@
     "42113dc44f",
     "ea5312c6dd",
     "e604f349f7",
+    "dc2b8e75fc",
     "1076287199",
     "40e8d165e8",
     "9214e47e4c",
@@ -58963,6 +59378,7 @@
     "19fac63683",
     "0502f6b0b0",
     "71a1cb7f99",
+    "444db5a9a6",
     "898498068d",
     "06384fc577",
     "f81c907d8e",
@@ -59030,6 +59446,45 @@
     "4815104d03"
    ]
   },
+  "lei 14689": {
+   "chave": "lei 14689",
+   "rotulo": "Lei 14.689/2023",
+   "sigla": "Lei",
+   "tipo": "Lei",
+   "nome": "Lei nº 14.689/2023",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14689.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "cf12b2ca13",
+    "54a9c9e98a",
+    "fd4c66f2a9",
+    "7bad1dd89a",
+    "f5057456a9",
+    "c2044d1ba4",
+    "333b8925cf",
+    "5fdcee9544",
+    "a74a8b5b62",
+    "6363d829ad",
+    "b9fcbff60d",
+    "b805c93636",
+    "05f9fdee4b",
+    "9b8940c2f8",
+    "8c4add940c",
+    "a079d71485",
+    "40fdd2f259",
+    "50639a9d6c",
+    "c650bee694",
+    "e69c9ca972",
+    "b8070e4bdf",
+    "39e626d350",
+    "772ae24b86",
+    "58ec89614d",
+    "ec32971aab"
+   ]
+  },
   "tema 69": {
    "chave": "tema 69",
    "rotulo": "Tema 69",
@@ -59067,44 +59522,6 @@
     "4fcfb92085",
     "3a74019bb9",
     "59c517bb6e"
-   ]
-  },
-  "lei 14689": {
-   "chave": "lei 14689",
-   "rotulo": "Lei 14.689/2023",
-   "sigla": "Lei",
-   "tipo": "Lei",
-   "nome": "Lei nº 14.689/2023",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14689.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "cf12b2ca13",
-    "fd4c66f2a9",
-    "7bad1dd89a",
-    "f5057456a9",
-    "c2044d1ba4",
-    "333b8925cf",
-    "5fdcee9544",
-    "a74a8b5b62",
-    "6363d829ad",
-    "b9fcbff60d",
-    "b805c93636",
-    "05f9fdee4b",
-    "9b8940c2f8",
-    "8c4add940c",
-    "a079d71485",
-    "40fdd2f259",
-    "50639a9d6c",
-    "c650bee694",
-    "e69c9ca972",
-    "b8070e4bdf",
-    "39e626d350",
-    "772ae24b86",
-    "58ec89614d",
-    "ec32971aab"
    ]
   },
   "tema 1182": {
@@ -59166,6 +59583,7 @@
     "0cc2e67a61",
     "3cff9a0239",
     "7b20caa0f8",
+    "073d54a0fd",
     "e95bb38cb7",
     "13db5d6f1c",
     "c66f52a41a",
@@ -60669,6 +61087,44 @@
     "81cc760504"
    ]
   },
+  "lc 87": {
+   "chave": "lc 87",
+   "rotulo": "LC 87/1996",
+   "sigla": "LC",
+   "tipo": "Lei Complementar",
+   "nome": "Lei Complementar nº 87/1996",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp87.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "972c9b6d43",
+    "577de530c2",
+    "1835bcad28",
+    "db3c658039",
+    "36f7f0ad49"
+   ]
+  },
+  "tema 1293": {
+   "chave": "tema 1293",
+   "rotulo": "Tema 1.293",
+   "sigla": "Tema",
+   "tipo": "Tema repetitivo (STJ)",
+   "nome": "Tema 1.293 dos Recursos Repetitivos do STJ",
+   "data": "",
+   "ementa": "",
+   "link": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1293&cod_tema_final=1293",
+   "fonte_link": "STJ",
+   "tipo_link": "direto",
+   "pautas": [
+    "766a515895",
+    "210f0b066e",
+    "66bff7e49b",
+    "c326004c02",
+    "a148195413"
+   ]
+  },
   "lei 406": {
    "chave": "lei 406",
    "rotulo": "Lei 406/1968",
@@ -60871,6 +61327,24 @@
     "905f50a6d6"
    ]
   },
+  "lei 14112": {
+   "chave": "lei 14112",
+   "rotulo": "Lei 14.112/2020",
+   "sigla": "Lei",
+   "tipo": "Lei",
+   "nome": "Lei nº 14.112/2020",
+   "data": "",
+   "ementa": "Altera as Leis n os 11.101, de 9 de fevereiro de 2005,",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l14112.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "0d23fb9574",
+    "1a25708d41",
+    "bd90a75661",
+    "a64399ac12"
+   ]
+  },
   "lei 14395": {
    "chave": "lei 14395",
    "rotulo": "Lei 14.395/2022",
@@ -60905,24 +61379,6 @@
     "bd0d8ca9d8",
     "1d86de92b5",
     "ee10eeb917"
-   ]
-  },
-  "tema 1293": {
-   "chave": "tema 1293",
-   "rotulo": "Tema 1.293",
-   "sigla": "Tema",
-   "tipo": "Tema repetitivo (STJ)",
-   "nome": "Tema 1.293 dos Recursos Repetitivos do STJ",
-   "data": "",
-   "ementa": "",
-   "link": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1293&cod_tema_final=1293",
-   "fonte_link": "STJ",
-   "tipo_link": "direto",
-   "pautas": [
-    "766a515895",
-    "210f0b066e",
-    "66bff7e49b",
-    "a148195413"
    ]
   },
   "tema 677": {
@@ -60995,24 +61451,6 @@
     "6244b0dcac",
     "5b475dbff3",
     "e15c16d7f4"
-   ]
-  },
-  "lc 87": {
-   "chave": "lc 87",
-   "rotulo": "LC 87/1996",
-   "sigla": "LC",
-   "tipo": "Lei Complementar",
-   "nome": "Lei Complementar nº 87/1996",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp87.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "577de530c2",
-    "1835bcad28",
-    "db3c658039",
-    "36f7f0ad49"
    ]
   },
   "eresp 1517492": {
@@ -61687,6 +62125,23 @@
     "6c63f6ceac"
    ]
   },
+  "lei 9779": {
+   "chave": "lei 9779",
+   "rotulo": "Lei 9.779/1999",
+   "sigla": "Lei",
+   "tipo": "Lei",
+   "nome": "Lei nº 9.779/1999",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/leis/l9779.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "74bb779e23",
+    "e2245a6cdf",
+    "42dddf51a8"
+   ]
+  },
   "tema 1224": {
    "chave": "tema 1224",
    "rotulo": "Tema 1.224",
@@ -61855,23 +62310,6 @@
     "bb0c2207c0",
     "f4e4300fb9",
     "4b32481352"
-   ]
-  },
-  "lei 14112": {
-   "chave": "lei 14112",
-   "rotulo": "Lei 14.112/2020",
-   "sigla": "Lei",
-   "tipo": "Lei",
-   "nome": "Lei nº 14.112/2020",
-   "data": "",
-   "ementa": "Altera as Leis n os 11.101, de 9 de fevereiro de 2005,",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l14112.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "1a25708d41",
-    "bd90a75661",
-    "a64399ac12"
    ]
   },
   "lei 14932": {
@@ -62891,22 +63329,6 @@
     "f583d0036d"
    ]
   },
-  "lei 9779": {
-   "chave": "lei 9779",
-   "rotulo": "Lei 9.779/1999",
-   "sigla": "Lei",
-   "tipo": "Lei",
-   "nome": "Lei nº 9.779/1999",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/leis/l9779.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "74bb779e23",
-    "42dddf51a8"
-   ]
-  },
   "lei 4504": {
    "chave": "lei 4504",
    "rotulo": "Lei 4.504/1964",
@@ -63065,6 +63487,22 @@
    "pautas": [
     "8767953423",
     "99110be684"
+   ]
+  },
+  "tema 1247": {
+   "chave": "tema 1247",
+   "rotulo": "Tema 1.247",
+   "sigla": "Tema",
+   "tipo": "Tema repetitivo (STJ)",
+   "nome": "Tema 1.247 dos Recursos Repetitivos do STJ",
+   "data": "",
+   "ementa": "",
+   "link": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1247&cod_tema_final=1247",
+   "fonte_link": "STJ",
+   "tipo_link": "direto",
+   "pautas": [
+    "e2245a6cdf",
+    "96d82e7164"
    ]
   },
   "tema 1153": {
@@ -65578,6 +66016,21 @@
     "1e902c27bc"
    ]
   },
+  "pl 2881": {
+   "chave": "pl 2881",
+   "rotulo": "PL 2.881/2024",
+   "sigla": "PL",
+   "tipo": "Projeto de Lei",
+   "nome": "Projeto de Lei nº 2.881/2024",
+   "data": "",
+   "ementa": "Altera a Lei nº 8.171, de 17 de janeiro de 1991, e dá outras providências.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2449119",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "direto",
+   "pautas": [
+    "919c2ddc9c"
+   ]
+  },
   "portaria 6": {
    "chave": "portaria 6",
    "rotulo": "Portaria 6/2026",
@@ -66824,6 +67277,21 @@
    "tipo_link": "direto",
    "pautas": [
     "1d84b60b33"
+   ]
+  },
+  "plp 116": {
+   "chave": "plp 116",
+   "rotulo": "PLP 116",
+   "sigla": "PLP",
+   "tipo": "Projeto de Lei Complementar",
+   "nome": "Projeto de Lei Complementar nº 116",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PLP+116",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "busca",
+   "pautas": [
+    "fc49dd6778"
    ]
   },
   "lc 188": {
@@ -68432,21 +68900,6 @@
    "tipo_link": "busca",
    "pautas": [
     "5fa1f31988"
-   ]
-  },
-  "tema 1247": {
-   "chave": "tema 1247",
-   "rotulo": "Tema 1.247",
-   "sigla": "Tema",
-   "tipo": "Tema repetitivo (STJ)",
-   "nome": "Tema 1.247 dos Recursos Repetitivos do STJ",
-   "data": "",
-   "ementa": "",
-   "link": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1247&cod_tema_final=1247",
-   "fonte_link": "STJ",
-   "tipo_link": "direto",
-   "pautas": [
-    "96d82e7164"
    ]
   },
   "lei 1963": {
@@ -70082,7 +70535,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PEC+46",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "e6fa1d415a"
    ]
@@ -70769,10 +71222,10 @@
    "tipo": "Projeto de Lei Complementar",
    "nome": "Projeto de Lei Complementar nº 17/2022",
    "data": "",
-   "ementa": "",
-   "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PLP+17%2F2022",
+   "ementa": "Estabelece normas gerais relativas a direitos, garantias e deveres do contribuinte, principalmente quanto a sua interação perante a Fazenda Pública e dispõe sobre critérios para a responsabilidade tributária.  NOVA EMENTA: Institui o Código de Defesa do Contribuinte; e altera as Leis nºs 6.830, de 22 de setembro de 1980 (Lei de Execução Fiscal), 8.137, de 27 de dezembro de 1990, 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), 9.703, de 17 de novembro de 1998, 9.868, de 10 de novembro de 1999, 10.833, de 29 de dezembro de 2003, 13.988, de 14 de abril de 2020, 11.457, de 16 de março de 2007, 12.016, de 7 de agosto de 2009, e 13.105, de 16 de março de 2015 (Código de Processo Civil), a Lei Complementar nº 151, de 5 de agosto de 2015, o Decreto nº 70.235, de 6 de março de 1972, e o Decreto-Lei nº 1.455, de 7 de abril de 1976; e revoga dispositivos das Leis nºs 9.249, de 26 de dezembro de 1995, 9.430, de 27 de dezembro de 1996, 10.684, de 30 de maio de 2003, e 13.140, de 26 de junho de 2015, e dos Decretos-Leis nºs 2.848, de 7 de dezembro de 1940 (Código Penal), 157, de 10 de fevereiro de 1967, 1.025, de 21 de outubro de 1969, e 1.569, de 8 de agosto de 1977.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2317563",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "34aaed0e6b"
    ]
