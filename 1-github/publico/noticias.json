@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-18T05:10:55.123706+00:00",
+ "gerado_em": "2026-12-18T06:59:58.288908+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -388,7 +388,7 @@
      "data": "2026-12-17T15:36:00-03:00"
     }
    ],
-   "resumo_ia": "A Comissão Mista de Orçamento (CMO) aprovou a proposta do Orçamento de 2027, com despesas de 7,5 trilhões de reais e salário-mínimo de 1.741 reais, enviando o texto para votação no Plenário do Congresso Nacional. O projeto prevê receitas superiores às despesas em 108,5 bilhões de reais, superando a meta fiscal. Na prática, a medida estabelece os limites de gastos do governo e o piso de pagamento dos trabalhadores."
+   "resumo_ia": "O Congresso Nacional aprovou o projeto da Lei Orçamentária Anual, a LOA 2027, que prevê despesas totais de R$ 7,5 trilhões e um salário-mínimo de R$ 1.741. Na prática, a medida define como o dinheiro público será arrecadado e gasto pelo governo no ano de 2027. O texto aprovado estima que as receitas arrecadadas fiquem R$ 108,5 bilhões acima das despesas, superando a meta fiscal estabelecida de R$ 73,2 bilhões positivos."
   },
   {
    "id": "357090f536",
@@ -24298,6 +24298,66 @@
    ]
   },
   {
+   "id": "236d099325",
+   "tipo": "artigo",
+   "titulo": "Indenização em contratos de locação e a receita tributável",
+   "resumo": "A recente Solução de Consulta Cosit 61/26 reacendeu discussão para empresas que exploram a atividade de locação de imóveis próprios: Valores pagos pelo locatário à locadora, por ocasião da rescisão contratual, em razão da não devolução do imóvel no estado originalmente recebido, devem ser tratados como recomposição…",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [
+    "Solução de Consulta 61/2026"
+   ],
+   "chaves": [
+    "solução de consulta 61"
+   ],
+   "data": "2026-05-07T17:34:35-03:00",
+   "atualizada": "2026-05-07T17:34:35-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC455095AT1AP11.jpg?v=20260507164855",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Indenização em contratos de locação e a receita tributável",
+     "url": "https://www.migalhas.com.br/depeso/455095/indenizacao-em-contratos-de-locacao-e-a-receita-tributavel",
+     "data": "2026-05-07T17:34:35-03:00"
+    }
+   ]
+  },
+  {
+   "id": "2640a660fc",
+   "tipo": "artigo",
+   "titulo": "Como será feita a fiscalização do IBS?",
+   "resumo": "Por Janssen Murayama. A LC 227/26 busca tornar a fiscalização do IBS mais cooperativa, eficiente e segura para contribuintes e entes federativos.",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [
+    "LC 227/2026"
+   ],
+   "chaves": [
+    "lc 227"
+   ],
+   "data": "2026-05-07T16:25:51-03:00",
+   "atualizada": "2026-05-07T16:25:51-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC455440AT1AP11.jpg?v=20260507151545",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Como será feita a fiscalização do IBS?",
+     "url": "https://www.migalhas.com.br/depeso/455440/como-sera-feita-a-fiscalizacao-do-ibs",
+     "data": "2026-05-07T16:25:51-03:00"
+    }
+   ]
+  },
+  {
    "id": "f73de18837",
    "tipo": "noticia",
    "titulo": "Sobre o regulamento do IBS e o ressarcimento na reforma tributária",
@@ -24375,6 +24435,68 @@
      "titulo": "Julgamento no STJ sobre Sistema S pode ter impacto de R$ 94 bilhões para empresas",
      "url": "https://conjur.com.br/2026-mai-06/julgamento-no-stj-sobre-sistema-s-pode-impactar-setor-produtivo-em-r-94-bilhoes/",
      "data": "2026-05-06T15:41:42+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a5818bb5dc",
+   "tipo": "artigo",
+   "titulo": "LC 224/25 e PIS/Cofins: Efeitos nas obrigações e ajuste de preços",
+   "resumo": "A lei complementar 224/25 instituiu um mecanismo de redução gradual dos benefícios fiscais, alcançando, entre outros, as operações sujeitas à alíquota zero e à isenção de PIS e Cofins.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "LC 224/2025"
+   ],
+   "chaves": [
+    "lc 224"
+   ],
+   "data": "2026-05-06T15:10:07-03:00",
+   "atualizada": "2026-05-06T15:10:07-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC455332AT1AP11.jpg?v=20260506151009",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "LC 224/25 e PIS/Cofins: Efeitos nas obrigações e ajuste de preços",
+     "url": "https://www.migalhas.com.br/depeso/455332/lc-224-25-e-pis-cofins-efeitos-nas-obrigacoes-e-ajuste-de-precos",
+     "data": "2026-05-06T15:10:07-03:00"
+    }
+   ]
+  },
+  {
+   "id": "d11fc34503",
+   "tipo": "artigo",
+   "titulo": "Reforma tributária: De projeto a sistema operacional",
+   "resumo": "Por Saulo Vinícius de Alcântara, Júlia Carolina Delfini. A reforma tributária entrou em nova fase: LC 227/26 e decreto 12.955/26 transformam o IVA Dual em rotina fiscal, tecnológica e operacional.",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [
+    "Decreto 12.955/2026",
+    "LC 227/2026"
+   ],
+   "chaves": [
+    "decreto 12955",
+    "lc 227"
+   ],
+   "data": "2026-05-05T17:18:25-03:00",
+   "atualizada": "2026-05-05T17:18:25-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC455212AT1AP11.jpg?v=20260505150447",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Reforma tributária: De projeto a sistema operacional",
+     "url": "https://www.migalhas.com.br/depeso/455212/reforma-tributaria-de-projeto-a-sistema-operacional",
+     "data": "2026-05-05T17:18:25-03:00"
     }
    ]
   },
@@ -24473,6 +24595,66 @@
    ]
   },
   {
+   "id": "3b4c5537c7",
+   "tipo": "artigo",
+   "titulo": "Penalidades do IBS e da CBS: Pontos críticos, teses e impactos",
+   "resumo": "Por Sandra Stocco de Siqueira. LC 227/26 amplia hipóteses de multa, introduz o “tributo de referência” e eleva o risco econômico e contencioso para empresas.",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [
+    "LC 227/2026"
+   ],
+   "chaves": [
+    "lc 227"
+   ],
+   "data": "2026-04-30T16:20:00-03:00",
+   "atualizada": "2026-04-30T16:20:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC454985AT1AP11.jpg?v=20260430160143",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Penalidades do IBS e da CBS: Pontos críticos, teses e impactos",
+     "url": "https://www.migalhas.com.br/depeso/454985/penalidades-do-ibs-e-da-cbs-pontos-criticos-teses-e-impactos",
+     "data": "2026-04-30T16:20:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "12095e3c39",
+   "tipo": "artigo",
+   "titulo": "STF: Como o Tema 1.217 redefine a cobrança de créditos tributários",
+   "resumo": "Por Lucas Raposo, Matheus Melo. Decisão restringe encargos municipais à Selic e reduz excessos na cobrança de tributos ao impor critérios de proporcionalidade e previsibilidade.",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "Tema 1.217"
+   ],
+   "chaves": [
+    "tema 1217"
+   ],
+   "data": "2026-04-30T16:15:00-03:00",
+   "atualizada": "2026-04-30T16:15:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC454983AT1AP11.jpg?v=20260430160000",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "STF: Como o Tema 1.217 redefine a cobrança de créditos tributários",
+     "url": "https://www.migalhas.com.br/depeso/454983/stf-como-o-tema-1-217-redefine-a-cobranca-de-creditos-tributarios",
+     "data": "2026-04-30T16:15:00-03:00"
+    }
+   ]
+  },
+  {
    "id": "dafe1901e4",
    "tipo": "noticia",
    "titulo": "STJ não esgota questões sobre uso de seguro garantia em execução fiscal",
@@ -24523,6 +24705,36 @@
      "titulo": "STJ deve preservar a modulação de efeitos do Tema 1.079",
      "url": "https://conjur.com.br/2026-abr-29/stj-deve-preservar-a-modulacao-de-efeitos-do-tema-1-079-2/",
      "data": "2026-04-29T18:19:45+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bb82898f86",
+   "tipo": "artigo",
+   "titulo": "Devedor contumaz: defesa pode pesar contra o contribuinte fiscalmente",
+   "resumo": "Por Victor Tavares de Castro. A portaria conjunta RFB/PGFN/MF 6/26, ao regulamentar o devedor contumaz, manteve omissão.",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [
+    "Portaria Conjunta 6/2026"
+   ],
+   "chaves": [
+    "portaria conjunta 6"
+   ],
+   "data": "2026-04-29T14:55:03-03:00",
+   "atualizada": "2026-04-29T14:55:03-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC454941AT1AP11.jpg?v=20260430123223",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Devedor contumaz: defesa pode pesar contra o contribuinte fiscalmente",
+     "url": "https://www.migalhas.com.br/depeso/454941/devedor-contumaz-defesa-pode-pesar-contra-o-contribuinte-fiscalmente",
+     "data": "2026-04-29T14:55:03-03:00"
     }
    ]
   },
@@ -24591,6 +24803,36 @@
    ]
   },
   {
+   "id": "e3041fcaae",
+   "tipo": "artigo",
+   "titulo": "Contribuintes: Bom pagador e o devedor contumaz",
+   "resumo": "A LC 225, de 8 de janeiro de 2026 (Código de Defesa do Contribuinte) estabelece um novo modelo de relacionamento entre o Contribuinte e a Administração Tributária, priorizando a cooperação, segurança jurídica, trazendo uma nova qualificação de Contribuintes, baseada no histórico de conformidade e cooperação com a…",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "LC 225"
+   ],
+   "chaves": [
+    "lc 225"
+   ],
+   "data": "2026-04-24T08:57:58-03:00",
+   "atualizada": "2026-04-24T08:57:58-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC454323AT1AP11.jpg?v=20260424085305",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Contribuintes: Bom pagador e o devedor contumaz",
+     "url": "https://www.migalhas.com.br/depeso/454323/contribuintes-bom-pagador-e-o-devedor-contumaz",
+     "data": "2026-04-24T08:57:58-03:00"
+    }
+   ]
+  },
+  {
    "id": "9614343222",
    "tipo": "noticia",
    "titulo": "Créditos de IBS e CBS no setor elétrico e as saídas não destinadas ao consumo",
@@ -24643,6 +24885,40 @@
      "titulo": "Presidente do TRF-2 derruba liminar que suspendia imposto de exportação de petróleo",
      "url": "https://conjur.com.br/2026-abr-22/presidente-do-trf-2-derruba-liminar-que-suspendia-imposto-de-exportacao-de-petroleo/",
      "data": "2026-04-22T18:45:41+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1d0f980a51",
+   "tipo": "artigo",
+   "titulo": "Transição tributária e os cuidados estratégicos para o empresário",
+   "resumo": "A reforma tributária sobre o consumo deixou de ser uma promessa de simplificação futura para se tornar uma agenda concreta de reorganização empresarial no presente. Com a EC 132/23, a LC 214/25 e a LC 227/26, o Brasil iniciou a mais profunda remodelação de sua tributação sobre o consumo em décadas, substituindo…",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [
+    "EC 132/2023",
+    "LC 214/2025",
+    "LC 227/2026"
+   ],
+   "chaves": [
+    "ec 132",
+    "lc 214",
+    "lc 227"
+   ],
+   "data": "2026-04-22T15:27:11-03:00",
+   "atualizada": "2026-04-22T15:27:11-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC454188AT1AP11.jpg?v=20260422152938",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Transição tributária e os cuidados estratégicos para o empresário",
+     "url": "https://www.migalhas.com.br/depeso/454188/transicao-tributaria-e-os-cuidados-estrategicos-para-o-empresario",
+     "data": "2026-04-22T15:27:11-03:00"
     }
    ]
   },
@@ -26820,10 +27096,7 @@
    "data": "2026-02-19T10:00:59-03:00",
    "atualizada": "2026-02-19T10:00:59-03:00",
    "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2025/05/tributos-iof.jpg",
-    "fonte": "JOTA"
-   },
+   "imagem": null,
    "itens": [
     {
      "fonte": "JOTA",
@@ -29502,8 +29775,8 @@
    "atualizada": "2025-12-24T00:45:31+00:00",
    "n_fontes": 3,
    "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2024/08/distribuicao-de-lucros-e-dividendos.jpg",
-    "fonte": "JOTA"
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2025__SL__11__SL__05__SL__cropped_stkex1o2.oy0.jpg._PROC_CP75CCH31622400.jpg?v=20251223115132",
+    "fonte": "Migalhas"
    },
    "itens": [
     {
@@ -31440,6 +31713,36 @@
    ]
   },
   {
+   "id": "dbe6db2c12",
+   "tipo": "noticia",
+   "titulo": "Juiz afasta ISS da base de cálculo do PIS e da Cofins de empresa",
+   "resumo": "Por analogia ao Tema 69 do STF, o magistrado reconheceu que o ISS, por não compor a receita do contribuinte, não pode integrar a base de cálculo do PIS e da Cofins.",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "Tema 69"
+   ],
+   "chaves": [
+    "tema 69"
+   ],
+   "data": "2025-10-23T12:01:32-03:00",
+   "atualizada": "2025-10-23T12:01:32-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2025__SL__10__SL__23__SL__cropped_dk55mrrs.xq2.jpg._PROC_CP75CCH31622400.jpg?v=20251023124640",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Juiz afasta ISS da base de cálculo do PIS e da Cofins de empresa",
+     "url": "https://www.migalhas.com.br/quentes/442943/juiz-afasta-iss-da-base-de-calculo-do-pis-e-da-cofins-de-empresa",
+     "data": "2025-10-23T12:01:32-03:00"
+    }
+   ]
+  },
+  {
    "id": "2e898c2a1f",
    "tipo": "artigo",
    "titulo": "Tributação de dividendos Brasil–EUA após o PL nº 1.087/2025",
@@ -31698,10 +32001,7 @@
    "data": "2025-10-20T07:24:24-03:00",
    "atualizada": "2025-10-20T07:24:24-03:00",
    "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2024/08/distribuicao-de-lucros-e-dividendos.jpg",
-    "fonte": "JOTA"
-   },
+   "imagem": null,
    "itens": [
     {
      "fonte": "JOTA",
@@ -34124,6 +34424,36 @@
    ]
   },
   {
+   "id": "d9fa8f75d8",
+   "tipo": "noticia",
+   "titulo": "Câmara aprova PEC dos Precatórios com fase de transição fiscal até 2027",
+   "resumo": "A PEC 66/2023 limita o pagamento de precatórios; texto segue para o Senado e Alcolumbre avalia votação nesta semana",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [
+    "PEC 66/2023"
+   ],
+   "chaves": [
+    "pec 66"
+   ],
+   "data": "2025-07-16T07:25:26-03:00",
+   "atualizada": "2025-07-16T07:25:26-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2025/07/camara-dos-deputados-precatorios.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Câmara aprova PEC dos Precatórios com fase de transição fiscal até 2027",
+     "url": "https://www.jota.info/legislativo/camara-aprova-pec-dos-precatorios-com-fase-de-transicao-fiscal-ate-2027",
+     "data": "2025-07-16T07:25:26-03:00"
+    }
+   ]
+  },
+  {
    "id": "08c12bc1d1",
    "tipo": "noticia",
    "titulo": "Parceria agrícola versus arrendamento rural e riscos tributários",
@@ -34180,6 +34510,36 @@
    ]
   },
   {
+   "id": "4ab0a9c66a",
+   "tipo": "artigo",
+   "titulo": "O IVA e o Imposto Seletivo sobre o gás natural: problemas e sugestões",
+   "resumo": "Experiência da LC 192 com incidência do IVA sobre gás natural comprova eficácia do modelo",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [
+    "LC 192"
+   ],
+   "chaves": [
+    "lc 192"
+   ],
+   "data": "2025-07-07T05:00:18-03:00",
+   "atualizada": "2025-07-07T05:00:18-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2025/07/gas-natural.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "O IVA e o Imposto Seletivo sobre o gás natural: problemas e sugestões",
+     "url": "https://www.jota.info/opiniao-e-analise/colunas/coluna-da-abde/o-iva-e-o-imposto-seletivo-sobre-o-gas-natural-problemas-e-sugestoes",
+     "data": "2025-07-07T05:00:18-03:00"
+    }
+   ]
+  },
+  {
    "id": "fb1a128761",
    "tipo": "noticia",
    "titulo": "A inconstitucionalidade da tributação automática dos lucros",
@@ -34203,6 +34563,38 @@
      "titulo": "A inconstitucionalidade da tributação automática dos lucros",
      "url": "https://conjur.com.br/2025-jul-03/a-inconstitucionalidade-da-tributacao-automatica-dos-lucros/",
      "data": "2025-07-03T19:25:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e604f349f7",
+   "tipo": "noticia",
+   "titulo": "PLP 16/2025 busca neutralidade fiscal e prevenção dos perigos da tributação em cascata",
+   "resumo": "Projeto excluiu novos tributos da base de cálculo de ICMS, ISS e IPI durante transição; previsão foi incluída em emendas do PLP 108",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [
+    "PLP 108",
+    "PLP 16/2025"
+   ],
+   "chaves": [
+    "plp 108",
+    "plp 16"
+   ],
+   "data": "2025-07-03T12:44:48-03:00",
+   "atualizada": "2025-07-03T12:44:48-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2025/07/thumb-amazon-reforma-02-ilustracao-chris-moreira-jota.png",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "PLP 16/2025 busca neutralidade fiscal e prevenção dos perigos da tributação em cascata",
+     "url": "https://www.jota.info/coberturas-especiais/ambiente-negocios-oportunidades/plp-16-2025-busca-neutralidade-fiscal-e-prevencao-dos-perigos-da-tributacao-em-cascata",
+     "data": "2025-07-03T12:44:48-03:00"
     }
    ]
   },
@@ -34392,6 +34784,36 @@
      "titulo": "STJ deverá pacificar controvérsia sobre época da dedução de JCP",
      "url": "https://conjur.com.br/2025-jun-20/stj-devera-pacificar-controversia-sobre-epoca-da-deducao-de-jcp/",
      "data": "2025-06-20T22:16:27+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7b20caa0f8",
+   "tipo": "artigo",
+   "titulo": "Tributação justa ou retórica? Desafios do PL 1087 no IRPF",
+   "resumo": "PL 1087 propõe compensações fiscais, mas enfrenta críticas quanto à equidade e coerência tributária",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "PL 1.087"
+   ],
+   "chaves": [
+    "pl 1087"
+   ],
+   "data": "2025-06-20T05:30:35-03:00",
+   "atualizada": "2025-06-20T05:30:35-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2024/11/52722654292-1c0c8ab969-o-scaled.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Tributação justa ou retórica? Desafios do PL 1087 no IRPF",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/tributacao-justa-ou-retorica-desafios-do-pl-1087-no-irpf",
+     "data": "2025-06-20T05:30:35-03:00"
     }
    ]
   },
@@ -51367,6 +51789,33 @@
    ]
   },
   {
+   "id": "5525957005",
+   "tipo": "noticia",
+   "titulo": "Ulisses Pizzolatti: Administradora de consórcio e exportadora de café",
+   "resumo": "Em março deste ano, a Receita Federal publicou a Solução de Consulta Cosit nº 61/2023 [1], por meio da qual manifestou o entendimento de que as empresas administradoras de consórcios não têm direito ao desconto de créditos de PIS e Cofins sobre as comissões pagas a pessoas jurídicas que lhes prestam o serviço de…",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [
+    "Solução de Consulta 61/2023"
+   ],
+   "chaves": [
+    "solução de consulta 61"
+   ],
+   "data": "2023-04-17T22:38:00+00:00",
+   "atualizada": "2023-04-17T22:38:00+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Ulisses Pizzolatti: Administradora de consórcio e exportadora de café",
+     "url": "https://conjur.com.br/2023-abr-17/ulisses-pizzolatti-administradora-consorcio-exportadora-cafe/",
+     "data": "2023-04-17T22:38:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "bf8526e5ec",
    "tipo": "noticia",
    "titulo": "Barbosa e Mainardes: STJ pacificará entendimento sobre Tema 1.182",
@@ -53769,6 +54218,7 @@
     "51a12de3fd",
     "d6f4f50894",
     "fb41e0953b",
+    "a5818bb5dc",
     "5bf20bd352",
     "ce4c6ef35b",
     "05b968db09",
@@ -53838,8 +54288,12 @@
     "523c098525",
     "65cc6896d3",
     "ac4b13fd9d",
+    "1d0f980a51",
     "9614343222",
+    "3b4c5537c7",
+    "d11fc34503",
     "ad11aa4775",
+    "2640a660fc",
     "50bfb49645",
     "a38eb14315",
     "197d124896",
@@ -54044,6 +54498,7 @@
     "964cd810e7",
     "a2e2d94b95",
     "9992fbee47",
+    "e3041fcaae",
     "0c07d94412",
     "dff03aafda",
     "ba880c00e7",
@@ -54191,6 +54646,7 @@
     "9214e47e4c",
     "40e8d165e8",
     "1076287199",
+    "e604f349f7",
     "ea5312c6dd",
     "42113dc44f",
     "701a5559f8",
@@ -54325,6 +54781,7 @@
     "75eb79754c",
     "8c06a4c8db",
     "80977e8685",
+    "dbe6db2c12",
     "2f65538ace",
     "ff961bf7c1",
     "490b3b932a",
@@ -54420,6 +54877,31 @@
     "14dc541709"
    ],
    "n_artigos": 29
+  },
+  {
+   "chave": "pl 1087",
+   "rotulo": "PL 1.087/2025",
+   "pautas": [
+    "78a926d8b5",
+    "50060b9bc0",
+    "c66f52a41a",
+    "13db5d6f1c",
+    "e95bb38cb7",
+    "7b20caa0f8",
+    "3cff9a0239",
+    "0cc2e67a61",
+    "eaa9f1f653",
+    "2e898c2a1f",
+    "4bcbd33b68",
+    "01fc5a24bd",
+    "42d0f7f0e2",
+    "720ccf2782",
+    "75bff6d900",
+    "9d7a1c94c8",
+    "ff21926af4",
+    "6e8a75ffe3"
+   ],
+   "n_artigos": 2
   },
   {
    "chave": "lei 9430",
@@ -54522,30 +55004,6 @@
     "3e71ae81a6"
    ],
    "n_artigos": 3
-  },
-  {
-   "chave": "pl 1087",
-   "rotulo": "PL 1.087/2025",
-   "pautas": [
-    "78a926d8b5",
-    "50060b9bc0",
-    "c66f52a41a",
-    "13db5d6f1c",
-    "e95bb38cb7",
-    "3cff9a0239",
-    "0cc2e67a61",
-    "eaa9f1f653",
-    "2e898c2a1f",
-    "4bcbd33b68",
-    "01fc5a24bd",
-    "42d0f7f0e2",
-    "720ccf2782",
-    "75bff6d900",
-    "9d7a1c94c8",
-    "ff21926af4",
-    "6e8a75ffe3"
-   ],
-   "n_artigos": 2
   },
   {
    "chave": "lei 10522",
@@ -54856,6 +55314,23 @@
    "n_artigos": 0
   },
   {
+   "chave": "decreto 12955",
+   "rotulo": "Decreto 12.955/2026",
+   "pautas": [
+    "d11fc34503",
+    "f73de18837",
+    "87f5347e69",
+    "fb6b00fb90",
+    "d15b207e10",
+    "3901cc717a",
+    "bb2fddd064",
+    "0d96b30b4e",
+    "a7c07709f0",
+    "3e4c0cfc33"
+   ],
+   "n_artigos": 0
+  },
+  {
    "chave": "re 574706",
    "rotulo": "RE 574.706",
    "pautas": [
@@ -54982,22 +55457,6 @@
     "48dcc6d25f"
    ],
    "n_artigos": 1
-  },
-  {
-   "chave": "decreto 12955",
-   "rotulo": "Decreto 12.955/2026",
-   "pautas": [
-    "f73de18837",
-    "87f5347e69",
-    "fb6b00fb90",
-    "d15b207e10",
-    "3901cc717a",
-    "bb2fddd064",
-    "0d96b30b4e",
-    "a7c07709f0",
-    "3e4c0cfc33"
-   ],
-   "n_artigos": 0
   },
   {
    "chave": "tema 1113",
@@ -55472,6 +55931,18 @@
    "n_artigos": 0
   },
   {
+   "chave": "lc 192",
+   "rotulo": "LC 192/2022",
+   "pautas": [
+    "4ab0a9c66a",
+    "749456a622",
+    "87f5347e69",
+    "5fd510e10c",
+    "3d594cdd8a"
+   ],
+   "n_artigos": 0
+  },
+  {
    "chave": "mp 1340",
    "rotulo": "MP 1.340/2026",
    "pautas": [
@@ -55750,17 +56221,6 @@
    "n_artigos": 0
   },
   {
-   "chave": "lc 192",
-   "rotulo": "LC 192/2022",
-   "pautas": [
-    "749456a622",
-    "87f5347e69",
-    "5fd510e10c",
-    "3d594cdd8a"
-   ],
-   "n_artigos": 0
-  },
-  {
    "chave": "plp 128",
    "rotulo": "PLP 128/2025",
    "pautas": [
@@ -55819,6 +56279,16 @@
     "4b32481352",
     "f4e4300fb9",
     "bb0c2207c0"
+   ],
+   "n_artigos": 0
+  },
+  {
+   "chave": "tema 1217",
+   "rotulo": "Tema 1.217",
+   "pautas": [
+    "66a6079859",
+    "78fe448030",
+    "12095e3c39"
    ],
    "n_artigos": 0
   },
@@ -56089,6 +56559,26 @@
    "n_artigos": 0
   },
   {
+   "chave": "plp 16",
+   "rotulo": "PLP 16/2025",
+   "pautas": [
+    "e604f349f7",
+    "fe61c930bc",
+    "301d84be08"
+   ],
+   "n_artigos": 0
+  },
+  {
+   "chave": "pec 66",
+   "rotulo": "PEC 66/2023",
+   "pautas": [
+    "d9fa8f75d8",
+    "2b078675a0",
+    "43c8b8e141"
+   ],
+   "n_artigos": 0
+  },
+  {
    "chave": "tema 1273",
    "rotulo": "Tema 1.273",
    "pautas": [
@@ -56165,6 +56655,16 @@
     "02885238fc",
     "c5fd6c93c5",
     "ddee9ccf1b"
+   ],
+   "n_artigos": 0
+  },
+  {
+   "chave": "portaria conjunta 6",
+   "rotulo": "Portaria Conjunta 6/2026",
+   "pautas": [
+    "d099a867a3",
+    "964cd810e7",
+    "bb82898f86"
    ],
    "n_artigos": 0
   },
@@ -56291,15 +56791,6 @@
    "n_artigos": 0
   },
   {
-   "chave": "tema 1217",
-   "rotulo": "Tema 1.217",
-   "pautas": [
-    "66a6079859",
-    "78fe448030"
-   ],
-   "n_artigos": 0
-  },
-  {
    "chave": "adi 4905",
    "rotulo": "ADI 4.905",
    "pautas": [
@@ -56341,6 +56832,15 @@
    "pautas": [
     "9aee6ba7d9",
     "447fb51009"
+   ],
+   "n_artigos": 0
+  },
+  {
+   "chave": "solução de consulta 61",
+   "rotulo": "Solução de Consulta 61/2026",
+   "pautas": [
+    "5525957005",
+    "236d099325"
    ],
    "n_artigos": 0
   },
@@ -56975,15 +57475,6 @@
    "n_artigos": 0
   },
   {
-   "chave": "pec 66",
-   "rotulo": "PEC 66",
-   "pautas": [
-    "2b078675a0",
-    "43c8b8e141"
-   ],
-   "n_artigos": 0
-  },
-  {
    "chave": "tema 1266",
    "rotulo": "Tema 1.266",
    "pautas": [
@@ -57083,15 +57574,6 @@
    "n_artigos": 0
   },
   {
-   "chave": "plp 16",
-   "rotulo": "PLP 16/2025",
-   "pautas": [
-    "fe61c930bc",
-    "301d84be08"
-   ],
-   "n_artigos": 0
-  },
-  {
    "chave": "lei 15265",
    "rotulo": "Lei 15.265/2025",
    "pautas": [
@@ -57142,15 +57624,6 @@
    "pautas": [
     "c6260f97d8",
     "6a6c25614e"
-   ],
-   "n_artigos": 0
-  },
-  {
-   "chave": "portaria conjunta 6",
-   "rotulo": "Portaria Conjunta 6",
-   "pautas": [
-    "d099a867a3",
-    "964cd810e7"
    ],
    "n_artigos": 0
   },
@@ -57442,6 +57915,7 @@
     "bc4ecb08d4",
     "de66a44358",
     "01e120cddb",
+    "1d0f980a51",
     "779ba4083a",
     "af03bf719d",
     "6f36f6a90b",
@@ -57834,6 +58308,7 @@
     "bc4ecb08d4",
     "de66a44358",
     "9614343222",
+    "1d0f980a51",
     "6f36f6a90b",
     "7cbd2d34b8",
     "d7a0df516e",
@@ -58003,6 +58478,7 @@
     "05b968db09",
     "ce4c6ef35b",
     "5bf20bd352",
+    "a5818bb5dc",
     "fb41e0953b",
     "51a12de3fd",
     "d6f4f50894",
@@ -58098,8 +58574,12 @@
     "0fda21b07b",
     "a38eb14315",
     "50bfb49645",
+    "2640a660fc",
     "ad11aa4775",
+    "d11fc34503",
+    "3b4c5537c7",
     "9614343222",
+    "1d0f980a51",
     "ac4b13fd9d",
     "65cc6896d3",
     "523c098525",
@@ -58302,6 +58782,7 @@
     "ba880c00e7",
     "dff03aafda",
     "0c07d94412",
+    "e3041fcaae",
     "9992fbee47",
     "964cd810e7",
     "a2e2d94b95",
@@ -58451,6 +58932,7 @@
     "701a5559f8",
     "42113dc44f",
     "ea5312c6dd",
+    "e604f349f7",
     "1076287199",
     "40e8d165e8",
     "9214e47e4c",
@@ -58548,6 +59030,45 @@
     "4815104d03"
    ]
   },
+  "tema 69": {
+   "chave": "tema 69",
+   "rotulo": "Tema 69",
+   "sigla": "Tema",
+   "tipo": "Tema de repercussão geral (STF)",
+   "nome": "Tema 69 da Repercussão Geral do STF",
+   "data": "",
+   "ementa": "",
+   "link": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
+   "fonte_link": "STF",
+   "tipo_link": "busca",
+   "pautas": [
+    "fab79ae0fc",
+    "0fe4d2c4b5",
+    "490b3b932a",
+    "ff961bf7c1",
+    "2f65538ace",
+    "dbe6db2c12",
+    "80977e8685",
+    "8c06a4c8db",
+    "75eb79754c",
+    "f863281aec",
+    "4087a32c3c",
+    "97a923eecf",
+    "c2dad727ce",
+    "56c1022c8e",
+    "0a3de4ebf2",
+    "abcf2dae5a",
+    "990551f66c",
+    "1dc372999d",
+    "9c4e3b4000",
+    "fcfe28c119",
+    "6642f9580e",
+    "6ac1b34512",
+    "4fcfb92085",
+    "3a74019bb9",
+    "59c517bb6e"
+   ]
+  },
   "lei 14689": {
    "chave": "lei 14689",
    "rotulo": "Lei 14.689/2023",
@@ -58586,44 +59107,6 @@
     "ec32971aab"
    ]
   },
-  "tema 69": {
-   "chave": "tema 69",
-   "rotulo": "Tema 69",
-   "sigla": "Tema",
-   "tipo": "Tema de repercussão geral (STF)",
-   "nome": "Tema 69 da Repercussão Geral do STF",
-   "data": "",
-   "ementa": "",
-   "link": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
-   "fonte_link": "STF",
-   "tipo_link": "busca",
-   "pautas": [
-    "fab79ae0fc",
-    "0fe4d2c4b5",
-    "490b3b932a",
-    "ff961bf7c1",
-    "2f65538ace",
-    "80977e8685",
-    "8c06a4c8db",
-    "75eb79754c",
-    "f863281aec",
-    "4087a32c3c",
-    "97a923eecf",
-    "c2dad727ce",
-    "56c1022c8e",
-    "0a3de4ebf2",
-    "abcf2dae5a",
-    "990551f66c",
-    "1dc372999d",
-    "9c4e3b4000",
-    "fcfe28c119",
-    "6642f9580e",
-    "6ac1b34512",
-    "4fcfb92085",
-    "3a74019bb9",
-    "59c517bb6e"
-   ]
-  },
   "tema 1182": {
    "chave": "tema 1182",
    "rotulo": "Tema 1.182",
@@ -58656,6 +59139,38 @@
     "b86374e84b",
     "bf8526e5ec",
     "e371a515a8"
+   ]
+  },
+  "pl 1087": {
+   "chave": "pl 1087",
+   "rotulo": "PL 1.087/2025",
+   "sigla": "PL",
+   "tipo": "Projeto de Lei",
+   "nome": "Projeto de Lei nº 1.087/2025",
+   "data": "",
+   "ementa": "Altera a legislação do imposto sobre a renda para instituir a redução do imposto devido nas bases de cálculo mensal e anual e a tributação mínima para as pessoas físicas que auferem altas rendas, e dá outras providências.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2487436",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "direto",
+   "pautas": [
+    "6e8a75ffe3",
+    "ff21926af4",
+    "9d7a1c94c8",
+    "75bff6d900",
+    "720ccf2782",
+    "42d0f7f0e2",
+    "01fc5a24bd",
+    "4bcbd33b68",
+    "2e898c2a1f",
+    "eaa9f1f653",
+    "0cc2e67a61",
+    "3cff9a0239",
+    "7b20caa0f8",
+    "e95bb38cb7",
+    "13db5d6f1c",
+    "c66f52a41a",
+    "50060b9bc0",
+    "78a926d8b5"
    ]
   },
   "lei 12973": {
@@ -58719,37 +59234,6 @@
     "bcde1ee03f",
     "265115aaa4",
     "4ad7f02ec4"
-   ]
-  },
-  "pl 1087": {
-   "chave": "pl 1087",
-   "rotulo": "PL 1.087/2025",
-   "sigla": "PL",
-   "tipo": "Projeto de Lei",
-   "nome": "Projeto de Lei nº 1.087/2025",
-   "data": "",
-   "ementa": "Altera a legislação do imposto sobre a renda para instituir a redução do imposto devido nas bases de cálculo mensal e anual e a tributação mínima para as pessoas físicas que auferem altas rendas, e dá outras providências.",
-   "link": "https://www.camara.leg.br/propostas-legislativas/2487436",
-   "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
-   "pautas": [
-    "6e8a75ffe3",
-    "ff21926af4",
-    "9d7a1c94c8",
-    "75bff6d900",
-    "720ccf2782",
-    "42d0f7f0e2",
-    "01fc5a24bd",
-    "4bcbd33b68",
-    "2e898c2a1f",
-    "eaa9f1f653",
-    "0cc2e67a61",
-    "3cff9a0239",
-    "e95bb38cb7",
-    "13db5d6f1c",
-    "c66f52a41a",
-    "50060b9bc0",
-    "78a926d8b5"
    ]
   },
   "lei 9430": {
@@ -59140,6 +59624,30 @@
     "b17b13e4c5"
    ]
   },
+  "decreto 12955": {
+   "chave": "decreto 12955",
+   "rotulo": "Decreto 12.955/2026",
+   "sigla": "Decreto",
+   "tipo": "Decreto",
+   "nome": "Decreto nº 12.955/2026",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "3e4c0cfc33",
+    "a7c07709f0",
+    "0d96b30b4e",
+    "bb2fddd064",
+    "3901cc717a",
+    "d15b207e10",
+    "fb6b00fb90",
+    "87f5347e69",
+    "f73de18837",
+    "d11fc34503"
+   ]
+  },
   "lc 194": {
    "chave": "lc 194",
    "rotulo": "LC 194/2022",
@@ -59258,29 +59766,6 @@
     "282db02284",
     "f779561f8a",
     "5b475dbff3"
-   ]
-  },
-  "decreto 12955": {
-   "chave": "decreto 12955",
-   "rotulo": "Decreto 12.955/2026",
-   "sigla": "Decreto",
-   "tipo": "Decreto",
-   "nome": "Decreto nº 12.955/2026",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "3e4c0cfc33",
-    "a7c07709f0",
-    "0d96b30b4e",
-    "bb2fddd064",
-    "3901cc717a",
-    "d15b207e10",
-    "fb6b00fb90",
-    "87f5347e69",
-    "f73de18837"
    ]
   },
   "lc 208": {
@@ -60089,6 +60574,25 @@
     "fc23ca6c5d"
    ]
   },
+  "lc 192": {
+   "chave": "lc 192",
+   "rotulo": "LC 192/2022",
+   "sigla": "LC",
+   "tipo": "Lei Complementar",
+   "nome": "Lei Complementar nº 192/2022",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp192.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "3d594cdd8a",
+    "5fd510e10c",
+    "87f5347e69",
+    "749456a622",
+    "4ab0a9c66a"
+   ]
+  },
   "lei 9868": {
    "chave": "lei 9868",
    "rotulo": "Lei 9.868/1999",
@@ -60347,24 +60851,6 @@
     "55a7f19e50",
     "a48bfd2a1a",
     "137b009fef"
-   ]
-  },
-  "lc 192": {
-   "chave": "lc 192",
-   "rotulo": "LC 192/2022",
-   "sigla": "LC",
-   "tipo": "Lei Complementar",
-   "nome": "Lei Complementar nº 192/2022",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp192.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "3d594cdd8a",
-    "5fd510e10c",
-    "87f5347e69",
-    "749456a622"
    ]
   },
   "tema 825": {
@@ -60723,6 +61209,23 @@
     "a6a9282aa3",
     "3eb5fb02ef",
     "695f9269b8"
+   ]
+  },
+  "plp 16": {
+   "chave": "plp 16",
+   "rotulo": "PLP 16/2025",
+   "sigla": "PLP",
+   "tipo": "Projeto de Lei Complementar",
+   "nome": "Projeto de Lei Complementar nº 16/2025",
+   "data": "",
+   "ementa": "Altera a Lei Complementar nº 87, de 13 de setembro de 1996, e a Lei Complementar nº 214, de 16 de janeiro de 2025, para cumprimento do art. 149-B e para aplicação do princípio da neutralidade de que trata o § 1º do art. 156-A, ambos da Constituição Federal.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2483205",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "direto",
+   "pautas": [
+    "301d84be08",
+    "fe61c930bc",
+    "e604f349f7"
    ]
   },
   "adi 7943": {
@@ -61116,6 +61619,40 @@
     "e6e098afa2"
    ]
   },
+  "tema 1217": {
+   "chave": "tema 1217",
+   "rotulo": "Tema 1.217",
+   "sigla": "Tema",
+   "tipo": "Tema de repercussão geral (STF)",
+   "nome": "Tema 1.217 da Repercussão Geral do STF",
+   "data": "",
+   "ementa": "",
+   "link": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
+   "fonte_link": "STF",
+   "tipo_link": "busca",
+   "pautas": [
+    "12095e3c39",
+    "78fe448030",
+    "66a6079859"
+   ]
+  },
+  "portaria conjunta 6": {
+   "chave": "portaria conjunta 6",
+   "rotulo": "Portaria Conjunta 6/2026",
+   "sigla": "Portaria Conjunta",
+   "tipo": "Portaria Conjunta",
+   "nome": "Portaria Conjunta nº 6/2026",
+   "data": "",
+   "ementa": "",
+   "link": "http://normas.receita.fazenda.gov.br/sijut2consulta/consulta.action",
+   "fonte_link": "Receita Federal (Sijut)",
+   "tipo_link": "busca",
+   "pautas": [
+    "bb82898f86",
+    "964cd810e7",
+    "d099a867a3"
+   ]
+  },
   "re 928943": {
    "chave": "re 928943",
    "rotulo": "RE 928.943",
@@ -61233,6 +61770,23 @@
     "c1a007c2ac",
     "87a2178425",
     "da052f7f9b"
+   ]
+  },
+  "pec 66": {
+   "chave": "pec 66",
+   "rotulo": "PEC 66/2023",
+   "sigla": "PEC",
+   "tipo": "Proposta de Emenda à Constituição",
+   "nome": "Proposta de Emenda à Constituição nº 66/2023",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PEC+66",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "direto",
+   "pautas": [
+    "43c8b8e141",
+    "2b078675a0",
+    "d9fa8f75d8"
    ]
   },
   "tema 1282": {
@@ -61484,22 +62038,6 @@
    "pautas": [
     "283e1bd939",
     "da0beb80b3"
-   ]
-  },
-  "plp 16": {
-   "chave": "plp 16",
-   "rotulo": "PLP 16/2025",
-   "sigla": "PLP",
-   "tipo": "Projeto de Lei Complementar",
-   "nome": "Projeto de Lei Complementar nº 16/2025",
-   "data": "",
-   "ementa": "Altera a Lei Complementar nº 87, de 13 de setembro de 1996, e a Lei Complementar nº 214, de 16 de janeiro de 2025, para cumprimento do art. 149-B e para aplicação do princípio da neutralidade de que trata o § 1º do art. 156-A, ambos da Constituição Federal.",
-   "link": "https://www.camara.leg.br/propostas-legislativas/2483205",
-   "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
-   "pautas": [
-    "301d84be08",
-    "fe61c930bc"
    ]
   },
   "pl 6155": {
@@ -62049,20 +62587,20 @@
     "563b40537a"
    ]
   },
-  "portaria conjunta 6": {
-   "chave": "portaria conjunta 6",
-   "rotulo": "Portaria Conjunta 6",
-   "sigla": "Portaria Conjunta",
-   "tipo": "Portaria Conjunta",
-   "nome": "Portaria Conjunta nº 6",
+  "solução de consulta 61": {
+   "chave": "solução de consulta 61",
+   "rotulo": "Solução de Consulta 61/2026",
+   "sigla": "Solução de Consulta",
+   "tipo": "Solução de Consulta",
+   "nome": "Solução de Consulta nº 61/2026",
    "data": "",
    "ementa": "",
    "link": "http://normas.receita.fazenda.gov.br/sijut2consulta/consulta.action",
    "fonte_link": "Receita Federal (Sijut)",
    "tipo_link": "busca",
    "pautas": [
-    "964cd810e7",
-    "d099a867a3"
+    "236d099325",
+    "5525957005"
    ]
   },
   "solução de consulta 220": {
@@ -62095,22 +62633,6 @@
    "pautas": [
     "f72825a683",
     "ce31153525"
-   ]
-  },
-  "tema 1217": {
-   "chave": "tema 1217",
-   "rotulo": "Tema 1.217",
-   "sigla": "Tema",
-   "tipo": "Tema de repercussão geral (STF)",
-   "nome": "Tema 1.217 da Repercussão Geral do STF",
-   "data": "",
-   "ementa": "",
-   "link": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
-   "fonte_link": "STF",
-   "tipo_link": "busca",
-   "pautas": [
-    "78fe448030",
-    "66a6079859"
    ]
   },
   "tema 1373": {
@@ -62511,22 +63033,6 @@
    "pautas": [
     "7c4bc05d56",
     "f266b49e12"
-   ]
-  },
-  "pec 66": {
-   "chave": "pec 66",
-   "rotulo": "PEC 66",
-   "sigla": "PEC",
-   "tipo": "Proposta de Emenda à Constituição",
-   "nome": "Proposta de Emenda à Constituição nº 66",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PEC+66",
-   "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
-   "pautas": [
-    "43c8b8e141",
-    "2b078675a0"
    ]
   },
   "decreto 12499": {
@@ -64082,21 +64588,6 @@
     "5902777c36"
    ]
   },
-  "decreto 65255": {
-   "chave": "decreto 65255",
-   "rotulo": "Decreto 65.255/2020",
-   "sigla": "Decreto",
-   "tipo": "Decreto",
-   "nome": "Decreto nº 65.255/2020",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/decreto/d65255.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "f220116538"
-   ]
-  },
   "pl 3540": {
    "chave": "pl 3540",
    "rotulo": "PL 3.540/2026",
@@ -64110,6 +64601,21 @@
    "tipo_link": "direto",
    "pautas": [
     "f74c88d37a"
+   ]
+  },
+  "decreto 65255": {
+   "chave": "decreto 65255",
+   "rotulo": "Decreto 65.255/2020",
+   "sigla": "Decreto",
+   "tipo": "Decreto",
+   "nome": "Decreto nº 65.255/2020",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/decreto/d65255.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "f220116538"
    ]
   },
   "lei 15504": {
@@ -68658,7 +69164,7 @@
    "ementa": "",
    "link": "https://www.lexml.gov.br/busca/search?keyword=1175",
    "fonte_link": "LexML",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "ddda54357e"
    ]
@@ -68883,7 +69389,7 @@
    "ementa": "",
    "link": "https://www.lexml.gov.br/busca/search?keyword=400",
    "fonte_link": "LexML",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "a144e739b2"
    ]
@@ -69273,10 +69779,10 @@
    "tipo": "Projeto de Lei",
    "nome": "Projeto de Lei nº 3.626/2023",
    "data": "",
-   "ementa": "",
-   "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+3626%2F2023",
+   "ementa": "Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 2001, a Lei nº 5.768, de 20 de dezembro de 1971, e a Lei nº 13.756, de 12 de dezembro de 2018.  NOVA EMENTA: Dispõe sobre a modalidade lotérica denominada apostas de quota fixa; altera as Leis nºs 5.768, de 20 de dezembro de 1971, e 13.756, de 12 de dezembro de 2018, e a Medida Provisória nº 2.158-35, de 24 de agosto de 2001; revoga dispositivos do Decreto-Lei nº 204, de 27 de fevereiro de 1967; e dá outras providências",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2374400",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "01ecd834cc"
    ]
@@ -69318,10 +69824,10 @@
    "tipo": "Projeto de Lei Complementar",
    "nome": "Projeto de Lei Complementar nº 136/2023",
    "data": "",
-   "ementa": "",
-   "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PLP+136%2F2023",
+   "ementa": "Dispõe sobre a compensação devida pela União, nos termos do disposto nos art. 3º e art. 14 da Lei Complementar nº 194, de 23 de junho de 2022; a dedução das parcelas dos contratos de dívida; a transferência direta de recursos da União aos Estados e ao Distrito Federal; a incorporação do excesso compensado judicialmente em saldo devedor de contratos de dívida administrados pela Secretaria do Tesouro Nacional do Ministério da Fazenda; e o tratamento jurídico e contábil aplicável aos pagamentos, às compensações e às vinculações.  NOVA EMENTA: Dispõe sobre a compensação devida pela União nos termos dos arts. 3º e 14 da Lei Complementar nº 194, de 23 de junho de 2022, a dedução das parcelas dos contratos de dívida, a transferência direta de recursos da União aos Estados e ao Distrito Federal, a incorporação do excesso compensado judicialmente em saldo devedor de contratos de dívida administrados pela Secretaria do Tesouro Nacional do Ministério da Fazenda, o tratamento jurídico e contábil aplicável aos pagamentos, às compensações e às vinculações, as transferências de recursos aos Municípios em razão da redução das receitas do Fundo de Participação dos Municípios (FPM), as transferências de recursos aos Estados e ao Distrito Federal em razão da redução das receitas do Fundo de Participação dos Estados e do Distrito Federal (FPE) e as regras relativas ao Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação (ICMS); e revoga dispositivo da Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), e das Leis Complementares nºs 87, de 13 de setembro de 1996 (Lei Kandir), e 192, de 11 de março de 2022.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2372071",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "ef96a45efb"
    ]
@@ -69408,10 +69914,10 @@
    "tipo": "Projeto de Lei",
    "nome": "Projeto de Lei nº 4.758/2020",
    "data": "",
-   "ementa": "",
-   "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+4758%2F2020",
+   "ementa": "Dispõe sobre a fidúcia e dá outras providências.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2263549",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "6a3c5fef4c"
    ]
@@ -69468,10 +69974,10 @@
    "tipo": "Projeto de Lei",
    "nome": "Projeto de Lei nº 754/2023",
    "data": "",
-   "ementa": "",
-   "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+754%2F2023",
+   "ementa": "Altera a Lei 4.117, de 27 de agosto de 1962, que institui o Código Brasileiro de Telecomunicações, para dispor sobre a divulgação de canais de atendimento à mulher vítima de violência na “Voz do Brasil”.      NOVA EMENTA: Altera a Lei nº 4.117, de 27 de agosto de 1962 (Código Brasileiro de Telecomunicações), para dispor sobre a divulgação de canais de atendimento à mulher vítima de violência no programa A Voz do Brasil.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2349657",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "7e9855cba5"
    ]
@@ -69528,7 +70034,7 @@
    "tipo": "Emenda Constitucional",
    "nome": "Emenda Constitucional nº 42/2003",
    "data": "",
-   "ementa": "",
+   "ementa": "o Sistema Tributário Nacional e dá outras providências.",
    "link": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc42.htm",
    "fonte_link": "Planalto",
    "tipo_link": "direto",
@@ -69543,10 +70049,10 @@
    "tipo": "Projeto de Lei",
    "nome": "Projeto de Lei nº 2.337/2021",
    "data": "",
-   "ementa": "",
-   "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+2337%2F2021",
+   "ementa": "Altera a legislação do Imposto sobre a Renda e Proventos de Qualquer Natureza das Pessoas Físicas e das Pessoas Jurídicas e da Contribuição Social sobre o Lucro Líquido.  NOVA EMENTA: Altera as Leis nºs 9.249, de 26 de dezembro de 1995, 13.043, de 13 de novembro de 2014, 8.981, de 20 de janeiro de 1995, 7.689, de 15 de dezembro de 1988, 9.430, de 27 de dezembro de 1996, 11.196, de 21 de novembro de 2005, 11.774, de 17 de setembro de 2008, 9.065, de 20 de junho de 1995, 9.718, de 27 de novembro de 1998, 12.973, de 13 de maio de 2014, 10.892, de 13 de julho de 2004, 11.033, de 21 de dezembro de 2004, 11.053, de 29 de dezembro de 2004, 11.312, de 27 de junho de 2006, 11.478, de 29 de maio de 2007, 7.713, de 22 de dezembro de 1988, 9.250, de 26 de dezembro de 1995, 11.482, de 31 de maio de 2007, 8.069, de 13 de julho de 1990, (Estatuto da Criança e do Adolescente), 8.685, de 20 de julho de 1993, 9.532, de 10 de dezembro de 1997, 11.438, de 29 de dezembro de 2006, 12.213, de 20 de janeiro de 2010, 12.715, de 17 de setembro de 2012, 10.865, de 30 de abril de 2004, 9.779, de 19 de janeiro de 1999, 10.522, de 19 de julho de 2002, 8.001, de 13 de março de 1990, e 13.575, de 26 de dezembro de 2017, o Decreto-Lei nº 1.598, de 26 de dezembro de 1977, e o Decreto nº 70.235, de 6 de março de 1972, para modificar a legislação relativa ao Imposto sobre a Renda e Proventos de Qualquer Natureza das pessoas físicas e das pessoas jurídicas e à Contribuição Social sobre o Lucro Líquido (CSLL); revoga a Lei nº 10.312, de 27 de novembro de 2001, e dispositivos das Leis nºs 4.506, de 30 de novembro de 1964, 9.959, de 27 de janeiro de 2000, 10.147, de 21 de dezembro de 2000, 10.637, de 30 de dezembro de 2002, 10.833, de 29 de dezembro de 2003, e 12.431, de 24 de junho de 2011, e das Medidas Provisórias nºs 2.189-49, de 23 de agosto de 2001, e 2.158-35, de 24 de agosto de 2001; e dá outras providências.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2288389",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "4c9a1815e8"
    ]
@@ -69723,10 +70229,10 @@
    "tipo": "Projeto de Lei",
    "nome": "Projeto de Lei nº 511/2020",
    "data": "",
-   "ementa": "",
-   "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+511%2F2020",
+   "ementa": "Proíbe a Administração Pública de funcionar em prédio sem sistema regular de esgotamento sanitário.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2238384",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "160721d6ba"
    ]
@@ -69909,21 +70415,6 @@
    "tipo_link": "direto",
    "pautas": [
     "68e7508733"
-   ]
-  },
-  "solução de consulta 61": {
-   "chave": "solução de consulta 61",
-   "rotulo": "Solução de Consulta 61/2023",
-   "sigla": "Solução de Consulta",
-   "tipo": "Solução de Consulta",
-   "nome": "Solução de Consulta nº 61/2023",
-   "data": "",
-   "ementa": "",
-   "link": "http://normas.receita.fazenda.gov.br/sijut2consulta/consulta.action",
-   "fonte_link": "Receita Federal (Sijut)",
-   "tipo_link": "busca",
-   "pautas": [
-    "5525957005"
    ]
   },
   "in 2136": {
