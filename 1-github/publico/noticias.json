@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-18T02:24:58.859290+00:00",
+ "gerado_em": "2026-12-18T03:03:01.599280+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -371,6 +371,13 @@
      "categoria": "oficial",
      "titulo": "Comissão conclui Orçamento de 2027, que será votado hoje pelo Congresso",
      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/comissao-conclui-orcamento-de-2027-que-sera-votado-hoje-pelo-congresso",
+     "data": "2026-12-17T12:00:00+00:00"
+    },
+    {
+     "fonte": "Agência Senado",
+     "categoria": "oficial",
+     "titulo": "Congresso Nacional aprova Orçamento 2027",
+     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-nacional-aprova-orcamento-2027",
      "data": "2026-12-17T12:00:00+00:00"
     },
     {
@@ -15482,10 +15489,7 @@
    "data": "2026-11-09T02:30:20-03:00",
    "atualizada": "2026-11-09T02:30:20-03:00",
    "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2025/07/efige-dinheiro-jurisprudente-ca-aulucci.jpg",
-    "fonte": "JOTA"
-   },
+   "imagem": null,
    "itens": [
     {
      "fonte": "JOTA",
@@ -23425,6 +23429,36 @@
    ]
   },
   {
+   "id": "cbce9c3ece",
+   "tipo": "artigo",
+   "titulo": "ISS na base de cálculo do PIS e da Cofins: o Tema 118 do STF",
+   "resumo": "Por Antonio Pedro Villasbôas Arruda. A exclusão do ISS da base do PIS/Cofins reforça a coerência do STF e pode garantir recuperação tributária às empresas.",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "Tema 118"
+   ],
+   "chaves": [
+    "tema 118"
+   ],
+   "data": "2026-05-26T07:05:15-03:00",
+   "atualizada": "2026-05-26T07:05:15-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC456693AT1AP11.jpg?v=20260525183924",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "ISS na base de cálculo do PIS e da Cofins: o Tema 118 do STF",
+     "url": "https://www.migalhas.com.br/depeso/456693/iss-na-base-de-calculo-do-pis-e-da-cofins-o-tema-118-do-stf",
+     "data": "2026-05-26T07:05:15-03:00"
+    }
+   ]
+  },
+  {
    "id": "2fb4754d4e",
    "tipo": "noticia",
    "titulo": "Confederação Nacional da Indústria vai ao STF contra o fim da taxa das blusinhas",
@@ -23492,6 +23526,36 @@
    ]
   },
   {
+   "id": "fe6b76f385",
+   "tipo": "artigo",
+   "titulo": "IDPJ, execução fiscal e mera responsabilidade patrimonial",
+   "resumo": "Com a entrada em vigor do CPC de 2015 e a positivação do IDPJ - incidente de desconsideração da personalidade jurídica, intensificou-se o debate acerca de seu cabimento nas execuções fiscais.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "Lei 6.830/1980"
+   ],
+   "chaves": [
+    "lei 6830"
+   ],
+   "data": "2026-05-21T14:11:17-03:00",
+   "atualizada": "2026-05-21T14:11:17-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC456207AT1AP11.jpg?v=20260521140042",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "IDPJ, execução fiscal e mera responsabilidade patrimonial",
+     "url": "https://www.migalhas.com.br/depeso/456207/idpj-execucao-fiscal-e-mera-responsabilidade-patrimonial",
+     "data": "2026-05-21T14:11:17-03:00"
+    }
+   ]
+  },
+  {
    "id": "05b968db09",
    "tipo": "noticia",
    "titulo": "Aumento linear do lucro presumido e a ruptura da isonomia tributária",
@@ -23515,6 +23579,36 @@
      "titulo": "Aumento linear do lucro presumido e a ruptura da isonomia tributária",
      "url": "https://conjur.com.br/2026-mai-20/aumento-linear-do-lucro-presumido-e-a-ruptura-silenciosa-da-isonomia-tributaria-2/",
      "data": "2026-05-20T20:20:47+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9e41027698",
+   "tipo": "artigo",
+   "titulo": "CIDE-Tecnologia e os Direitos Autorais: O drama tributário do setor",
+   "resumo": "Por Tiago Carneiro. O STF validou a CIDE sobre direitos autorais sem debater o tema, em prejuízo do setor setor cultural brasileiro. O que ainda pode mudar no julgamento do Tema 914?",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "Tema 914"
+   ],
+   "chaves": [
+    "tema 914"
+   ],
+   "data": "2026-05-20T11:39:05-03:00",
+   "atualizada": "2026-05-20T11:39:05-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC455969AT1AP11.jpg?v=20260520113735",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "CIDE-Tecnologia e os Direitos Autorais: O drama tributário do setor",
+     "url": "https://www.migalhas.com.br/depeso/455969/cide-tecnologia-e-os-direitos-autorais-o-drama-tributario-do-setor",
+     "data": "2026-05-20T11:39:05-03:00"
     }
    ]
   },
@@ -29032,10 +29126,7 @@
    "data": "2025-12-29T02:58:22-03:00",
    "atualizada": "2025-12-29T02:58:22-03:00",
    "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2025/02/reforma-tributaria-5.jpg",
-    "fonte": "JOTA"
-   },
+   "imagem": null,
    "itens": [
     {
      "fonte": "JOTA",
@@ -29196,7 +29287,7 @@
    ],
    "data": "2025-12-19T05:29:53-03:00",
    "atualizada": "2025-12-24T00:45:31+00:00",
-   "n_fontes": 2,
+   "n_fontes": 3,
    "imagem": {
     "src": "https://images.jota.info/wp-content/uploads/2024/08/distribuicao-de-lucros-e-dividendos.jpg",
     "fonte": "JOTA"
@@ -29208,6 +29299,13 @@
      "titulo": "CNC questiona no Supremo tributação de lucros e dividendos em nova lei do IR",
      "url": "https://www.jota.info/stf/do-supremo/cnc-questiona-no-supremo-tributacao-de-lucros-e-dividendos-em-nova-lei-do-ir",
      "data": "2025-12-19T05:29:53-03:00"
+    },
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "OAB questiona tributação de lucros do Simples no STF",
+     "url": "https://www.migalhas.com.br/quentes/446904/oab-questiona-tributacao-de-lucros-do-simples-no-stf",
+     "data": "2025-12-22T16:55:21-03:00"
     },
     {
      "fonte": "Conjur",
@@ -29375,7 +29473,7 @@
    ],
    "data": "2025-12-17T14:43:56-03:00",
    "atualizada": "2025-12-18T11:46:28-03:00",
-   "n_fontes": 2,
+   "n_fontes": 3,
    "imagem": {
     "src": "https://images.jota.info/wp-content/uploads/2025/12/img20251217014710641med.jpg",
     "fonte": "JOTA"
@@ -29387,6 +29485,13 @@
      "titulo": "Câmara aprova PLP 128, que reduz benefícios fiscais e taxa fintechs, bets e JCP",
      "url": "https://www.jota.info/tributos/camara-aprova-plp-128-que-reduz-beneficios-fiscais-e-taxa-fintechs-bets-e-jcp",
      "data": "2025-12-17T14:43:56-03:00"
+    },
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Senado aprova corte de incentivos fiscais e taxação de bets e fintechs",
+     "url": "https://www.migalhas.com.br/quentes/446662/senado-aprova-corte-de-incentivos-fiscais-e-taxacao-de-bets-e-fintechs",
+     "data": "2025-12-18T07:58:00-03:00"
     },
     {
      "fonte": "Conjur",
@@ -29446,7 +29551,7 @@
    ],
    "data": "2025-12-15T19:35:15-03:00",
    "atualizada": "2025-12-17T14:49:27-03:00",
-   "n_fontes": 1,
+   "n_fontes": 2,
    "imagem": {
     "src": "https://images.jota.info/wp-content/uploads/2025/12/img20251210145307543-scaled.jpg",
     "fonte": "JOTA"
@@ -29460,11 +29565,25 @@
      "data": "2025-12-15T19:35:15-03:00"
     },
     {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Câmara aprova texto-base do segundo projeto da reforma tributária",
+     "url": "https://www.migalhas.com.br/quentes/446491/camara-aprova-texto-base-do-segundo-projeto-da-reforma-tributaria",
+     "data": "2025-12-16T08:36:00-03:00"
+    },
+    {
      "fonte": "JOTA",
      "categoria": "imprensa",
      "titulo": "Câmara aprova texto-base do PLP 108, que regulamenta a reforma tributária",
      "url": "https://www.jota.info/tributos/camara-aprova-texto-base-do-plp-108-que-regulamenta-a-reforma-tributaria",
      "data": "2025-12-16T14:53:28-03:00"
+    },
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Câmara aprova projeto da reforma tributária; texto vai à sanção",
+     "url": "https://www.migalhas.com.br/quentes/446577/camara-aprova-projeto-da-reforma-tributaria-texto-vai-a-sancao",
+     "data": "2025-12-17T07:22:00-03:00"
     },
     {
      "fonte": "JOTA",
@@ -29621,20 +29740,22 @@
    "tipo": "noticia",
    "titulo": "ICMS, PIS e Cofins compõem base de cálculo do IPI, confirma STJ",
    "resumo": "Não é possível excluir ICMS, PIS e Cofins da base de cálculo do Imposto sobre Produtos Industrializados (IPI) a partir do conceito de valor da operação previsto no Código Tributário Nacional e na Lei 4.502/1964.",
-   "editoria": "STJ",
+   "editoria": "STF",
    "reforma": false,
    "citacoes": [
-    "Lei 4.502/1964"
+    "Lei 4.502/1964",
+    "Tema 69"
    ],
    "chaves": [
-    "lei 4502"
+    "lei 4502",
+    "tema 69"
    ],
    "data": "2025-12-11T00:36:44+00:00",
    "atualizada": "2025-12-14T07:24:29-03:00",
-   "n_fontes": 2,
+   "n_fontes": 3,
    "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2025/12/golden-stack-coins-infographic-template-scaled.jpg",
-    "fonte": "JOTA"
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2025__SL__12__SL__11__SL__cropped_ma101ppt.kn0.png._PROC_CP75CCH31622400.png?v=20251211183857",
+    "fonte": "Migalhas"
    },
    "itens": [
     {
@@ -29643,6 +29764,13 @@
      "titulo": "ICMS, PIS e Cofins compõem base de cálculo do IPI, confirma STJ",
      "url": "https://conjur.com.br/2025-dez-10/icms-pis-e-cofins-compoem-base-de-calculo-do-ipi-confirma-stj/",
      "data": "2025-12-11T00:36:44+00:00"
+    },
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "STJ mantém ICMS, PIS e Cofins na base de cálculo do IPI",
+     "url": "https://www.migalhas.com.br/quentes/446271/stj-mantem-icms-pis-e-cofins-na-base-de-calculo-do-ipi",
+     "data": "2025-12-11T14:54:00-03:00"
     },
     {
      "fonte": "JOTA",
@@ -31470,10 +31598,7 @@
    "data": "2025-10-13T05:10:17-03:00",
    "atualizada": "2025-10-13T05:10:17-03:00",
    "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2025/02/reforma-tributaria-5.jpg",
-    "fonte": "JOTA"
-   },
+   "imagem": null,
    "itens": [
     {
      "fonte": "JOTA",
@@ -31934,6 +32059,36 @@
    ]
   },
   {
+   "id": "47dd8dde59",
+   "tipo": "artigo",
+   "titulo": "PLP 182/25: o fim dos benefícios fiscais como conhecemos?",
+   "resumo": "Entre os benefícios atingidos, incluem-se aqueles concedidos em razão do enquadramento da empresa no lucro presumido",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [
+    "PLP 182/2025"
+   ],
+   "chaves": [
+    "plp 182"
+   ],
+   "data": "2025-10-03T05:00:20-03:00",
+   "atualizada": "2025-10-03T05:00:20-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2025/04/real-moedadinheiro-jfcrz-abr-1701220048-1.webp",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "PLP 182/25: o fim dos benefícios fiscais como conhecemos?",
+     "url": "https://www.jota.info/opiniao-e-analise/colunas/women-in-tax-brazil/plp-182-25-o-fim-dos-beneficios-fiscais-como-conhecemos",
+     "data": "2025-10-03T05:00:20-03:00"
+    }
+   ]
+  },
+  {
    "id": "746f129cee",
    "tipo": "noticia",
    "titulo": "Empate não é fraude: voto de qualidade, representação fiscal penal e o PLP 108/24",
@@ -32167,6 +32322,36 @@
    ]
   },
   {
+   "id": "2ed3dc351e",
+   "tipo": "noticia",
+   "titulo": "MP 1.303 gera debate sobre falta de previsibilidade na tributação de investimentos",
+   "resumo": "Medida provisória unifica IR em 17,5%, retira isenções de LCI e LCA e já soma mais de 600 emendas no Congresso",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [
+    "MP 1.303"
+   ],
+   "chaves": [
+    "mp 1303"
+   ],
+   "data": "2025-09-22T09:48:45-03:00",
+   "atualizada": "2025-09-22T09:48:45-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2025/09/jurisprudente-investimentos.png",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "MP 1.303 gera debate sobre falta de previsibilidade na tributação de investimentos",
+     "url": "https://www.jota.info/coberturas-especiais/jurisprudente/mp-1-303-gera-debate-sobre-falta-de-previsibilidade-na-tributacao-de-investimentos",
+     "data": "2025-09-22T09:48:45-03:00"
+    }
+   ]
+  },
+  {
    "id": "2f85fee0e5",
    "tipo": "noticia",
    "titulo": "Solução de Consulta Cosit nº 161/2025 e definições tributárias em parcerias na advocacia",
@@ -32250,6 +32435,36 @@
    ]
   },
   {
+   "id": "67a476d282",
+   "tipo": "noticia",
+   "titulo": "PLP 108: texto aprovado acolhe pedido de prefeito sobre eleição do Comitê Gestor",
+   "resumo": "Foi reduzido o percentual mínimo de resultado para a chapa vencedora das entidades municipais de 40% para 30%",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "PLP 108"
+   ],
+   "chaves": [
+    "plp 108"
+   ],
+   "data": "2025-09-17T15:39:25-03:00",
+   "atualizada": "2025-09-17T15:39:25-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2025/09/54777407812-56feddedae-k.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "PLP 108: texto aprovado acolhe pedido de prefeito sobre eleição do Comitê Gestor",
+     "url": "https://www.jota.info/tributos/plp-108-texto-aprovado-acolhe-pedido-de-prefeito-sobre-eleicao-do-comite-gestor",
+     "data": "2025-09-17T15:39:25-03:00"
+    }
+   ]
+  },
+  {
    "id": "87fbef46b2",
    "tipo": "noticia",
    "titulo": "Reforma tributária e o ITCMD sobre bens no exterior",
@@ -32279,6 +32494,50 @@
    ]
   },
   {
+   "id": "4b1704b4f4",
+   "tipo": "noticia",
+   "titulo": "PLP 108: novo texto traz solução para impasse sobre Comitê Gestor do IBS",
+   "resumo": "Relatório do PLP 108/, da reforma tributária, traz solução para impasse sobre a composição do Conselho Superior do Comitê Gestor do IBS.",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "PLP 108"
+   ],
+   "chaves": [
+    "plp 108"
+   ],
+   "data": "2025-09-10T12:06:33-03:00",
+   "atualizada": "2025-09-15T05:10:36-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2025/09/plp-108-reforma-tributaria-scaled.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "PLP 108: novo texto traz solução para impasse sobre Comitê Gestor do IBS",
+     "url": "https://www.jota.info/tributos/plp-108-novo-texto-traz-solucao-para-impasse-sobre-comite-gestor-do-ibs",
+     "data": "2025-09-10T12:06:33-03:00"
+    },
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Esvaziamento do contencioso administrativo tributário no PLP 108/24",
+     "url": "https://www.jota.info/opiniao-e-analise/colunas/pauta-fiscal/esvaziamento-do-contencioso-administrativo-tributario-no-plp-108-24",
+     "data": "2025-09-14T05:30:52-03:00"
+    },
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Tributação de heranças no PLP 108: avanços, mas ainda longe das melhores práticas",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/tributacao-de-herancas-no-plp-108-avancos-mas-ainda-longe-das-melhores-praticas",
+     "data": "2025-09-15T05:10:36-03:00"
+    }
+   ]
+  },
+  {
    "id": "b34041a1ca",
    "tipo": "noticia",
    "titulo": "Cadin Federal e Lei 14.973/24: ameaça à segurança jurídica e à autonomia federativa",
@@ -32304,6 +32563,36 @@
      "titulo": "Cadin Federal e Lei 14.973/24: ameaça à segurança jurídica e à autonomia federativa",
      "url": "https://conjur.com.br/2025-set-13/cadin-federal-e-lei-14-973-24-ameaca-a-seguranca-juridica-e-a-autonomia-federativa/",
      "data": "2025-09-13T10:02:55+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2d33153c9b",
+   "tipo": "artigo",
+   "titulo": "Quase metade da receita do PLP 182/25 vem de taxação de empresas no lucro presumido",
+   "resumo": "Texto do PLP 182/25 prevê redução linear de benefícios tributários e tem estimativa total de R$ 19,8 bi no PLOA 2026",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [
+    "PLP 182/2025"
+   ],
+   "chaves": [
+    "plp 182"
+   ],
+   "data": "2025-09-12T11:10:29-03:00",
+   "atualizada": "2025-09-12T11:10:29-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2024/04/fachada-ministerio-mcamgo-abr-100420231818-30-jpg.webp",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Quase metade da receita do PLP 182/25 vem de taxação de empresas no lucro presumido",
+     "url": "https://www.jota.info/opiniao-e-analise/colunas/coluna-do-graner/quase-metade-da-receita-do-plp-182-25-vem-de-taxacao-de-empresas-no-lucro-presumido",
+     "data": "2025-09-12T11:10:29-03:00"
     }
    ]
   },
@@ -32531,6 +32820,63 @@
    ]
   },
   {
+   "id": "3cff9a0239",
+   "tipo": "artigo",
+   "titulo": "Uma tributação pela dignidade de todos",
+   "resumo": "Substitutivo do PL 1087 aprovado na Câmara é avanço, mas ainda há pontos de atenção na reforma do Imposto de Renda",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "PL 1.087"
+   ],
+   "chaves": [
+    "pl 1087"
+   ],
+   "data": "2025-09-02T11:15:46-03:00",
+   "atualizada": "2025-09-02T11:15:46-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2025/04/reforma-tributaria-fiscalizacao-scaled.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Uma tributação pela dignidade de todos",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/uma-tributacao-pela-dignidade-de-todos",
+     "data": "2025-09-02T11:15:46-03:00"
+    }
+   ]
+  },
+  {
+   "id": "87a2178425",
+   "tipo": "artigo",
+   "titulo": "Tema 1273/STJ: o fim do mandado de segurança em matéria tributária?",
+   "resumo": "Decisão a ser tomada pelo STJ no Tema 1273 poderá mudar drasticamente o contencioso tributário do Brasil",
+   "editoria": "STJ",
+   "reforma": false,
+   "citacoes": [
+    "Tema 1.273"
+   ],
+   "chaves": [
+    "tema 1273"
+   ],
+   "data": "2025-09-01T05:30:20-03:00",
+   "atualizada": "2025-09-01T05:30:20-03:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Tema 1273/STJ: o fim do mandado de segurança em matéria tributária?",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/tema-1273-stj-o-fim-do-mandado-de-seguranca-em-materia-tributaria",
+     "data": "2025-09-01T05:30:20-03:00"
+    }
+   ]
+  },
+  {
    "id": "2986859220",
    "tipo": "noticia",
    "titulo": "Perigo da preclusão automática no processo administrativo tributário: artigo 77, §8º do PLP 108/24",
@@ -32617,6 +32963,36 @@
      "titulo": "Vedação de 2 anos à celebração de nova transação tributária: excesso punitivo",
      "url": "https://conjur.com.br/2025-ago-24/vedacao-de-2-anos-a-celebracao-de-nova-negociacao-tributaria-na-transacao-excesso-punitivo/",
      "data": "2025-08-24T09:09:16+00:00"
+    }
+   ]
+  },
+  {
+   "id": "68121c2fcc",
+   "tipo": "noticia",
+   "titulo": "Carf nega exclusão de incentivos de ICMS da base do IRPJ e CSLL",
+   "resumo": "O entendimento foi de que, no caso em questão, não se aplica o Tema 1.182 do STJ",
+   "editoria": "STJ",
+   "reforma": false,
+   "citacoes": [
+    "Tema 1.182"
+   ],
+   "chaves": [
+    "tema 1182"
+   ],
+   "data": "2025-08-24T07:03:27-03:00",
+   "atualizada": "2025-08-24T07:03:27-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2025/08/0d8a1371-min-scaled.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Carf nega exclusão de incentivos de ICMS da base do IRPJ e CSLL",
+     "url": "https://www.jota.info/tributos/carf-nega-exclusao-de-incentivos-de-icms-da-base-do-irpj-e-csll",
+     "data": "2025-08-24T07:03:27-03:00"
     }
    ]
   },
@@ -53429,7 +53805,9 @@
     "42113dc44f",
     "2986859220",
     "76221813a1",
+    "4b1704b4f4",
     "87fbef46b2",
+    "67a476d282",
     "d6ca7dfc33",
     "3477db9d87",
     "746f129cee",
@@ -53491,6 +53869,42 @@
    }
   },
   {
+   "chave": "tema 69",
+   "rotulo": "Tema 69",
+   "pautas": [
+    "59c517bb6e",
+    "3a74019bb9",
+    "4fcfb92085",
+    "6ac1b34512",
+    "6642f9580e",
+    "fcfe28c119",
+    "9c4e3b4000",
+    "1dc372999d",
+    "990551f66c",
+    "abcf2dae5a",
+    "0a3de4ebf2",
+    "56c1022c8e",
+    "c2dad727ce",
+    "97a923eecf",
+    "4087a32c3c",
+    "f863281aec",
+    "75eb79754c",
+    "8c06a4c8db",
+    "80977e8685",
+    "2f65538ace",
+    "ff961bf7c1",
+    "490b3b932a",
+    "0fe4d2c4b5",
+    "fab79ae0fc"
+   ],
+   "n_artigos": 0,
+   "ficha": {
+    "nome": "Exclusão de tributo do faturamento",
+    "o_que_e": "O Supremo Tribunal Federal (STF) definiu que o Imposto sobre Circulação de Mercadorias e Serviços (ICMS) destacado na nota fiscal não integra o faturamento das empresas. Com essa decisão, o valor desse imposto estadual deve ser retirado do cálculo de contribuições federais sobre a receita. Na prática, os contribuintes reduzem a cobrança periódica desses tributos e evitam pagamentos considerados indevidos pela Justiça.",
+    "discussao": "O debate envolve a aplicação da tese a outros tributos, além da possibilidade de a União usar ações rescisórias para adequar sentenças anteriores à modulação temporal fixada pelo Supremo Tribunal Federal (STF)."
+   }
+  },
+  {
    "chave": "lei 14689",
    "rotulo": "Lei 14.689/2023",
    "pautas": [
@@ -53522,41 +53936,6 @@
    "n_artigos": 2
   },
   {
-   "chave": "tema 69",
-   "rotulo": "Tema 69",
-   "pautas": [
-    "59c517bb6e",
-    "3a74019bb9",
-    "4fcfb92085",
-    "6ac1b34512",
-    "6642f9580e",
-    "fcfe28c119",
-    "9c4e3b4000",
-    "1dc372999d",
-    "990551f66c",
-    "abcf2dae5a",
-    "0a3de4ebf2",
-    "56c1022c8e",
-    "c2dad727ce",
-    "97a923eecf",
-    "4087a32c3c",
-    "f863281aec",
-    "75eb79754c",
-    "8c06a4c8db",
-    "80977e8685",
-    "2f65538ace",
-    "490b3b932a",
-    "0fe4d2c4b5",
-    "fab79ae0fc"
-   ],
-   "n_artigos": 0,
-   "ficha": {
-    "nome": "Exclusão de tributo do faturamento",
-    "o_que_e": "O Supremo Tribunal Federal (STF) definiu que o Imposto sobre Circulação de Mercadorias e Serviços (ICMS) destacado na nota fiscal não integra o faturamento das empresas. Com essa decisão, o valor desse imposto estadual deve ser retirado do cálculo de contribuições federais sobre a receita. Na prática, os contribuintes reduzem a cobrança periódica desses tributos e evitam pagamentos considerados indevidos pela Justiça.",
-    "discussao": "O debate envolve a aplicação da tese a outros tributos, além da possibilidade de a União usar ações rescisórias para adequar sentenças anteriores à modulação temporal fixada pelo Supremo Tribunal Federal (STF)."
-   }
-  },
-  {
    "chave": "tema 1182",
    "rotulo": "Tema 1.182",
    "pautas": [
@@ -53571,6 +53950,7 @@
     "5a096cb528",
     "a95b0cb49f",
     "4e0a385395",
+    "68121c2fcc",
     "7d65b2e780",
     "8ba41c14ce",
     "45c6aa29d1",
@@ -53686,6 +54066,54 @@
    }
   },
   {
+   "chave": "lei 6830",
+   "rotulo": "Lei 6.830/2080",
+   "pautas": [
+    "4ad7f02ec4",
+    "265115aaa4",
+    "bcde1ee03f",
+    "4ea3ff10d7",
+    "e46968cbc1",
+    "4ce5d79da8",
+    "2da72c3931",
+    "e15c16d7f4",
+    "c2eb7632d6",
+    "940cb9c5a8",
+    "65777346ff",
+    "2041fe5b6f",
+    "1e8b2f8e87",
+    "fe6b76f385",
+    "935f1aa1ec",
+    "e2ae97466b",
+    "3e71ae81a6"
+   ],
+   "n_artigos": 3
+  },
+  {
+   "chave": "pl 1087",
+   "rotulo": "PL 1.087/2025",
+   "pautas": [
+    "78a926d8b5",
+    "50060b9bc0",
+    "c66f52a41a",
+    "13db5d6f1c",
+    "e95bb38cb7",
+    "3cff9a0239",
+    "0cc2e67a61",
+    "eaa9f1f653",
+    "2e898c2a1f",
+    "4bcbd33b68",
+    "01fc5a24bd",
+    "42d0f7f0e2",
+    "720ccf2782",
+    "75bff6d900",
+    "9d7a1c94c8",
+    "ff21926af4",
+    "6e8a75ffe3"
+   ],
+   "n_artigos": 2
+  },
+  {
    "chave": "lei 10522",
    "rotulo": "Lei 10.522/2002",
    "pautas": [
@@ -53705,29 +54133,6 @@
     "711704db82",
     "4ec9d66461",
     "accf12ac2b"
-   ],
-   "n_artigos": 3
-  },
-  {
-   "chave": "lei 6830",
-   "rotulo": "Lei 6.830/2080",
-   "pautas": [
-    "4ad7f02ec4",
-    "265115aaa4",
-    "bcde1ee03f",
-    "4ea3ff10d7",
-    "e46968cbc1",
-    "4ce5d79da8",
-    "2da72c3931",
-    "e15c16d7f4",
-    "c2eb7632d6",
-    "940cb9c5a8",
-    "65777346ff",
-    "2041fe5b6f",
-    "1e8b2f8e87",
-    "935f1aa1ec",
-    "e2ae97466b",
-    "3e71ae81a6"
    ],
    "n_artigos": 3
   },
@@ -53753,29 +54158,6 @@
     "9ba324d2f3"
    ],
    "n_artigos": 0
-  },
-  {
-   "chave": "pl 1087",
-   "rotulo": "PL 1.087/2025",
-   "pautas": [
-    "78a926d8b5",
-    "50060b9bc0",
-    "c66f52a41a",
-    "13db5d6f1c",
-    "e95bb38cb7",
-    "0cc2e67a61",
-    "eaa9f1f653",
-    "2e898c2a1f",
-    "4bcbd33b68",
-    "01fc5a24bd",
-    "42d0f7f0e2",
-    "720ccf2782",
-    "75bff6d900",
-    "9d7a1c94c8",
-    "ff21926af4",
-    "6e8a75ffe3"
-   ],
-   "n_artigos": 2
   },
   {
    "chave": "mp 1185",
@@ -54016,6 +54398,23 @@
    "n_artigos": 0
   },
   {
+   "chave": "mp 1303",
+   "rotulo": "MP 1.303/2025",
+   "pautas": [
+    "b17b13e4c5",
+    "da8b8e56a5",
+    "52aafab338",
+    "2ed3dc351e",
+    "9634e2e360",
+    "f743f581fb",
+    "b073b713a8",
+    "7af542958b",
+    "d1f8140ae1",
+    "2e1242fc00"
+   ],
+   "n_artigos": 0
+  },
+  {
    "chave": "re 574706",
    "rotulo": "RE 574.706",
    "pautas": [
@@ -54144,22 +54543,6 @@
    "n_artigos": 1
   },
   {
-   "chave": "mp 1303",
-   "rotulo": "MP 1.303/2025",
-   "pautas": [
-    "b17b13e4c5",
-    "da8b8e56a5",
-    "52aafab338",
-    "9634e2e360",
-    "f743f581fb",
-    "b073b713a8",
-    "7af542958b",
-    "d1f8140ae1",
-    "2e1242fc00"
-   ],
-   "n_artigos": 0
-  },
-  {
    "chave": "decreto 12955",
    "rotulo": "Decreto 12.955/2026",
    "pautas": [
@@ -54262,6 +54645,21 @@
     "455ec9b996",
     "7126daf922",
     "431690e09f"
+   ],
+   "n_artigos": 0
+  },
+  {
+   "chave": "tema 118",
+   "rotulo": "Tema 118",
+   "pautas": [
+    "939f6edf37",
+    "06f4856dc7",
+    "cbce9c3ece",
+    "62c150e460",
+    "576244acda",
+    "03a9c9c6a0",
+    "fab79ae0fc",
+    "b04f5a9211"
    ],
    "n_artigos": 0
   },
@@ -54377,20 +54775,6 @@
     "60bbaa620e"
    ],
    "n_artigos": 4
-  },
-  {
-   "chave": "tema 118",
-   "rotulo": "Tema 118",
-   "pautas": [
-    "939f6edf37",
-    "06f4856dc7",
-    "62c150e460",
-    "576244acda",
-    "03a9c9c6a0",
-    "fab79ae0fc",
-    "b04f5a9211"
-   ],
-   "n_artigos": 0
   },
   {
    "chave": "lei 15079",
@@ -54628,6 +55012,18 @@
     "c96709a2ca",
     "b04b48ed34",
     "f7f32fe49d"
+   ],
+   "n_artigos": 0
+  },
+  {
+   "chave": "tema 914",
+   "rotulo": "Tema 914",
+   "pautas": [
+    "c89dc6b106",
+    "57ad86e7ee",
+    "9e41027698",
+    "0c3db1bace",
+    "8c1a6b6169"
    ],
    "n_artigos": 0
   },
@@ -54894,17 +55290,6 @@
     "66bff7e49b",
     "210f0b066e",
     "766a515895"
-   ],
-   "n_artigos": 0
-  },
-  {
-   "chave": "tema 914",
-   "rotulo": "Tema 914",
-   "pautas": [
-    "c89dc6b106",
-    "57ad86e7ee",
-    "0c3db1bace",
-    "8c1a6b6169"
    ],
    "n_artigos": 0
   },
@@ -55239,6 +55624,16 @@
     "46cb8d156f",
     "75bff6d900",
     "eee8f5b326"
+   ],
+   "n_artigos": 0
+  },
+  {
+   "chave": "tema 1273",
+   "rotulo": "Tema 1.273",
+   "pautas": [
+    "da052f7f9b",
+    "87a2178425",
+    "c1a007c2ac"
    ],
    "n_artigos": 0
   },
@@ -56119,15 +56514,6 @@
    "n_artigos": 0
   },
   {
-   "chave": "tema 1273",
-   "rotulo": "Tema 1.273",
-   "pautas": [
-    "da052f7f9b",
-    "c1a007c2ac"
-   ],
-   "n_artigos": 0
-  },
-  {
    "chave": "tema 1266",
    "rotulo": "Tema 1.266",
    "pautas": [
@@ -56151,6 +56537,15 @@
    "pautas": [
     "bfdfcecf98",
     "651d80b110"
+   ],
+   "n_artigos": 0
+  },
+  {
+   "chave": "plp 182",
+   "rotulo": "PLP 182/2025",
+   "pautas": [
+    "2d33153c9b",
+    "47dd8dde59"
    ],
    "n_artigos": 0
   },
@@ -56567,6 +56962,7 @@
     "10473b82c0",
     "4fbf34e81f",
     "30d9087ac4",
+    "2ddd4c24bd",
     "eda52f7f01",
     "e6c19ce135",
     "761ba88d0b",
@@ -56664,6 +57060,7 @@
     "09f909fe8e",
     "7392d665d1",
     "d15bcf7cbf",
+    "2e18d4a050",
     "64ff2dde43",
     "939687e2e4",
     "5f6a6f8a59",
@@ -56957,6 +57354,7 @@
     "06d5d80694",
     "babcc75f50",
     "c199b0840c",
+    "2ddd4c24bd",
     "eda52f7f01",
     "96da2b2bdf",
     "bc4ecb08d4",
@@ -57031,6 +57429,7 @@
     "14c6f769e3",
     "f7e410e88f",
     "d6be8a2282",
+    "9e9791c71f",
     "e3102c5e21",
     "9b6be65450",
     "0630f46505",
@@ -57610,7 +58009,9 @@
     "746f129cee",
     "3477db9d87",
     "d6ca7dfc33",
+    "67a476d282",
     "87fbef46b2",
+    "4b1704b4f4",
     "76221813a1",
     "2986859220",
     "42113dc44f",
@@ -57721,6 +58122,7 @@
     "fab79ae0fc",
     "0fe4d2c4b5",
     "490b3b932a",
+    "ff961bf7c1",
     "2f65538ace",
     "80977e8685",
     "8c06a4c8db",
@@ -57763,6 +58165,7 @@
     "45c6aa29d1",
     "8ba41c14ce",
     "7d65b2e780",
+    "68121c2fcc",
     "4e0a385395",
     "a95b0cb49f",
     "5a096cb528",
@@ -57806,6 +58209,68 @@
     "8f162e7bcd",
     "827b678b71",
     "9d3c4e172b"
+   ]
+  },
+  "lei 6830": {
+   "chave": "lei 6830",
+   "rotulo": "Lei 6.830/2080",
+   "sigla": "Lei",
+   "tipo": "Lei",
+   "nome": "Lei nº 6.830/2080",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2079-2082/2080/lei/l6830.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "3e71ae81a6",
+    "e2ae97466b",
+    "935f1aa1ec",
+    "fe6b76f385",
+    "1e8b2f8e87",
+    "2041fe5b6f",
+    "65777346ff",
+    "940cb9c5a8",
+    "c2eb7632d6",
+    "e15c16d7f4",
+    "2da72c3931",
+    "4ce5d79da8",
+    "e46968cbc1",
+    "4ea3ff10d7",
+    "bcde1ee03f",
+    "265115aaa4",
+    "4ad7f02ec4"
+   ]
+  },
+  "pl 1087": {
+   "chave": "pl 1087",
+   "rotulo": "PL 1.087/2025",
+   "sigla": "PL",
+   "tipo": "Projeto de Lei",
+   "nome": "Projeto de Lei nº 1.087/2025",
+   "data": "",
+   "ementa": "Altera a legislação do imposto sobre a renda para instituir a redução do imposto devido nas bases de cálculo mensal e anual e a tributação mínima para as pessoas físicas que auferem altas rendas, e dá outras providências.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2487436",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "direto",
+   "pautas": [
+    "6e8a75ffe3",
+    "ff21926af4",
+    "9d7a1c94c8",
+    "75bff6d900",
+    "720ccf2782",
+    "42d0f7f0e2",
+    "01fc5a24bd",
+    "4bcbd33b68",
+    "2e898c2a1f",
+    "eaa9f1f653",
+    "0cc2e67a61",
+    "3cff9a0239",
+    "e95bb38cb7",
+    "13db5d6f1c",
+    "c66f52a41a",
+    "50060b9bc0",
+    "78a926d8b5"
    ]
   },
   "lei 9430": {
@@ -57899,66 +58364,6 @@
     "bba969a2cc",
     "1eae7f1ac9",
     "afaf025e6c"
-   ]
-  },
-  "lei 6830": {
-   "chave": "lei 6830",
-   "rotulo": "Lei 6.830/2080",
-   "sigla": "Lei",
-   "tipo": "Lei",
-   "nome": "Lei nº 6.830/2080",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2079-2082/2080/lei/l6830.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "3e71ae81a6",
-    "e2ae97466b",
-    "935f1aa1ec",
-    "1e8b2f8e87",
-    "2041fe5b6f",
-    "65777346ff",
-    "940cb9c5a8",
-    "c2eb7632d6",
-    "e15c16d7f4",
-    "2da72c3931",
-    "4ce5d79da8",
-    "e46968cbc1",
-    "4ea3ff10d7",
-    "bcde1ee03f",
-    "265115aaa4",
-    "4ad7f02ec4"
-   ]
-  },
-  "pl 1087": {
-   "chave": "pl 1087",
-   "rotulo": "PL 1.087/2025",
-   "sigla": "PL",
-   "tipo": "Projeto de Lei",
-   "nome": "Projeto de Lei nº 1.087/2025",
-   "data": "",
-   "ementa": "Altera a legislação do imposto sobre a renda para instituir a redução do imposto devido nas bases de cálculo mensal e anual e a tributação mínima para as pessoas físicas que auferem altas rendas, e dá outras providências.",
-   "link": "https://www.camara.leg.br/propostas-legislativas/2487436",
-   "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
-   "pautas": [
-    "6e8a75ffe3",
-    "ff21926af4",
-    "9d7a1c94c8",
-    "75bff6d900",
-    "720ccf2782",
-    "42d0f7f0e2",
-    "01fc5a24bd",
-    "4bcbd33b68",
-    "2e898c2a1f",
-    "eaa9f1f653",
-    "0cc2e67a61",
-    "e95bb38cb7",
-    "13db5d6f1c",
-    "c66f52a41a",
-    "50060b9bc0",
-    "78a926d8b5"
    ]
   },
   "lei 10522": {
@@ -58350,6 +58755,30 @@
     "5b475dbff3"
    ]
   },
+  "mp 1303": {
+   "chave": "mp 1303",
+   "rotulo": "MP 1.303/2025",
+   "sigla": "MP",
+   "tipo": "Medida Provisória",
+   "nome": "Medida Provisória nº 1.303/2025",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/mpv/mpv1303.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "2e1242fc00",
+    "d1f8140ae1",
+    "7af542958b",
+    "b073b713a8",
+    "f743f581fb",
+    "9634e2e360",
+    "2ed3dc351e",
+    "52aafab338",
+    "da8b8e56a5",
+    "b17b13e4c5"
+   ]
+  },
   "decreto 12955": {
    "chave": "decreto 12955",
    "rotulo": "Decreto 12.955/2026",
@@ -58534,29 +58963,6 @@
     "c4cd714cc8"
    ]
   },
-  "mp 1303": {
-   "chave": "mp 1303",
-   "rotulo": "MP 1.303/2025",
-   "sigla": "MP",
-   "tipo": "Medida Provisória",
-   "nome": "Medida Provisória nº 1.303/2025",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/mpv/mpv1303.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "2e1242fc00",
-    "d1f8140ae1",
-    "7af542958b",
-    "b073b713a8",
-    "f743f581fb",
-    "9634e2e360",
-    "52aafab338",
-    "da8b8e56a5",
-    "b17b13e4c5"
-   ]
-  },
   "re 574706": {
    "chave": "re 574706",
    "rotulo": "RE 574.706",
@@ -58600,6 +59006,28 @@
     "467caec93b",
     "d48d4a1faa",
     "a4fcc4e51c"
+   ]
+  },
+  "tema 118": {
+   "chave": "tema 118",
+   "rotulo": "Tema 118",
+   "sigla": "Tema",
+   "tipo": "Tema de repercussão geral (STF)",
+   "nome": "Tema 118 da Repercussão Geral do STF",
+   "data": "",
+   "ementa": "",
+   "link": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
+   "fonte_link": "STF",
+   "tipo_link": "busca",
+   "pautas": [
+    "b04f5a9211",
+    "fab79ae0fc",
+    "03a9c9c6a0",
+    "576244acda",
+    "62c150e460",
+    "cbce9c3ece",
+    "06f4856dc7",
+    "939f6edf37"
    ]
   },
   "ec 18": {
@@ -58753,27 +59181,6 @@
     "8f61e7a25a",
     "850947c742",
     "bd7f744388"
-   ]
-  },
-  "tema 118": {
-   "chave": "tema 118",
-   "rotulo": "Tema 118",
-   "sigla": "Tema",
-   "tipo": "Tema de repercussão geral (STF)",
-   "nome": "Tema 118 da Repercussão Geral do STF",
-   "data": "",
-   "ementa": "",
-   "link": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
-   "fonte_link": "STF",
-   "tipo_link": "busca",
-   "pautas": [
-    "b04f5a9211",
-    "fab79ae0fc",
-    "03a9c9c6a0",
-    "576244acda",
-    "62c150e460",
-    "06f4856dc7",
-    "939f6edf37"
    ]
   },
   "lei 7713": {
@@ -59179,6 +59586,25 @@
     "eab9786712"
    ]
   },
+  "tema 914": {
+   "chave": "tema 914",
+   "rotulo": "Tema 914",
+   "sigla": "Tema",
+   "tipo": "Tema de repercussão geral (STF)",
+   "nome": "Tema 914 da Repercussão Geral do STF",
+   "data": "",
+   "ementa": "",
+   "link": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
+   "fonte_link": "STF",
+   "tipo_link": "busca",
+   "pautas": [
+    "8c1a6b6169",
+    "0c3db1bace",
+    "9e41027698",
+    "57ad86e7ee",
+    "c89dc6b106"
+   ]
+  },
   "lei 14790": {
    "chave": "lei 14790",
    "rotulo": "Lei 14.790/2023",
@@ -59472,24 +59898,6 @@
     "7251579b58",
     "7be3abdf0d",
     "905f50a6d6"
-   ]
-  },
-  "tema 914": {
-   "chave": "tema 914",
-   "rotulo": "Tema 914",
-   "sigla": "Tema",
-   "tipo": "Tema de repercussão geral (STF)",
-   "nome": "Tema 914 da Repercussão Geral do STF",
-   "data": "",
-   "ementa": "",
-   "link": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
-   "fonte_link": "STF",
-   "tipo_link": "busca",
-   "pautas": [
-    "8c1a6b6169",
-    "0c3db1bace",
-    "57ad86e7ee",
-    "c89dc6b106"
    ]
   },
   "lei 14395": {
@@ -60306,6 +60714,23 @@
     "961d11a981",
     "2120207403",
     "93a6afaad6"
+   ]
+  },
+  "tema 1273": {
+   "chave": "tema 1273",
+   "rotulo": "Tema 1.273",
+   "sigla": "Tema",
+   "tipo": "Tema repetitivo (STJ)",
+   "nome": "Tema 1.273 dos Recursos Repetitivos do STJ",
+   "data": "",
+   "ementa": "",
+   "link": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1273&cod_tema_final=1273",
+   "fonte_link": "STJ",
+   "tipo_link": "direto",
+   "pautas": [
+    "c1a007c2ac",
+    "87a2178425",
+    "da052f7f9b"
    ]
   },
   "tema 1282": {
@@ -61538,6 +61963,22 @@
     "3e774d0f0e"
    ]
   },
+  "plp 182": {
+   "chave": "plp 182",
+   "rotulo": "PLP 182/2025",
+   "sigla": "PLP",
+   "tipo": "Projeto de Lei Complementar",
+   "nome": "Projeto de Lei Complementar nº 182/2025",
+   "data": "",
+   "ementa": "Dispõe sobre a redução linear de incentivos e benefícios federais de natureza tributária e estabelece a responsabilidade solidária de terceiros pelo recolhimento de tributos incidentes sobre a exploração de apostas de quota fixa.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2555092",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "direto",
+   "pautas": [
+    "47dd8dde59",
+    "2d33153c9b"
+   ]
+  },
   "re 870214": {
    "chave": "re 870214",
    "rotulo": "RE 870.214",
@@ -61552,22 +61993,6 @@
    "pautas": [
     "7c4bc05d56",
     "f266b49e12"
-   ]
-  },
-  "tema 1273": {
-   "chave": "tema 1273",
-   "rotulo": "Tema 1.273",
-   "sigla": "Tema",
-   "tipo": "Tema repetitivo (STJ)",
-   "nome": "Tema 1.273 dos Recursos Repetitivos do STJ",
-   "data": "",
-   "ementa": "",
-   "link": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1273&cod_tema_final=1273",
-   "fonte_link": "STJ",
-   "tipo_link": "direto",
-   "pautas": [
-    "c1a007c2ac",
-    "da052f7f9b"
    ]
   },
   "decreto 12499": {
@@ -62486,10 +62911,10 @@
    "tipo": "Projeto de Lei",
    "nome": "Projeto de Lei nº 5.228/2019",
    "data": "",
-   "ementa": "",
-   "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+5228%2F2019",
+   "ementa": "Lei do Primeiro Emprego.  NOVA EMENTA: Altera a Consolidação das Leis do Trabalho (CLT), aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, para instituir o contrato de primeiro emprego e o contrato de recolocação profissional.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2285157",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "7ff84cfbac"
    ]
@@ -62516,10 +62941,10 @@
    "tipo": "Projeto de Lei",
    "nome": "Projeto de Lei nº 1.765/2019",
    "data": "",
-   "ementa": "",
-   "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+1765%2F2019",
+   "ementa": "Altera a Lei nº 11.482, de 31 de maio de 2007, para prorrogar o prazo de vigência da não incidência do Adicional ao Frete para Renovação da Marinha Mercante (AFRMM) previsto no art. 17 da Lei nº 9.432, de 8 de janeiro de 1997.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2195468",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "9c9108b52b"
    ]
@@ -63904,6 +64329,21 @@
     "7c936b22ea"
    ]
   },
+  "lc 477": {
+   "chave": "lc 477",
+   "rotulo": "LC 477/2025",
+   "sigla": "LC",
+   "tipo": "Lei Complementar",
+   "nome": "Lei Complementar nº 477/2025",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp477.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "a738b9a020"
+   ]
+  },
   "resp 1230957": {
    "chave": "resp 1230957",
    "rotulo": "REsp 1.230.957",
@@ -63932,6 +64372,21 @@
    "tipo_link": "direto",
    "pautas": [
     "c60afffc0c"
+   ]
+  },
+  "lei 10101": {
+   "chave": "lei 10101",
+   "rotulo": "Lei 10.101/2000",
+   "sigla": "Lei",
+   "tipo": "Lei",
+   "nome": "Lei nº 10.101/2000",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/leis/l10101.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "e1e1d8f0b0"
    ]
   },
   "in 2295": {
@@ -64867,21 +65322,6 @@
     "c8108de165"
    ]
   },
-  "plp 182": {
-   "chave": "plp 182",
-   "rotulo": "PLP 182/2025",
-   "sigla": "PLP",
-   "tipo": "Projeto de Lei Complementar",
-   "nome": "Projeto de Lei Complementar nº 182/2025",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PLP+182%2F2025",
-   "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
-   "pautas": [
-    "47dd8dde59"
-   ]
-  },
   "solução de consulta 180": {
    "chave": "solução de consulta 180",
    "rotulo": "Solução de Consulta 180/2025",
@@ -65017,6 +65457,21 @@
     "2b9c55c132"
    ]
   },
+  "adi 7135": {
+   "chave": "adi 7135",
+   "rotulo": "ADI 7.135",
+   "sigla": "ADI",
+   "tipo": "Ação Direta de Inconstitucionalidade",
+   "nome": "Ação Direta de Inconstitucionalidade nº 7.135",
+   "data": "",
+   "ementa": "",
+   "link": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADI&numeroProcesso=7135",
+   "fonte_link": "STF",
+   "tipo_link": "direto",
+   "pautas": [
+    "5094b892dd"
+   ]
+  },
   "lei 116": {
    "chave": "lei 116",
    "rotulo": "Lei 116/2003",
@@ -65062,6 +65517,21 @@
     "74193875d0"
    ]
   },
+  "pl 125": {
+   "chave": "pl 125",
+   "rotulo": "PL 125/2022",
+   "sigla": "PL",
+   "tipo": "Projeto de Lei",
+   "nome": "Projeto de Lei nº 125/2022",
+   "data": "",
+   "ementa": "Institui o sistema nacional de logística reversa de filtros ventilados resíduos sólidos do cigarro industrializado e manipulado e de suas embalagens após o descarte pelos consumidores, para fins de conservação e preservação do meio ambiente, com a participação incentivada de fabricantes, importadores, distribuidores, comerciantes e consumidores do produto, altera redação dos artigos 33 e 34 da Lei nº 12.305, de 2 de agosto de 2010, e dá outras providências.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2313996",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "direto",
+   "pautas": [
+    "c5f26c5115"
+   ]
+  },
   "solução de consulta 89": {
    "chave": "solução de consulta 89",
    "rotulo": "Solução de Consulta 89/2025",
@@ -65075,6 +65545,21 @@
    "tipo_link": "busca",
    "pautas": [
     "0489001d4f"
+   ]
+  },
+  "re 1490708": {
+   "chave": "re 1490708",
+   "rotulo": "RE 1.490.708",
+   "sigla": "RE",
+   "tipo": "Recurso Extraordinário",
+   "nome": "Recurso Extraordinário nº 1.490.708",
+   "data": "",
+   "ementa": "",
+   "link": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=RE&numeroProcesso=1490708",
+   "fonte_link": "STF",
+   "tipo_link": "direto",
+   "pautas": [
+    "c848b010f0"
    ]
   },
   "lei 12865": {
@@ -66554,10 +67039,10 @@
    "tipo": "Projeto de Lei",
    "nome": "Projeto de Lei nº 1.847/2024",
    "data": "",
-   "ementa": "",
-   "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+1847%2F2024",
+   "ementa": "Estabelece regime de transição para a contribuição substitutiva prevista nos arts. 7º e 8º da Lei nº 12.546, de 14 de dezembro de 2011, e para o adicional sobre a Cofins-Importação previsto no § 21 do art. 8º da Lei nº 10.865, de 30 de abril de 2004; altera as Leis nºs 8.212, de 24 de julho de 1991, 8.742, de 7 de dezembro de 1993, 10.522, de 19 de julho de 2002, 10.779, de 25 de novembro de 2003, 10.865, de 30 de abril de 2004, 12.546, de 14 de dezembro de 2011, e 13.988, de 14 de abril de 2020; e revoga dispositivos dos Decretos-Lei             nºs 1.737, de 20 de dezembro de 1979, e 2.323, de 26 de fevereiro de 1987, e das Leis nºs 9.703, de 17 de novembro de 1998, e 11.343, de 23 de agosto de 2006, e a Lei nº 12.099, de 27 de novembro de 2009.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2454704",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "5485376bfd"
    ]
@@ -66857,10 +67342,10 @@
    "tipo": "Projeto de Lei",
    "nome": "Projeto de Lei nº 914/2024",
    "data": "",
-   "ementa": "",
-   "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+914%2F2024",
+   "ementa": "Institui o Programa Mobilidade Verde e Inovação - Programa Mover.  NOVA EMENTA: Institui o Programa Mobilidade Verde e Inovação (Programa Mover); altera o Decreto-Lei nº 1.804, de 3 de setembro de 1980; e revoga dispositivos da Lei nº 13.755, de 10 de dezembro de 2018.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2422697",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "381597878b"
    ]
@@ -67232,10 +67717,10 @@
    "tipo": "Projeto de Lei",
    "nome": "Projeto de Lei nº 3/2024",
    "data": "",
-   "ementa": "",
-   "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+3%2F2024",
+   "ementa": "Altera a Lei nº 11.101, de 9 de fevereiro de 2005, para aprimorar o instituto da falência do empresário e da sociedade empresária.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2416826",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "70ae11c29f"
    ]
