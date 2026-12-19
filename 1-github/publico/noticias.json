@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-19T11:13:09.620204+00:00",
+ "gerado_em": "2026-12-19T13:04:40.259982+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -14667,52 +14667,6 @@
      "titulo": "Doar em 2026 ou esperar? O que a LC 227 mudou no ITCMD",
      "url": "https://www.migalhas.com.br/depeso/468445/doar-em-2026-ou-esperar-o-que-a-lc-227-mudou-no-itcmd",
      "data": "2026-11-19T13:45:40-03:00"
-    }
-   ]
-  },
-  {
-   "id": "287be16ca3",
-   "tipo": "noticia",
-   "titulo": "Limites constitucionais a restrições à compensação tributária cruzada",
-   "resumo": "A compensação tributária ocupa posição singular: constitui instrumento legítimo de racionalidade administrativa, equilíbrio patrimonial e eficiência na extinção de obrigações fiscais.",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-19T12:21:46+00:00",
-   "atualizada": "2026-11-19T12:21:46+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Limites constitucionais a restrições à compensação tributária cruzada",
-     "url": "https://conjur.com.br/2026-nov-19/limite-constitucional-a-restricoes-a-compensacao-tributaria-cruzada/",
-     "data": "2026-11-19T12:21:46+00:00"
-    }
-   ]
-  },
-  {
-   "id": "0cef82ae19",
-   "tipo": "noticia",
-   "titulo": "Receita Federal e Comitê Gestor do IBS alinham implementação da Reforma Tributária e reforçam compromisso com a conformidade",
-   "resumo": "Reunião reforçou a atuação conjunta, o programa de conformidade tributária e a oferta de canais de orientação e suporte aos contribuintes",
-   "editoria": "Normas e Fisco",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-19T11:25:00-03:00",
-   "atualizada": "2026-11-19T11:25:00-03:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Ministério da Fazenda",
-     "categoria": "oficial",
-     "titulo": "Receita Federal e Comitê Gestor do IBS alinham implementação da Reforma Tributária e reforçam compromisso com a conformidade",
-     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-e-comite-gestor-do-ibs-alinham-implementacao-da-reforma-tributaria-e-reforcam-compromisso-com-a-conformidade",
-     "data": "2026-11-19T11:25:00-03:00"
     }
    ]
   }
@@ -37790,6 +37744,110 @@
    ]
   },
   {
+   "id": "7a30547884",
+   "tipo": "artigo",
+   "titulo": "Análise da ADIN 7.839: O caso do \"decreto do IOF\"",
+   "resumo": "Por Luiz Henrique Antunes Alochio. Avalia a ADIn 7.839, que questiona o decreto legislativo 179/225. O DL sustava o aumento de alíquotas do IOF e criava novas regras para o mesmo imposto.",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [
+    "ADI 7.839"
+   ],
+   "chaves": [
+    "adi 7839"
+   ],
+   "data": "2025-07-22T17:04:00-03:00",
+   "atualizada": "2025-07-22T17:04:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC435036AT1AP11.jpg?v=20250722153235",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Análise da ADIN 7.839: O caso do \"decreto do IOF\"",
+     "url": "https://www.migalhas.com.br/depeso/435036/analise-da-adin-7-839-o-caso-do-decreto-do-iof",
+     "data": "2025-07-22T17:04:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "9905ceff7a",
+   "tipo": "artigo",
+   "titulo": "Cidadania tributária: Conquista da lei da transparência fiscal",
+   "resumo": "Por Luiz Flávio Borges D'Urso. A mobilização da sociedade civil pela transparência tributária resultou na lei 12.741/12, marco da cidadania fiscal, que exige a indicação de tributos nas notas fiscais.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "Lei 12.741/2012"
+   ],
+   "chaves": [
+    "lei 12741"
+   ],
+   "data": "2025-07-22T10:01:00-03:00",
+   "atualizada": "2025-07-22T10:01:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC435089AT1AP11.jpg?v=20250721150047",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Cidadania tributária: Conquista da lei da transparência fiscal",
+     "url": "https://www.migalhas.com.br/depeso/435089/cidadania-tributaria-conquista-da-lei-da-transparencia-fiscal",
+     "data": "2025-07-22T10:01:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "2cbafe7192",
+   "tipo": "noticia",
+   "titulo": "Insegurança jurídica na aplicação do Tema 796 do STF: TJ-MT reconhece imunidade de ITBI",
+   "resumo": "A Constituição outorgou aos municípios e ao Distrito Federal, entre outras competências, a de instituir imposto sobre a transmissão de bens imóveis [1] (ITBI), que possui três hipóteses de incidência: A transmissão intervivos, a qualquer título, por ato oneroso, de bens imóveis por natureza ou acessão física; A…",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "Tema 796"
+   ],
+   "chaves": [
+    "tema 796"
+   ],
+   "data": "2025-07-17T23:40:46+00:00",
+   "atualizada": "2025-07-22T07:16:00-03:00",
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC434921AT1AP11.jpg?v=20250721144405",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Insegurança jurídica na aplicação do Tema 796 do STF: TJ-MT reconhece imunidade de ITBI",
+     "url": "https://conjur.com.br/2025-jul-17/a-inseguranca-juridica-na-aplicacao-do-tema-796-do-stf-tj-mt-reconhece-imunidade-de-itbi-2/",
+     "data": "2025-07-17T23:40:46+00:00"
+    },
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Imunidade do ITBI na integralização de imóvel no capital social",
+     "url": "https://www.migalhas.com.br/depeso/434921/imunidade-do-itbi-na-integralizacao-de-imovel-no-capital-social",
+     "data": "2025-07-21T07:29:42-03:00"
+    },
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "ITBI e imunidade na incorporação de bens ao capital social",
+     "url": "https://www.migalhas.com.br/depeso/435068/itbi-e-imunidade-na-incorporacao-de-bens-ao-capital-social",
+     "data": "2025-07-22T07:16:00-03:00"
+    }
+   ]
+  },
+  {
    "id": "79b7629a5c",
    "tipo": "noticia",
    "titulo": "Securitização da dívida ativa: solução estrutural ou liquidação do patrimônio público?",
@@ -37813,33 +37871,6 @@
      "titulo": "Securitização da dívida ativa: solução estrutural ou liquidação do patrimônio público?",
      "url": "https://conjur.com.br/2025-jul-18/securitizacao-da-divida-ativa-solucao-estrutural-ou-liquidacao-do-patrimonio-publico-2/",
      "data": "2025-07-18T23:48:11+00:00"
-    }
-   ]
-  },
-  {
-   "id": "2cbafe7192",
-   "tipo": "noticia",
-   "titulo": "Insegurança jurídica na aplicação do Tema 796 do STF: TJ-MT reconhece imunidade de ITBI",
-   "resumo": "A Constituição outorgou aos municípios e ao Distrito Federal, entre outras competências, a de instituir imposto sobre a transmissão de bens imóveis [1] (ITBI), que possui três hipóteses de incidência: A transmissão intervivos, a qualquer título, por ato oneroso, de bens imóveis por natureza ou acessão física; A…",
-   "editoria": "STF",
-   "reforma": false,
-   "citacoes": [
-    "Tema 796"
-   ],
-   "chaves": [
-    "tema 796"
-   ],
-   "data": "2025-07-17T23:40:46+00:00",
-   "atualizada": "2025-07-17T23:40:46+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Insegurança jurídica na aplicação do Tema 796 do STF: TJ-MT reconhece imunidade de ITBI",
-     "url": "https://conjur.com.br/2025-jul-17/a-inseguranca-juridica-na-aplicacao-do-tema-796-do-stf-tj-mt-reconhece-imunidade-de-itbi-2/",
-     "data": "2025-07-17T23:40:46+00:00"
     }
    ]
   },
@@ -37953,6 +37984,36 @@
      "titulo": "Parceria agrícola versus arrendamento rural e riscos tributários",
      "url": "https://conjur.com.br/2025-jul-14/parceria-agricola-versus-arrendamento-rural-e-riscos-tributarios/",
      "data": "2025-07-14T23:49:31+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ff1b69a7a2",
+   "tipo": "artigo",
+   "titulo": "ISS na base do PIS/Cofins: O Tema 118 e o voto decisivo do min. Fux",
+   "resumo": "Por J. Marcello M. Gurgel, Janini Denipoti. O texto integra análise detalhada dos votos no STF, mapeamento jurisprudencial dos TRFs, abordagem contábil e análise da modulação de efeitos.",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "Tema 118"
+   ],
+   "chaves": [
+    "tema 118"
+   ],
+   "data": "2025-07-14T13:21:00-03:00",
+   "atualizada": "2025-07-14T13:21:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC434502AT1AP11.jpg?v=20250716094909",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "ISS na base do PIS/Cofins: O Tema 118 e o voto decisivo do min. Fux",
+     "url": "https://www.migalhas.com.br/depeso/434502/iss-na-base-do-pis-cofins-o-tema-118-e-o-voto-decisivo-do-min-fux",
+     "data": "2025-07-14T13:21:00-03:00"
     }
    ]
   },
@@ -38123,6 +38184,50 @@
      "titulo": "Juíza de Goiânia concede liminar para clínica recolher ISS fixo",
      "url": "https://conjur.com.br/2025-jul-01/juiza-de-goiania-concede-liminar-para-clinica-recolher-iss-fixo/",
      "data": "2025-07-01T23:18:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9340c1154c",
+   "tipo": "noticia",
+   "titulo": "PSOL ingressa com ação contra derrubada do decreto do IOF pelo Congresso",
+   "resumo": "Para o partido, iniciativa do Congresso foi inconstitucional porque cabe ao Executivo regulamentar sua alíquota",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "ADI 7.839"
+   ],
+   "chaves": [
+    "adi 7839"
+   ],
+   "data": "2025-06-27T19:25:54-03:00",
+   "atualizada": "2025-06-29T09:49:32-03:00",
+   "n_fontes": 3,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2025__SL__05__SL__09__SL__cropped_scjwrooj.rhx.jpg._PROC_CP75CCH31622400.jpg?v=20250629101104",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "PSOL ingressa com ação contra derrubada do decreto do IOF pelo Congresso",
+     "url": "https://www.jota.info/stf/do-supremo/psol-ingressa-com-acao-contra-derrubada-do-decreto-do-iof-pelo-congresso",
+     "data": "2025-06-27T19:25:54-03:00"
+    },
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Congresso pode, sim, sustar aumento ilegal do IOF",
+     "url": "https://conjur.com.br/2025-jun-28/congresso-pode-sim-sustar-aumento-ilegal-do-iof/",
+     "data": "2025-06-28T20:19:02+00:00"
+    },
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "PSOL questiona no STF decreto legislativo que barrou aumento do IOF",
+     "url": "https://www.migalhas.com.br/quentes/433597/psol-questiona-no-stf-decreto-legislativo-que-barrou-aumento-do-iof",
+     "data": "2025-06-29T09:49:32-03:00"
     }
    ]
   },
@@ -41562,6 +41667,35 @@
      "titulo": "Limites e cuidados sobre ITCMD nos planos de previdência privada",
      "url": "https://conjur.com.br/2025-jan-16/limites-e-cuidados-sobre-itcmd-nos-planos-de-previdencia-privada-2/",
      "data": "2025-01-16T18:14:32+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d53de10ca6",
+   "tipo": "noticia",
+   "titulo": "O curioso caso da indústria que não pode ser indústria na ZFM (parte 2)",
+   "resumo": "Clique aqui para ler a parte 1 do artigo O ‘jabuti’ do artigo 8º da Lei nº 14.183/2021 Tal “estado de coisas” foi bruscamente alterado com o advento da Medida Provisória nº 1.034/2021, posteriormente convertida na Lei nº 14.183/2021, que tratava originalmente matérias tributárias que não guardavam qualquer relação com…",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [
+    "Lei 14.183/2021",
+    "MP 1.034/2021"
+   ],
+   "chaves": [
+    "lei 14183",
+    "mp 1034"
+   ],
+   "data": "2025-01-16T16:12:20+00:00",
+   "atualizada": "2025-01-16T16:12:20+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "O curioso caso da indústria que não pode ser indústria na ZFM (parte 2)",
+     "url": "https://conjur.com.br/2025-jan-16/o-curioso-caso-da-industria-que-nao-pode-ser-industria-na-zfm-parte-2/",
+     "data": "2025-01-16T16:12:20+00:00"
     }
    ]
   },
@@ -50784,7 +50918,7 @@
    ],
    "data": "2024-03-13T12:14:12+00:00",
    "atualizada": "2024-03-14T07:45:20-03:00",
-   "n_fontes": 2,
+   "n_fontes": 3,
    "imagem": {
     "src": "https://images.jota.info/wp-content/uploads/2024/03/stj-ao-vivo-fachada-13-03-24.jpg",
     "fonte": "JOTA"
@@ -50810,6 +50944,13 @@
      "titulo": "Taxas de transmissão e distribuição de energia compõem base do ICMS, fixa STJ",
      "url": "https://conjur.com.br/2024-mar-13/taxas-de-transmissao-e-distribuicao-de-energia-compoem-base-do-icms-fixa-stj/",
      "data": "2024-03-13T20:56:08+00:00"
+    },
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Tusd e Tust integram base de cálculo do ICMS sobre energia, decide STJ",
+     "url": "https://www.migalhas.com.br/quentes/403425/tusd-e-tust-integram-base-de-calculo-do-icms-sobre-energia-decide-stj",
+     "data": "2024-03-14T07:22:48-03:00"
     },
     {
      "fonte": "JOTA",
@@ -51206,6 +51347,61 @@
      "titulo": "Subvenções fiscais integram base de cálculo do PIS e Cofins no regime cumulativo e da CPRB?",
      "url": "https://conjur.com.br/2024-mar-01/subvencoes-fiscais-integram-base-de-calculo-do-pis-e-cofins-no-regime-cumulativo-e-da-cprb/",
      "data": "2024-03-02T00:38:27+00:00"
+    }
+   ]
+  },
+  {
+   "id": "be67e41af0",
+   "tipo": "noticia",
+   "titulo": "STF retoma nesta sexta discussão sobre tributação de petróleo na Zona Franca",
+   "resumo": "O Supremo Tribunal Federal (STF) retomará, entre 1° e 8/3, o julgamento da constitucionalidade da exclusão das operações com petróleo e derivados de empresas da Zona Franca de Manaus da isenção do Imposto de Importação (II) e do Imposto sobre Produtos Industrializados´(IPI)",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "ADI 7.239",
+    "Lei 14.182/2021",
+    "Lei 14.183/2021"
+   ],
+   "chaves": [
+    "adi 7239",
+    "lei 14182",
+    "lei 14183"
+   ],
+   "data": "2024-02-27T10:03:46-03:00",
+   "atualizada": "2024-03-01T21:50:48+00:00",
+   "n_fontes": 3,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2020/01/ed96d8587abb1382f86dd8784e0ae9d5.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "STF retoma nesta sexta discussão sobre tributação de petróleo na Zona Franca",
+     "url": "https://www.jota.info/stf/do-supremo/stf-retoma-nesta-sexta-discussao-sobre-tributacao-de-petroleo-na-zona-franca",
+     "data": "2024-02-27T10:03:46-03:00"
+    },
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Amazônia sangra (de novo): a Zona Franca de Manaus, o STF e a ADI 7.239",
+     "url": "https://conjur.com.br/2024-mar-01/amazonia-sangra-de-novo-a-zona-franca-de-manaus-o-stf-e-a-adi-7-239/",
+     "data": "2024-03-01T16:19:44+00:00"
+    },
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "STF analisa isenção fiscal de petróleo na Zona Franca de Manaus",
+     "url": "https://www.migalhas.com.br/quentes/402704/stf-analisa-isencao-fiscal-de-petroleo-na-zona-franca-de-manaus",
+     "data": "2024-03-01T15:00:55-03:00"
+    },
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "STF começa a julgar regra que exclui petróleo e derivados do regime da ZFM",
+     "url": "https://conjur.com.br/2024-mar-01/stf-comeca-a-julgar-regra-que-exclui-petroleo-e-derivados-do-regime-da-zfm/",
+     "data": "2024-03-01T21:50:48+00:00"
     }
    ]
   },
@@ -52773,7 +52969,7 @@
    "atualizada": "2024-01-16T18:14:00+00:00",
    "n_fontes": 2,
    "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2023/08/raf03857.jpg",
+    "src": "https://images.jota.info/wp-content/uploads/2024/01/perse.jpg",
     "fonte": "JOTA"
    },
    "itens": [
@@ -52783,6 +52979,13 @@
      "titulo": "Tentativa de revogar o Perse é ilegal e inconstitucional",
      "url": "https://conjur.com.br/2024-jan-07/tentativa-de-revogar-o-perse-e-ilegal-e-inconstitucional/",
      "data": "2024-01-07T14:24:32+00:00"
+    },
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Perse: MP viola a segurança jurídica e a proteção da confiança do contribuinte",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/perse-mp-viola-a-seguranca-juridica-e-a-protecao-da-confianca-do-contribuinte",
+     "data": "2024-01-08T05:04:27-03:00"
     },
     {
      "fonte": "Conjur",
@@ -52978,6 +53181,36 @@
    ]
   },
   {
+   "id": "6ccefadf96",
+   "tipo": "artigo",
+   "titulo": "Impactos da reforma tributária no setor de saneamento básico",
+   "resumo": "Desafios na construção de reequilíbrios efetivos a partir da Reforma Tributária da Proposta de Emenda à Constituição 45/2019",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [
+    "PEC 45/2019"
+   ],
+   "chaves": [
+    "pec 45"
+   ],
+   "data": "2024-01-07T00:21:15-03:00",
+   "atualizada": "2024-01-07T00:21:15-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2024/01/saneamento-basico-favela-da-mare.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Impactos da reforma tributária no setor de saneamento básico",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/impactos-da-reforma-tributaria-no-setor-de-saneamento-basico",
+     "data": "2024-01-07T00:21:15-03:00"
+    }
+   ]
+  },
+  {
    "id": "dff7cce708",
    "tipo": "noticia",
    "titulo": "Prestadores de serviços correm o risco de pagar a conta da reforma tributária",
@@ -53088,6 +53321,50 @@
    ]
   },
   {
+   "id": "a162538acb",
+   "tipo": "noticia",
+   "titulo": "Receita Federal inicia programa de autorregularização de dívidas tributárias",
+   "resumo": "A partir desta terça-feira (2/1) até 1º de abril, os contribuintes com pendências com o Fisco poderão quitar as dívidas tributárias sem multa, nem juros. Começou o prazo de adesão ao programa Autorregularização Incentivada de Tributos, criada pela Lei 14.740/2023, sancionada em novembro.",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [
+    "Lei 14.740/2023"
+   ],
+   "chaves": [
+    "lei 14740"
+   ],
+   "data": "2024-01-02T21:32:57+00:00",
+   "atualizada": "2024-01-05T13:47:46-03:00",
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2023/12/towfiqu-barbhuiya-xkarbducuee-unsplash-scaled.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Receita Federal inicia programa de autorregularização de dívidas tributárias",
+     "url": "https://conjur.com.br/2024-jan-02/receita-federal-inicia-programa-de-autorregularizacao-de-dividas-tributarias/",
+     "data": "2024-01-02T21:32:57+00:00"
+    },
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Novo programa de autorregularização de dívidas tributárias",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/novo-programa-de-autorregularizacao-de-dividas-tributarias",
+     "data": "2024-01-03T19:11:06-03:00"
+    },
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Programa para renegociação de dívidas com a Receita começa nesta sexta-feira (5/1)",
+     "url": "https://www.jota.info/tributos/programa-para-renegociacao-de-dividas-com-a-receita-comeca-nesta-sexta-feira-5-1",
+     "data": "2024-01-05T13:47:46-03:00"
+    }
+   ]
+  },
+  {
    "id": "c73b8b421b",
    "tipo": "noticia",
    "titulo": "Sancionada lei que isenta transferência entre estabelecimentos da mesma empresa",
@@ -53111,6 +53388,36 @@
      "titulo": "Sancionada lei que isenta transferência entre estabelecimentos da mesma empresa",
      "url": "https://conjur.com.br/2024-jan-05/sancionada-lei-que-isenta-transferencia-entre-estabelecimentos-da-mesma-empresa/",
      "data": "2024-01-05T11:22:03+00:00"
+    }
+   ]
+  },
+  {
+   "id": "60dea4870d",
+   "tipo": "artigo",
+   "titulo": "Tributação de aplicações financeiras, de entidades controladas e trusts no exterior",
+   "resumo": "Lei 14.754, aprovada pelo Congresso, demandará especial atenção nas futuras estruturações societárias que visem o planejamento empresarial",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [
+    "Lei 14.754"
+   ],
+   "chaves": [
+    "lei 14754"
+   ],
+   "data": "2024-01-05T06:36:41-03:00",
+   "atualizada": "2024-01-05T06:36:41-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2023/12/ibrahim-boran-kkacmu0gyko-unsplash.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Tributação de aplicações financeiras, de entidades controladas e trusts no exterior",
+     "url": "https://www.jota.info/opiniao-e-analise/colunas/elas-no-jota/tributacao-de-aplicacoes-financeiras-de-entidades-controladas-e-trusts-no-exterior",
+     "data": "2024-01-05T06:36:41-03:00"
     }
    ]
   },
@@ -53167,33 +53474,6 @@
      "titulo": "Mais um capítulo da novela sobre transferências de mercadoria: a LC 204",
      "url": "https://conjur.com.br/2024-jan-03/mais-um-capitulo-da-novela-sobre-transferencias-de-mercadoria-a-lc-204/",
      "data": "2024-01-03T16:18:04+00:00"
-    }
-   ]
-  },
-  {
-   "id": "a162538acb",
-   "tipo": "noticia",
-   "titulo": "Receita Federal inicia programa de autorregularização de dívidas tributárias",
-   "resumo": "A partir desta terça-feira (2/1) até 1º de abril, os contribuintes com pendências com o Fisco poderão quitar as dívidas tributárias sem multa, nem juros. Começou o prazo de adesão ao programa Autorregularização Incentivada de Tributos, criada pela Lei 14.740/2023, sancionada em novembro.",
-   "editoria": "Normas e Fisco",
-   "reforma": false,
-   "citacoes": [
-    "Lei 14.740/2023"
-   ],
-   "chaves": [
-    "lei 14740"
-   ],
-   "data": "2024-01-02T21:32:57+00:00",
-   "atualizada": "2024-01-02T21:32:57+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Receita Federal inicia programa de autorregularização de dívidas tributárias",
-     "url": "https://conjur.com.br/2024-jan-02/receita-federal-inicia-programa-de-autorregularizacao-de-dividas-tributarias/",
-     "data": "2024-01-02T21:32:57+00:00"
     }
    ]
   },
@@ -53494,16 +53774,19 @@
    "reforma": false,
    "citacoes": [
     "Lei 1.598/1977",
-    "MP 1.185/2023"
+    "MP 1.185"
    ],
    "chaves": [
     "lei 1598",
     "mp 1185"
    ],
    "data": "2023-12-24T18:22:38+00:00",
-   "atualizada": "2023-12-24T18:22:38+00:00",
-   "n_fontes": 1,
-   "imagem": null,
+   "atualizada": "2023-12-25T05:00:48-03:00",
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2023/07/real-moedadinheiro-jfcrz-abr-1701220046-1-3.jpg",
+    "fonte": "JOTA"
+   },
    "itens": [
     {
      "fonte": "Conjur",
@@ -53511,6 +53794,13 @@
      "titulo": "A inoportuna alteração do tratamento tributário das subvenções pela MP 1.185",
      "url": "https://conjur.com.br/2023-dez-24/a-inoportuna-alteracao-do-tratamento-tributario-das-subvencoes-pela-mp-1-185/",
      "data": "2023-12-24T18:22:38+00:00"
+    },
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "MP 1185 e a tributação das subvenções",
+     "url": "https://www.jota.info/opiniao-e-analise/colunas/coluna-da-abdf/tributacao-das-subvencoes",
+     "data": "2023-12-25T05:00:48-03:00"
     }
    ]
   },
@@ -53798,6 +54088,36 @@
    ]
   },
   {
+   "id": "759f4efa62",
+   "tipo": "noticia",
+   "titulo": "Regulamentação da reforma demandará ao menos três leis complementares, diz Appy",
+   "resumo": "Durante o evento Diálogos Tributários, o secretário extraordinário da reforma afirmou que ideia é enviar propostas antes do prazo de 180 dias da PEC 45",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [
+    "PEC 45"
+   ],
+   "chaves": [
+    "pec 45"
+   ],
+   "data": "2023-12-12T20:14:50-03:00",
+   "atualizada": "2023-12-12T20:14:50-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2023/12/appy.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Regulamentação da reforma demandará ao menos três leis complementares, diz Appy",
+     "url": "https://www.jota.info/tributos/regulamentacao-da-reforma-demandara-ao-menos-tres-leis-complementares-diz-appy",
+     "data": "2023-12-12T20:14:50-03:00"
+    }
+   ]
+  },
+  {
    "id": "1d8b50385f",
    "tipo": "noticia",
    "titulo": "STJ vai discutir deduções de previdência complementar no IR",
@@ -53933,6 +54253,50 @@
    ]
   },
   {
+   "id": "2e9b3815dd",
+   "tipo": "noticia",
+   "titulo": "O IBS e o processo tributário: é hora de debater a respeito",
+   "resumo": "Em 9/11/2023, a Proposta de Emenda Constitucional 45, que trata da reforma tributária no país, foi aprovada no Senado sem modificação da sistemática de tributação em sua essência: unificação dos tributos sobre o consumo, com a criação de um IVA-dual consubstanciado em um imposto sobre bens e serviços de competência…",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "PEC 45"
+   ],
+   "chaves": [
+    "pec 45"
+   ],
+   "data": "2023-11-26T11:00:00+00:00",
+   "atualizada": "2023-12-04T05:05:35-03:00",
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2023/10/reforma-tributaria-senado.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "O IBS e o processo tributário: é hora de debater a respeito",
+     "url": "https://conjur.com.br/2023-nov-26/o-ibs-e-o-processo-tributario-e-hora-de-debater-a-respeito/",
+     "data": "2023-11-26T11:00:00+00:00"
+    },
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "O imposto seletivo e as mudanças propostas pelo Senado",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/o-imposto-seletivo-e-as-mudancas-propostas-pelo-senado",
+     "data": "2023-12-01T05:00:58-03:00"
+    },
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Imposto seletivo: o 'imposto do pecado' na extração de recursos não renováveis",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/o-imposto-do-pecado-na-extracao-de-recursos-nao-renovaveis",
+     "data": "2023-12-04T05:05:35-03:00"
+    }
+   ]
+  },
+  {
    "id": "b9fcbff60d",
    "tipo": "noticia",
    "titulo": "Novidades da transação tributária na Lei 14.689",
@@ -54041,6 +54405,36 @@
    ]
   },
   {
+   "id": "78cb444095",
+   "tipo": "artigo",
+   "titulo": "ADC 49: estados querem ouvir procuradores sobre transferência de créditos de ICMS",
+   "resumo": "Discussão entre os estados está ligada à ADC 49, por meio da qual o STF definiu que não há a incidência de ICMS nas operações interestaduais",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "ADC 49"
+   ],
+   "chaves": [
+    "adc 49"
+   ],
+   "data": "2023-11-29T14:00:21-03:00",
+   "atualizada": "2023-11-29T14:00:21-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2021/07/marcel-strauss-5gjzze48bs4-unsplash-1-scaled.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "ADC 49: estados querem ouvir procuradores sobre transferência de créditos de ICMS",
+     "url": "https://www.jota.info/opiniao-e-analise/colunas/coluna-barbara-mengardo/adc-49-estados-querem-ouvir-procuradores-sobre-transferencia-de-creditos-de-icms",
+     "data": "2023-11-29T14:00:21-03:00"
+    }
+   ]
+  },
+  {
    "id": "b805c93636",
    "tipo": "noticia",
    "titulo": "Lei 14.689/23 e a retomada do voto de qualidade: novas reflexões",
@@ -54120,33 +54514,6 @@
      "titulo": "Aplicabilidade da prerrogativa de prazo em dobro para Fazenda Pública",
      "url": "https://conjur.com.br/2023-nov-27/aplicabilidade-da-prerrogativa-de-prazo-em-dobro-para-fazenda-publica/",
      "data": "2023-11-27T21:20:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "2e9b3815dd",
-   "tipo": "noticia",
-   "titulo": "O IBS e o processo tributário: é hora de debater a respeito",
-   "resumo": "Em 9/11/2023, a Proposta de Emenda Constitucional 45, que trata da reforma tributária no país, foi aprovada no Senado sem modificação da sistemática de tributação em sua essência: unificação dos tributos sobre o consumo, com a criação de um IVA-dual consubstanciado em um imposto sobre bens e serviços de competência…",
-   "editoria": "Legislativo",
-   "reforma": true,
-   "citacoes": [
-    "PEC 45"
-   ],
-   "chaves": [
-    "pec 45"
-   ],
-   "data": "2023-11-26T11:00:00+00:00",
-   "atualizada": "2023-11-26T11:00:00+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "O IBS e o processo tributário: é hora de debater a respeito",
-     "url": "https://conjur.com.br/2023-nov-26/o-ibs-e-o-processo-tributario-e-hora-de-debater-a-respeito/",
-     "data": "2023-11-26T11:00:00+00:00"
     }
    ]
   },
@@ -59551,6 +59918,33 @@
    ]
   },
   {
+   "id": "68e7508733",
+   "tipo": "noticia",
+   "titulo": "José Gimenes: Consumidor ficou de fora da “tese do século”",
+   "resumo": "A Lei 12.741 de 8 de dezembro de 2012, conhecida como lei da transparência fiscal, determina que, nas vendas ao consumidor, nas notas fiscais ou equivalentes, deverá constar o valor (ou percentual) aproximado dos tributos (federais, estaduais e municipais) cobrados que incidiram na formação dos preços de vendas.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "Lei 12.741"
+   ],
+   "chaves": [
+    "lei 12741"
+   ],
+   "data": "2023-04-27T09:05:00+00:00",
+   "atualizada": "2023-04-27T09:05:00+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "José Gimenes: Consumidor ficou de fora da “tese do século”",
+     "url": "https://conjur.com.br/2023-abr-27/jose-gimenes-consumidor-ficou-fora-tese-seculo/",
+     "data": "2023-04-27T09:05:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "9d3c4e172b",
    "tipo": "noticia",
    "titulo": "Benefício de ICMS não é automaticamente excluído de IRPJ e CSLL",
@@ -62475,6 +62869,7 @@
     "850109d9d3",
     "9c75792109",
     "931022656d",
+    "759f4efa62",
     "625bb967eb",
     "ed061e3c89",
     "9ae6955bdd",
@@ -62482,6 +62877,7 @@
     "1b0d9cec01",
     "89f4bf442e",
     "dff7cce708",
+    "6ccefadf96",
     "7d6996d1d2",
     "40f65d4027",
     "f2b96ef942",
@@ -62971,6 +63367,34 @@
    "n_artigos": 1
   },
   {
+   "chave": "adc 49",
+   "rotulo": "ADC 49",
+   "pautas": [
+    "caabacde7a",
+    "36f7f0ad49",
+    "572b8a1b7e",
+    "db3c658039",
+    "4a257c2bfb",
+    "a7aa6f6218",
+    "b40d57a73a",
+    "78cb444095",
+    "d0a4e17397",
+    "78d685f3c2",
+    "6515973317",
+    "d1af61e666",
+    "d0fd00e61a",
+    "e8da710c60",
+    "f8416daf4c",
+    "1795bb7129",
+    "83b4c5d59f",
+    "c6ceff6774",
+    "1dbc1c57fb",
+    "f8e8156e6e",
+    "9ba324d2f3"
+   ],
+   "n_artigos": 0
+  },
+  {
    "chave": "mp 1202",
    "rotulo": "MP 1.202/2023",
    "pautas": [
@@ -62997,33 +63421,6 @@
     "938f8bd2e8"
    ],
    "n_artigos": 1
-  },
-  {
-   "chave": "adc 49",
-   "rotulo": "ADC 49",
-   "pautas": [
-    "caabacde7a",
-    "36f7f0ad49",
-    "572b8a1b7e",
-    "db3c658039",
-    "4a257c2bfb",
-    "a7aa6f6218",
-    "b40d57a73a",
-    "d0a4e17397",
-    "78d685f3c2",
-    "6515973317",
-    "d1af61e666",
-    "d0fd00e61a",
-    "e8da710c60",
-    "f8416daf4c",
-    "1795bb7129",
-    "83b4c5d59f",
-    "c6ceff6774",
-    "1dbc1c57fb",
-    "f8e8156e6e",
-    "9ba324d2f3"
-   ],
-   "n_artigos": 0
   },
   {
    "chave": "lei 6830",
@@ -63183,6 +63580,29 @@
    "n_artigos": 3
   },
   {
+   "chave": "lei 14754",
+   "rotulo": "Lei 14.754/2023",
+   "pautas": [
+    "3efc8c7fc4",
+    "60dea4870d",
+    "e171aed043",
+    "6cc6d97297",
+    "73053725b9",
+    "610bfe5795",
+    "bc067b8012",
+    "b3bc49be88",
+    "2a5d8e806f",
+    "534e0b7ffa",
+    "38b4c699db",
+    "e6e332fee1",
+    "d25efbd911",
+    "b56036e2d1",
+    "e5a437b303",
+    "d07759e9b0"
+   ],
+   "n_artigos": 3
+  },
+  {
    "chave": "lei 11101",
    "rotulo": "Lei 11.101/2005",
    "pautas": [
@@ -63226,28 +63646,6 @@
    ],
    "n_artigos": 4,
    "ficha": {}
-  },
-  {
-   "chave": "lei 14754",
-   "rotulo": "Lei 14.754/2023",
-   "pautas": [
-    "3efc8c7fc4",
-    "e171aed043",
-    "6cc6d97297",
-    "73053725b9",
-    "610bfe5795",
-    "bc067b8012",
-    "b3bc49be88",
-    "2a5d8e806f",
-    "534e0b7ffa",
-    "38b4c699db",
-    "e6e332fee1",
-    "d25efbd911",
-    "b56036e2d1",
-    "e5a437b303",
-    "d07759e9b0"
-   ],
-   "n_artigos": 3
   },
   {
    "chave": "plp 125",
@@ -63523,6 +63921,28 @@
    "n_artigos": 0
   },
   {
+   "chave": "tema 118",
+   "rotulo": "Tema 118",
+   "pautas": [
+    "939f6edf37",
+    "06f4856dc7",
+    "ff1b69a7a2",
+    "69f0c946f6",
+    "cbce9c3ece",
+    "62c150e460",
+    "576244acda",
+    "03a9c9c6a0",
+    "fab79ae0fc",
+    "b04f5a9211"
+   ],
+   "n_artigos": 0,
+   "ficha": {
+    "nome": "Exclusão do imposto sobre serviços",
+    "o_que_e": "A medida afeta a definição de cobrança tributária ao debater se o Imposto sobre Serviços (ISS) deve fazer parte do cálculo do Programa de Integração Social (PIS) e da Contribuição para o Financiamento da Seguridade Social (Cofins). Na prática, a retirada desse imposto municipal reduz a base de cobrança das contribuições federais e pode garantir a recuperação tributária de valores pagos pelas empresas.",
+    "discussao": "O Supremo Tribunal Federal (STF) analisa se o tributo municipal pode compor a base das contribuições federais, em debate que envolve os contribuintes e a Fazenda Nacional. A controvérsia inclui também a modulação dos efeitos para"
+   }
+  },
+  {
    "chave": "decreto 12955",
    "rotulo": "Decreto 12.955/2026",
    "pautas": [
@@ -63651,27 +64071,6 @@
     "1d6600e38a"
    ],
    "n_artigos": 1
-  },
-  {
-   "chave": "tema 118",
-   "rotulo": "Tema 118",
-   "pautas": [
-    "939f6edf37",
-    "06f4856dc7",
-    "69f0c946f6",
-    "cbce9c3ece",
-    "62c150e460",
-    "576244acda",
-    "03a9c9c6a0",
-    "fab79ae0fc",
-    "b04f5a9211"
-   ],
-   "n_artigos": 0,
-   "ficha": {
-    "nome": "Exclusão do imposto sobre serviços",
-    "o_que_e": "A medida afeta a definição de cobrança tributária ao debater se o Imposto sobre Serviços (ISS) deve fazer parte do cálculo do Programa de Integração Social (PIS) e da Contribuição para o Financiamento da Seguridade Social (Cofins). Na prática, a retirada desse imposto municipal reduz a base de cobrança das contribuições federais e pode garantir a recuperação tributária de valores pagos pelas empresas.",
-    "discussao": "O Supremo Tribunal Federal (STF) analisa se o tributo municipal pode compor a base das contribuições federais, em debate que envolve os contribuintes e a Fazenda Nacional. A controvérsia inclui também a modulação dos efeitos para"
-   }
   },
   {
    "chave": "lei 14973",
@@ -65028,7 +65427,13 @@
     "0fb220a971",
     "4cb74e3b65"
    ],
-   "n_artigos": 0
+   "n_artigos": 0,
+   "ficha": {
+    "nome": "Imposto fixo para sociedades uniprofissionais",
+    "o_que_e": "A regra permite que empresas formadas por profissionais de uma mesma área paguem o Imposto Sobre Serviços (ISS) por um valor fixo em vez de um percentual sobre o faturamento. Na prática, isso garante uma cobrança tributária menor para prestadores que adotam a forma de responsabilidade limitada.",
+    "discussao": "A controvérsia envolve o direito dessas sociedades ao regime tributário diferenciado previsto no Decreto-Lei 406/1968 mesmo com responsabilidade limitada. O debate afeta prestadores de serviços e clínicas quanto ao cumprimento das exigências legais.",
+    "recente": "O Superior Tribunal de Justiça (STJ) definiu em recurso repetitivo que a alíquota fixa vale para sociedades limitadas. Para usufruir do direito, é preciso comprovar prestação pessoal do serviço pelos sócios, responsabilidade técnica individual e inexistência de estrutura empresarial."
+   }
   },
   {
    "chave": "decreto 12808",
@@ -65307,6 +65712,15 @@
     "6fe00ffaee"
    ],
    "n_artigos": 0
+  },
+  {
+   "chave": "lei 12741",
+   "rotulo": "Lei 12.741/2012",
+   "pautas": [
+    "68e7508733",
+    "9905ceff7a"
+   ],
+   "n_artigos": 1
   },
   {
    "chave": "tema 1187",
@@ -65647,6 +66061,15 @@
    "pautas": [
     "7f25027795",
     "366a905c14"
+   ],
+   "n_artigos": 0
+  },
+  {
+   "chave": "lei 14183",
+   "rotulo": "Lei 14.183/2021",
+   "pautas": [
+    "be67e41af0",
+    "d53de10ca6"
    ],
    "n_artigos": 0
   },
@@ -66025,6 +66448,15 @@
    "pautas": [
     "ec31543b17",
     "4393be3d6f"
+   ],
+   "n_artigos": 0
+  },
+  {
+   "chave": "adi 7839",
+   "rotulo": "ADI 7.839",
+   "pautas": [
+    "9340c1154c",
+    "7a30547884"
    ],
    "n_artigos": 0
   },
@@ -66646,6 +67078,7 @@
     "a18ad65d4e",
     "7082c8bc3a",
     "4670fe2ce0",
+    "4b1c2b3744",
     "8752a145e1",
     "2e2284750b",
     "807a142b86",
@@ -66808,6 +67241,7 @@
     "16728e7970",
     "40f65d4027",
     "9f1606926d",
+    "224d6003be",
     "495870792c",
     "234868466d",
     "1b0d9cec01"
@@ -67036,8 +67470,11 @@
     "a5b1e452c9",
     "c4d9a052c8",
     "ce86a3e58d",
+    "794d65e7da",
     "2ed3bb79bd",
     "7082c8bc3a",
+    "d358a22c64",
+    "4b1c2b3744",
     "a0ba78746f",
     "779342744d",
     "6132ab8588",
@@ -67392,6 +67829,7 @@
     "f2b96ef942",
     "40f65d4027",
     "7d6996d1d2",
+    "6ccefadf96",
     "dff7cce708",
     "89f4bf442e",
     "1b0d9cec01",
@@ -67399,10 +67837,11 @@
     "9ae6955bdd",
     "ed061e3c89",
     "625bb967eb",
+    "759f4efa62",
     "931022656d",
     "9c75792109",
-    "850109d9d3",
     "2e9b3815dd",
+    "850109d9d3",
     "965460840e",
     "38d20c60f4",
     "09e8c6df76",
@@ -67938,6 +68377,41 @@
     "e371a515a8"
    ]
   },
+  "adc 49": {
+   "chave": "adc 49",
+   "rotulo": "ADC 49",
+   "sigla": "ADC",
+   "tipo": "Ação Declaratória de Constitucionalidade",
+   "nome": "Ação Declaratória de Constitucionalidade nº 49",
+   "data": "",
+   "ementa": "",
+   "link": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADC&numeroProcesso=49",
+   "fonte_link": "STF",
+   "tipo_link": "direto",
+   "pautas": [
+    "9ba324d2f3",
+    "f8e8156e6e",
+    "1dbc1c57fb",
+    "c6ceff6774",
+    "83b4c5d59f",
+    "1795bb7129",
+    "f8416daf4c",
+    "e8da710c60",
+    "d0fd00e61a",
+    "d1af61e666",
+    "6515973317",
+    "78d685f3c2",
+    "d0a4e17397",
+    "78cb444095",
+    "b40d57a73a",
+    "a7aa6f6218",
+    "4a257c2bfb",
+    "db3c658039",
+    "572b8a1b7e",
+    "36f7f0ad49",
+    "caabacde7a"
+   ]
+  },
   "mp 1202": {
    "chave": "mp 1202",
    "rotulo": "MP 1.202/2023",
@@ -67971,40 +68445,6 @@
     "60b3fa15bc",
     "68dcc1160d",
     "3ed3e6945c"
-   ]
-  },
-  "adc 49": {
-   "chave": "adc 49",
-   "rotulo": "ADC 49",
-   "sigla": "ADC",
-   "tipo": "Ação Declaratória de Constitucionalidade",
-   "nome": "Ação Declaratória de Constitucionalidade nº 49",
-   "data": "",
-   "ementa": "",
-   "link": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADC&numeroProcesso=49",
-   "fonte_link": "STF",
-   "tipo_link": "direto",
-   "pautas": [
-    "9ba324d2f3",
-    "f8e8156e6e",
-    "1dbc1c57fb",
-    "c6ceff6774",
-    "83b4c5d59f",
-    "1795bb7129",
-    "f8416daf4c",
-    "e8da710c60",
-    "d0fd00e61a",
-    "d1af61e666",
-    "6515973317",
-    "78d685f3c2",
-    "d0a4e17397",
-    "b40d57a73a",
-    "a7aa6f6218",
-    "4a257c2bfb",
-    "db3c658039",
-    "572b8a1b7e",
-    "36f7f0ad49",
-    "caabacde7a"
    ]
   },
   "lei 6830": {
@@ -68194,6 +68634,36 @@
     "1eae7f1ac9"
    ]
   },
+  "lei 14754": {
+   "chave": "lei 14754",
+   "rotulo": "Lei 14.754/2023",
+   "sigla": "Lei",
+   "tipo": "Lei",
+   "nome": "Lei nº 14.754/2023",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14754.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "d07759e9b0",
+    "e5a437b303",
+    "b56036e2d1",
+    "d25efbd911",
+    "e6e332fee1",
+    "38b4c699db",
+    "534e0b7ffa",
+    "2a5d8e806f",
+    "b3bc49be88",
+    "bc067b8012",
+    "610bfe5795",
+    "73053725b9",
+    "6cc6d97297",
+    "e171aed043",
+    "60dea4870d",
+    "3efc8c7fc4"
+   ]
+  },
   "lc 123": {
    "chave": "lc 123",
    "rotulo": "LC 123/2006",
@@ -68250,35 +68720,6 @@
     "08bfbce8d3",
     "52827d7a4b",
     "c94dfdb0ee"
-   ]
-  },
-  "lei 14754": {
-   "chave": "lei 14754",
-   "rotulo": "Lei 14.754/2023",
-   "sigla": "Lei",
-   "tipo": "Lei",
-   "nome": "Lei nº 14.754/2023",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14754.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "d07759e9b0",
-    "e5a437b303",
-    "b56036e2d1",
-    "d25efbd911",
-    "e6e332fee1",
-    "38b4c699db",
-    "534e0b7ffa",
-    "2a5d8e806f",
-    "b3bc49be88",
-    "bc067b8012",
-    "610bfe5795",
-    "73053725b9",
-    "6cc6d97297",
-    "e171aed043",
-    "3efc8c7fc4"
    ]
   },
   "plp 125": {
@@ -68547,6 +68988,30 @@
     "d11fc34503"
    ]
   },
+  "tema 118": {
+   "chave": "tema 118",
+   "rotulo": "Tema 118",
+   "sigla": "Tema",
+   "tipo": "Tema de repercussão geral (STF)",
+   "nome": "Tema 118 da Repercussão Geral do STF",
+   "data": "",
+   "ementa": "",
+   "link": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
+   "fonte_link": "STF",
+   "tipo_link": "busca",
+   "pautas": [
+    "b04f5a9211",
+    "fab79ae0fc",
+    "03a9c9c6a0",
+    "576244acda",
+    "62c150e460",
+    "cbce9c3ece",
+    "69f0c946f6",
+    "ff1b69a7a2",
+    "06f4856dc7",
+    "939f6edf37"
+   ]
+  },
   "lc 208": {
    "chave": "lc 208",
    "rotulo": "LC 208/2024",
@@ -68641,29 +69106,6 @@
     "176fe19edb",
     "5bb3b643c3",
     "53082f4a8a"
-   ]
-  },
-  "tema 118": {
-   "chave": "tema 118",
-   "rotulo": "Tema 118",
-   "sigla": "Tema",
-   "tipo": "Tema de repercussão geral (STF)",
-   "nome": "Tema 118 da Repercussão Geral do STF",
-   "data": "",
-   "ementa": "",
-   "link": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
-   "fonte_link": "STF",
-   "tipo_link": "busca",
-   "pautas": [
-    "b04f5a9211",
-    "fab79ae0fc",
-    "03a9c9c6a0",
-    "576244acda",
-    "62c150e460",
-    "cbce9c3ece",
-    "69f0c946f6",
-    "06f4856dc7",
-    "939f6edf37"
    ]
   },
   "lei 14592": {
@@ -72268,6 +72710,38 @@
     "c3534c4105"
    ]
   },
+  "adi 7839": {
+   "chave": "adi 7839",
+   "rotulo": "ADI 7.839",
+   "sigla": "ADI",
+   "tipo": "Ação Direta de Inconstitucionalidade",
+   "nome": "Ação Direta de Inconstitucionalidade nº 7.839",
+   "data": "",
+   "ementa": "",
+   "link": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADI&numeroProcesso=7839",
+   "fonte_link": "STF",
+   "tipo_link": "direto",
+   "pautas": [
+    "7a30547884",
+    "9340c1154c"
+   ]
+  },
+  "lei 12741": {
+   "chave": "lei 12741",
+   "rotulo": "Lei 12.741/2012",
+   "sigla": "Lei",
+   "tipo": "Lei",
+   "nome": "Lei nº 12.741/2012",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12741.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "9905ceff7a",
+    "68e7508733"
+   ]
+  },
   "lei 7689": {
    "chave": "lei 7689",
    "rotulo": "Lei 7.689/2088",
@@ -72522,6 +72996,22 @@
    "pautas": [
     "045e2fc9cb",
     "d9ff46feb0"
+   ]
+  },
+  "lei 14183": {
+   "chave": "lei 14183",
+   "rotulo": "Lei 14.183/2021",
+   "sigla": "Lei",
+   "tipo": "Lei",
+   "nome": "Lei nº 14.183/2021",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14183.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "d53de10ca6",
+    "be67e41af0"
    ]
   },
   "re 603497": {
@@ -76090,7 +76580,7 @@
    "ementa": "",
    "link": "https://www.lexml.gov.br/busca/search?keyword=4505",
    "fonte_link": "LexML",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "ed480835fd"
    ]
@@ -76273,21 +76763,6 @@
    "tipo_link": "busca",
    "pautas": [
     "25f850bffd"
-   ]
-  },
-  "adi 7839": {
-   "chave": "adi 7839",
-   "rotulo": "ADI 7.839",
-   "sigla": "ADI",
-   "tipo": "Ação Direta de Inconstitucionalidade",
-   "nome": "Ação Direta de Inconstitucionalidade nº 7.839",
-   "data": "",
-   "ementa": "",
-   "link": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADI&numeroProcesso=7839",
-   "fonte_link": "STF",
-   "tipo_link": "direto",
-   "pautas": [
-    "9340c1154c"
    ]
   },
   "mp 1301": {
@@ -77038,21 +77513,6 @@
    "tipo_link": "direto",
    "pautas": [
     "58d3e2df4f"
-   ]
-  },
-  "lei 14183": {
-   "chave": "lei 14183",
-   "rotulo": "Lei 14.183/2021",
-   "sigla": "Lei",
-   "tipo": "Lei",
-   "nome": "Lei nº 14.183/2021",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14183.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "d53de10ca6"
    ]
   },
   "mp 1034": {
@@ -78645,7 +79105,7 @@
    "fonte_link": "STF",
    "tipo_link": "direto",
    "pautas": [
-    "54f875745e"
+    "be67e41af0"
    ]
   },
   "lei 14182": {
@@ -78660,7 +79120,7 @@
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
-    "54f875745e"
+    "be67e41af0"
    ]
   },
   "aresp 1320972": {
@@ -80029,21 +80489,6 @@
    "tipo_link": "direto",
    "pautas": [
     "801995e648"
-   ]
-  },
-  "lei 12741": {
-   "chave": "lei 12741",
-   "rotulo": "Lei 12.741",
-   "sigla": "Lei",
-   "tipo": "Lei",
-   "nome": "Lei nº 12.741",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12741.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "68e7508733"
    ]
   },
   "in 2136": {
