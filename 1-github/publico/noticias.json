@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-18T23:07:10.642475+00:00",
+ "gerado_em": "2026-12-19T01:18:10.783641+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -292,7 +292,8 @@
      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-irpf-2026-na-terca-feira-22-12",
      "data": "2026-12-18T16:45:00-03:00"
     }
-   ]
+   ],
+   "resumo_ia": "A Receita Federal abre na terça-feira (22) a consulta ao lote residual de restituição do Imposto de Renda da Pessoa Física (IRPF) de 2026, permitindo que os cidadãos verifiquem se têm dinheiro a receber de volta. As fontes divergem sobre o número de restituições, citando 141 mil ou 141.594, mas confirmam o pagamento total de R$ 498,5 milhões no dia 30 de dezembro."
   },
   {
    "id": "c3e6dddd6a",
@@ -602,7 +603,8 @@
      "url": "https://conjur.com.br/2026-dez-18/torcedores-precisarao-de-cadastro-em-estadios-para-mais-de-20-mil-pessoas/",
      "data": "2026-12-18T12:00:00+00:00"
     }
-   ]
+   ],
+   "resumo_ia": "O Congresso derrubou vetos do presidente Luiz Inácio Lula da Silva na quinta-feira, incluindo a exigência de inscrição no Cadastro Nacional de Torcedores para frequentar estádios com capacidade superior a 20 mil pessoas. Na prática, a mudança obriga quem gosta de futebol profissional a fazer esse registro oficial para conseguir assistir aos jogos presencialmente nesses locais. As fontes concordam totalmente sobre o ocorrido, sem apresentar divergências."
   },
   {
    "id": "199a2881e1",
@@ -34018,7 +34020,7 @@
    ]
   },
   {
-   "id": "bd7621ac93",
+   "id": "15448dfe40",
    "tipo": "noticia",
    "titulo": "Imunidade do ITBI e o papel do STF na harmonização entre os Temas 796 e 1.348",
    "resumo": "O Supremo Tribunal Federal tem novamente em suas mãos a oportunidade de corrigir os rumos da interpretação acerca da imunidade do Imposto de Transmissão de Bens Imóveis (ITBI), por ocasião do julgamento do Tema 1.348 da repercussão geral, atualmente suspenso em razão de pedido de vista do ministro Gilmar Mendes.",
@@ -34030,11 +34032,21 @@
    "chaves": [
     "tema 1348"
    ],
-   "data": "2025-11-03T20:24:32+00:00",
+   "data": "2025-10-31T07:26:36-03:00",
    "atualizada": "2025-11-03T20:24:32+00:00",
-   "n_fontes": 1,
-   "imagem": null,
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC443377AT1AP11.jpg?v=20251030111247",
+    "fonte": "Migalhas de Peso"
+   },
    "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Imunidade do ITBI e holdings:Novos rumos e efeitos das decisões do STF",
+     "url": "https://www.migalhas.com.br/depeso/443377/imunidade-do-itbi-e-holdings-novos-rumos-e-efeitos-das-decisoes-do-stf",
+     "data": "2025-10-31T07:26:36-03:00"
+    },
     {
      "fonte": "Conjur",
      "categoria": "imprensa",
@@ -34101,6 +34113,66 @@
    ]
   },
   {
+   "id": "7f030908d9",
+   "tipo": "artigo",
+   "titulo": "Difal: Entre coerência judicial e alívio momentâneo aos contribuintes",
+   "resumo": "A exigência do Difal - Diferencial de Alíquotas do ICMS nas operações interestaduais destinadas a consumidores finais não contribuintes do imposto, modalidade tributária inserida pela EC 87/15 (EC 87/15), representa um dos capítulos mais controversos e instáveis da jurisprudência tributária recente no STF.",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "EC 87/2015"
+   ],
+   "chaves": [
+    "ec 87"
+   ],
+   "data": "2025-10-31T07:27:17-03:00",
+   "atualizada": "2025-10-31T07:27:17-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC443397AT1AP11.jpg?v=20251031094650",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Difal: Entre coerência judicial e alívio momentâneo aos contribuintes",
+     "url": "https://www.migalhas.com.br/depeso/443397/difal-entre-coerencia-judicial-e-alivio-momentaneo-aos-contribuintes",
+     "data": "2025-10-31T07:27:17-03:00"
+    }
+   ]
+  },
+  {
+   "id": "d6c3ebb287",
+   "tipo": "artigo",
+   "titulo": "Manifesto por sustentabilidade e tributação equilibrada nas apostas",
+   "resumo": "Este artigo tem como objetivo analisar a proposta de emenda ao PL 1.087/25 que busca instituir a CIDE-Bets. Sua reflexão, contudo, vai além. Servirá como alerta para quaisquer situações nas quais o Estado pretenda criar ou ampliar tributos de forma precipitada, sem compreender a dinâmica do mercado objeto de…",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "PL 1.087/2025"
+   ],
+   "chaves": [
+    "pl 1087"
+   ],
+   "data": "2025-10-30T07:26:56-03:00",
+   "atualizada": "2025-10-30T07:26:56-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC443307AT1AP11.jpg?v=20251031074707",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Manifesto por sustentabilidade e tributação equilibrada nas apostas",
+     "url": "https://www.migalhas.com.br/depeso/443307/manifesto-por-sustentabilidade-e-tributacao-equilibrada-nas-apostas",
+     "data": "2025-10-30T07:26:56-03:00"
+    }
+   ]
+  },
+  {
    "id": "282db02284",
    "tipo": "noticia",
    "titulo": "Devedor contumaz no PLP 125/2022: uma análise sob a ótica da proporcionalidade",
@@ -34151,6 +34223,80 @@
      "titulo": "IOF: do instrumento extrafiscal à ferramenta de ajuste fiscal",
      "url": "https://www.jota.info/opiniao-e-analise/artigos/iof-do-instrumento-extrafiscal-a-ferramenta-de-ajuste-fiscal",
      "data": "2025-10-29T05:46:16-03:00"
+    }
+   ]
+  },
+  {
+   "id": "0c2ebaa255",
+   "tipo": "artigo",
+   "titulo": "Reforma tributária: IRPF \"mínimo\" atinge altas rendas e isentos",
+   "resumo": "Por Lucas Parreira. A reforma tributária vira o jogo do IRPF: dividendos e renda alta têm imposto mínimo de até 10%. Holdings são a nova defesa. Aja antes de 31/12/25 ou pague a conta.",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [
+    "PL 1.087/2025"
+   ],
+   "chaves": [
+    "pl 1087"
+   ],
+   "data": "2025-10-27T12:07:01-03:00",
+   "atualizada": "2025-10-28T07:22:07-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC441421AT1AP11.jpg?v=20251027120701",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Reforma tributária: IRPF \"mínimo\" atinge altas rendas e isentos",
+     "url": "https://www.migalhas.com.br/depeso/441421/reforma-tributaria-irpf-minimo-atinge-altas-rendas-e-isentos",
+     "data": "2025-10-27T12:07:01-03:00"
+    },
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "O novo Imposto de Renda sobre altas rendas: A lógica do IRPF mínimo",
+     "url": "https://www.migalhas.com.br/depeso/443112/o-novo-imposto-de-renda-sobre-altas-rendas-a-logica-do-irpf-minimo",
+     "data": "2025-10-28T07:22:07-03:00"
+    }
+   ]
+  },
+  {
+   "id": "2e898c2a1f",
+   "tipo": "artigo",
+   "titulo": "Tributação de dividendos Brasil–EUA após o PL nº 1.087/2025",
+   "resumo": "Reforma, com a tributação de dividendos, recoloca Brasil no mapa tributário internacional e exige revisão de estruturas existentes",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "PL 1.087/2025"
+   ],
+   "chaves": [
+    "pl 1087"
+   ],
+   "data": "2025-10-23T04:54:59-03:00",
+   "atualizada": "2025-10-27T16:09:00-03:00",
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC443001AT1AP11.jpg?v=20251027145532",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Tributação de dividendos Brasil–EUA após o PL nº 1.087/2025",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/a-tributacao-de-dividendos-brasil-eua-apos-o-pl-no-1-087-2025",
+     "data": "2025-10-23T04:54:59-03:00"
+    },
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Tributação de dividendos no Brasil: O PL 1.087/25",
+     "url": "https://www.migalhas.com.br/depeso/443001/tributacao-de-dividendos-no-brasil-o-pl-1-087-25",
+     "data": "2025-10-27T16:09:00-03:00"
     }
    ]
   },
@@ -34266,33 +34412,6 @@
      "titulo": "Juiz afasta ISS da base de cálculo do PIS e da Cofins de empresa",
      "url": "https://www.migalhas.com.br/quentes/442943/juiz-afasta-iss-da-base-de-calculo-do-pis-e-da-cofins-de-empresa",
      "data": "2025-10-23T12:01:32-03:00"
-    }
-   ]
-  },
-  {
-   "id": "2e898c2a1f",
-   "tipo": "artigo",
-   "titulo": "Tributação de dividendos Brasil–EUA após o PL nº 1.087/2025",
-   "resumo": "Reforma, com a tributação de dividendos, recoloca Brasil no mapa tributário internacional e exige revisão de estruturas existentes",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [
-    "PL 1.087/2025"
-   ],
-   "chaves": [
-    "pl 1087"
-   ],
-   "data": "2025-10-23T04:54:59-03:00",
-   "atualizada": "2025-10-23T04:54:59-03:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "analise",
-     "titulo": "Tributação de dividendos Brasil–EUA após o PL nº 1.087/2025",
-     "url": "https://www.jota.info/opiniao-e-analise/artigos/a-tributacao-de-dividendos-brasil-eua-apos-o-pl-no-1-087-2025",
-     "data": "2025-10-23T04:54:59-03:00"
     }
    ]
   },
@@ -38404,13 +38523,6 @@
     {
      "fonte": "Conjur",
      "categoria": "imprensa",
-     "titulo": "Tributação das altas rendas e miscelânea metódica no cálculo do redutor previsto pelo PL 1.087",
-     "url": "https://conjur.com.br/2025-mai-12/tributacao-das-altas-rendas-e-miscelanea-metodica-no-calculo-do-redutor-previsto-pelo-pl-1-087/",
-     "data": "2025-05-12T10:02:29+00:00"
-    },
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
      "titulo": "Alterações necessárias na reforma do imposto de renda",
      "url": "https://conjur.com.br/2025-mai-13/pl-1-087-2025-alteracoes-necessarias/",
      "data": "2025-05-13T09:34:42+00:00"
@@ -38441,6 +38553,33 @@
      "titulo": "Preços de transferência no Brasil: novo marco legal e desafios na prática tributária",
      "url": "https://conjur.com.br/2025-mai-12/precos-de-transferencia-no-brasil-novo-marco-legal-e-os-desafios-na-pratica-tributaria/",
      "data": "2025-05-12T21:27:29+00:00"
+    }
+   ]
+  },
+  {
+   "id": "cb08866a87",
+   "tipo": "noticia",
+   "titulo": "Tributação das altas rendas e miscelânea metódica no cálculo do redutor previsto pelo PL 1.087",
+   "resumo": "O Brasil tem um sistema tributário regressivo e que, portanto, termina por onerar proporcionalmente mais quem tem menos capacidade contributiva. Isso decorre de muitos fatores distintos, mas, fundamentalmente, em razão de termos um sistema majoritariamente baseado na tributação sobre o consumo (que é ínsita e…",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "PL 1.087"
+   ],
+   "chaves": [
+    "pl 1087"
+   ],
+   "data": "2025-05-12T10:02:29+00:00",
+   "atualizada": "2025-05-12T10:02:29+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Tributação das altas rendas e miscelânea metódica no cálculo do redutor previsto pelo PL 1.087",
+     "url": "https://conjur.com.br/2025-mai-12/tributacao-das-altas-rendas-e-miscelanea-metodica-no-calculo-do-redutor-previsto-pelo-pl-1-087/",
+     "data": "2025-05-12T10:02:29+00:00"
     }
    ]
   },
@@ -42815,6 +42954,52 @@
    ]
   },
   {
+   "id": "0517fc59cf",
+   "tipo": "noticia",
+   "titulo": "STF analisa cobrança de 25% sobre aposentadoria de quem mora no exterior",
+   "resumo": "O Supremo Tribunal Federal começou a analisar nesta sexta-feira (11/10) se é constitucional a incidência da alíquota de 25% do Imposto de Renda sobre pensões e aposentadorias pagas a brasileiros que moram no exterior. O caso está sob a relatoria do ministro Dias Toffoli.",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "Lei 13.315/2016",
+    "Lei 9.779/2099"
+   ],
+   "chaves": [
+    "lei 13315",
+    "lei 9779"
+   ],
+   "data": "2024-10-13T13:20:58+00:00",
+   "atualizada": "2024-10-18T10:52:28-03:00",
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2024__SL__05__SL__06__SL__cropped_bgs1mypz.qob.jpg._PROC_CP75CCH31622400.jpg?v=20241014172401",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "STF analisa cobrança de 25% sobre aposentadoria de quem mora no exterior",
+     "url": "https://conjur.com.br/2024-out-13/stf-analisa-cobranca-de-25-sobre-aposentadoria-de-quem-mora-no-exterior/",
+     "data": "2024-10-13T13:20:58+00:00"
+    },
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "STF julga alíquota de 25% sobre IR para aposentados no exterior",
+     "url": "https://www.migalhas.com.br/quentes/417465/stf-julga-aliquota-de-25-sobre-ir-para-aposentados-no-exterior",
+     "data": "2024-10-14T16:26:01-03:00"
+    },
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "STF: Maioria invalida alíquota de 25% no IR de aposentados no exterior",
+     "url": "https://www.migalhas.com.br/quentes/417894/stf-maioria-invalida-aliquota-de-25-no-ir-de-aposentados-no-exterior",
+     "data": "2024-10-18T10:52:28-03:00"
+    }
+   ]
+  },
+  {
    "id": "1d5eaae871",
    "tipo": "noticia",
    "titulo": "Tributação dos emissores de CBIO na reforma tributária",
@@ -43966,10 +44151,7 @@
    "data": "2024-09-09T03:00:21-03:00",
    "atualizada": "2024-09-09T03:00:21-03:00",
    "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2024/08/reforma-tributaria-2.jpg",
-    "fonte": "JOTA"
-   },
+   "imagem": null,
    "itens": [
     {
      "fonte": "JOTA",
@@ -44574,6 +44756,36 @@
    ]
   },
   {
+   "id": "4377f06794",
+   "tipo": "artigo",
+   "titulo": "A importância da região Norte para a reforma tributária",
+   "resumo": "Região Norte é importante para a reforma tributária, mais especificamente para aquela que pode ser a derradeira análise do PLP 68/2024",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "PLP 68/2024"
+   ],
+   "chaves": [
+    "plp 68"
+   ],
+   "data": "2024-08-21T05:25:36-03:00",
+   "atualizada": "2024-08-21T05:25:36-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2024/07/plenario-senado-compressed-scaled.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "A importância da região Norte para a reforma tributária",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/a-importancia-da-regiao-norte-para-a-reforma-tributaria",
+     "data": "2024-08-21T05:25:36-03:00"
+    }
+   ]
+  },
+  {
    "id": "5641214789",
    "tipo": "noticia",
    "titulo": "STJ avalia se quem desiste de ação para aderir a transação deve pagar honorários",
@@ -44628,6 +44840,36 @@
    ]
   },
   {
+   "id": "19a7aeaf84",
+   "tipo": "noticia",
+   "titulo": "A reforma tributária peca no pilar da base ampla do IVA, diz sócio do Mannrich e Vasconcelos",
+   "resumo": "Ao JOTA, o tributarista Breno Vasconcelos falou sobre sua percepção da reforma e sobre o que espera que os senadores mudem no PLP 68/2024",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "PLP 68/2024"
+   ],
+   "chaves": [
+    "plp 68"
+   ],
+   "data": "2024-08-20T07:34:32-03:00",
+   "atualizada": "2024-08-20T07:34:32-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2024/08/breno-vasconcelos-6-scaled-e1726498797171.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "A reforma tributária peca no pilar da base ampla do IVA, diz sócio do Mannrich e Vasconcelos",
+     "url": "https://www.jota.info/tributos/a-reforma-tributaria-peca-no-pilar-da-base-ampla-do-iva-diz-socio-do-mannrich-e-vasconcelos",
+     "data": "2024-08-20T07:34:32-03:00"
+    }
+   ]
+  },
+  {
    "id": "c10a3e3bac",
    "tipo": "noticia",
    "titulo": "Tributação da partilha desigual dos dividendos como doação",
@@ -44678,6 +44920,96 @@
      "titulo": "PLP 68: tributação da construção civil no IBS e na CBS",
      "url": "https://conjur.com.br/2024-ago-19/plp-68-tributacao-da-construcao-civil-no-ibs-e-na-cbs/",
      "data": "2024-08-19T09:32:02+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ee55b848b1",
+   "tipo": "artigo",
+   "titulo": "Reforma tributária: como ficam regimes especiais de comércio exterior?",
+   "resumo": "PLP 68 trouxe maior previsibilidade para as empresas, mas algumas surpresas ainda podem surgir no Senado na reforma tributária",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "PLP 68"
+   ],
+   "chaves": [
+    "plp 68"
+   ],
+   "data": "2024-08-19T05:20:31-03:00",
+   "atualizada": "2024-08-19T05:20:31-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2024/08/comercio-exterior.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Reforma tributária: como ficam regimes especiais de comércio exterior?",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/reforma-tributaria-como-ficam-os-regimes-especiais-para-o-comercio-exterior",
+     "data": "2024-08-19T05:20:31-03:00"
+    }
+   ]
+  },
+  {
+   "id": "138d276ce5",
+   "tipo": "artigo",
+   "titulo": "A observância do PL 2481 no contexto pós-reforma tributária",
+   "resumo": "Não se deve perder de mira na reforma tributária as importantes proposições apresentadas nos últimos anos no PL 2481",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [
+    "PL 2.481"
+   ],
+   "chaves": [
+    "pl 2481"
+   ],
+   "data": "2024-08-18T05:00:30-03:00",
+   "atualizada": "2024-08-18T05:00:30-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2024/07/53694171240-7b0bad39d8-k.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "A observância do PL 2481 no contexto pós-reforma tributária",
+     "url": "https://www.jota.info/opiniao-e-analise/colunas/pauta-fiscal/a-observancia-do-pl-2481-no-contexto-pos-reforma-tributaria",
+     "data": "2024-08-18T05:00:30-03:00"
+    }
+   ]
+  },
+  {
+   "id": "38b4c699db",
+   "tipo": "artigo",
+   "titulo": "Offshores: o que mudou no IR e tributação de lucro no exterior?",
+   "resumo": "Lei 14.754/23 (Lei das Offshores) promoveu alterações em como os investimentos no exterior são declarados e tributados pelos brasileiros",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "Lei 14.754/2023"
+   ],
+   "chaves": [
+    "lei 14754"
+   ],
+   "data": "2024-08-16T05:00:37-03:00",
+   "atualizada": "2024-08-16T05:00:37-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2024/05/adam-nir-wto6mwpmrjk-unsplash-2.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Offshores: o que mudou no IR e tributação de lucro no exterior?",
+     "url": "https://www.jota.info/opiniao-e-analise/colunas/women-in-tax-brazil/offshores-o-que-mudou-na-declaracao-de-ir-e-tributacao-de-lucro-no-exterior",
+     "data": "2024-08-16T05:00:37-03:00"
     }
    ]
   },
@@ -44761,6 +45093,73 @@
      "titulo": "Veto e derrubada de veto da Lei 14.395: garantia para reduzir litígios e insegurança",
      "url": "https://conjur.com.br/2024-ago-15/veto-e-derrubada-de-veto-da-lei-no-14-395-22-garantia-legal-para-reduzir-litigios-e-inseguranca-juridica/",
      "data": "2024-08-15T10:08:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ceeab1c301",
+   "tipo": "noticia",
+   "titulo": "Segundo projeto da reforma tributária deve ser votado pela Câmara nesta terça",
+   "resumo": "O relator do PLP 108/2024, deputado Mauro Benevides (PDT-CE), retorna a Brasília e deve discutir eventuais ajustes no texto",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "PLP 108/2024"
+   ],
+   "chaves": [
+    "plp 108"
+   ],
+   "data": "2024-08-12T15:10:42-03:00",
+   "atualizada": "2024-08-13T20:47:40-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2024/08/img20240703114113803med.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Segundo projeto da reforma tributária deve ser votado pela Câmara nesta terça",
+     "url": "https://www.jota.info/tributos/segundo-projeto-da-reforma-tributaria-deve-ser-votado-pela-camara-nesta-terca",
+     "data": "2024-08-12T15:10:42-03:00"
+    },
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Reforma tributária: Câmara aprova projeto com mudanças no ITBI e no ITCMD",
+     "url": "https://www.jota.info/tributos/reforma-tributaria-camara-aprova-projeto-com-mudancas-no-itbi-e-no-itcmd",
+     "data": "2024-08-13T20:47:40-03:00"
+    }
+   ]
+  },
+  {
+   "id": "a3b9afd5f7",
+   "tipo": "noticia",
+   "titulo": "Perse pode atingir limite em 2025 e desoneração da folha é bem maior que R$ 15 bi",
+   "resumo": "Dados foram levantados com base na Dirbi, obrigação acessória prevista na MP 1227",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [
+    "MP 1.227"
+   ],
+   "chaves": [
+    "mp 1227"
+   ],
+   "data": "2024-08-12T11:11:41-03:00",
+   "atualizada": "2024-08-12T11:11:41-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2024/08/dirbi-perse-desoneracao-da-folha.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Perse pode atingir limite em 2025 e desoneração da folha é bem maior que R$ 15 bi",
+     "url": "https://www.jota.info/tributos/perse-pode-atingir-limite-em-2025-e-desoneracao-da-folha-e-bem-maior-que-r-15-bi",
+     "data": "2024-08-12T11:11:41-03:00"
     }
    ]
   },
@@ -44896,6 +45295,36 @@
      "titulo": "Base de cálculo da tributação federal sobre subvenções estaduais",
      "url": "https://conjur.com.br/2024-ago-05/a-base-de-calculo-da-tributacao-federal-sobre-as-subvencoes-estaduais/",
      "data": "2024-08-05T11:00:49+00:00"
+    }
+   ]
+  },
+  {
+   "id": "de0bf3f007",
+   "tipo": "artigo",
+   "titulo": "O conceito de templos religiosos pelo PLP 68: racismo tributário?",
+   "resumo": "Reducionismo conceitual limita alcance da imunidade tributária para templos de religiões de matriz africana na reforma tributária",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "PLP 68"
+   ],
+   "chaves": [
+    "plp 68"
+   ],
+   "data": "2024-08-04T05:00:28-03:00",
+   "atualizada": "2024-08-04T05:00:28-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2024/07/religiao-de-matriz-africana-congresso-nacional.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "O conceito de templos religiosos pelo PLP 68: racismo tributário?",
+     "url": "https://www.jota.info/opiniao-e-analise/colunas/pauta-fiscal/o-conceito-de-templos-religiosos-pelo-plp-68-racismo-tributario",
+     "data": "2024-08-04T05:00:28-03:00"
     }
    ]
   },
@@ -45495,6 +45924,36 @@
      "titulo": "Protesto extrajudicial como hipótese de interrupção da prescrição na execução fiscal",
      "url": "https://conjur.com.br/2024-jul-09/protesto-extrajudicial-como-hipotese-de-interrupcao-da-prescricao-na-execucao-fiscal/",
      "data": "2024-07-09T23:56:15+00:00"
+    }
+   ]
+  },
+  {
+   "id": "010f258662",
+   "tipo": "noticia",
+   "titulo": "Regulamentação da reforma tributária: O que diz o relatório final do PLP 108",
+   "resumo": "Relatório traz contribuinte para o julgamento do IBS e tributa o VGBL",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "PLP 108"
+   ],
+   "chaves": [
+    "plp 108"
+   ],
+   "data": "2024-07-09T15:00:56-03:00",
+   "atualizada": "2024-07-09T15:00:56-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2024/07/gt-plp-108-comite-gestor-ibs.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Regulamentação da reforma tributária: O que diz o relatório final do PLP 108",
+     "url": "https://www.jota.info/tributos/regulamentacao-da-reforma-tributaria-o-que-diz-o-relatorio-final-do-plp-108",
+     "data": "2024-07-09T15:00:56-03:00"
     }
    ]
   },
@@ -46992,6 +47451,36 @@
    ]
   },
   {
+   "id": "96bfe9f2f6",
+   "tipo": "noticia",
+   "titulo": "Juiz impede inclusão de crédito presumido de ICMS nas bases do IRPJ, CSLL, PIS e Cofins",
+   "resumo": "Magistrado afastou previsões da Lei 14.789/2023",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "Lei 14.789/2023"
+   ],
+   "chaves": [
+    "lei 14789"
+   ],
+   "data": "2024-05-10T14:35:19-03:00",
+   "atualizada": "2024-05-10T14:35:19-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2024/04/subvencoes-de-icms.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Juiz impede inclusão de crédito presumido de ICMS nas bases do IRPJ, CSLL, PIS e Cofins",
+     "url": "https://www.jota.info/tributos/juiz-impede-inclusao-de-credito-presumido-de-icms-nas-bases-do-irpj-csll-pis-e-cofins",
+     "data": "2024-05-10T14:35:19-03:00"
+    }
+   ]
+  },
+  {
    "id": "a12b38e91e",
    "tipo": "noticia",
    "titulo": "PLP 68 e as percepções sobre esse novo capítulo do Imposto Seletivo",
@@ -47090,6 +47579,36 @@
      "titulo": "Inviabilidade de tutela da administração tributária pela advocacia pública",
      "url": "https://conjur.com.br/2024-mai-07/inviabilidade-de-tutela-da-administracao-tributaria-pela-advocacia-publica/",
      "data": "2024-05-07T23:57:57+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0bc09c8bc7",
+   "tipo": "noticia",
+   "titulo": "Câmara aprova MP 1202, que trata de compensações tributárias",
+   "resumo": "A MP 1202 prevê uma limitação para a compensação de créditos acima de R$ 10 milhões reconhecidos judicialmente",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [
+    "MP 1.202"
+   ],
+   "chaves": [
+    "mp 1202"
+   ],
+   "data": "2024-05-07T19:05:55-03:00",
+   "atualizada": "2024-05-07T19:05:55-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2024/05/img20240507183208945med.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Câmara aprova MP 1202, que trata de compensações tributárias",
+     "url": "https://www.jota.info/tributos/camara-aprova-mp-1202-que-trata-de-compensacoes-tributarias",
+     "data": "2024-05-07T19:05:55-03:00"
     }
    ]
   },
@@ -59233,8 +59752,12 @@
     "ba9579ba31",
     "628a579349",
     "f058c6338c",
+    "de0bf3f007",
     "6a2048504e",
+    "ee55b848b1",
     "7428075f14",
+    "19a7aeaf84",
+    "4377f06794",
     "3907473b52",
     "7883e1ef34",
     "0e86ec4006",
@@ -59414,7 +59937,9 @@
    "pautas": [
     "8dd09c96bc",
     "2e9d5046fb",
+    "010f258662",
     "0133715379",
+    "ceeab1c301",
     "c10a3e3bac",
     "eae0cca936",
     "6ab5684caa",
@@ -59574,6 +60099,7 @@
     "0939952b57",
     "e45943897f",
     "4e0a385395",
+    "96bfe9f2f6",
     "dd37a1927d",
     "c746435294",
     "a8d4eb68de",
@@ -59639,6 +60165,39 @@
    }
   },
   {
+   "chave": "pl 1087",
+   "rotulo": "PL 1.087/2025",
+   "pautas": [
+    "78a926d8b5",
+    "78c4292a9e",
+    "50060b9bc0",
+    "f160a24203",
+    "c66f52a41a",
+    "13db5d6f1c",
+    "cb08866a87",
+    "1316d9dba2",
+    "e95bb38cb7",
+    "073d54a0fd",
+    "7b20caa0f8",
+    "3cff9a0239",
+    "0cc2e67a61",
+    "eaa9f1f653",
+    "2e898c2a1f",
+    "0c2ebaa255",
+    "d6c3ebb287",
+    "4bcbd33b68",
+    "01fc5a24bd",
+    "9a15ae9e01",
+    "42d0f7f0e2",
+    "75bff6d900",
+    "9d7a1c94c8",
+    "1bd6cfe0e6",
+    "ff21926af4",
+    "c7578690d8"
+   ],
+   "n_artigos": 2
+  },
+  {
    "chave": "lei 14689",
    "rotulo": "Lei 14.689/2023",
    "pautas": [
@@ -59667,36 +60226,6 @@
     "fd4c66f2a9",
     "54a9c9e98a",
     "cf12b2ca13"
-   ],
-   "n_artigos": 2
-  },
-  {
-   "chave": "pl 1087",
-   "rotulo": "PL 1.087/2025",
-   "pautas": [
-    "78a926d8b5",
-    "78c4292a9e",
-    "50060b9bc0",
-    "f160a24203",
-    "c66f52a41a",
-    "13db5d6f1c",
-    "1316d9dba2",
-    "e95bb38cb7",
-    "073d54a0fd",
-    "7b20caa0f8",
-    "3cff9a0239",
-    "0cc2e67a61",
-    "eaa9f1f653",
-    "2e898c2a1f",
-    "4bcbd33b68",
-    "01fc5a24bd",
-    "9a15ae9e01",
-    "42d0f7f0e2",
-    "75bff6d900",
-    "9d7a1c94c8",
-    "1bd6cfe0e6",
-    "ff21926af4",
-    "c7578690d8"
    ],
    "n_artigos": 2
   },
@@ -59926,6 +60455,28 @@
    "ficha": {}
   },
   {
+   "chave": "mp 1202",
+   "rotulo": "MP 1.202/2023",
+   "pautas": [
+    "3ed3e6945c",
+    "68dcc1160d",
+    "60b3fa15bc",
+    "28b06cb812",
+    "7f2ec10fae",
+    "36cc4b116e",
+    "3fc6c1a21e",
+    "9f4ce437d7",
+    "d2012cb805",
+    "fd84b503a4",
+    "d6b72c39f2",
+    "99d6191d28",
+    "0bc09c8bc7",
+    "354c04e3ae",
+    "938f8bd2e8"
+   ],
+   "n_artigos": 1
+  },
+  {
    "chave": "lei 11101",
    "rotulo": "Lei 11.101/2005",
    "pautas": [
@@ -59964,27 +60515,6 @@
     "dd37a1927d",
     "89136cfb5b",
     "7d27d662c1"
-   ],
-   "n_artigos": 1
-  },
-  {
-   "chave": "mp 1202",
-   "rotulo": "MP 1.202/2023",
-   "pautas": [
-    "3ed3e6945c",
-    "68dcc1160d",
-    "60b3fa15bc",
-    "28b06cb812",
-    "7f2ec10fae",
-    "36cc4b116e",
-    "3fc6c1a21e",
-    "9f4ce437d7",
-    "d2012cb805",
-    "fd84b503a4",
-    "d6b72c39f2",
-    "99d6191d28",
-    "354c04e3ae",
-    "938f8bd2e8"
    ],
    "n_artigos": 1
   },
@@ -60036,7 +60566,7 @@
     "712639f831",
     "f463e9f38c",
     "4b1de6f291",
-    "bd7621ac93",
+    "15448dfe40",
     "784447e537",
     "e154ad189f",
     "be9e98ed42",
@@ -60074,6 +60604,25 @@
    "n_artigos": 0
   },
   {
+   "chave": "lei 14754",
+   "rotulo": "Lei 14.754/2023",
+   "pautas": [
+    "3efc8c7fc4",
+    "e171aed043",
+    "6cc6d97297",
+    "73053725b9",
+    "610bfe5795",
+    "bc067b8012",
+    "38b4c699db",
+    "e6e332fee1",
+    "d25efbd911",
+    "b56036e2d1",
+    "e5a437b303",
+    "d07759e9b0"
+   ],
+   "n_artigos": 3
+  },
+  {
    "chave": "tema 796",
    "rotulo": "Tema 796",
    "pautas": [
@@ -60090,24 +60639,6 @@
     "504c0eb2ec"
    ],
    "n_artigos": 1
-  },
-  {
-   "chave": "lei 14754",
-   "rotulo": "Lei 14.754/2023",
-   "pautas": [
-    "3efc8c7fc4",
-    "e171aed043",
-    "6cc6d97297",
-    "73053725b9",
-    "610bfe5795",
-    "bc067b8012",
-    "e6e332fee1",
-    "d25efbd911",
-    "b56036e2d1",
-    "e5a437b303",
-    "d07759e9b0"
-   ],
-   "n_artigos": 3
   },
   {
    "chave": "mp 1303",
@@ -60572,6 +61103,20 @@
    "n_artigos": 2
   },
   {
+   "chave": "mp 1227",
+   "rotulo": "MP 1.227/2024",
+   "pautas": [
+    "e6739f851d",
+    "4eb9433c4d",
+    "ed7791da7d",
+    "d8fe3896da",
+    "01f037857a",
+    "a3b9afd5f7",
+    "3e89f50bff"
+   ],
+   "n_artigos": 0
+  },
+  {
    "chave": "mp 1262",
    "rotulo": "MP 1.262/2024",
    "pautas": [
@@ -60693,19 +61238,6 @@
     "268febc84b",
     "1346889737",
     "f3104b73ff"
-   ],
-   "n_artigos": 0
-  },
-  {
-   "chave": "mp 1227",
-   "rotulo": "MP 1.227/2024",
-   "pautas": [
-    "e6739f851d",
-    "4eb9433c4d",
-    "ed7791da7d",
-    "d8fe3896da",
-    "01f037857a",
-    "3e89f50bff"
    ],
    "n_artigos": 0
   },
@@ -61179,6 +61711,17 @@
    "n_artigos": 0
   },
   {
+   "chave": "lei 9779",
+   "rotulo": "Lei 9.779/1999",
+   "pautas": [
+    "0517fc59cf",
+    "42dddf51a8",
+    "e2245a6cdf",
+    "74bb779e23"
+   ],
+   "n_artigos": 3
+  },
+  {
    "chave": "lei 12016",
    "rotulo": "Lei 12.016/2009",
    "pautas": [
@@ -61509,16 +62052,6 @@
     "ad0b8a2656"
    ],
    "n_artigos": 0
-  },
-  {
-   "chave": "lei 9779",
-   "rotulo": "Lei 9.779/1999",
-   "pautas": [
-    "42dddf51a8",
-    "e2245a6cdf",
-    "74bb779e23"
-   ],
-   "n_artigos": 3
   },
   {
    "chave": "tema 1391",
@@ -62263,6 +62796,15 @@
    "n_artigos": 0
   },
   {
+   "chave": "pl 2481",
+   "rotulo": "PL 2.481/2022",
+   "pautas": [
+    "5b475dbff3",
+    "138d276ce5"
+   ],
+   "n_artigos": 0
+  },
+  {
    "chave": "pl 2483",
    "rotulo": "PL 2.483/2022",
    "pautas": [
@@ -62682,6 +63224,15 @@
    "pautas": [
     "cb6669c9fe",
     "ba3d97a3c8"
+   ],
+   "n_artigos": 0
+  },
+  {
+   "chave": "ec 87",
+   "rotulo": "EC 87/2015",
+   "pautas": [
+    "f5b60f3588",
+    "7f030908d9"
    ],
    "n_artigos": 0
   },
@@ -63129,6 +63680,7 @@
     "ef6bc835b1",
     "f2aefd8bb7",
     "03dacbd611",
+    "539e9e632e",
     "d55f9e9507",
     "d13991b9c9",
     "9738836f54",
@@ -63266,8 +63818,10 @@
     "8f3969ebe2",
     "7883e1ef34",
     "eae0cca936",
+    "c16bb99788",
     "78ec511b9a",
     "c8467cc03d",
+    "6cdefd69bb",
     "f058c6338c",
     "26e94e5a37",
     "14cbe74f6f",
@@ -63521,7 +64075,9 @@
     "d7e1e05d72",
     "24152109b5",
     "f2aefd8bb7",
+    "f373550ff1",
     "8f057bfced",
+    "3ea2105ac9",
     "9738836f54",
     "fe5b4ba840",
     "f863a7e344",
@@ -63922,8 +64478,12 @@
     "0e86ec4006",
     "7883e1ef34",
     "3907473b52",
+    "4377f06794",
+    "19a7aeaf84",
     "7428075f14",
+    "ee55b848b1",
     "6a2048504e",
+    "de0bf3f007",
     "f058c6338c",
     "628a579349",
     "ba9579ba31",
@@ -64120,7 +64680,9 @@
     "6ab5684caa",
     "eae0cca936",
     "c10a3e3bac",
+    "ceeab1c301",
     "0133715379",
+    "010f258662",
     "2e9d5046fb",
     "8dd09c96bc"
    ]
@@ -64254,6 +64816,7 @@
     "a8d4eb68de",
     "c746435294",
     "dd37a1927d",
+    "96bfe9f2f6",
     "4e0a385395",
     "e45943897f",
     "0939952b57",
@@ -64264,6 +64827,46 @@
     "75e5fbab52",
     "0a39d24820",
     "4815104d03"
+   ]
+  },
+  "pl 1087": {
+   "chave": "pl 1087",
+   "rotulo": "PL 1.087/2025",
+   "sigla": "PL",
+   "tipo": "Projeto de Lei",
+   "nome": "Projeto de Lei nº 1.087/2025",
+   "data": "",
+   "ementa": "Altera a legislação do imposto sobre a renda para instituir a redução do imposto devido nas bases de cálculo mensal e anual e a tributação mínima para as pessoas físicas que auferem altas rendas, e dá outras providências.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2487436",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "direto",
+   "pautas": [
+    "c7578690d8",
+    "ff21926af4",
+    "1bd6cfe0e6",
+    "9d7a1c94c8",
+    "75bff6d900",
+    "9a15ae9e01",
+    "42d0f7f0e2",
+    "01fc5a24bd",
+    "4bcbd33b68",
+    "d6c3ebb287",
+    "0c2ebaa255",
+    "2e898c2a1f",
+    "eaa9f1f653",
+    "0cc2e67a61",
+    "3cff9a0239",
+    "7b20caa0f8",
+    "073d54a0fd",
+    "e95bb38cb7",
+    "1316d9dba2",
+    "13db5d6f1c",
+    "cb08866a87",
+    "c66f52a41a",
+    "f160a24203",
+    "50060b9bc0",
+    "78a926d8b5",
+    "78c4292a9e"
    ]
   },
   "tema 69": {
@@ -64343,43 +64946,6 @@
     "772ae24b86",
     "58ec89614d",
     "ec32971aab"
-   ]
-  },
-  "pl 1087": {
-   "chave": "pl 1087",
-   "rotulo": "PL 1.087/2025",
-   "sigla": "PL",
-   "tipo": "Projeto de Lei",
-   "nome": "Projeto de Lei nº 1.087/2025",
-   "data": "",
-   "ementa": "Altera a legislação do imposto sobre a renda para instituir a redução do imposto devido nas bases de cálculo mensal e anual e a tributação mínima para as pessoas físicas que auferem altas rendas, e dá outras providências.",
-   "link": "https://www.camara.leg.br/propostas-legislativas/2487436",
-   "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
-   "pautas": [
-    "c7578690d8",
-    "ff21926af4",
-    "1bd6cfe0e6",
-    "9d7a1c94c8",
-    "75bff6d900",
-    "9a15ae9e01",
-    "42d0f7f0e2",
-    "01fc5a24bd",
-    "4bcbd33b68",
-    "2e898c2a1f",
-    "eaa9f1f653",
-    "0cc2e67a61",
-    "3cff9a0239",
-    "7b20caa0f8",
-    "073d54a0fd",
-    "e95bb38cb7",
-    "1316d9dba2",
-    "13db5d6f1c",
-    "c66f52a41a",
-    "f160a24203",
-    "50060b9bc0",
-    "78a926d8b5",
-    "78c4292a9e"
    ]
   },
   "tema 1182": {
@@ -64663,6 +65229,35 @@
     "57f03a4052"
    ]
   },
+  "mp 1202": {
+   "chave": "mp 1202",
+   "rotulo": "MP 1.202/2023",
+   "sigla": "MP",
+   "tipo": "Medida Provisória",
+   "nome": "Medida Provisória nº 1.202/2023",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/mpv/mpv1202.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "938f8bd2e8",
+    "354c04e3ae",
+    "0bc09c8bc7",
+    "99d6191d28",
+    "d6b72c39f2",
+    "fd84b503a4",
+    "d2012cb805",
+    "9f4ce437d7",
+    "3fc6c1a21e",
+    "36cc4b116e",
+    "7f2ec10fae",
+    "28b06cb812",
+    "60b3fa15bc",
+    "68dcc1160d",
+    "3ed3e6945c"
+   ]
+  },
   "lei 11101": {
    "chave": "lei 11101",
    "rotulo": "Lei 11.101/2005",
@@ -64719,34 +65314,6 @@
     "f0088f6009"
    ]
   },
-  "mp 1202": {
-   "chave": "mp 1202",
-   "rotulo": "MP 1.202/2023",
-   "sigla": "MP",
-   "tipo": "Medida Provisória",
-   "nome": "Medida Provisória nº 1.202/2023",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/mpv/mpv1202.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "938f8bd2e8",
-    "354c04e3ae",
-    "99d6191d28",
-    "d6b72c39f2",
-    "fd84b503a4",
-    "d2012cb805",
-    "9f4ce437d7",
-    "3fc6c1a21e",
-    "36cc4b116e",
-    "7f2ec10fae",
-    "28b06cb812",
-    "60b3fa15bc",
-    "68dcc1160d",
-    "3ed3e6945c"
-   ]
-  },
   "tema 1348": {
    "chave": "tema 1348",
    "rotulo": "Tema 1.348",
@@ -64767,7 +65334,7 @@
     "be9e98ed42",
     "e154ad189f",
     "784447e537",
-    "bd7621ac93",
+    "15448dfe40",
     "4b1de6f291",
     "f463e9f38c",
     "712639f831",
@@ -64854,6 +65421,32 @@
     "fddce91612"
    ]
   },
+  "lei 14754": {
+   "chave": "lei 14754",
+   "rotulo": "Lei 14.754/2023",
+   "sigla": "Lei",
+   "tipo": "Lei",
+   "nome": "Lei nº 14.754/2023",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14754.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "d07759e9b0",
+    "e5a437b303",
+    "b56036e2d1",
+    "d25efbd911",
+    "e6e332fee1",
+    "38b4c699db",
+    "bc067b8012",
+    "610bfe5795",
+    "73053725b9",
+    "6cc6d97297",
+    "e171aed043",
+    "3efc8c7fc4"
+   ]
+  },
   "tema 796": {
    "chave": "tema 796",
    "rotulo": "Tema 796",
@@ -64877,31 +65470,6 @@
     "e6c86f6e5d",
     "ca55cf2313",
     "e0835a01d4"
-   ]
-  },
-  "lei 14754": {
-   "chave": "lei 14754",
-   "rotulo": "Lei 14.754/2023",
-   "sigla": "Lei",
-   "tipo": "Lei",
-   "nome": "Lei nº 14.754/2023",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14754.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "d07759e9b0",
-    "e5a437b303",
-    "b56036e2d1",
-    "d25efbd911",
-    "e6e332fee1",
-    "bc067b8012",
-    "610bfe5795",
-    "73053725b9",
-    "6cc6d97297",
-    "e171aed043",
-    "3efc8c7fc4"
    ]
   },
   "mp 1303": {
@@ -65604,6 +66172,27 @@
     "0c34b2a181"
    ]
   },
+  "mp 1227": {
+   "chave": "mp 1227",
+   "rotulo": "MP 1.227/2024",
+   "sigla": "MP",
+   "tipo": "Medida Provisória",
+   "nome": "Medida Provisória nº 1.227/2024",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/mpv/mpv1227.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "3e89f50bff",
+    "a3b9afd5f7",
+    "01f037857a",
+    "4eb9433c4d",
+    "d8fe3896da",
+    "ed7791da7d",
+    "e6739f851d"
+   ]
+  },
   "lc 239": {
    "chave": "lc 239",
    "rotulo": "LC 239/2026",
@@ -65762,26 +66351,6 @@
     "0baf8e47d8",
     "fdb9a0cced",
     "d1fffa8727"
-   ]
-  },
-  "mp 1227": {
-   "chave": "mp 1227",
-   "rotulo": "MP 1.227/2024",
-   "sigla": "MP",
-   "tipo": "Medida Provisória",
-   "nome": "Medida Provisória nº 1.227/2024",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/mpv/mpv1227.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "3e89f50bff",
-    "01f037857a",
-    "4eb9433c4d",
-    "d8fe3896da",
-    "ed7791da7d",
-    "e6739f851d"
    ]
   },
   "lc 204": {
@@ -66379,6 +66948,24 @@
     "a2e1012a6d",
     "80102ea40f",
     "c55d4087d1"
+   ]
+  },
+  "lei 9779": {
+   "chave": "lei 9779",
+   "rotulo": "Lei 9.779/1999",
+   "sigla": "Lei",
+   "tipo": "Lei",
+   "nome": "Lei nº 9.779/1999",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/leis/l9779.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "74bb779e23",
+    "e2245a6cdf",
+    "42dddf51a8",
+    "0517fc59cf"
    ]
   },
   "lei 10637": {
@@ -67139,23 +67726,6 @@
     "9b3e8eaf9b",
     "8a3d4c11c2",
     "6c63f6ceac"
-   ]
-  },
-  "lei 9779": {
-   "chave": "lei 9779",
-   "rotulo": "Lei 9.779/1999",
-   "sigla": "Lei",
-   "tipo": "Lei",
-   "nome": "Lei nº 9.779/1999",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/leis/l9779.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "74bb779e23",
-    "e2245a6cdf",
-    "42dddf51a8"
    ]
   },
   "tema 1224": {
@@ -68457,6 +69027,22 @@
     "d22a787f63"
    ]
   },
+  "ec 87": {
+   "chave": "ec 87",
+   "rotulo": "EC 87/2015",
+   "sigla": "EC",
+   "tipo": "Emenda Constitucional",
+   "nome": "Emenda Constitucional nº 87/2015",
+   "data": "",
+   "ementa": "art. 155 da Constituição Federal e inclui o art. 99 no Ato das Disposições",
+   "link": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc87.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "7f030908d9",
+    "f5b60f3588"
+   ]
+  },
   "lc 124": {
    "chave": "lc 124",
    "rotulo": "LC 124/2025",
@@ -68999,6 +69585,22 @@
    "pautas": [
     "a01f07da76",
     "a4b6e82dd2"
+   ]
+  },
+  "pl 2481": {
+   "chave": "pl 2481",
+   "rotulo": "PL 2.481/2022",
+   "sigla": "PL",
+   "tipo": "Projeto de Lei",
+   "nome": "Projeto de Lei nº 2.481/2022",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+2481%2F2022",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "direto",
+   "pautas": [
+    "138d276ce5",
+    "5b475dbff3"
    ]
   },
   "lei 4320": {
@@ -71885,6 +72487,21 @@
     "7fb3d480af"
    ]
   },
+  "pl 5076": {
+   "chave": "pl 5076",
+   "rotulo": "PL 5.076/2025",
+   "sigla": "PL",
+   "tipo": "Projeto de Lei",
+   "nome": "Projeto de Lei nº 5.076/2025",
+   "data": "",
+   "ementa": "Altera a Lei nº 13.756, de 12 de dezembro de 2018, que Dispõe sobre o Fundo Nacional de Segurança Pública (FNSP), sobre a destinação do produto da arrecadação das loterias e sobre a promoção comercial e a modalidade lotérica denominada apostas de quota fixa; altera as Leis n º 8.212, de 24 de julho de 1991, 9.615, de 24 março de 1998, 10.891, de 9 de julho de 2004, 11.473, de 10 de maio de 2007, e 13.675, de 11 de junho de 2018; e revoga dispositivos das Leis n º 6.168, de 9 de dezembro de 1974, 6.717, de 12 de novembro de 1979, 8.313, de 23 de dezembro de 1991, 9.649, de 27 de maio de 1998, 10.260, de 12 de julho de 2001, 11.345, de 14 de setembro de 2006, e 13.155, de 4 de agosto de 2015, da Lei Complementar nº 79, de 7 de janeiro de 1994, e dos Decretos-Leis n º 204, de 27 de fevereiro de 1967, e 594, de 27 de maio de 1969, as Leis n º 6.905, de 11 de maio de 1981, 9.092, de 12 de setembro de 1995, 9.999, de 30 de agosto de 2000, 10.201, de 14 de fevereiro de 2001, e 10.746, de 10 de outubro de 2003, e os Decretos-Leis n º 1.405, de 20 de junho de 1975, e 1.923, de 20 de janeiro de 1982.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2570520",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "direto",
+   "pautas": [
+    "07e4108308"
+   ]
+  },
   "tema 1255": {
    "chave": "tema 1255",
    "rotulo": "Tema 1.255",
@@ -71943,21 +72560,6 @@
    "tipo_link": "busca",
    "pautas": [
     "12c25831e8"
-   ]
-  },
-  "ec 87": {
-   "chave": "ec 87",
-   "rotulo": "EC 87/2015",
-   "sigla": "EC",
-   "tipo": "Emenda Constitucional",
-   "nome": "Emenda Constitucional nº 87/2015",
-   "data": "",
-   "ementa": "art. 155 da Constituição Federal e inclui o art. 99 no Ato das Disposições",
-   "link": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc87.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "f5b60f3588"
    ]
   },
   "re 784439": {
@@ -73565,6 +74167,21 @@
     "2d53011cad"
    ]
   },
+  "lei 13315": {
+   "chave": "lei 13315",
+   "rotulo": "Lei 13.315/2016",
+   "sigla": "Lei",
+   "tipo": "Lei",
+   "nome": "Lei nº 13.315/2016",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13315.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "0517fc59cf"
+   ]
+  },
   "tema 1134": {
    "chave": "tema 1134",
    "rotulo": "Tema 1.134",
@@ -74451,21 +75068,6 @@
    "tipo_link": "direto",
    "pautas": [
     "5ed3cfae6b"
-   ]
-  },
-  "pl 2481": {
-   "chave": "pl 2481",
-   "rotulo": "PL 2.481/2022",
-   "sigla": "PL",
-   "tipo": "Projeto de Lei",
-   "nome": "Projeto de Lei nº 2.481/2022",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+2481%2F2022",
-   "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
-   "pautas": [
-    "5b475dbff3"
    ]
   },
   "pl 2484": {
