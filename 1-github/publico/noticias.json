@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-19T23:02:04.917157+00:00",
+ "gerado_em": "2026-12-19T23:19:13.173865+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -82,7 +82,7 @@
      "data": "2026-12-19T22:56:00+00:00"
     }
    ],
-   "resumo_ia": "A Confederação Nacional de Serviços (CNS) pediu ao Supremo Tribunal Federal (STF) o adiamento da cobrança da Contribuição sobre Bens e Serviços (CBS) para março, defendendo o cumprimento de noventa dias após a alíquota ser fixada. Porém, o ministro Toffoli negou o pedido, decidindo que dispensar esse prazo de espera para iniciar a nova tributação não viola a garantia constitucional."
+   "resumo_ia": "O Supremo Tribunal Federal (STF) formou maioria para manter a decisão do ministro Dias Toffoli que rejeitou o adiamento da reforma tributária, solicitado pela Confederação Nacional de Serviços (CNS) e outras entidades setoriais. Com esse resultado, o efeito prático é que a cobrança da Contribuição sobre Bens e Serviços (CBS) começará a valer em 1º de janeiro, ficando mantido o cronograma previsto para 2027 sem o prazo de noventa dias."
   },
   {
    "id": "a6a9282aa3",
@@ -69976,8 +69976,8 @@
     "1b0d9cec01"
    ],
    "ia": {
-    "simples": "As notícias informam que a Emenda Constitucional (EC) nº 132/2023 promoveu uma profunda transformação no sistema tributário brasileiro, focando na não cumulatividade e incluindo a defesa do meio ambiente entre os princípios nacionais. Na prática, a norma criou o Imposto Seletivo (IS) sobre produtos e serviços prejudiciais à saúde ou ao meio ambiente, previu a substituição do PIS, da Cofins, do IPI e do IOF-Seguros pela CBS, e submeteu os regimes diferenciados do IBS e da CBS a avaliações quinquenais de custo-benefício.",
-    "discussao": "Os artigos discutem os impactos da reforma no setor da saúde e no contencioso tributário administrativo, questionando"
+    "simples": "A Emenda Constitucional (EC) nº 132/2023 promoveu alterações no sistema tributário brasileiro ao instituir a Contribuição sobre Bens e Serviços (CBS) em substituição a tributos anteriores e criar o Imposto Seletivo (IS) para incidir sobre bens e serviços prejudiciais à saúde ou ao meio ambiente. Na prática, o texto inseriu a defesa ambiental entre os princípios constitucionais e determinou a avaliação periódica de custo-benefício para os regimes favorecidos da nova contribuição e do Imposto sobre Bens e Serviços (IBS).",
+    "discussao": "Os textos discutem se a transição para o novo modelo trará aumento da carga tributária contrariando o previsto, além de criticarem o uso do tributo seletivo como mecanismo arrecadatório sobre a atividade mineral e avaliarem os reflexos práticos na área da saúde e no contencioso administrativo."
    }
   },
   "lc 214": {
@@ -70370,7 +70370,11 @@
     "cf9f75012b",
     "63cbc066b7",
     "a2e1012a6d"
-   ]
+   ],
+   "ia": {
+    "simples": "A Lei Complementar (LC) nº 224/2025 foi publicada em 26 de dezembro de 2025 e promoveu a redução linear de incentivos e benefícios tributários. Segundo as notícias, a norma altera a tributação no regime do lucro presumido e a equiparação hospitalar, modificando a apuração do Imposto de Renda Pessoa Jurídica (IRPJ) e da Contribuição Social sobre o Lucro Líquido (CSLL). O texto também estabelece a reoneração de operações que afetam o Programa de Integração Social (PIS) e a Contribuição para o Financiamento da Seguridade Social (Cofins).",
+    "discussao": "As notícias discutem a contro"
+   }
   },
   "lc 227": {
    "chave": "lc 227",
