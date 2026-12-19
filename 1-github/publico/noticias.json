@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-19T15:07:21.290660+00:00",
+ "gerado_em": "2026-12-19T17:27:31.095410+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -38,6 +38,32 @@
      "titulo": "Sete unidades federativas defendem inclusão do IBS e da CBS na base do ICMS em 2027",
      "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/sete-unidades-federativas-defendem-inclusao-do-ibs-e-da-cbs-na-base-do-icms-em-2027",
      "data": "2026-12-19T13:12:56+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c516aa46ee",
+   "tipo": "noticia",
+   "titulo": "Juíza concede liminar a empresa e suspende cobrança da CBS por 90 dias",
+   "resumo": "Magistrada reconheceu a aplicação da noventena à contribuição. Dois dias depois, plenário do STF confirmou, por 7 votos a 3, decisão de Toffoli que manteve a cobrança a partir de janeiro de 2027.",
+   "editoria": "STF",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-19T12:20:48-03:00",
+   "atualizada": "2026-12-19T12:20:48-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__MIGA__SL__imagens__SL__2026__SL__12__SL__07__SL__cropped_jmxmusve.qkz.png._PROC_CP75CCH31622400.png?v=20261219125054",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Juíza concede liminar a empresa e suspende cobrança da CBS por 90 dias",
+     "url": "https://www.migalhas.com.br/quentes/470949/juiza-concede-liminar-a-empresa-e-suspende-cobranca-da-cbs-por-90-dias",
+     "data": "2026-12-19T12:20:48-03:00"
     }
    ]
   },
@@ -14611,32 +14637,6 @@
      "titulo": "ABAT propõe medidas ao STF para disputas da reforma tributária",
      "url": "https://www.migalhas.com.br/quentes/468992/abat-propoe-medidas-ao-stf-para-disputas-da-reforma-tributaria",
      "data": "2026-11-19T17:22:09-03:00"
-    }
-   ]
-  },
-  {
-   "id": "24883eeaed",
-   "tipo": "noticia",
-   "titulo": "STJ julga apuração do ganho de capital para tributar investidor estrangeiro",
-   "resumo": "STJ vai decidir como deve ser feita a apuração do ganho de capital por investidor estrangeiro para fins de incidência do IRRF",
-   "editoria": "STJ",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-19T17:13:21+00:00",
-   "atualizada": "2026-11-19T17:13:21+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2026/06/hand-holding-magnifying-glass-banknote-scaled-1.jpg",
-    "fonte": "Conjur"
-   },
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "STJ julga apuração do ganho de capital para tributar investidor estrangeiro",
-     "url": "https://conjur.com.br/2026-nov-19/stj-julga-apuracao-do-ganho-de-capital-para-tributar-investidor-estrangeiro/",
-     "data": "2026-11-19T17:13:21+00:00"
     }
    ]
   }
@@ -32360,10 +32360,7 @@
    "data": "2025-12-12T05:57:38-03:00",
    "atualizada": "2025-12-12T05:57:38-03:00",
    "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2022/09/mca-abr-21031913349.jpg",
-    "fonte": "JOTA"
-   },
+   "imagem": null,
    "itens": [
     {
      "fonte": "JOTA",
@@ -38941,6 +38938,36 @@
    ]
   },
   {
+   "id": "3b32c618c0",
+   "tipo": "artigo",
+   "titulo": "Marco temporal para a rescisão de transação tributária",
+   "resumo": "A lei 13.988/20, conhecida como lei do contribuinte legal, representou um avanço significativo nas relações entre fisco e contribuintes ao regulamentar o instituto da transação tributária, previsto há décadas no art. 171 do CTN.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "Lei 13.988/2020"
+   ],
+   "chaves": [
+    "lei 13988"
+   ],
+   "data": "2025-06-05T10:54:08-03:00",
+   "atualizada": "2025-06-05T10:54:08-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC431842AT1AP11.jpg?v=20250605101857",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Marco temporal para a rescisão de transação tributária",
+     "url": "https://www.migalhas.com.br/depeso/431842/marco-temporal-para-a-rescisao-de-transacao-tributaria",
+     "data": "2025-06-05T10:54:08-03:00"
+    }
+   ]
+  },
+  {
    "id": "e2245a6cdf",
    "tipo": "artigo",
    "titulo": "A Súmula Carf 20 e a tese firmada no Tema 1247 do STJ",
@@ -38993,6 +39020,38 @@
      "titulo": "Responsabilidade pelo IPVA deve recair sobre o possuidor do veículo, não sobre o proprietário registral",
      "url": "https://conjur.com.br/2025-jun-04/responsabilidade-pelo-ipva-deve-recair-sobre-o-possuidor-do-veiculo-nao-sobre-o-proprietario-registral-2/",
      "data": "2025-06-04T18:16:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "aecdcccdea",
+   "tipo": "artigo",
+   "titulo": "Tributação de doações e heranças: STF e repercussão Geral",
+   "resumo": "O STF reconheceu, em recente decisão, a repercussão geral da matéria tratada no RE 1.522.312 (Tema 1.391), que versa sobre a incidência do IRPF - Imposto de Renda da Pessoa Física sobre o ganho de capital auferido por doadores em transferências gratuitas de bens e direitos a herdeiros, especialmente no contexto de…",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "RE 1.522.312",
+    "Tema 1.391"
+   ],
+   "chaves": [
+    "re 1522312",
+    "tema 1391"
+   ],
+   "data": "2025-06-04T13:37:52-03:00",
+   "atualizada": "2025-06-04T13:37:52-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC431778AT1AP11.jpg?v=20250604133431",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Tributação de doações e heranças: STF e repercussão Geral",
+     "url": "https://www.migalhas.com.br/depeso/431778/tributacao-de-doacoes-e-herancas-stf-e-repercussao-geral",
+     "data": "2025-06-04T13:37:52-03:00"
     }
    ]
   },
@@ -39103,6 +39162,66 @@
      "titulo": "Tema nº 1.263/STJ e os desafios do seguro garantia",
      "url": "https://conjur.com.br/2025-mai-30/tema-no-1-263-stj-e-os-desafios-do-seguro-garantia/",
      "data": "2025-05-30T20:26:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fbd1b61bff",
+   "tipo": "artigo",
+   "titulo": "Precatórios e colapso fiscal - Dever de pagar e a tentação de adiar",
+   "resumo": "A arquitetura financeira do Estado brasileiro se aproxima de um ponto de inflexão crítico. A partir de 2027, finda o regime excepcional inaugurado pela EC 113/21—que impôs limitação, por contagem decrescente, ao dispêndio anual com precatórios—e retorna a imperativa obrigação de quitação integral dessas dívidas dentro…",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "EC 113"
+   ],
+   "chaves": [
+    "ec 113"
+   ],
+   "data": "2025-05-30T11:44:23-03:00",
+   "atualizada": "2025-05-30T11:44:23-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC429867AT1AP11.jpg?v=20250530104510",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Precatórios e colapso fiscal - Dever de pagar e a tentação de adiar",
+     "url": "https://www.migalhas.com.br/depeso/429867/precatorios-e-colapso-fiscal--dever-de-pagar-e-a-tentacao-de-adiar",
+     "data": "2025-05-30T11:44:23-03:00"
+    }
+   ]
+  },
+  {
+   "id": "7788ee6c41",
+   "tipo": "artigo",
+   "titulo": "O tratamento conferido ao fato gerador e à base de cálculo do ITBI",
+   "resumo": "Por Alex Ribas. O PLP 108/24 propõe mudanças no ITBI, como o fato gerador opcional na formalização e o fim do valor de referência como base de cálculo.",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [
+    "PLP 108/2024"
+   ],
+   "chaves": [
+    "plp 108"
+   ],
+   "data": "2025-05-29T07:45:31-03:00",
+   "atualizada": "2025-05-29T07:45:31-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC431345AT1AP11.jpg?v=20250528150111",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "O tratamento conferido ao fato gerador e à base de cálculo do ITBI",
+     "url": "https://www.migalhas.com.br/depeso/431345/o-tratamento-conferido-ao-fato-gerador-e-a-base-de-calculo-do-itbi",
+     "data": "2025-05-29T07:45:31-03:00"
     }
    ]
   },
@@ -54669,6 +54788,36 @@
    ]
   },
   {
+   "id": "e1387c5535",
+   "tipo": "noticia",
+   "titulo": "Senado aprova tributação de fundos exclusivos e offshores",
+   "resumo": "Apreciado em regime de urgência, o PL 4.173/23 será encaminhado à sanção presidencial.",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [
+    "PL 4.173/2023"
+   ],
+   "chaves": [
+    "pl 4173"
+   ],
+   "data": "2023-11-30T09:52:31-03:00",
+   "atualizada": "2023-11-30T09:52:31-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2023__SL__11__SL__30__SL__cropped_ceg1pwrd.ftr.jpg._PROC_CP75CCH31622400.jpg?v=20231130122438",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Senado aprova tributação de fundos exclusivos e offshores",
+     "url": "https://www.migalhas.com.br/quentes/397860/senado-aprova-tributacao-de-fundos-exclusivos-e-offshores",
+     "data": "2023-11-30T09:52:31-03:00"
+    }
+   ]
+  },
+  {
    "id": "850109d9d3",
    "tipo": "noticia",
    "titulo": "Redação final da PEC 45-A aprovada pelo Senado desafia a promessa de simplificação",
@@ -54692,6 +54841,36 @@
      "titulo": "Redação final da PEC 45-A aprovada pelo Senado desafia a promessa de simplificação",
      "url": "https://conjur.com.br/2023-nov-30/redacao-final-da-pec-45-a-aprovada-pelo-senado-desafia-a-promessa-de-simplificacao/",
      "data": "2023-11-30T09:02:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0785935f59",
+   "tipo": "noticia",
+   "titulo": "STF forma maioria e Estados poderão cobrar Difal/ICMS desde 2022",
+   "resumo": "Corte reconheceu válido art.3º da LC 190/22.",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "LC 190/2022"
+   ],
+   "chaves": [
+    "lc 190"
+   ],
+   "data": "2023-11-29T14:33:12-03:00",
+   "atualizada": "2023-11-29T14:33:12-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2023__SL__11__SL__29__SL__cropped_vkqgo4ac.hro.jpg._PROC_CP75CCH31622400.jpg?v=20231129183526",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "STF forma maioria e Estados poderão cobrar Difal/ICMS desde 2022",
+     "url": "https://www.migalhas.com.br/quentes/397813/stf-forma-maioria-e-estados-poderao-cobrar-difal-icms-desde-2022",
+     "data": "2023-11-29T14:33:12-03:00"
     }
    ]
   },
@@ -54876,6 +55055,36 @@
      "titulo": "Deslocamento de bens entre estabelecimentos de mesma titularidade e ADC 49",
      "url": "https://conjur.com.br/2023-nov-24/deslocamento-de-bens-entre-estabelecimentos-de-mesma-titularidade-e-adc-49/",
      "data": "2023-11-24T22:13:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bca3094f14",
+   "tipo": "noticia",
+   "titulo": "Comissão do Senado aprova tributação de apostas esportivas online",
+   "resumo": "PL 3.626/23, das chamadas bets, agora vai ao plenário.",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [
+    "PL 3.626/2023"
+   ],
+   "chaves": [
+    "pl 3626"
+   ],
+   "data": "2023-11-22T15:34:00-03:00",
+   "atualizada": "2023-11-22T15:34:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2023__SL__11__SL__22__SL__cropped_gsxdbwe1.25g.png._PROC_CP75CCH31622400.png?v=20231122160749",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Comissão do Senado aprova tributação de apostas esportivas online",
+     "url": "https://www.migalhas.com.br/quentes/397378/comissao-do-senado-aprova-tributacao-de-apostas-esportivas-online",
+     "data": "2023-11-22T15:34:00-03:00"
     }
    ]
   },
@@ -55177,6 +55386,45 @@
      "titulo": "Restrições à redução de IRPJ e CSLL a clínicas optantes do lucro presumido",
      "url": "https://conjur.com.br/2023-nov-12/restricoes-jurisprudenciais-a-reducao-de-irpj-e-csll-a-clinicas-lucro-presumido/",
      "data": "2023-11-12T12:19:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0556efd5e2",
+   "tipo": "noticia",
+   "titulo": "STF: Imunidade tributária no processo de exportação depende de LC",
+   "resumo": "A decisão foi tomada no RE 704.815, com repercussão geral (Tema 633), na sessão virtual encerrada em 7/11.",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "RE 704.815",
+    "Tema 633"
+   ],
+   "chaves": [
+    "re 704815",
+    "tema 633"
+   ],
+   "data": "2023-11-11T08:23:12-03:00",
+   "atualizada": "2023-11-11T20:05:18+00:00",
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2023__SL__11__SL__11__SL__cropped_o0oogshm.uej.jpg._PROC_CP75CCH31622400.jpg?v=20231111082757",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "STF: Imunidade tributária no processo de exportação depende de LC",
+     "url": "https://www.migalhas.com.br/quentes/396830/stf-imunidade-tributaria-no-processo-de-exportacao-depende-de-lc",
+     "data": "2023-11-11T08:23:12-03:00"
+    },
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Imunidade tributária para exportação depende de lei complementar, decide STF",
+     "url": "https://conjur.com.br/2023-nov-11/imunidade-tributaria-para-exportacao-depende-de-lei-complementar/",
+     "data": "2023-11-11T20:05:18+00:00"
     }
    ]
   },
@@ -56352,7 +56600,7 @@
    "atualizada": "2023-10-11T15:11:33-03:00",
    "n_fontes": 2,
    "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2022/08/real-moedadinheiro-jfcrz-abr-1701220044-1-2.jpg",
+    "src": "https://images.jota.info/wp-content/uploads/2023/10/podtax-thumb-ep5-horizontal-1.png",
     "fonte": "JOTA"
    },
    "itens": [
@@ -56618,6 +56866,33 @@
    ]
   },
   {
+   "id": "f305b4cefa",
+   "tipo": "noticia",
+   "titulo": "STJ: ministros consideram regular a IN 243/02, sobre preços de transferência",
+   "resumo": "Esta foi a primeira vez que a 2ª turma analisou o tema, que tem precedente favorável ao contribuinte na 1ª Turma",
+   "editoria": "STJ",
+   "reforma": false,
+   "citacoes": [
+    "IN 243/2002"
+   ],
+   "chaves": [
+    "in 243"
+   ],
+   "data": "2023-10-03T10:20:50-03:00",
+   "atualizada": "2023-10-03T10:20:50-03:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "STJ: ministros consideram regular a IN 243/02, sobre preços de transferência",
+     "url": "https://www.jota.info/tributos/stj-ministros-consideram-regular-a-in-243-02-sobre-precos-de-transferencia",
+     "data": "2023-10-03T10:20:50-03:00"
+    }
+   ]
+  },
+  {
    "id": "b8070e4bdf",
    "tipo": "noticia",
    "titulo": "Brazuna e Vilela: Lei do Carf e a transação tributária",
@@ -56699,6 +56974,36 @@
    ]
   },
   {
+   "id": "a5c393f7d4",
+   "tipo": "artigo",
+   "titulo": "Após aprovação do PL do Carf, governo apostará em novas transações",
+   "resumo": "Lei 14.689/23 (PL do Carf) torna transação de grandes teses mais benéfica; foco da PGFN será em casos envolvendo PIS/Cofins",
+   "editoria": "Contencioso administrativo",
+   "reforma": false,
+   "citacoes": [
+    "Lei 14.689/2023"
+   ],
+   "chaves": [
+    "lei 14689"
+   ],
+   "data": "2023-09-27T14:00:29-03:00",
+   "atualizada": "2023-09-27T14:00:29-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2023/06/fachada-ministerio-mcamgo-abr-100420231818-30.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Após aprovação do PL do Carf, governo apostará em novas transações",
+     "url": "https://www.jota.info/opiniao-e-analise/colunas/coluna-barbara-mengardo/apos-aprovacao-do-pl-do-carf-governo-apostara-em-novas-transacoes",
+     "data": "2023-09-27T14:00:29-03:00"
+    }
+   ]
+  },
+  {
    "id": "39e626d350",
    "tipo": "noticia",
    "titulo": "Lei 14.689/23: voto de qualidade, multas e retroatividade",
@@ -56753,6 +57058,33 @@
    ]
   },
   {
+   "id": "01ecd834cc",
+   "tipo": "noticia",
+   "titulo": "Eduardo Maurício: Avanços da regulamentação de apostas",
+   "resumo": "A regulamentação das apostas esportivas no Brasil deu mais um passo importante. No último dia 13 de setembro, o Plenário da Câmara dos Deputados aprovou o Projeto de Lei nº 3626/23, que normatiza as apostas esportivas por meio de quota fixa — as bets — e prevê uma nova distribuição de pagamentos de outorga…",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [
+    "PL 3.626/2023"
+   ],
+   "chaves": [
+    "pl 3626"
+   ],
+   "data": "2023-09-25T20:24:00+00:00",
+   "atualizada": "2023-09-25T20:24:00+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Eduardo Maurício: Avanços da regulamentação de apostas",
+     "url": "https://conjur.com.br/2023-set-25/eduardo-mauricio-avancos-regulamentacao-apostas/",
+     "data": "2023-09-25T20:24:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "a6dfb3d4dd",
    "tipo": "noticia",
    "titulo": "Xavier e Rondon: Operações de imunidade e não cumulatividade",
@@ -56767,8 +57099,11 @@
    ],
    "data": "2023-09-20T21:26:00+00:00",
    "atualizada": "2023-09-25T19:18:00+00:00",
-   "n_fontes": 1,
-   "imagem": null,
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2023/07/53022675802-844e6cc34f-k.jpg",
+    "fonte": "JOTA"
+   },
    "itens": [
     {
      "fonte": "Conjur",
@@ -56776,6 +57111,20 @@
      "titulo": "Xavier e Rondon: Operações de imunidade e não cumulatividade",
      "url": "https://conjur.com.br/2023-set-20/xaviere-rondon-operacoes-imunidade-nao-cumulatividade/",
      "data": "2023-09-20T21:26:00+00:00"
+    },
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Reforma tributária e a centralização da arrecadação do IBS",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/e-preciso-refletir-sobre-a-centralizacao-da-arrecadacao-do-ibs",
+     "data": "2023-09-21T05:20:29-03:00"
+    },
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "É possível melhorar a não cumulatividade do IBS e da CBS",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/e-possivel-melhorar-a-nao-cumulatividade-do-ibs-e-da-cbs",
+     "data": "2023-09-22T05:00:02-03:00"
     },
     {
      "fonte": "Conjur",
@@ -56990,8 +57339,8 @@
     "lei 14689"
    ],
    "data": "2023-09-21T14:44:00+00:00",
-   "atualizada": "2023-09-21T14:44:00+00:00",
-   "n_fontes": 1,
+   "atualizada": "2023-09-21T17:47:54-03:00",
+   "n_fontes": 2,
    "imagem": null,
    "itens": [
     {
@@ -57000,6 +57349,13 @@
      "titulo": "Sancionada lei que traz retorno do voto de qualidade no Carf",
      "url": "https://conjur.com.br/2023-set-21/sancionada-lei-traz-retorno-voto-qualidade-carf/",
      "data": "2023-09-21T14:44:00+00:00"
+    },
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Governo sanciona PL do Carf, mas veta trechos sobre garantias e redução de multas",
+     "url": "https://www.jota.info/tributos/governo-sanciona-pl-do-carf-mas-veta-trechos-sobre-garantias-e-reducao-de-multas",
+     "data": "2023-09-21T17:47:54-03:00"
     }
    ]
   },
@@ -57054,6 +57410,36 @@
      "titulo": "Participação nos lucros e resultados e balanced scorecard",
      "url": "https://conjur.com.br/2023-set-20/direto-carf-participacao-lucros-resultados-balanced-scorecard/",
      "data": "2023-09-20T13:17:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "74179ee850",
+   "tipo": "artigo",
+   "titulo": "Reforma tributária e a resolução de conflitos na PEC 45",
+   "resumo": "PEC 45 precisa edificar com fortes alicerces a reforma tributária, incluindo a resolução de conflitos como uma das balizas fundamentais",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "PEC 45"
+   ],
+   "chaves": [
+    "pec 45"
+   ],
+   "data": "2023-09-20T05:05:14-03:00",
+   "atualizada": "2023-09-20T05:05:14-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2023/08/53107232940-f3358486f9-k.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Reforma tributária e a resolução de conflitos na PEC 45",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/ainda-sobre-a-resolucao-de-conflitos-na-reforma-tributaria",
+     "data": "2023-09-20T05:05:14-03:00"
     }
    ]
   },
@@ -57141,6 +57527,36 @@
      "titulo": "Günther e Araujo: Licenciamento de tecnologia e PIS sobre royalties",
      "url": "https://conjur.com.br/2023-set-16/gunthere-araujo-licenciamento-tecnologia-pis-royalties/",
      "data": "2023-09-16T18:42:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4003923080",
+   "tipo": "artigo",
+   "titulo": "PL 2384: uma reforma silenciosa no contencioso tributário",
+   "resumo": "PL 2384, que segue para sanção presidencial, tem grande potencial de reequilibrar forças no processo tributário",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "PL 2.384"
+   ],
+   "chaves": [
+    "pl 2384"
+   ],
+   "data": "2023-09-15T05:00:42-03:00",
+   "atualizada": "2023-09-15T05:00:42-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2023/06/moeda-brasil-scaled.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "PL 2384: uma reforma silenciosa no contencioso tributário",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/uma-reforma-silenciosa-no-contencioso-tributario",
+     "data": "2023-09-15T05:00:42-03:00"
     }
    ]
   },
@@ -63639,6 +64055,7 @@
     "e2f8a421be",
     "9616a5c695",
     "a29af2d318",
+    "74179ee850",
     "a6dfb3d4dd",
     "d0ec3c7f37",
     "430644b514",
@@ -63715,6 +64132,7 @@
     "9214e47e4c",
     "40e8d165e8",
     "1076287199",
+    "7788ee6c41",
     "dc2b8e75fc",
     "c58a864f3a",
     "43e9af45b5",
@@ -63947,6 +64365,7 @@
     "f087ed2bc1",
     "0f5366d65a",
     "447fb51009",
+    "3b32c618c0",
     "bfda5fd17d",
     "bce85d7e50",
     "919be85a74",
@@ -63972,6 +64391,50 @@
     "o_que_e": "A Lei nº 13.988/2020 estabelece a transação tributária no âmbito federal, permitindo acordos entre contribuintes e a Fazenda Nacional para quitar débitos. Na prática, o devedor consegue descontos e prazos diferenciados para regularizar pendências financeiras sem necessidade de prolongar disputas na Justiça.",
     "discussao": "O debate envolve critérios de rescisão de acordos, reflexos penais avaliados pelo Ministério Público Federal (MPF) e a dispensa de honorários de sucumbência para quem encerra processos, questão analisada pela 1ª Turma do Superior Tribunal de Justiça (STJ).",
     "recente": "Em 23 de junho de 2025, foi informado que o veto à cobrança de honorários de quem desiste de ações para negociar débitos traz segurança e fortalece a transação tributária."
+   }
+  },
+  {
+   "chave": "lei 14689",
+   "rotulo": "Lei 14.689/2023",
+   "pautas": [
+    "ec32971aab",
+    "58ec89614d",
+    "772ae24b86",
+    "39e626d350",
+    "a5c393f7d4",
+    "b8070e4bdf",
+    "bf9718ad90",
+    "c650bee694",
+    "50639a9d6c",
+    "40fdd2f259",
+    "a079d71485",
+    "8c4add940c",
+    "9b8940c2f8",
+    "2922d6606b",
+    "10462d47d0",
+    "05f9fdee4b",
+    "b805c93636",
+    "b9fcbff60d",
+    "7e2bf50192",
+    "baba20d00c",
+    "6363d829ad",
+    "a74a8b5b62",
+    "5fdcee9544",
+    "333b8925cf",
+    "c2044d1ba4",
+    "f5057456a9",
+    "7bad1dd89a",
+    "fd4c66f2a9",
+    "54a9c9e98a",
+    "b31d42ed66",
+    "cf12b2ca13"
+   ],
+   "n_artigos": 2,
+   "ficha": {
+    "nome": "Retorno do voto de qualidade",
+    "o_que_e": "A Lei 14.689/2023 restabeleceu o voto de qualidade para desempatar disputas no Conselho Administrativo de Recursos Fiscais (Carf). Na prática, o mecanismo define empates a favor do governo na cobrança de tributos. Como contrapartida, a regra oferece vantagens para os contribuintes derrotados, como a exclusão de penalidades financeiras.",
+    "discussao": "Contribuintes e o próprio poder público divergem sobre quais multas podem ser canceladas e discutem a extensão de garantias nos processos fiscais.",
+    "recente": "A 1ª Turma do Superior Tribunal de Justiça (STJ) vai julgar se os benefícios da legislação são aplicáveis quando o voto de qualidade no Carf é utilizado unicamente para avaliar o fim do prazo de cobrança do tributo."
    }
   },
   {
@@ -64019,43 +64482,6 @@
    }
   },
   {
-   "chave": "lei 14689",
-   "rotulo": "Lei 14.689/2023",
-   "pautas": [
-    "ec32971aab",
-    "58ec89614d",
-    "772ae24b86",
-    "39e626d350",
-    "b8070e4bdf",
-    "bf9718ad90",
-    "c650bee694",
-    "50639a9d6c",
-    "40fdd2f259",
-    "a079d71485",
-    "8c4add940c",
-    "9b8940c2f8",
-    "2922d6606b",
-    "10462d47d0",
-    "05f9fdee4b",
-    "b805c93636",
-    "b9fcbff60d",
-    "7e2bf50192",
-    "baba20d00c",
-    "6363d829ad",
-    "a74a8b5b62",
-    "5fdcee9544",
-    "333b8925cf",
-    "c2044d1ba4",
-    "f5057456a9",
-    "7bad1dd89a",
-    "fd4c66f2a9",
-    "54a9c9e98a",
-    "b31d42ed66",
-    "cf12b2ca13"
-   ],
-   "n_artigos": 2
-  },
-  {
    "chave": "tema 69",
    "rotulo": "Tema 69",
    "pautas": [
@@ -64089,9 +64515,10 @@
    ],
    "n_artigos": 0,
    "ficha": {
-    "nome": "Exclusão de tributo do faturamento",
-    "o_que_e": "O Supremo Tribunal Federal (STF) definiu que o Imposto sobre Circulação de Mercadorias e Serviços (ICMS) destacado na nota fiscal não integra o faturamento das empresas. Com essa decisão, o valor desse imposto estadual deve ser retirado do cálculo de contribuições federais sobre a receita. Na prática, os contribuintes reduzem a cobrança periódica desses tributos e evitam pagamentos considerados indevidos pela Justiça.",
-    "discussao": "O debate envolve a aplicação da tese a outros tributos, além da possibilidade de a União usar ações rescisórias para adequar sentenças anteriores à modulação temporal fixada pelo Supremo Tribunal Federal (STF)."
+    "nome": "Exclusão do ICMS de tributos federais",
+    "o_que_e": "O Supremo Tribunal Federal (STF) decidiu que o Imposto sobre Circulação de Mercadorias e Serviços (ICMS) não integra a base de cálculo do Programa de Integração Social (PIS) e da Contribuição para o Financiamento da Seguridade Social (COFINS). Na prática, a regra reduz a tributação cobrada sobre as empresas e permite a recuperação de valores pagos indevidamente no passado.",
+    "discussao": "A União e os contribuintes disputam a validade de ações rescisórias e a extensão do entendimento para outros impostos, como o Imposto Sobre Serviços (ISS), além da obrigatoriedade do repasse de créditos entre empresas.",
+    "recente": "A Fazenda pede a suspensão nacional dos processos relativos à exclusão do ISS da base do PIS e da COFINS. O Conselho Administrativo de Recursos Fiscais (CARF) admite os créditos decorrentes da decisão do STF, mas nega pedidos de compensação que não foram homologados."
    }
   },
   {
@@ -64700,6 +65127,29 @@
     "015088c129",
     "445d5bcd37"
    ],
+   "n_artigos": 1,
+   "ficha": {
+    "nome": "Código Tributário Nacional",
+    "o_que_e": "A Lei nº 5.172/1966 institui o Código Tributário Nacional (CTN), que reúne as regras gerais sobre tributos no país. Na prática, a norma determina como o governo deve cobrar impostos e estabelece formas para os contribuintes quitarem débitos fiscais.",
+    "discussao": "Juristas e magistrados debatem a necessidade de atualizar omissões da lei, a cobrança de tributos com benefício fiscal revogado e a aplicação da decadência. Há também controvérsia sobre a atuação da advocacia pública em procedimentos fiscais.",
+    "recente": "A Lei Complementar (LC) nº 236/2026 alterou a legislação para disciplinar a solução consensual de controvérsias e o processo administrativo. Além disso, a LC nº 208/2024 definiu que o protesto extrajudicial só interrompe a prescrição de tributos para débitos posteriores à sua vigência."
+   }
+  },
+  {
+   "chave": "lc 190",
+   "rotulo": "LC 190/2022",
+   "pautas": [
+    "da6d2342e6",
+    "ccdaf11a16",
+    "0785935f59",
+    "cdec9126ae",
+    "4e0a385395",
+    "eb1515c8a4",
+    "7311a4982d",
+    "f5b60f3588",
+    "bd9646371c",
+    "4da276449b"
+   ],
    "n_artigos": 1
   },
   {
@@ -64734,7 +65184,13 @@
     "c04e88cae7",
     "445d5bcd37"
    ],
-   "n_artigos": 0
+   "n_artigos": 0,
+   "ficha": {
+    "nome": "Cessão e cobrança de débitos públicos",
+    "o_que_e": "A Lei Complementar (LC) nº 208/2024 permite que os entes públicos vendam direitos sobre seus créditos a empresas privadas para antecipar receitas. O texto também define que o protesto extrajudicial interrompe a prescrição das dívidas tributárias. Na prática, o Estado ganha um meio mais rápido para receber valores e o contribuinte fica sujeito a cobranças fora da Justiça por mais tempo.",
+    "discussao": "Juristas e gestores debatem riscos constitucionais, o perigo de liquidação do patrimônio público e a falta de regulamentação da lei. Também se discute se a antecipação de caixa resolve a baixa recuperação fiscal estrutural.",
+    "recente": "A alteração no Código Tributário Nacional (CTN) estabelece que a interrupção da prescrição tributária por meio do protesto extrajudicial alcança apenas os débitos originados após a entrada em vigor da nova norma."
+   }
   },
   {
    "chave": "tema 118",
@@ -64823,22 +65279,6 @@
     "128b5b8c19"
    ],
    "n_artigos": 0
-  },
-  {
-   "chave": "lc 190",
-   "rotulo": "LC 190/2022",
-   "pautas": [
-    "da6d2342e6",
-    "ccdaf11a16",
-    "cdec9126ae",
-    "4e0a385395",
-    "eb1515c8a4",
-    "7311a4982d",
-    "f5b60f3588",
-    "bd9646371c",
-    "4da276449b"
-   ],
-   "n_artigos": 1
   },
   {
    "chave": "lei 14592",
@@ -65116,6 +65556,20 @@
    "n_artigos": 6
   },
   {
+   "chave": "pl 2384",
+   "rotulo": "PL 2.384/2023",
+   "pautas": [
+    "8eb6692dc4",
+    "2bae35cfa2",
+    "ec6e014798",
+    "41c9426f43",
+    "4003923080",
+    "c650bee694",
+    "10462d47d0"
+   ],
+   "n_artigos": 0
+  },
+  {
    "chave": "lei 14859",
    "rotulo": "Lei 14.859/2024",
    "pautas": [
@@ -65215,19 +65669,6 @@
     "ba4f2d0260"
    ],
    "n_artigos": 4
-  },
-  {
-   "chave": "pl 2384",
-   "rotulo": "PL 2.384/2023",
-   "pautas": [
-    "8eb6692dc4",
-    "2bae35cfa2",
-    "ec6e014798",
-    "41c9426f43",
-    "c650bee694",
-    "10462d47d0"
-   ],
-   "n_artigos": 0
   },
   {
    "chave": "lc 204",
@@ -65385,6 +65826,18 @@
     "972c9b6d43"
    ],
    "n_artigos": 9
+  },
+  {
+   "chave": "pl 4173",
+   "rotulo": "PL 4.173/2023",
+   "pautas": [
+    "466205e314",
+    "fb00beac39",
+    "e1387c5535",
+    "bf2714d570",
+    "3efc8c7fc4"
+   ],
+   "n_artigos": 0
   },
   {
    "chave": "lei 14112",
@@ -65646,17 +66099,6 @@
    }
   },
   {
-   "chave": "pl 4173",
-   "rotulo": "PL 4.173/2023",
-   "pautas": [
-    "466205e314",
-    "fb00beac39",
-    "bf2714d570",
-    "3efc8c7fc4"
-   ],
-   "n_artigos": 0
-  },
-  {
    "chave": "tema 986",
    "rotulo": "Tema 986",
    "pautas": [
@@ -65793,6 +66235,23 @@
     "o_que_e": "O caso trata da cobrança do Imposto sobre Transmissão Causa Mortis e Doação (ITCMD) sobre valores recebidos por beneficiários do Plano Gerador de Benefício Livre (PGBL) e do Vida Gerador de Benefício Livre (VGBL). Na prática, a decisão impede que os Estados cobrem esse tributo na transferência dos recursos aos herdeiros e beneficiários após a morte do titular.",
     "discussao": "O Supremo Tribunal Federal (STF) julgou a constitucionalidade da exigência tributária feita por governos estaduais sobre os planos de previdência privada. A controvérsia também abrange a obrigação de bancos devolverem quantias indevidamente descontadas.",
     "recente": "As instituições financeiras e entidades administradoras continuam retendo parte do saldo acumulado dos planos para recolher o imposto ao Estado, condicionando a liberação total do dinheiro à quitação do tributo."
+   }
+  },
+  {
+   "chave": "tema 1391",
+   "rotulo": "Tema 1.391",
+   "pautas": [
+    "8989d5920a",
+    "69fc18a4f3",
+    "aecdcccdea",
+    "44805be635"
+   ],
+   "n_artigos": 0,
+   "ficha": {
+    "nome": "Imposto de Renda sobre antecipação de herança",
+    "o_que_e": "Trata-se da cobrança de Imposto de Renda da Pessoa Física (IRPF) sobre o ganho financeiro na doação de bens a título de adiantamento de herança. Na prática, o resultado afetará o cálculo de tributos e a organização do planejamento sucessório de famílias empresárias.",
+    "discussao": "A disputa gira em torno da constitucionalidade dessa cobrança e do risco de desfigurar o conceito de renda. As turmas do Supremo Tribunal Federal (STF) divergem sobre a incidência do tributo no ganho de capital nessas doações.",
+    "recente": "O STF vai julgar a matéria no Recurso Extraordinário (RE) 1.522.312/SP, que teve a repercussão geral reconhecida sob o Tema 1.391, para encerrar a controvérsia."
    }
   },
   {
@@ -65942,7 +66401,18 @@
     "9a7eea66be",
     "c3a6487d25"
    ],
-   "n_artigos": 0
+   "n_artigos": 0,
+   "ficha": {}
+  },
+  {
+   "chave": "ec 113",
+   "rotulo": "EC 113/2021",
+   "pautas": [
+    "bbbdd211cb",
+    "fbd1b61bff",
+    "a00514b5d0"
+   ],
+   "n_artigos": 1
   },
   {
    "chave": "re 640452",
@@ -66023,6 +66493,26 @@
     "f266b49e12"
    ],
    "n_artigos": 11
+  },
+  {
+   "chave": "re 704815",
+   "rotulo": "RE 704.815",
+   "pautas": [
+    "0556efd5e2",
+    "90bdf8c2ca",
+    "15a25df5df"
+   ],
+   "n_artigos": 0
+  },
+  {
+   "chave": "tema 633",
+   "rotulo": "Tema 633",
+   "pautas": [
+    "0556efd5e2",
+    "90bdf8c2ca",
+    "15a25df5df"
+   ],
+   "n_artigos": 0
   },
   {
    "chave": "lei 10101",
@@ -66139,22 +66629,6 @@
     "ad0b8a2656"
    ],
    "n_artigos": 0
-  },
-  {
-   "chave": "tema 1391",
-   "rotulo": "Tema 1.391",
-   "pautas": [
-    "8989d5920a",
-    "69fc18a4f3",
-    "44805be635"
-   ],
-   "n_artigos": 0,
-   "ficha": {
-    "nome": "Imposto de Renda sobre antecipação de herança",
-    "o_que_e": "Trata-se da cobrança de Imposto de Renda da Pessoa Física (IRPF) sobre o ganho financeiro na doação de bens a título de adiantamento de herança. Na prática, o resultado afetará o cálculo de tributos e a organização do planejamento sucessório de famílias empresárias.",
-    "discussao": "A disputa gira em torno da constitucionalidade dessa cobrança e do risco de desfigurar o conceito de renda. As turmas do Supremo Tribunal Federal (STF) divergem sobre a incidência do tributo no ganho de capital nessas doações.",
-    "recente": "O STF vai julgar a matéria no Recurso Extraordinário (RE) 1.522.312/SP, que teve a repercussão geral reconhecida sob o Tema 1.391, para encerrar a controvérsia."
-   }
   },
   {
    "chave": "lei 10168",
@@ -66680,15 +67154,6 @@
    "n_artigos": 0
   },
   {
-   "chave": "ec 113",
-   "rotulo": "EC 113/2021",
-   "pautas": [
-    "bbbdd211cb",
-    "a00514b5d0"
-   ],
-   "n_artigos": 1
-  },
-  {
    "chave": "lei 14597",
    "rotulo": "Lei 14.597/2023",
    "pautas": [
@@ -66788,6 +67253,24 @@
    "n_artigos": 1
   },
   {
+   "chave": "pl 3626",
+   "rotulo": "PL 3.626/2023",
+   "pautas": [
+    "01ecd834cc",
+    "bca3094f14"
+   ],
+   "n_artigos": 0
+  },
+  {
+   "chave": "in 243",
+   "rotulo": "IN 243/2002",
+   "pautas": [
+    "f305b4cefa",
+    "ceacdeb931"
+   ],
+   "n_artigos": 0
+  },
+  {
    "chave": "tema 104",
    "rotulo": "Tema 104",
    "pautas": [
@@ -66838,24 +67321,6 @@
    "pautas": [
     "65e02758e3",
     "f9eb780040"
-   ],
-   "n_artigos": 0
-  },
-  {
-   "chave": "re 704815",
-   "rotulo": "RE 704.815",
-   "pautas": [
-    "90bdf8c2ca",
-    "15a25df5df"
-   ],
-   "n_artigos": 0
-  },
-  {
-   "chave": "tema 633",
-   "rotulo": "Tema 633",
-   "pautas": [
-    "90bdf8c2ca",
-    "15a25df5df"
    ],
    "n_artigos": 0
   },
@@ -67937,10 +68402,13 @@
     "50bd0c05ec",
     "52321e46f4",
     "1a0946847e",
+    "6e3d43e63d",
     "4a22f91ab5",
+    "686006e2f2",
     "9fa5ee0dfe",
     "c95b67fc7c",
     "0f0621ef92",
+    "1ba47b1f8b",
     "254b5dfe7b",
     "348cf33f62",
     "89ce3d6710",
@@ -68330,6 +68798,7 @@
     "94bab1d45f",
     "1a0946847e",
     "7b0f7cd0cf",
+    "6e3d43e63d",
     "c34f9fc0ca",
     "9441affaef",
     "254b5dfe7b",
@@ -68691,6 +69160,7 @@
     "430644b514",
     "d0ec3c7f37",
     "a6dfb3d4dd",
+    "74179ee850",
     "a29af2d318",
     "9616a5c695",
     "e2f8a421be",
@@ -68761,6 +69231,7 @@
     "43e9af45b5",
     "c58a864f3a",
     "dc2b8e75fc",
+    "7788ee6c41",
     "1076287199",
     "40e8d165e8",
     "9214e47e4c",
@@ -68997,6 +69468,7 @@
     "919be85a74",
     "bce85d7e50",
     "bfda5fd17d",
+    "3b32c618c0",
     "447fb51009",
     "0f5366d65a",
     "f087ed2bc1",
@@ -69012,6 +69484,51 @@
     "6a4cdca895",
     "2daca4a2d6",
     "28ed47ee52"
+   ]
+  },
+  "lei 14689": {
+   "chave": "lei 14689",
+   "rotulo": "Lei 14.689/2023",
+   "sigla": "Lei",
+   "tipo": "Lei",
+   "nome": "Lei nº 14.689/2023",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14689.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "cf12b2ca13",
+    "b31d42ed66",
+    "54a9c9e98a",
+    "fd4c66f2a9",
+    "7bad1dd89a",
+    "f5057456a9",
+    "c2044d1ba4",
+    "333b8925cf",
+    "5fdcee9544",
+    "a74a8b5b62",
+    "6363d829ad",
+    "baba20d00c",
+    "7e2bf50192",
+    "b9fcbff60d",
+    "b805c93636",
+    "05f9fdee4b",
+    "10462d47d0",
+    "2922d6606b",
+    "9b8940c2f8",
+    "8c4add940c",
+    "a079d71485",
+    "40fdd2f259",
+    "50639a9d6c",
+    "c650bee694",
+    "bf9718ad90",
+    "b8070e4bdf",
+    "a5c393f7d4",
+    "39e626d350",
+    "772ae24b86",
+    "58ec89614d",
+    "ec32971aab"
    ]
   },
   "lei 14789": {
@@ -69057,50 +69574,6 @@
     "75e5fbab52",
     "0a39d24820",
     "4815104d03"
-   ]
-  },
-  "lei 14689": {
-   "chave": "lei 14689",
-   "rotulo": "Lei 14.689/2023",
-   "sigla": "Lei",
-   "tipo": "Lei",
-   "nome": "Lei nº 14.689/2023",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14689.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "cf12b2ca13",
-    "b31d42ed66",
-    "54a9c9e98a",
-    "fd4c66f2a9",
-    "7bad1dd89a",
-    "f5057456a9",
-    "c2044d1ba4",
-    "333b8925cf",
-    "5fdcee9544",
-    "a74a8b5b62",
-    "6363d829ad",
-    "baba20d00c",
-    "7e2bf50192",
-    "b9fcbff60d",
-    "b805c93636",
-    "05f9fdee4b",
-    "10462d47d0",
-    "2922d6606b",
-    "9b8940c2f8",
-    "8c4add940c",
-    "a079d71485",
-    "40fdd2f259",
-    "50639a9d6c",
-    "c650bee694",
-    "bf9718ad90",
-    "b8070e4bdf",
-    "39e626d350",
-    "772ae24b86",
-    "58ec89614d",
-    "ec32971aab"
    ]
   },
   "pl 1087": {
@@ -69960,6 +70433,30 @@
     "c9c7161485"
    ]
   },
+  "lc 190": {
+   "chave": "lc 190",
+   "rotulo": "LC 190/2022",
+   "sigla": "LC",
+   "tipo": "Lei Complementar",
+   "nome": "Lei Complementar nº 190/2022",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp190.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "4da276449b",
+    "bd9646371c",
+    "f5b60f3588",
+    "7311a4982d",
+    "eb1515c8a4",
+    "4e0a385395",
+    "cdec9126ae",
+    "0785935f59",
+    "ccdaf11a16",
+    "da6d2342e6"
+   ]
+  },
   "lc 116": {
    "chave": "lc 116",
    "rotulo": "LC 116/2003",
@@ -70051,29 +70548,6 @@
     "130b18cd7d",
     "568a2e3548",
     "03dbae7088"
-   ]
-  },
-  "lc 190": {
-   "chave": "lc 190",
-   "rotulo": "LC 190/2022",
-   "sigla": "LC",
-   "tipo": "Lei Complementar",
-   "nome": "Lei Complementar nº 190/2022",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp190.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "4da276449b",
-    "bd9646371c",
-    "f5b60f3588",
-    "7311a4982d",
-    "eb1515c8a4",
-    "4e0a385395",
-    "cdec9126ae",
-    "ccdaf11a16",
-    "da6d2342e6"
    ]
   },
   "lei 14973": {
@@ -70555,6 +71029,27 @@
     "5f02f7d491"
    ]
   },
+  "pl 2384": {
+   "chave": "pl 2384",
+   "rotulo": "PL 2.384/2023",
+   "sigla": "PL",
+   "tipo": "Projeto de Lei",
+   "nome": "Projeto de Lei nº 2.384/2023",
+   "data": "",
+   "ementa": "Disciplina a proclamação de resultados de julgamentos, na hipótese de empate na votação no âmbito do Conselho Administrativo de Recursos Fiscais, e dispõe sobre conformidade tributária no âmbito da Secretaria Especial da Receita Federal do Brasil do Ministério da Fazenda e sobre o contencioso administrativo fiscal de baixa complexidade.  NOVA EMENTA: Disciplina a proclamação de resultados de julgamentos na hipótese de empate na votação no âmbito do Conselho Administrativo de Recursos Fiscais (Carf); dispõe sobre a autorregularização de débitos e a conformidade tributária no âmbito da Secretaria Especial da Receita Federal do Brasil do Ministério da Fazenda, sobre o contencioso administrativo fiscal e sobre a transação na cobrança de créditos da Fazenda Pública; altera o Decreto nº 70.235, de 6 de março de 1972, e as Leis nºs 6.830, de 22 de setembro de 1980 (Lei de Execução Fiscal), 9.430, de 27 de dezembro de 1996, 13.988, de 14 de abril de 2020, 5.764, de 16 de dezembro de 1971, 9.249, de 26 de dezembro de 1995, e 10.150, de 21 de dezembro de 2000; e revoga dispositivo da Lei nº 10.522, de 19 de julho de 2002.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2360503",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "direto",
+   "pautas": [
+    "10462d47d0",
+    "c650bee694",
+    "4003923080",
+    "41c9426f43",
+    "ec6e014798",
+    "2bae35cfa2",
+    "8eb6692dc4"
+   ]
+  },
   "lc 239": {
    "chave": "lc 239",
    "rotulo": "LC 239/2026",
@@ -70753,26 +71248,6 @@
     "29343cc1cd",
     "1dbaf302d7",
     "a59337288d"
-   ]
-  },
-  "pl 2384": {
-   "chave": "pl 2384",
-   "rotulo": "PL 2.384/2023",
-   "sigla": "PL",
-   "tipo": "Projeto de Lei",
-   "nome": "Projeto de Lei nº 2.384/2023",
-   "data": "",
-   "ementa": "Disciplina a proclamação de resultados de julgamentos, na hipótese de empate na votação no âmbito do Conselho Administrativo de Recursos Fiscais, e dispõe sobre conformidade tributária no âmbito da Secretaria Especial da Receita Federal do Brasil do Ministério da Fazenda e sobre o contencioso administrativo fiscal de baixa complexidade.  NOVA EMENTA: Disciplina a proclamação de resultados de julgamentos na hipótese de empate na votação no âmbito do Conselho Administrativo de Recursos Fiscais (Carf); dispõe sobre a autorregularização de débitos e a conformidade tributária no âmbito da Secretaria Especial da Receita Federal do Brasil do Ministério da Fazenda, sobre o contencioso administrativo fiscal e sobre a transação na cobrança de créditos da Fazenda Pública; altera o Decreto nº 70.235, de 6 de março de 1972, e as Leis nºs 6.830, de 22 de setembro de 1980 (Lei de Execução Fiscal), 9.430, de 27 de dezembro de 1996, 13.988, de 14 de abril de 2020, 5.764, de 16 de dezembro de 1971, 9.249, de 26 de dezembro de 1995, e 10.150, de 21 de dezembro de 2000; e revoga dispositivo da Lei nº 10.522, de 19 de julho de 2002.",
-   "link": "https://www.camara.leg.br/propostas-legislativas/2360503",
-   "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
-   "pautas": [
-    "10462d47d0",
-    "c650bee694",
-    "41c9426f43",
-    "ec6e014798",
-    "2bae35cfa2",
-    "8eb6692dc4"
    ]
   },
   "tema 1412": {
@@ -71060,6 +71535,25 @@
     "96a3510957"
    ]
   },
+  "pl 4173": {
+   "chave": "pl 4173",
+   "rotulo": "PL 4.173/2023",
+   "sigla": "PL",
+   "tipo": "Projeto de Lei",
+   "nome": "Projeto de Lei nº 4.173/2023",
+   "data": "",
+   "ementa": "Dispõe sobre a tributação da renda auferida por pessoas físicas residentes no País em aplicações financeiras, entidades controladas e trusts no exterior.  NOVA EMENTA: Dispõe sobre a tributação de aplicações em fundos de investimento no País e da renda auferida por pessoas físicas residentes no País em aplicações financeiras, entidades controladas e trusts no exterior; altera as Leis nºs 11.033, de 21 de dezembro de 2004, 8.668, de 25 de junho de 1993, e 10.406, de 10 de janeiro de 2002 (Código Civil); revoga dispositivos das Leis nºs  4.728, de 14 de julho de 1965, 9.250, de 26 de dezembro de 1995, 9.532, de 10 de dezembro de 1997, 10.426, de 24 de abril de 2002, e 10.892, de 13 de julho de 2004, do Decreto-Lei nº 2.287, de 23 de julho de 1986, e das Medidas Provisórias nºs 2.189-49, de 23 de agosto de 2001, e 2.158-35, de 24 de agosto de 2001; e dá outras providências.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2383287",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "direto",
+   "pautas": [
+    "3efc8c7fc4",
+    "bf2714d570",
+    "e1387c5535",
+    "fb00beac39",
+    "466205e314"
+   ]
+  },
   "mp 1152": {
    "chave": "mp 1152",
    "rotulo": "MP 1.152/2022",
@@ -71077,6 +71571,24 @@
     "433e05cc71",
     "73823ebf98",
     "ddda82c811"
+   ]
+  },
+  "tema 1391": {
+   "chave": "tema 1391",
+   "rotulo": "Tema 1.391",
+   "sigla": "Tema",
+   "tipo": "Tema de repercussão geral (STF)",
+   "nome": "Tema 1.391 da Repercussão Geral do STF",
+   "data": "",
+   "ementa": "",
+   "link": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
+   "fonte_link": "STF",
+   "tipo_link": "busca",
+   "pautas": [
+    "44805be635",
+    "aecdcccdea",
+    "69fc18a4f3",
+    "8989d5920a"
    ]
   },
   "lei 9250": {
@@ -71457,24 +71969,6 @@
     "7cbcd5bcc6"
    ]
   },
-  "pl 4173": {
-   "chave": "pl 4173",
-   "rotulo": "PL 4.173/2023",
-   "sigla": "PL",
-   "tipo": "Projeto de Lei",
-   "nome": "Projeto de Lei nº 4.173/2023",
-   "data": "",
-   "ementa": "Dispõe sobre a tributação da renda auferida por pessoas físicas residentes no País em aplicações financeiras, entidades controladas e trusts no exterior.  NOVA EMENTA: Dispõe sobre a tributação de aplicações em fundos de investimento no País e da renda auferida por pessoas físicas residentes no País em aplicações financeiras, entidades controladas e trusts no exterior; altera as Leis nºs 11.033, de 21 de dezembro de 2004, 8.668, de 25 de junho de 1993, e 10.406, de 10 de janeiro de 2002 (Código Civil); revoga dispositivos das Leis nºs  4.728, de 14 de julho de 1965, 9.250, de 26 de dezembro de 1995, 9.532, de 10 de dezembro de 1997, 10.426, de 24 de abril de 2002, e 10.892, de 13 de julho de 2004, do Decreto-Lei nº 2.287, de 23 de julho de 1986, e das Medidas Provisórias nºs 2.189-49, de 23 de agosto de 2001, e 2.158-35, de 24 de agosto de 2001; e dá outras providências.",
-   "link": "https://www.camara.leg.br/propostas-legislativas/2383287",
-   "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
-   "pautas": [
-    "3efc8c7fc4",
-    "bf2714d570",
-    "fb00beac39",
-    "466205e314"
-   ]
-  },
   "tema 885": {
    "chave": "tema 885",
    "rotulo": "Tema 885",
@@ -71561,23 +72055,6 @@
     "a6a9282aa3",
     "3eb5fb02ef",
     "695f9269b8"
-   ]
-  },
-  "tema 1391": {
-   "chave": "tema 1391",
-   "rotulo": "Tema 1.391",
-   "sigla": "Tema",
-   "tipo": "Tema de repercussão geral (STF)",
-   "nome": "Tema 1.391 da Repercussão Geral do STF",
-   "data": "",
-   "ementa": "",
-   "link": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
-   "fonte_link": "STF",
-   "tipo_link": "busca",
-   "pautas": [
-    "44805be635",
-    "69fc18a4f3",
-    "8989d5920a"
    ]
   },
   "lc 105": {
@@ -71884,6 +72361,23 @@
     "eee8f5b326",
     "75bff6d900",
     "46cb8d156f"
+   ]
+  },
+  "ec 113": {
+   "chave": "ec 113",
+   "rotulo": "EC 113/2021",
+   "sigla": "EC",
+   "tipo": "Emenda Constitucional",
+   "nome": "Emenda Constitucional nº 113/2021",
+   "data": "",
+   "ementa": "Constituição Federal e o Ato das Disposições Constitucionais Transitórias para",
+   "link": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc113.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "a00514b5d0",
+    "fbd1b61bff",
+    "bbbdd211cb"
    ]
   },
   "lei 4357": {
@@ -72430,6 +72924,40 @@
     "096d9b08f1"
    ]
   },
+  "tema 633": {
+   "chave": "tema 633",
+   "rotulo": "Tema 633",
+   "sigla": "Tema",
+   "tipo": "Tema de repercussão geral (STF)",
+   "nome": "Tema 633 da Repercussão Geral do STF",
+   "data": "",
+   "ementa": "",
+   "link": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
+   "fonte_link": "STF",
+   "tipo_link": "busca",
+   "pautas": [
+    "15a25df5df",
+    "90bdf8c2ca",
+    "0556efd5e2"
+   ]
+  },
+  "re 704815": {
+   "chave": "re 704815",
+   "rotulo": "RE 704.815",
+   "sigla": "RE",
+   "tipo": "Recurso Extraordinário",
+   "nome": "Recurso Extraordinário nº 704.815",
+   "data": "",
+   "ementa": "",
+   "link": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=RE&numeroProcesso=704815",
+   "fonte_link": "STF",
+   "tipo_link": "direto",
+   "pautas": [
+    "15a25df5df",
+    "90bdf8c2ca",
+    "0556efd5e2"
+   ]
+  },
   "ec 95": {
    "chave": "ec 95",
    "rotulo": "EC 95/2016",
@@ -72832,22 +73360,6 @@
    "pautas": [
     "f1b560d453",
     "60a02c7a21"
-   ]
-  },
-  "ec 113": {
-   "chave": "ec 113",
-   "rotulo": "EC 113/2021",
-   "sigla": "EC",
-   "tipo": "Emenda Constitucional",
-   "nome": "Emenda Constitucional nº 113/2021",
-   "data": "",
-   "ementa": "Constituição Federal e o Ato das Disposições Constitucionais Transitórias para",
-   "link": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc113.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "a00514b5d0",
-    "bbbdd211cb"
    ]
   },
   "lei 8112": {
@@ -74130,6 +74642,22 @@
     "5aee64c499"
    ]
   },
+  "in 243": {
+   "chave": "in 243",
+   "rotulo": "IN 243/2002",
+   "sigla": "IN",
+   "tipo": "Instrução Normativa",
+   "nome": "Instrução Normativa nº 243/2002",
+   "data": "",
+   "ementa": "",
+   "link": "http://normas.receita.fazenda.gov.br/sijut2consulta/consulta.action",
+   "fonte_link": "Receita Federal (Sijut)",
+   "tipo_link": "busca",
+   "pautas": [
+    "ceacdeb931",
+    "f305b4cefa"
+   ]
+  },
   "lei 2318": {
    "chave": "lei 2318",
    "rotulo": "Lei 2.318/1986",
@@ -74258,38 +74786,6 @@
     "a9fdf35f57"
    ]
   },
-  "tema 633": {
-   "chave": "tema 633",
-   "rotulo": "Tema 633",
-   "sigla": "Tema",
-   "tipo": "Tema de repercussão geral (STF)",
-   "nome": "Tema 633 da Repercussão Geral do STF",
-   "data": "",
-   "ementa": "",
-   "link": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
-   "fonte_link": "STF",
-   "tipo_link": "busca",
-   "pautas": [
-    "15a25df5df",
-    "90bdf8c2ca"
-   ]
-  },
-  "re 704815": {
-   "chave": "re 704815",
-   "rotulo": "RE 704.815",
-   "sigla": "RE",
-   "tipo": "Recurso Extraordinário",
-   "nome": "Recurso Extraordinário nº 704.815",
-   "data": "",
-   "ementa": "",
-   "link": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=RE&numeroProcesso=704815",
-   "fonte_link": "STF",
-   "tipo_link": "direto",
-   "pautas": [
-    "15a25df5df",
-    "90bdf8c2ca"
-   ]
-  },
   "solução de consulta 253": {
    "chave": "solução de consulta 253",
    "rotulo": "Solução de Consulta 253/2023",
@@ -74320,6 +74816,22 @@
    "pautas": [
     "8cdcc756cc",
     "e2c8b4132d"
+   ]
+  },
+  "pl 3626": {
+   "chave": "pl 3626",
+   "rotulo": "PL 3.626/2023",
+   "sigla": "PL",
+   "tipo": "Projeto de Lei",
+   "nome": "Projeto de Lei nº 3.626/2023",
+   "data": "",
+   "ementa": "Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 2001, a Lei nº 5.768, de 20 de dezembro de 1971, e a Lei nº 13.756, de 12 de dezembro de 2018.  NOVA EMENTA: Dispõe sobre a modalidade lotérica denominada apostas de quota fixa; altera as Leis nºs 5.768, de 20 de dezembro de 1971, e 13.756, de 12 de dezembro de 2018, e a Medida Provisória nº 2.158-35, de 24 de agosto de 2001; revoga dispositivos do Decreto-Lei nº 204, de 27 de fevereiro de 1967; e dá outras providências",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2374400",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "direto",
+   "pautas": [
+    "bca3094f14",
+    "01ecd834cc"
    ]
   },
   "re 796376": {
@@ -77822,6 +78334,21 @@
     "8ea82d25d7"
    ]
   },
+  "re 1522312": {
+   "chave": "re 1522312",
+   "rotulo": "RE 1.522.312",
+   "sigla": "RE",
+   "tipo": "Recurso Extraordinário",
+   "nome": "Recurso Extraordinário nº 1.522.312",
+   "data": "",
+   "ementa": "",
+   "link": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=RE&numeroProcesso=1522312",
+   "fonte_link": "STF",
+   "tipo_link": "direto",
+   "pautas": [
+    "aecdcccdea"
+   ]
+  },
   "tema 1186": {
    "chave": "tema 1186",
    "rotulo": "Tema 1.186",
@@ -77835,6 +78362,21 @@
    "tipo_link": "busca",
    "pautas": [
     "2e180696b5"
+   ]
+  },
+  "decreto 12467": {
+   "chave": "decreto 12467",
+   "rotulo": "Decreto 12.467/2025",
+   "sigla": "Decreto",
+   "tipo": "Decreto",
+   "nome": "Decreto nº 12.467/2025",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12467.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "dc6a3471c2"
    ]
   },
   "tema 1270": {
@@ -79685,21 +80227,6 @@
     "c435668d64"
    ]
   },
-  "in 243": {
-   "chave": "in 243",
-   "rotulo": "IN 243/2002",
-   "sigla": "IN",
-   "tipo": "Instrução Normativa",
-   "nome": "Instrução Normativa nº 243/2002",
-   "data": "",
-   "ementa": "",
-   "link": "http://normas.receita.fazenda.gov.br/sijut2consulta/consulta.action",
-   "fonte_link": "Receita Federal (Sijut)",
-   "tipo_link": "busca",
-   "pautas": [
-    "ceacdeb931"
-   ]
-  },
   "tema 1297": {
    "chave": "tema 1297",
    "rotulo": "Tema 1.297",
@@ -80495,6 +81022,21 @@
     "4526d56ab3"
    ]
   },
+  "adi 3952": {
+   "chave": "adi 3952",
+   "rotulo": "ADI 3.952",
+   "sigla": "ADI",
+   "tipo": "Ação Direta de Inconstitucionalidade",
+   "nome": "Ação Direta de Inconstitucionalidade nº 3.952",
+   "data": "",
+   "ementa": "",
+   "link": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADI&numeroProcesso=3952",
+   "fonte_link": "STF",
+   "tipo_link": "direto",
+   "pautas": [
+    "c8daf5082f"
+   ]
+  },
   "lei 4595": {
    "chave": "lei 4595",
    "rotulo": "Lei 4.595/2064",
@@ -80871,21 +81413,6 @@
    "tipo_link": "busca",
    "pautas": [
     "341b115192"
-   ]
-  },
-  "pl 3626": {
-   "chave": "pl 3626",
-   "rotulo": "PL 3.626/2023",
-   "sigla": "PL",
-   "tipo": "Projeto de Lei",
-   "nome": "Projeto de Lei nº 3.626/2023",
-   "data": "",
-   "ementa": "Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 2001, a Lei nº 5.768, de 20 de dezembro de 1971, e a Lei nº 13.756, de 12 de dezembro de 2018.  NOVA EMENTA: Dispõe sobre a modalidade lotérica denominada apostas de quota fixa; altera as Leis nºs 5.768, de 20 de dezembro de 1971, e 13.756, de 12 de dezembro de 2018, e a Medida Provisória nº 2.158-35, de 24 de agosto de 2001; revoga dispositivos do Decreto-Lei nº 204, de 27 de fevereiro de 1967; e dá outras providências",
-   "link": "https://www.camara.leg.br/propostas-legislativas/2374400",
-   "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
-   "pautas": [
-    "01ecd834cc"
    ]
   },
   "decreto 42649": {
