@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-19T06:59:41.017846+00:00",
+ "gerado_em": "2026-12-19T08:09:01.644512+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -14708,32 +14708,6 @@
      "titulo": "Compensação tributária em mandado de segurança: percurso até o STF",
      "url": "https://conjur.com.br/2026-nov-19/compensacao-tributaria-em-mandado-de-seguranca-o-percurso-ate-o-tema-1-500-no-stf/",
      "data": "2026-11-19T09:02:53+00:00"
-    }
-   ]
-  },
-  {
-   "id": "62666fcc4c",
-   "tipo": "artigo",
-   "titulo": "Reforma tributária: Empresas avaliam IBS e CBS nas bases do ICMS e ISS",
-   "resumo": "Diversos fiscos estaduais e municipais passaram a adotar o entendimento de que o IBS e a CBS devem compor a base de cálculo do ICMS e do ISS a partir de 2027. Caso essa interpretação prevaleça, empresas poderão enfrentar aumento indireto da carga tributária durante a transição da reforma tributária. Embora já existam decisões judiciais favoráveis aos contribuintes, o tema vem ganhando relevância nos tribunais e demanda avaliação preventiva pelas empresas potencialmente impactadas.",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-19T07:10:50-03:00",
-   "atualizada": "2026-11-19T07:10:50-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC468866AT1AP11.jpg?v=20261118151608",
-    "fonte": "Migalhas de Peso"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas de Peso",
-     "categoria": "analise",
-     "titulo": "Reforma tributária: Empresas avaliam IBS e CBS nas bases do ICMS e ISS",
-     "url": "https://www.migalhas.com.br/depeso/468866/reforma-tributaria-empresas-avaliam-ibs-e-cbs-nas-bases-do-icms-e-iss",
-     "data": "2026-11-19T07:10:50-03:00"
     }
    ]
   }
@@ -36367,6 +36341,36 @@
    ]
   },
   {
+   "id": "e35ab7dd87",
+   "tipo": "artigo",
+   "titulo": "Reforma tributária e o PL 1.087/25: Tributação das locações de imóveis",
+   "resumo": "Atualmente, os rendimentos recebidos por pessoas físicas decorrentes da locação de imóveis são tributados pelo carnê-leão, conforme a tabela progressiva do Imposto de Renda. A alíquota máxima é de 27,5% para valores superiores a R$ 4.664,68 mensais, com dedução de R$ 896.",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [
+    "PL 1.087/2025"
+   ],
+   "chaves": [
+    "pl 1087"
+   ],
+   "data": "2025-09-03T09:38:14-03:00",
+   "atualizada": "2025-09-03T09:38:14-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC439095AT1AP11.jpg?v=20250903091549",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Reforma tributária e o PL 1.087/25: Tributação das locações de imóveis",
+     "url": "https://www.migalhas.com.br/depeso/439095/reforma-tributaria-e-o-pl-1-087-25-tributacao-das-locacoes-de-imoveis",
+     "data": "2025-09-03T09:38:14-03:00"
+    }
+   ]
+  },
+  {
    "id": "7d65b2e780",
    "tipo": "noticia",
    "titulo": "Por que o ‘efeito líquido zero’ não impede a exclusão no Lalur/Lacs",
@@ -36390,6 +36394,36 @@
      "titulo": "Por que o ‘efeito líquido zero’ não impede a exclusão no Lalur/Lacs",
      "url": "https://conjur.com.br/2025-set-02/por-que-o-efeito-liquido-zero-nao-impede-a-exclusao-no-lalur-lacs/",
      "data": "2025-09-02T23:40:48+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0d261a10fa",
+   "tipo": "artigo",
+   "titulo": "MP 1.303/25 eleva a carga tributária",
+   "resumo": "Por Kiyoshi Harada. MP 1.303/25 amplia tributação sobre aplicações financeiras e ativos virtuais, reduz benefícios pontuais, mas pode afastar investidores e sufocar empresas.",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [
+    "MP 1.303/2025"
+   ],
+   "chaves": [
+    "mp 1303"
+   ],
+   "data": "2025-09-02T13:15:12-03:00",
+   "atualizada": "2025-09-02T13:15:12-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC438983AT1AP11.jpg?v=20250902130815",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "MP 1.303/25 eleva a carga tributária",
+     "url": "https://www.migalhas.com.br/depeso/438983/mp-1-303-25-eleva-a-carga-tributaria",
+     "data": "2025-09-02T13:15:12-03:00"
     }
    ]
   },
@@ -36514,6 +36548,103 @@
    ]
   },
   {
+   "id": "896446f6b5",
+   "tipo": "artigo",
+   "titulo": "Inaplicabilidade da resolução CNJ 547 às execuções fiscais",
+   "resumo": "Por Luiz Carlos Santos Junior. Da indevida ampliação do que decidido pelo STF no Tema de repercussão geral 1.184.",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "Tema 1.184"
+   ],
+   "chaves": [
+    "tema 1184"
+   ],
+   "data": "2025-08-29T09:34:27-03:00",
+   "atualizada": "2025-08-29T09:34:27-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC438734AT1AP11.jpg?v=20250829084529",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Inaplicabilidade da resolução CNJ 547 às execuções fiscais",
+     "url": "https://www.migalhas.com.br/depeso/438734/inaplicabilidade-da-resolucao-cnj-547-as-execucoes-fiscais",
+     "data": "2025-08-29T09:34:27-03:00"
+    }
+   ]
+  },
+  {
+   "id": "71cb72b014",
+   "tipo": "artigo",
+   "titulo": "A recuperação judicial e a tributação do deságio - COSIT 74/25",
+   "resumo": "As sociedades empresariais, ao passarem por determinada crise econômico-financeira, por vezes se valem do instituto da recuperação judicial, previsto na lei 11.101/05, como um meio legítimo para se obter o soerguimento da sua atividade.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "Lei 11.101/2005"
+   ],
+   "chaves": [
+    "lei 11101"
+   ],
+   "data": "2025-08-29T08:44:55-03:00",
+   "atualizada": "2025-08-29T08:44:55-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC438681AT1AP11.jpg?v=20250829084146",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "A recuperação judicial e a tributação do deságio - COSIT 74/25",
+     "url": "https://www.migalhas.com.br/depeso/438681/a-recuperacao-judicial-e-a-tributacao-do-desagio--cosit-74-25",
+     "data": "2025-08-29T08:44:55-03:00"
+    }
+   ]
+  },
+  {
+   "id": "68121c2fcc",
+   "tipo": "noticia",
+   "titulo": "Carf nega exclusão de incentivos de ICMS da base do IRPJ e CSLL",
+   "resumo": "O entendimento foi de que, no caso em questão, não se aplica o Tema 1.182 do STJ",
+   "editoria": "STJ",
+   "reforma": false,
+   "citacoes": [
+    "Tema 1.182"
+   ],
+   "chaves": [
+    "tema 1182"
+   ],
+   "data": "2025-08-24T07:03:27-03:00",
+   "atualizada": "2025-08-28T10:20:00-03:00",
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2025/08/0d8a1371-min-scaled.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Carf nega exclusão de incentivos de ICMS da base do IRPJ e CSLL",
+     "url": "https://www.jota.info/tributos/carf-nega-exclusao-de-incentivos-de-icms-da-base-do-irpj-e-csll",
+     "data": "2025-08-24T07:03:27-03:00"
+    },
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Subvenções de ICMS no IRPJ e CSLL: Divergências e desafios atuais",
+     "url": "https://www.migalhas.com.br/depeso/438631/subvencoes-de-icms-no-irpj-e-csll-divergencias-e-desafios-atuais",
+     "data": "2025-08-28T10:20:00-03:00"
+    }
+   ]
+  },
+  {
    "id": "df01d258f5",
    "tipo": "noticia",
    "titulo": "A prescrição tributária como causa extintiva de punibilidade",
@@ -36537,6 +36668,36 @@
      "titulo": "A prescrição tributária como causa extintiva de punibilidade",
      "url": "https://conjur.com.br/2025-ago-27/a-prescricao-tributaria-como-causa-extintiva-de-punibilidade/",
      "data": "2025-08-27T20:14:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ee7099df43",
+   "tipo": "artigo",
+   "titulo": "Tema 1.203 e a efetividade da execução fiscal",
+   "resumo": "Por Catarina Alves, Jean Dutra, Matheus Galdino. Redefinindo limites do seguro garantia.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "Tema 1.203"
+   ],
+   "chaves": [
+    "tema 1203"
+   ],
+   "data": "2025-08-27T11:40:28-03:00",
+   "atualizada": "2025-08-27T11:40:28-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC438688AT1AP11.jpg?v=20250828074416",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Tema 1.203 e a efetividade da execução fiscal",
+     "url": "https://www.migalhas.com.br/depeso/438688/tema-1-203-e-a-efetividade-da-execucao-fiscal",
+     "data": "2025-08-27T11:40:28-03:00"
     }
    ]
   },
@@ -36571,6 +36732,68 @@
    ]
   },
   {
+   "id": "dbce3dc768",
+   "tipo": "artigo",
+   "titulo": "Reforma tributária: Mudanças e desafios para bares e restaurantes",
+   "resumo": "Por Julia Vinheski. Análise da EC 132/23 e do PLP 68/24, destacando mudanças na tributação de restaurantes, riscos de aumento de carga e estratégias para adaptação e redução de impactos.",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "EC 132/2023",
+    "PLP 68/2024"
+   ],
+   "chaves": [
+    "ec 132",
+    "plp 68"
+   ],
+   "data": "2025-08-25T11:29:00-03:00",
+   "atualizada": "2025-08-25T11:29:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC436494AT1AP11.jpg?v=20250825112331",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Reforma tributária: Mudanças e desafios para bares e restaurantes",
+     "url": "https://www.migalhas.com.br/depeso/436494/reforma-tributaria-mudancas-e-desafios-para-bares-e-restaurantes",
+     "data": "2025-08-25T11:29:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "a0681806c7",
+   "tipo": "artigo",
+   "titulo": "Crédito de ICMS em operações pós-saída interestadual de combustíveis",
+   "resumo": "Por Mario Prada, Victor de Moraes, Mario Capanema Guerra Galvão. O Tema 1.258/STF foi pautado para sessão de julgamento prevista para ser encerrada em 29 de agosto de 2025.",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "Tema 1.258"
+   ],
+   "chaves": [
+    "tema 1258"
+   ],
+   "data": "2025-08-25T07:46:07-03:00",
+   "atualizada": "2025-08-25T07:46:07-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC438427AT1AP11.jpg?v=20250825075841",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Crédito de ICMS em operações pós-saída interestadual de combustíveis",
+     "url": "https://www.migalhas.com.br/depeso/438427/credito-de-icms-em-operacoes-pos-saida-interestadual-de-combustiveis",
+     "data": "2025-08-25T07:46:07-03:00"
+    }
+   ]
+  },
+  {
    "id": "c3af01dbac",
    "tipo": "noticia",
    "titulo": "Vedação de 2 anos à celebração de nova transação tributária: excesso punitivo",
@@ -36594,36 +36817,6 @@
      "titulo": "Vedação de 2 anos à celebração de nova transação tributária: excesso punitivo",
      "url": "https://conjur.com.br/2025-ago-24/vedacao-de-2-anos-a-celebracao-de-nova-negociacao-tributaria-na-transacao-excesso-punitivo/",
      "data": "2025-08-24T09:09:16+00:00"
-    }
-   ]
-  },
-  {
-   "id": "68121c2fcc",
-   "tipo": "noticia",
-   "titulo": "Carf nega exclusão de incentivos de ICMS da base do IRPJ e CSLL",
-   "resumo": "O entendimento foi de que, no caso em questão, não se aplica o Tema 1.182 do STJ",
-   "editoria": "STJ",
-   "reforma": false,
-   "citacoes": [
-    "Tema 1.182"
-   ],
-   "chaves": [
-    "tema 1182"
-   ],
-   "data": "2025-08-24T07:03:27-03:00",
-   "atualizada": "2025-08-24T07:03:27-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2025/08/0d8a1371-min-scaled.jpg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "Carf nega exclusão de incentivos de ICMS da base do IRPJ e CSLL",
-     "url": "https://www.jota.info/tributos/carf-nega-exclusao-de-incentivos-de-icms-da-base-do-irpj-e-csll",
-     "data": "2025-08-24T07:03:27-03:00"
     }
    ]
   },
@@ -42120,6 +42313,36 @@
    ]
   },
   {
+   "id": "6c8ad39da6",
+   "tipo": "noticia",
+   "titulo": "Receita Federal lança Perguntas e Respostas sobre PL 15/2024",
+   "resumo": "Documento reforça o compromisso com a transparência.",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [
+    "PL 15/2024"
+   ],
+   "chaves": [
+    "pl 15"
+   ],
+   "data": "2024-12-03T22:03:06-03:00",
+   "atualizada": "2024-12-03T22:03:06-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2024/dezembro/receita-federal-lanca-perguntas-e-respostas-sobre-pl-15-2024/logo-rfb-azul-nova.jpeg/@@images/25fa3c3b-22eb-427a-a238-870a434aea83.jpeg",
+    "fonte": "Receita Federal"
+   },
+   "itens": [
+    {
+     "fonte": "Receita Federal",
+     "categoria": "oficial",
+     "titulo": "Receita Federal lança Perguntas e Respostas sobre PL 15/2024",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2024/dezembro/receita-federal-lanca-perguntas-e-respostas-sobre-pl-15-2024",
+     "data": "2024-12-03T22:03:06-03:00"
+    }
+   ]
+  },
+  {
    "id": "99110be684",
    "tipo": "noticia",
    "titulo": "Partidos pedem ao STF que valide imunidade tributária de entidades religiosas",
@@ -43066,10 +43289,7 @@
    "data": "2024-10-31T19:00:23-03:00",
    "atualizada": "2024-10-31T19:00:23-03:00",
    "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2023/10/35492010245-8eb1f66038-k.jpg",
-    "fonte": "JOTA"
-   },
+   "imagem": null,
    "itens": [
     {
      "fonte": "JOTA",
@@ -47192,6 +47412,36 @@
    ]
   },
   {
+   "id": "cc0cedb43f",
+   "tipo": "noticia",
+   "titulo": "STJ valida prescrição de créditos tributários antes da lei 14.112",
+   "resumo": "A 3ª turma reconheceu a validade de uma sentença que tratava da prescrição intercorrente de créditos tributários em processo de falência.",
+   "editoria": "STJ",
+   "reforma": false,
+   "citacoes": [
+    "Lei 14.112"
+   ],
+   "chaves": [
+    "lei 14112"
+   ],
+   "data": "2024-06-28T13:00:00-03:00",
+   "atualizada": "2024-06-28T13:00:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2024__SL__06__SL__19__SL__cropped_cnt1f21d.2ks.jpg._PROC_CP75CCH31622400.jpg?v=20240628124726",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "STJ valida prescrição de créditos tributários antes da lei 14.112",
+     "url": "https://www.migalhas.com.br/quentes/410282/stj-valida-prescricao-de-creditos-tributarios-antes-da-lei-14-112",
+     "data": "2024-06-28T13:00:00-03:00"
+    }
+   ]
+  },
+  {
    "id": "2e9d5046fb",
    "tipo": "noticia",
    "titulo": "Necessária alteração do modelo proposto pelo PLP 108/2024",
@@ -47468,8 +47718,8 @@
     "tema 69"
    ],
    "data": "2024-06-23T07:52:24-03:00",
-   "atualizada": "2024-06-23T07:52:24-03:00",
-   "n_fontes": 1,
+   "atualizada": "2024-06-24T08:33:32-03:00",
+   "n_fontes": 2,
    "imagem": {
     "src": "https://images.jota.info/wp-content/uploads/2024/06/gurgel-de-faria-stj.jpg",
     "fonte": "JOTA"
@@ -47481,6 +47731,13 @@
      "titulo": "Exclusão de ICMS-ST da base de PIS e Cofins vale a partir de março de 2017, decide STJ",
      "url": "https://www.jota.info/tributos/exclusao-de-icms-st-da-base-de-pis-e-cofins-vale-a-partir-de-marco-de-2017-decide-stj",
      "data": "2024-06-23T07:52:24-03:00"
+    },
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "STJ: Exclusão do ICMS-ST do PIS/Cofins vale a partir de março de 2017",
+     "url": "https://www.migalhas.com.br/quentes/409926/stj-exclusao-do-icms-st-do-pis-cofins-vale-a-partir-de-marco-de-2017",
+     "data": "2024-06-24T08:33:32-03:00"
     }
    ]
   },
@@ -47617,7 +47874,7 @@
    ],
    "data": "2024-06-07T11:00:49+00:00",
    "atualizada": "2024-06-17T09:40:49+00:00",
-   "n_fontes": 2,
+   "n_fontes": 3,
    "imagem": {
     "src": "https://images.jota.info/wp-content/uploads/2023/06/fachada-ministerio-mcamgo-abr-100420231818-30.jpg",
     "fonte": "JOTA"
@@ -47666,11 +47923,25 @@
      "data": "2024-06-10T12:50:48-03:00"
     },
     {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "PP questiona no STF medida provisória sobre dedução de PIS/Cofins",
+     "url": "https://www.migalhas.com.br/quentes/409057/pp-questiona-no-stf-medida-provisoria-sobre-deducao-de-pis-cofins",
+     "data": "2024-06-11T11:20:00-03:00"
+    },
+    {
      "fonte": "Conjur",
      "categoria": "imprensa",
      "titulo": "Partido questiona no STF medida provisória sobre dedução de PIS/Cofins",
      "url": "https://conjur.com.br/2024-jun-11/progressistas-questiona-no-stf-medida-provisoria-sobre-deducao-de-pis-cofins/",
      "data": "2024-06-11T18:51:26+00:00"
+    },
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Pacheco devolve ao governo MP que alterava PIS/Cofins",
+     "url": "https://www.migalhas.com.br/quentes/409133/pacheco-devolve-ao-governo-mp-que-alterava-pis-cofins",
+     "data": "2024-06-11T17:36:34-03:00"
     },
     {
      "fonte": "Conjur",
@@ -49146,6 +49417,36 @@
    ]
   },
   {
+   "id": "ceda6d1419",
+   "tipo": "noticia",
+   "titulo": "STJ aplica Tema 1182 a casos sobre tributação de subvenções de ICMS",
+   "resumo": "Processos estavam sobrestados aguardando o julgamento do Tema 1182, fixado em abril de 2023",
+   "editoria": "STJ",
+   "reforma": false,
+   "citacoes": [
+    "Tema 1.182"
+   ],
+   "chaves": [
+    "tema 1182"
+   ],
+   "data": "2024-04-25T07:02:23-03:00",
+   "atualizada": "2024-04-25T07:02:23-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2024/04/edificio-sede-do-stj.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "STJ aplica Tema 1182 a casos sobre tributação de subvenções de ICMS",
+     "url": "https://www.jota.info/tributos/stj-aplica-tema-1182-a-casos-sobre-tributacao-de-subvencoes-de-icms",
+     "data": "2024-04-25T07:02:23-03:00"
+    }
+   ]
+  },
+  {
    "id": "d0fd00e61a",
    "tipo": "noticia",
    "titulo": "O ICMS, a ADC 49 do STF e o Tema 986 do STJ sobre a Tust/Tusd",
@@ -49438,6 +49739,36 @@
    ]
   },
   {
+   "id": "1c0448b551",
+   "tipo": "noticia",
+   "titulo": "Comissão mista aprova MP 1202 sem revogação do Perse; texto vai à Câmara",
+   "resumo": "Perse será discutido no projeto de lei que restringe o programa e estabelece uma redução gradual no desconto de PIS, Cofins e CSLL",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [
+    "MP 1.202"
+   ],
+   "chaves": [
+    "mp 1202"
+   ],
+   "data": "2024-04-16T17:55:34-03:00",
+   "atualizada": "2024-04-16T17:55:34-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2024/04/img20240416152359669med.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Comissão mista aprova MP 1202 sem revogação do Perse; texto vai à Câmara",
+     "url": "https://www.jota.info/tributos/comissao-mista-aprova-mp-1202-sem-revogacao-do-perse-texto-vai-a-camara",
+     "data": "2024-04-16T17:55:34-03:00"
+    }
+   ]
+  },
+  {
    "id": "5fdcee9544",
    "tipo": "noticia",
    "titulo": "Desistência recursal não desfaz julgamento decidido por voto de qualidade no Carf",
@@ -49602,6 +49933,36 @@
      "titulo": "A revogação do Perse e a (in)segurança jurídica",
      "url": "https://conjur.com.br/2024-abr-09/a-revogacao-do-perse-e-a-inseguranca-juridica/",
      "data": "2024-04-09T10:03:37+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e0a530c2c8",
+   "tipo": "noticia",
+   "titulo": "Restringir compensação dos créditos tributários prejudica investimentos e economia",
+   "resumo": "MP 1.202/2023 prevê que restituição às empresas de créditos transitado em julgado serão parcelados por 60 meses",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [
+    "MP 1.202/2023"
+   ],
+   "chaves": [
+    "mp 1202"
+   ],
+   "data": "2024-04-08T09:00:03-03:00",
+   "atualizada": "2024-04-08T09:00:03-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2024/04/money-2387280-1280.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Restringir compensação dos créditos tributários prejudica investimentos e economia",
+     "url": "https://www.jota.info/coberturas-especiais/transicao-energetica/restringir-compensacao-dos-creditos-tributarios-prejudica-investimentos-e-economia",
+     "data": "2024-04-08T09:00:03-03:00"
     }
    ]
   },
@@ -50715,6 +51076,36 @@
      "titulo": "Impactos da reforma tributária na gestão de patrimônio e negócios",
      "url": "https://conjur.com.br/2024-fev-22/impactos-da-reforma-tributaria-na-gestao-de-patrimonio-e-negocios-uma-analise-detalhada/",
      "data": "2024-02-22T12:14:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4a5856d139",
+   "tipo": "noticia",
+   "titulo": "STJ julga casos sobre a inclusão da TUST/TUSD no ICMS nesta quinta-feira (22/2)",
+   "resumo": "Os recursos em julgamento na 1ª Turma abrangem período anterior à edição da LC 194/2022, que excluiu as tarifas da base de cálculo do ICMS",
+   "editoria": "STJ",
+   "reforma": false,
+   "citacoes": [
+    "LC 194/2022"
+   ],
+   "chaves": [
+    "lc 194"
+   ],
+   "data": "2024-02-22T07:02:45-03:00",
+   "atualizada": "2024-02-22T07:02:45-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2024/02/tust-tusd.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "STJ julga casos sobre a inclusão da TUST/TUSD no ICMS nesta quinta-feira (22/2)",
+     "url": "https://www.jota.info/tributos/stj-julga-casos-sobre-a-inclusao-da-tust-tusd-no-icms-nesta-quinta-feira-22-2",
+     "data": "2024-02-22T07:02:45-03:00"
     }
    ]
   },
@@ -56384,6 +56775,33 @@
    ]
   },
   {
+   "id": "641a3adcff",
+   "tipo": "noticia",
+   "titulo": "STJ vai decidir se seguro-garantia suspende exigibilidade de crédito",
+   "resumo": "A 1ª Seção do Superior Tribunal de Justiça decidiu afetar os Recursos Especiais 2.007.865, 2.037.317, 2.037.787 e 2.050.751, todos de relatoria do ministro Herman Benjamin, para julgamento sob o rito dos repetitivos.",
+   "editoria": "STJ",
+   "reforma": false,
+   "citacoes": [
+    "Tema 1.203"
+   ],
+   "chaves": [
+    "tema 1203"
+   ],
+   "data": "2023-07-18T22:14:00+00:00",
+   "atualizada": "2023-07-18T22:14:00+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "STJ vai decidir se seguro-garantia suspende exigibilidade de crédito",
+     "url": "https://conjur.com.br/2023-jul-18/stj-decidir-seguro-garantia-suspende-exigibilidade-credito/",
+     "data": "2023-07-18T22:14:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "a4b6e82dd2",
    "tipo": "noticia",
    "titulo": "Opinião: Receita Federal e a Instrução Normativa 2.110/2022",
@@ -61106,6 +61524,7 @@
     "a61bcc16eb",
     "9b6be65450",
     "42113dc44f",
+    "dbce3dc768",
     "3f34bd379b",
     "4ebbc36876",
     "18410cb8c2",
@@ -61527,6 +61946,41 @@
    }
   },
   {
+   "chave": "pl 1087",
+   "rotulo": "PL 1.087/2025",
+   "pautas": [
+    "78a926d8b5",
+    "78c4292a9e",
+    "50060b9bc0",
+    "f160a24203",
+    "c66f52a41a",
+    "13db5d6f1c",
+    "cb08866a87",
+    "1316d9dba2",
+    "e95bb38cb7",
+    "073d54a0fd",
+    "7b20caa0f8",
+    "3cff9a0239",
+    "e35ab7dd87",
+    "4aa0b3e2d4",
+    "0cc2e67a61",
+    "eaa9f1f653",
+    "2e898c2a1f",
+    "0c2ebaa255",
+    "d6c3ebb287",
+    "4bcbd33b68",
+    "01fc5a24bd",
+    "9a15ae9e01",
+    "42d0f7f0e2",
+    "75bff6d900",
+    "9d7a1c94c8",
+    "1bd6cfe0e6",
+    "ff21926af4",
+    "6e8a75ffe3"
+   ],
+   "n_artigos": 2
+  },
+  {
    "chave": "tema 69",
    "rotulo": "Tema 69",
    "pautas": [
@@ -61564,40 +62018,6 @@
     "o_que_e": "O Supremo Tribunal Federal (STF) definiu que o Imposto sobre Circulação de Mercadorias e Serviços (ICMS) destacado na nota fiscal não integra o faturamento das empresas. Com essa decisão, o valor desse imposto estadual deve ser retirado do cálculo de contribuições federais sobre a receita. Na prática, os contribuintes reduzem a cobrança periódica desses tributos e evitam pagamentos considerados indevidos pela Justiça.",
     "discussao": "O debate envolve a aplicação da tese a outros tributos, além da possibilidade de a União usar ações rescisórias para adequar sentenças anteriores à modulação temporal fixada pelo Supremo Tribunal Federal (STF)."
    }
-  },
-  {
-   "chave": "pl 1087",
-   "rotulo": "PL 1.087/2025",
-   "pautas": [
-    "78a926d8b5",
-    "78c4292a9e",
-    "50060b9bc0",
-    "f160a24203",
-    "c66f52a41a",
-    "13db5d6f1c",
-    "cb08866a87",
-    "1316d9dba2",
-    "e95bb38cb7",
-    "073d54a0fd",
-    "7b20caa0f8",
-    "3cff9a0239",
-    "4aa0b3e2d4",
-    "0cc2e67a61",
-    "eaa9f1f653",
-    "2e898c2a1f",
-    "0c2ebaa255",
-    "d6c3ebb287",
-    "4bcbd33b68",
-    "01fc5a24bd",
-    "9a15ae9e01",
-    "42d0f7f0e2",
-    "75bff6d900",
-    "9d7a1c94c8",
-    "1bd6cfe0e6",
-    "ff21926af4",
-    "6e8a75ffe3"
-   ],
-   "n_artigos": 2
   },
   {
    "chave": "lei 14689",
@@ -61645,6 +62065,7 @@
     "bfbd8107e5",
     "5a096cb528",
     "a95b0cb49f",
+    "ceda6d1419",
     "4e0a385395",
     "68121c2fcc",
     "7d65b2e780",
@@ -61812,6 +62233,30 @@
    }
   },
   {
+   "chave": "mp 1202",
+   "rotulo": "MP 1.202/2023",
+   "pautas": [
+    "3ed3e6945c",
+    "68dcc1160d",
+    "60b3fa15bc",
+    "28b06cb812",
+    "7f2ec10fae",
+    "36cc4b116e",
+    "3fc6c1a21e",
+    "9f4ce437d7",
+    "d2012cb805",
+    "fd84b503a4",
+    "d6b72c39f2",
+    "e0a530c2c8",
+    "1c0448b551",
+    "99d6191d28",
+    "0bc09c8bc7",
+    "354c04e3ae",
+    "938f8bd2e8"
+   ],
+   "n_artigos": 1
+  },
+  {
    "chave": "lei 10522",
    "rotulo": "Lei 10.522/2002",
    "pautas": [
@@ -61833,6 +62278,28 @@
     "accf12ac2b"
    ],
    "n_artigos": 3
+  },
+  {
+   "chave": "lei 11101",
+   "rotulo": "Lei 11.101/2005",
+   "pautas": [
+    "c94dfdb0ee",
+    "52827d7a4b",
+    "08bfbce8d3",
+    "37768b8a7a",
+    "b732ef430d",
+    "4048994e48",
+    "bd90a75661",
+    "bd0751b29b",
+    "a48919cf68",
+    "2705aff125",
+    "71cb72b014",
+    "17a2ea5a1f",
+    "f235d194ec",
+    "32499aeb9a",
+    "a239a108c4"
+   ],
+   "n_artigos": 2
   },
   {
    "chave": "lc 123",
@@ -61878,49 +62345,6 @@
     "d07759e9b0"
    ],
    "n_artigos": 3
-  },
-  {
-   "chave": "mp 1202",
-   "rotulo": "MP 1.202/2023",
-   "pautas": [
-    "3ed3e6945c",
-    "68dcc1160d",
-    "60b3fa15bc",
-    "28b06cb812",
-    "7f2ec10fae",
-    "36cc4b116e",
-    "3fc6c1a21e",
-    "9f4ce437d7",
-    "d2012cb805",
-    "fd84b503a4",
-    "d6b72c39f2",
-    "99d6191d28",
-    "0bc09c8bc7",
-    "354c04e3ae",
-    "938f8bd2e8"
-   ],
-   "n_artigos": 1
-  },
-  {
-   "chave": "lei 11101",
-   "rotulo": "Lei 11.101/2005",
-   "pautas": [
-    "c94dfdb0ee",
-    "52827d7a4b",
-    "08bfbce8d3",
-    "37768b8a7a",
-    "b732ef430d",
-    "4048994e48",
-    "bd90a75661",
-    "bd0751b29b",
-    "a48919cf68",
-    "2705aff125",
-    "17a2ea5a1f",
-    "f235d194ec",
-    "32499aeb9a",
-    "a239a108c4"
-   ],
-   "n_artigos": 2
   },
   {
    "chave": "mp 1185",
@@ -62012,6 +62436,26 @@
    "n_artigos": 7
   },
   {
+   "chave": "mp 1303",
+   "rotulo": "MP 1.303/2025",
+   "pautas": [
+    "231c241237",
+    "da8b8e56a5",
+    "52aafab338",
+    "f9085ea1aa",
+    "0d261a10fa",
+    "2ed3dc351e",
+    "9634e2e360",
+    "22cda3ad8a",
+    "f743f581fb",
+    "b073b713a8",
+    "7af542958b",
+    "d1f8140ae1",
+    "2e1242fc00"
+   ],
+   "n_artigos": 0
+  },
+  {
    "chave": "tema 796",
    "rotulo": "Tema 796",
    "pautas": [
@@ -62050,23 +62494,27 @@
    "n_artigos": 0
   },
   {
-   "chave": "mp 1303",
-   "rotulo": "MP 1.303/2025",
+   "chave": "lc 194",
+   "rotulo": "LC 194/2022",
    "pautas": [
-    "231c241237",
-    "da8b8e56a5",
-    "52aafab338",
-    "f9085ea1aa",
-    "2ed3dc351e",
-    "9634e2e360",
-    "22cda3ad8a",
-    "f743f581fb",
-    "b073b713a8",
-    "7af542958b",
-    "d1f8140ae1",
-    "2e1242fc00"
+    "32d0c5de92",
+    "d1173d54a3",
+    "c142b818eb",
+    "790de53464",
+    "f31d2dba93",
+    "586779e218",
+    "ef96a45efb",
+    "4a5856d139",
+    "4756a329d1",
+    "967b54601e",
+    "cb250c53f5"
    ],
-   "n_artigos": 0
+   "n_artigos": 1,
+   "ficha": {
+    "nome": "Teto tributário para itens essenciais",
+    "o_que_e": "A Lei Complementar (LC) nº 194/2022 definiu combustíveis, energia elétrica, gás natural, comunicações e transporte coletivo como bens e serviços essenciais. Com isso, os estados foram impedidos de cobrar alíquotas do Imposto sobre Circulação de Mercadorias e Serviços (ICMS) superiores ao patamar geral e adicionais para fundos contra a pobreza. Na prática, a norma reduz o custo de serviços básicos para os consumidores.",
+    "discussao": "Estados contestam no Supremo Tribunal Federal (STF) a fixação do teto de alíquotas, a exclusão de tarifas de transmissão e distribuição de energia da base tribut"
+   }
   },
   {
    "chave": "lei 7713",
@@ -62102,28 +62550,6 @@
     "022ddc3644"
    ],
    "n_artigos": 14
-  },
-  {
-   "chave": "lc 194",
-   "rotulo": "LC 194/2022",
-   "pautas": [
-    "32d0c5de92",
-    "d1173d54a3",
-    "c142b818eb",
-    "790de53464",
-    "f31d2dba93",
-    "586779e218",
-    "ef96a45efb",
-    "4756a329d1",
-    "967b54601e",
-    "cb250c53f5"
-   ],
-   "n_artigos": 1,
-   "ficha": {
-    "nome": "Teto tributário para itens essenciais",
-    "o_que_e": "A Lei Complementar (LC) nº 194/2022 definiu combustíveis, energia elétrica, gás natural, comunicações e transporte coletivo como bens e serviços essenciais. Com isso, os estados foram impedidos de cobrar alíquotas do Imposto sobre Circulação de Mercadorias e Serviços (ICMS) superiores ao patamar geral e adicionais para fundos contra a pobreza. Na prática, a norma reduz o custo de serviços básicos para os consumidores.",
-    "discussao": "Estados contestam no Supremo Tribunal Federal (STF) a fixação do teto de alíquotas, a exclusão de tarifas de transmissão e distribuição de energia da base tribut"
-   }
   },
   {
    "chave": "lei 5172",
@@ -62383,6 +62809,21 @@
    "n_artigos": 1
   },
   {
+   "chave": "tema 1258",
+   "rotulo": "Tema 1.258",
+   "pautas": [
+    "b37ddbe951",
+    "cec9aca537",
+    "a0681806c7",
+    "6bcb03df12",
+    "dffbccbfcc",
+    "c06546d2d7",
+    "cf3bff0798",
+    "13b59de914"
+   ],
+   "n_artigos": 0
+  },
+  {
    "chave": "lei 8137",
    "rotulo": "Lei 8.137/1990",
    "pautas": [
@@ -62411,6 +62852,21 @@
     "9d608c5667"
    ],
    "n_artigos": 0
+  },
+  {
+   "chave": "tema 1184",
+   "rotulo": "Tema 1.184",
+   "pautas": [
+    "4078a1735e",
+    "8d5a747f95",
+    "b24b45d8ee",
+    "ee6eb14001",
+    "79df5a81f7",
+    "896446f6b5",
+    "c4f70c3c91",
+    "c5a85e7efa"
+   ],
+   "n_artigos": 2
   },
   {
    "chave": "lei 14784",
@@ -62504,34 +62960,6 @@
     "9d0039e759"
    ],
    "n_artigos": 6
-  },
-  {
-   "chave": "tema 1258",
-   "rotulo": "Tema 1.258",
-   "pautas": [
-    "b37ddbe951",
-    "cec9aca537",
-    "6bcb03df12",
-    "dffbccbfcc",
-    "c06546d2d7",
-    "cf3bff0798",
-    "13b59de914"
-   ],
-   "n_artigos": 0
-  },
-  {
-   "chave": "tema 1184",
-   "rotulo": "Tema 1.184",
-   "pautas": [
-    "4078a1735e",
-    "8d5a747f95",
-    "b24b45d8ee",
-    "ee6eb14001",
-    "79df5a81f7",
-    "c4f70c3c91",
-    "c5a85e7efa"
-   ],
-   "n_artigos": 2
   },
   {
    "chave": "mp 1227",
@@ -62803,6 +63231,18 @@
    "n_artigos": 0
   },
   {
+   "chave": "lei 14112",
+   "rotulo": "Lei 14.112/2020",
+   "pautas": [
+    "a64399ac12",
+    "bd90a75661",
+    "cc0cedb43f",
+    "1a25708d41",
+    "0d23fb9574"
+   ],
+   "n_artigos": 1
+  },
+  {
    "chave": "lei 14790",
    "rotulo": "Lei 14.790/2023",
    "pautas": [
@@ -63067,17 +63507,6 @@
    "n_artigos": 0
   },
   {
-   "chave": "lei 14112",
-   "rotulo": "Lei 14.112/2020",
-   "pautas": [
-    "a64399ac12",
-    "bd90a75661",
-    "1a25708d41",
-    "0d23fb9574"
-   ],
-   "n_artigos": 1
-  },
-  {
    "chave": "tema 1226",
    "rotulo": "Tema 1.226",
    "pautas": [
@@ -63120,6 +63549,17 @@
     "accf12ac2b"
    ],
    "n_artigos": 1
+  },
+  {
+   "chave": "pl 15",
+   "rotulo": "PL 15/2024",
+   "pautas": [
+    "d95bb23cab",
+    "8a322e0660",
+    "6c8ad39da6",
+    "1b72615736"
+   ],
+   "n_artigos": 0
   },
   {
    "chave": "lei 14395",
@@ -63445,16 +63885,6 @@
     "7c4bc05d56"
    ],
    "n_artigos": 2
-  },
-  {
-   "chave": "pl 15",
-   "rotulo": "PL 15/2024",
-   "pautas": [
-    "d95bb23cab",
-    "8a322e0660",
-    "1b72615736"
-   ],
-   "n_artigos": 0
   },
   {
    "chave": "tema 1263",
@@ -63992,6 +64422,15 @@
    "pautas": [
     "a4b6e82dd2",
     "a01f07da76"
+   ],
+   "n_artigos": 0
+  },
+  {
+   "chave": "tema 1203",
+   "rotulo": "Tema 1.203",
+   "pautas": [
+    "641a3adcff",
+    "ee7099df43"
    ],
    "n_artigos": 0
   },
@@ -65158,14 +65597,18 @@
     "64ff2dde43",
     "939687e2e4",
     "5f6a6f8a59",
+    "47789ba940",
     "a303ba1318",
     "994be1b546",
+    "05467d8550",
     "14c6f769e3",
     "2986859220",
     "d6be8a2282",
     "ad10887b9f",
     "3a997027ea",
+    "dbce3dc768",
     "0f47ebd4d7",
+    "e88dd681e0",
     "7f196bc609",
     "520b101885",
     "e66736bb9c",
@@ -65307,6 +65750,7 @@
     "b25c5b4658",
     "7c4b700412",
     "8766323388",
+    "a4f023644c",
     "4f8817b8e7",
     "efeabd0848",
     "d8f55a8861",
@@ -65547,8 +65991,11 @@
     "d15bcf7cbf",
     "825cf3809b",
     "939687e2e4",
+    "32536c7d09",
     "5f6a6f8a59",
+    "6c3a7fe81b",
     "a303ba1318",
+    "52b368d94d",
     "14c6f769e3",
     "f7e410e88f",
     "d6be8a2282",
@@ -65817,6 +66264,7 @@
     "18410cb8c2",
     "4ebbc36876",
     "3f34bd379b",
+    "dbce3dc768",
     "42113dc44f",
     "9b6be65450",
     "a61bcc16eb",
@@ -66328,6 +66776,7 @@
     "eaa9f1f653",
     "0cc2e67a61",
     "4aa0b3e2d4",
+    "e35ab7dd87",
     "3cff9a0239",
     "7b20caa0f8",
     "073d54a0fd",
@@ -66444,6 +66893,7 @@
     "7d65b2e780",
     "68121c2fcc",
     "4e0a385395",
+    "ceda6d1419",
     "a95b0cb49f",
     "5a096cb528",
     "bfbd8107e5",
@@ -66614,6 +67064,37 @@
     "4f5692b9d6"
    ]
   },
+  "mp 1202": {
+   "chave": "mp 1202",
+   "rotulo": "MP 1.202/2023",
+   "sigla": "MP",
+   "tipo": "Medida Provisória",
+   "nome": "Medida Provisória nº 1.202/2023",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/mpv/mpv1202.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "938f8bd2e8",
+    "354c04e3ae",
+    "0bc09c8bc7",
+    "99d6191d28",
+    "1c0448b551",
+    "e0a530c2c8",
+    "d6b72c39f2",
+    "fd84b503a4",
+    "d2012cb805",
+    "9f4ce437d7",
+    "3fc6c1a21e",
+    "36cc4b116e",
+    "7f2ec10fae",
+    "28b06cb812",
+    "60b3fa15bc",
+    "68dcc1160d",
+    "3ed3e6945c"
+   ]
+  },
   "mp 1160": {
    "chave": "mp 1160",
    "rotulo": "MP 1.160/2023",
@@ -66704,6 +67185,35 @@
     "57f03a4052"
    ]
   },
+  "lei 11101": {
+   "chave": "lei 11101",
+   "rotulo": "Lei 11.101/2005",
+   "sigla": "Lei",
+   "tipo": "Lei",
+   "nome": "Lei nº 11.101/2005",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11101.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "a239a108c4",
+    "32499aeb9a",
+    "f235d194ec",
+    "17a2ea5a1f",
+    "71cb72b014",
+    "2705aff125",
+    "a48919cf68",
+    "bd0751b29b",
+    "bd90a75661",
+    "4048994e48",
+    "b732ef430d",
+    "37768b8a7a",
+    "08bfbce8d3",
+    "52827d7a4b",
+    "c94dfdb0ee"
+   ]
+  },
   "lei 14754": {
    "chave": "lei 14754",
    "rotulo": "Lei 14.754/2023",
@@ -66733,35 +67243,6 @@
     "3efc8c7fc4"
    ]
   },
-  "mp 1202": {
-   "chave": "mp 1202",
-   "rotulo": "MP 1.202/2023",
-   "sigla": "MP",
-   "tipo": "Medida Provisória",
-   "nome": "Medida Provisória nº 1.202/2023",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/mpv/mpv1202.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "938f8bd2e8",
-    "354c04e3ae",
-    "0bc09c8bc7",
-    "99d6191d28",
-    "d6b72c39f2",
-    "fd84b503a4",
-    "d2012cb805",
-    "9f4ce437d7",
-    "3fc6c1a21e",
-    "36cc4b116e",
-    "7f2ec10fae",
-    "28b06cb812",
-    "60b3fa15bc",
-    "68dcc1160d",
-    "3ed3e6945c"
-   ]
-  },
   "tema 1348": {
    "chave": "tema 1348",
    "rotulo": "Tema 1.348",
@@ -66788,34 +67269,6 @@
     "f463e9f38c",
     "712639f831",
     "4908652896"
-   ]
-  },
-  "lei 11101": {
-   "chave": "lei 11101",
-   "rotulo": "Lei 11.101/2005",
-   "sigla": "Lei",
-   "tipo": "Lei",
-   "nome": "Lei nº 11.101/2005",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11101.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "a239a108c4",
-    "32499aeb9a",
-    "f235d194ec",
-    "17a2ea5a1f",
-    "2705aff125",
-    "a48919cf68",
-    "bd0751b29b",
-    "bd90a75661",
-    "4048994e48",
-    "b732ef430d",
-    "37768b8a7a",
-    "08bfbce8d3",
-    "52827d7a4b",
-    "c94dfdb0ee"
    ]
   },
   "plp 125": {
@@ -66901,6 +67354,33 @@
     "2bfb2ea790"
    ]
   },
+  "mp 1303": {
+   "chave": "mp 1303",
+   "rotulo": "MP 1.303/2025",
+   "sigla": "MP",
+   "tipo": "Medida Provisória",
+   "nome": "Medida Provisória nº 1.303/2025",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/mpv/mpv1303.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "2e1242fc00",
+    "d1f8140ae1",
+    "7af542958b",
+    "b073b713a8",
+    "f743f581fb",
+    "22cda3ad8a",
+    "9634e2e360",
+    "2ed3dc351e",
+    "0d261a10fa",
+    "f9085ea1aa",
+    "52aafab338",
+    "da8b8e56a5",
+    "231c241237"
+   ]
+  },
   "tema 487": {
    "chave": "tema 487",
    "rotulo": "Tema 487",
@@ -66953,30 +67433,29 @@
     "e0835a01d4"
    ]
   },
-  "mp 1303": {
-   "chave": "mp 1303",
-   "rotulo": "MP 1.303/2025",
-   "sigla": "MP",
-   "tipo": "Medida Provisória",
-   "nome": "Medida Provisória nº 1.303/2025",
+  "lc 194": {
+   "chave": "lc 194",
+   "rotulo": "LC 194/2022",
+   "sigla": "LC",
+   "tipo": "Lei Complementar",
+   "nome": "Lei Complementar nº 194/2022",
    "data": "",
    "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/mpv/mpv1303.htm",
+   "link": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp194.htm",
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
-    "2e1242fc00",
-    "d1f8140ae1",
-    "7af542958b",
-    "b073b713a8",
-    "f743f581fb",
-    "22cda3ad8a",
-    "9634e2e360",
-    "2ed3dc351e",
-    "f9085ea1aa",
-    "52aafab338",
-    "da8b8e56a5",
-    "231c241237"
+    "cb250c53f5",
+    "967b54601e",
+    "4756a329d1",
+    "4a5856d139",
+    "ef96a45efb",
+    "586779e218",
+    "f31d2dba93",
+    "790de53464",
+    "c142b818eb",
+    "d1173d54a3",
+    "32d0c5de92"
    ]
   },
   "lei 7713": {
@@ -67026,30 +67505,6 @@
     "87f5347e69",
     "f73de18837",
     "d11fc34503"
-   ]
-  },
-  "lc 194": {
-   "chave": "lc 194",
-   "rotulo": "LC 194/2022",
-   "sigla": "LC",
-   "tipo": "Lei Complementar",
-   "nome": "Lei Complementar nº 194/2022",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp194.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "cb250c53f5",
-    "967b54601e",
-    "4756a329d1",
-    "ef96a45efb",
-    "586779e218",
-    "f31d2dba93",
-    "790de53464",
-    "c142b818eb",
-    "d1173d54a3",
-    "32d0c5de92"
    ]
   },
   "lc 208": {
@@ -67376,6 +67831,50 @@
     "67e926c805"
    ]
   },
+  "tema 1184": {
+   "chave": "tema 1184",
+   "rotulo": "Tema 1.184",
+   "sigla": "Tema",
+   "tipo": "Tema de repercussão geral (STF)",
+   "nome": "Tema 1.184 da Repercussão Geral do STF",
+   "data": "",
+   "ementa": "",
+   "link": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
+   "fonte_link": "STF",
+   "tipo_link": "busca",
+   "pautas": [
+    "c5a85e7efa",
+    "c4f70c3c91",
+    "896446f6b5",
+    "79df5a81f7",
+    "ee6eb14001",
+    "b24b45d8ee",
+    "8d5a747f95",
+    "4078a1735e"
+   ]
+  },
+  "tema 1258": {
+   "chave": "tema 1258",
+   "rotulo": "Tema 1.258",
+   "sigla": "Tema",
+   "tipo": "Tema de repercussão geral (STF)",
+   "nome": "Tema 1.258 da Repercussão Geral do STF",
+   "data": "",
+   "ementa": "",
+   "link": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
+   "fonte_link": "STF",
+   "tipo_link": "busca",
+   "pautas": [
+    "13b59de914",
+    "cf3bff0798",
+    "c06546d2d7",
+    "dffbccbfcc",
+    "6bcb03df12",
+    "a0681806c7",
+    "cec9aca537",
+    "b37ddbe951"
+   ]
+  },
   "lei 14784": {
    "chave": "lei 14784",
    "rotulo": "Lei 14.784/2023",
@@ -67551,27 +68050,6 @@
     "bd7f744388"
    ]
   },
-  "tema 1184": {
-   "chave": "tema 1184",
-   "rotulo": "Tema 1.184",
-   "sigla": "Tema",
-   "tipo": "Tema de repercussão geral (STF)",
-   "nome": "Tema 1.184 da Repercussão Geral do STF",
-   "data": "",
-   "ementa": "",
-   "link": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
-   "fonte_link": "STF",
-   "tipo_link": "busca",
-   "pautas": [
-    "c5a85e7efa",
-    "c4f70c3c91",
-    "79df5a81f7",
-    "ee6eb14001",
-    "b24b45d8ee",
-    "8d5a747f95",
-    "4078a1735e"
-   ]
-  },
   "lei 11196": {
    "chave": "lei 11196",
    "rotulo": "Lei 11.196/2005",
@@ -67591,27 +68069,6 @@
     "eba7ed22d4",
     "eadf8df57a",
     "c75095443a"
-   ]
-  },
-  "tema 1258": {
-   "chave": "tema 1258",
-   "rotulo": "Tema 1.258",
-   "sigla": "Tema",
-   "tipo": "Tema de repercussão geral (STF)",
-   "nome": "Tema 1.258 da Repercussão Geral do STF",
-   "data": "",
-   "ementa": "",
-   "link": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
-   "fonte_link": "STF",
-   "tipo_link": "busca",
-   "pautas": [
-    "13b59de914",
-    "cf3bff0798",
-    "c06546d2d7",
-    "dffbccbfcc",
-    "6bcb03df12",
-    "cec9aca537",
-    "b37ddbe951"
    ]
   },
   "mp 1262": {
@@ -68127,6 +68584,25 @@
     "36f7f0ad49"
    ]
   },
+  "lei 14112": {
+   "chave": "lei 14112",
+   "rotulo": "Lei 14.112/2020",
+   "sigla": "Lei",
+   "tipo": "Lei",
+   "nome": "Lei nº 14.112/2020",
+   "data": "",
+   "ementa": "Altera as Leis n os 11.101, de 9 de fevereiro de 2005,",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l14112.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "0d23fb9574",
+    "1a25708d41",
+    "cc0cedb43f",
+    "bd90a75661",
+    "a64399ac12"
+   ]
+  },
   "resp 1517492": {
    "chave": "resp 1517492",
    "rotulo": "REsp 1.517.492",
@@ -68403,24 +68879,6 @@
     "d5332cb1e3"
    ]
   },
-  "lei 14112": {
-   "chave": "lei 14112",
-   "rotulo": "Lei 14.112/2020",
-   "sigla": "Lei",
-   "tipo": "Lei",
-   "nome": "Lei nº 14.112/2020",
-   "data": "",
-   "ementa": "Altera as Leis n os 11.101, de 9 de fevereiro de 2005,",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l14112.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "0d23fb9574",
-    "1a25708d41",
-    "bd90a75661",
-    "a64399ac12"
-   ]
-  },
   "lei 14395": {
    "chave": "lei 14395",
    "rotulo": "Lei 14.395/2022",
@@ -68545,6 +69003,24 @@
     "9f47cade74",
     "73d9999808",
     "82b0616c5e"
+   ]
+  },
+  "pl 15": {
+   "chave": "pl 15",
+   "rotulo": "PL 15/2024",
+   "sigla": "PL",
+   "tipo": "Projeto de Lei",
+   "nome": "Projeto de Lei nº 15/2024",
+   "data": "",
+   "ementa": "Institui programas de conformidade tributária e aduaneira no âmbito da Secretaria Especial da Receita Federal do Brasil do Ministério da Fazenda e dispõe sobre o devedor contumaz e as condições para fruição de benefícios fiscais.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2416861",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "direto",
+   "pautas": [
+    "1b72615736",
+    "8a322e0660",
+    "6c8ad39da6",
+    "d95bb23cab"
    ]
   },
   "eresp 1517492": {
@@ -69420,23 +69896,6 @@
     "bb0c2207c0",
     "f4e4300fb9",
     "4b32481352"
-   ]
-  },
-  "pl 15": {
-   "chave": "pl 15",
-   "rotulo": "PL 15/2024",
-   "sigla": "PL",
-   "tipo": "Projeto de Lei",
-   "nome": "Projeto de Lei nº 15/2024",
-   "data": "",
-   "ementa": "Institui programas de conformidade tributária e aduaneira no âmbito da Secretaria Especial da Receita Federal do Brasil do Ministério da Fazenda e dispõe sobre o devedor contumaz e as condições para fruição de benefícios fiscais.",
-   "link": "https://www.camara.leg.br/propostas-legislativas/2416861",
-   "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
-   "pautas": [
-    "1b72615736",
-    "8a322e0660",
-    "d95bb23cab"
    ]
   },
   "lei 14932": {
@@ -70693,6 +71152,22 @@
    "pautas": [
     "47dd8dde59",
     "2d33153c9b"
+   ]
+  },
+  "tema 1203": {
+   "chave": "tema 1203",
+   "rotulo": "Tema 1.203",
+   "sigla": "Tema",
+   "tipo": "Tema repetitivo (STJ)",
+   "nome": "Tema 1.203 dos Recursos Repetitivos do STJ",
+   "data": "",
+   "ementa": "",
+   "link": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1203&cod_tema_final=1203",
+   "fonte_link": "STJ",
+   "tipo_link": "direto",
+   "pautas": [
+    "ee7099df43",
+    "641a3adcff"
    ]
   },
   "decreto 12499": {
@@ -74371,6 +74846,36 @@
     "c848b010f0"
    ]
   },
+  "resp 1166039": {
+   "chave": "resp 1166039",
+   "rotulo": "REsp 1.166.039",
+   "sigla": "REsp",
+   "tipo": "Recurso Especial",
+   "nome": "Recurso Especial nº 1.166.039",
+   "data": "",
+   "ementa": "",
+   "link": "https://consulta-processo.web.stj.jus.br/",
+   "fonte_link": "STJ",
+   "tipo_link": "busca",
+   "pautas": [
+    "6a7f1bf3a9"
+   ]
+  },
+  "resp 2091657": {
+   "chave": "resp 2091657",
+   "rotulo": "REsp 2.091.657",
+   "sigla": "REsp",
+   "tipo": "Recurso Especial",
+   "nome": "Recurso Especial nº 2.091.657",
+   "data": "",
+   "ementa": "",
+   "link": "https://consulta-processo.web.stj.jus.br/",
+   "fonte_link": "STJ",
+   "tipo_link": "busca",
+   "pautas": [
+    "6a7f1bf3a9"
+   ]
+  },
   "lei 14385": {
    "chave": "lei 14385",
    "rotulo": "Lei 14.385/2022",
@@ -75479,6 +75984,21 @@
    "tipo_link": "busca",
    "pautas": [
     "9eb5c8be70"
+   ]
+  },
+  "adi 5": {
+   "chave": "adi 5",
+   "rotulo": "ADI 5/2024",
+   "sigla": "ADI",
+   "tipo": "Ação Direta de Inconstitucionalidade",
+   "nome": "Ação Direta de Inconstitucionalidade nº 5/2024",
+   "data": "",
+   "ementa": "",
+   "link": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADI&numeroProcesso=5",
+   "fonte_link": "STF",
+   "tipo_link": "direto",
+   "pautas": [
+    "682ca95234"
    ]
   },
   "lei 14057": {
@@ -78035,21 +78555,6 @@
    "tipo_link": "direto",
    "pautas": [
     "e6fa1d415a"
-   ]
-  },
-  "tema 1203": {
-   "chave": "tema 1203",
-   "rotulo": "Tema 1.203",
-   "sigla": "Tema",
-   "tipo": "Tema repetitivo (STJ)",
-   "nome": "Tema 1.203 dos Recursos Repetitivos do STJ",
-   "data": "",
-   "ementa": "",
-   "link": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1203&cod_tema_final=1203",
-   "fonte_link": "STJ",
-   "tipo_link": "direto",
-   "pautas": [
-    "641a3adcff"
    ]
   },
   "decreto 11577": {
