@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-19T03:05:24.935248+00:00",
+ "gerado_em": "2026-12-19T05:00:53.449678+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -27635,10 +27635,7 @@
    "data": "2026-02-27T05:30:49-03:00",
    "atualizada": "2026-02-27T05:30:49-03:00",
    "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2024/06/pis-cofins.webp",
-    "fonte": "JOTA"
-   },
+   "imagem": null,
    "itens": [
     {
      "fonte": "JOTA",
@@ -35182,6 +35179,38 @@
    ]
   },
   {
+   "id": "cbcd669e19",
+   "tipo": "artigo",
+   "titulo": "PLP 108/24 da reforma tributária - Um novo mundo tributário é possível",
+   "resumo": "Com a EC 132/23, que instituiu o novo sistema tributário sobre o consumo no Brasil, baseado no IBS - Imposto sobre Bens e Serviços e na CBS - Contribuição sobre Bens e Serviços, se discute intensamente sobre as possibilidades de melhorias no sistema tributário, onde muitos pontos ainda precisam da devida…",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "EC 132/2023",
+    "PLP 108/2024"
+   ],
+   "chaves": [
+    "ec 132",
+    "plp 108"
+   ],
+   "data": "2025-10-06T11:28:42-03:00",
+   "atualizada": "2025-10-06T11:28:42-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC441371AT1AP11.jpg?v=20251006111829",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "PLP 108/24 da reforma tributária - Um novo mundo tributário é possível",
+     "url": "https://www.migalhas.com.br/depeso/441371/plp-108-24-da-reforma-tributaria--um-novo-mundo-tributario-e-possivel",
+     "data": "2025-10-06T11:28:42-03:00"
+    }
+   ]
+  },
+  {
    "id": "52e58e1a19",
    "tipo": "artigo",
    "titulo": "ADIn 7.324 e créditos de PIS/Cofins: Segurança e modicidade tarifária",
@@ -35319,6 +35348,36 @@
      "titulo": "STJ tem chance de corrigir modulação da tese do Sistema S",
      "url": "https://conjur.com.br/2025-out-03/stj-tem-chance-de-corrigir-modulacao-da-tese-do-sistema-s/",
      "data": "2025-10-03T21:31:52+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4aa0b3e2d4",
+   "tipo": "artigo",
+   "titulo": "Erro de tributar dividendo remetido ao exterior no PL 1.087/25",
+   "resumo": "Por José Andrés Lopes da Costa. A retenção sobre dividendos no exterior pode violar isonomia, reduzir competitividade e afastar investimentos essenciais ao crescimento do Brasil.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "PL 1.087/2025"
+   ],
+   "chaves": [
+    "pl 1087"
+   ],
+   "data": "2025-10-03T07:45:27-03:00",
+   "atualizada": "2025-10-03T07:45:27-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC441422AT1AP11.jpg?v=20251002145148",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Erro de tributar dividendo remetido ao exterior no PL 1.087/25",
+     "url": "https://www.migalhas.com.br/depeso/441422/erro-de-tributar-dividendo-remetido-ao-exterior-no-pl-1-087-25",
+     "data": "2025-10-03T07:45:27-03:00"
     }
    ]
   },
@@ -35495,6 +35554,66 @@
    ]
   },
   {
+   "id": "e3c9c029df",
+   "tipo": "artigo",
+   "titulo": "Imunidade do ITBI: Interpretação equivocada do Tema 796",
+   "resumo": "A imunidade tributária constitui limitação objetiva ao poder de tributar, conferindo ao contribuinte uma garantia constitucional de não incidência em hipóteses taxativamente previstas. No plano municipal, o ITBI - Imposto de Transmissão de Bens Imóveis encontra restrição no art.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "Tema 796"
+   ],
+   "chaves": [
+    "tema 796"
+   ],
+   "data": "2025-09-28T11:02:47-03:00",
+   "atualizada": "2025-09-28T11:02:47-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC439935AT1AP11.jpg?v=20250926133334",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Imunidade do ITBI: Interpretação equivocada do Tema 796",
+     "url": "https://www.migalhas.com.br/depeso/439935/imunidade-do-itbi-interpretacao-equivocada-do-tema-796",
+     "data": "2025-09-28T11:02:47-03:00"
+    }
+   ]
+  },
+  {
+   "id": "22cda3ad8a",
+   "tipo": "artigo",
+   "titulo": "MP 1.303: Brasil quer tributar como europeu, mas mantém vácuo legal",
+   "resumo": "Estudando o regime de tributação para o mercado de ativos virtuais em diferentes jurisdições, não encontrei uma divisão clara que permita agrupar os países por critérios convencionais como nível de desenvolvimento, modelo de estado, grau de liberdade econômica, população ou tamanho da economia.",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [
+    "MP 1.303"
+   ],
+   "chaves": [
+    "mp 1303"
+   ],
+   "data": "2025-09-26T09:43:43-03:00",
+   "atualizada": "2025-09-26T09:43:43-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC440891AT1AP11.jpg?v=20250926090205",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "MP 1.303: Brasil quer tributar como europeu, mas mantém vácuo legal",
+     "url": "https://www.migalhas.com.br/depeso/440891/mp-1-303-brasil-quer-tributar-como-europeu-mas-mantem-vacuo-legal",
+     "data": "2025-09-26T09:43:43-03:00"
+    }
+   ]
+  },
+  {
    "id": "65777346ff",
    "tipo": "noticia",
    "titulo": "A garantia do débito fiscal e os reflexos na ação penal tributária",
@@ -35606,6 +35725,38 @@
      "titulo": "PLP 108/2024: centralização, complexidade e novos litígios",
      "url": "https://conjur.com.br/2025-set-23/plp-108-2024-centralizacao-complexidade-e-novos-litigios-2/",
      "data": "2025-09-23T21:26:47+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b67922d1f4",
+   "tipo": "artigo",
+   "titulo": "Do protesto ao PL 2.488:Execução fiscal extrajudicial de pequeno valor",
+   "resumo": "Por Marcelo Lessa. Como resolver a ineficiência da execução fiscal? Análise do protesto, da LC 208/24 que alterou o CTN e do PL 2.488, que criam uma via extrajudicial rápida e sem custo para o Estado.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "LC 208/2024",
+    "PL 2.488"
+   ],
+   "chaves": [
+    "lc 208",
+    "pl 2488"
+   ],
+   "data": "2025-09-22T11:07:44-03:00",
+   "atualizada": "2025-09-22T11:07:44-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC440470AT1AP11.jpg?v=20250922142323",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Do protesto ao PL 2.488:Execução fiscal extrajudicial de pequeno valor",
+     "url": "https://www.migalhas.com.br/depeso/440470/do-protesto-ao-pl-2-488-execucao-fiscal-extrajudicial-de-pequeno-valor",
+     "data": "2025-09-22T11:07:44-03:00"
     }
    ]
   },
@@ -42230,10 +42381,7 @@
    "data": "2024-11-25T03:58:17-03:00",
    "atualizada": "2024-11-25T03:58:17-03:00",
    "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2024/06/pis-cofins.webp",
-    "fonte": "JOTA"
-   },
+   "imagem": null,
    "itens": [
     {
      "fonte": "JOTA",
@@ -44593,7 +44741,7 @@
    ],
    "data": "2024-08-26T21:14:49+00:00",
    "atualizada": "2024-08-30T11:49:24+00:00",
-   "n_fontes": 2,
+   "n_fontes": 3,
    "imagem": {
     "src": "https://images.jota.info/wp-content/uploads/2024/08/ministros-dias-toffoli-e-gilmar-mendes-do-stf.jpg",
     "fonte": "JOTA"
@@ -44612,6 +44760,13 @@
      "titulo": "Gilmar Mendes pede vista e suspende caso sobre ITCMD em VGBL e PGBL no STF",
      "url": "https://www.jota.info/tributos/gilmar-mendes-pede-vista-e-suspende-caso-sobre-itcmd-em-vgbl-e-pgbl-no-stf",
      "data": "2024-08-27T07:55:41-03:00"
+    },
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "STF: Vista adia análise de incidência de ITCMD em previdência privada",
+     "url": "https://www.migalhas.com.br/quentes/414071/stf-vista-adia-analise-de-incidencia-de-itcmd-em-previdencia-privada",
+     "data": "2024-08-27T15:45:24-03:00"
     },
     {
      "fonte": "Conjur",
@@ -44729,10 +44884,10 @@
    ]
   },
   {
-   "id": "a4fcc4e51c",
+   "id": "4dff465afe",
    "tipo": "noticia",
-   "titulo": "STF vai decidir se aplicações financeiras de seguradoras integram cálculo do PIS/Cofins",
-   "resumo": "O Supremo Tribunal Federal vai decidir se as receitas financeiras de aplicações das reservas técnicas de empresas seguradoras integram a base de cálculo do PIS/Cofins. O Plenário da corte reconheceu a repercussão geral da matéria (Tema 1.309), tratada em um recurso extraordinário.",
+   "titulo": "STF decidirá se aplicações de seguradoras integram cálculo PIS/Cofins",
+   "resumo": "Plenário reconheceu a repercussão geral de um recurso extraordinário que trata do tema.",
    "editoria": "STF",
    "reforma": false,
    "citacoes": [
@@ -44741,11 +44896,21 @@
    "chaves": [
     "tema 1309"
    ],
-   "data": "2024-08-26T23:35:58+00:00",
+   "data": "2024-08-26T11:30:06-03:00",
    "atualizada": "2024-08-26T23:35:58+00:00",
-   "n_fontes": 1,
-   "imagem": null,
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2024__SL__08__SL__07__SL__cropped_mmzaeqzz.jdp.jpg._PROC_CP75CCH31622400.jpg?v=20240826113231",
+    "fonte": "Migalhas"
+   },
    "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "STF decidirá se aplicações de seguradoras integram cálculo PIS/Cofins",
+     "url": "https://www.migalhas.com.br/quentes/413934/stf-decidira-se-aplicacoes-de-seguradoras-integram-calculo-pis-cofins",
+     "data": "2024-08-26T11:30:06-03:00"
+    },
     {
      "fonte": "Conjur",
      "categoria": "imprensa",
@@ -45195,8 +45360,8 @@
     "plp 108"
    ],
    "data": "2024-08-12T15:10:42-03:00",
-   "atualizada": "2024-08-13T20:47:40-03:00",
-   "n_fontes": 1,
+   "atualizada": "2024-08-14T07:28:00-03:00",
+   "n_fontes": 2,
    "imagem": {
     "src": "https://images.jota.info/wp-content/uploads/2024/08/img20240703114113803med.jpg",
     "fonte": "JOTA"
@@ -45215,6 +45380,13 @@
      "titulo": "Reforma tributária: Câmara aprova projeto com mudanças no ITBI e no ITCMD",
      "url": "https://www.jota.info/tributos/reforma-tributaria-camara-aprova-projeto-com-mudancas-no-itbi-e-no-itcmd",
      "data": "2024-08-13T20:47:40-03:00"
+    },
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Câmara aprova texto-base do 2º projeto da reforma tributária",
+     "url": "https://www.migalhas.com.br/quentes/413226/camara-aprova-texto-base-do-2-projeto-da-reforma-tributaria",
+     "data": "2024-08-14T07:28:00-03:00"
     }
    ]
   },
@@ -45880,10 +46052,10 @@
    ]
   },
   {
-   "id": "3929483d0f",
+   "id": "539de015c1",
    "tipo": "artigo",
-   "titulo": "Imposto seletivo em construção",
-   "resumo": "Pontos positivos e negativos do texto do PLP 68/2024, a ser apreciado pelo Senado, que institui o imposto seletivo, o IBS e a CBS",
+   "titulo": "Os impactos da reforma tributária para o agronegócio",
+   "resumo": "Texto do PLP 68/24, que regulamenta a reforma tributária, deve seguir sendo aprimorado em sua tramitação no Senado",
    "editoria": "Legislativo",
    "reforma": true,
    "citacoes": [
@@ -45892,21 +46064,14 @@
    "chaves": [
     "plp 68"
    ],
-   "data": "2024-07-22T05:10:24-03:00",
+   "data": "2024-07-23T05:20:26-03:00",
    "atualizada": "2024-07-24T16:30:26-03:00",
    "n_fontes": 1,
    "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2024/07/53741898911-4140ea510e-k.jpg",
+    "src": "https://images.jota.info/wp-content/uploads/2024/07/dan-meyers-0agtpoaarte-unsplash.jpg",
     "fonte": "JOTA"
    },
    "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "analise",
-     "titulo": "Imposto seletivo em construção",
-     "url": "https://www.jota.info/opiniao-e-analise/artigos/imposto-seletivo-em-construcao",
-     "data": "2024-07-22T05:10:24-03:00"
-    },
     {
      "fonte": "JOTA",
      "categoria": "analise",
@@ -45979,6 +46144,36 @@
      "titulo": "A extração de minério e petróleo na EC 132 e a divina nota fiscal",
      "url": "https://conjur.com.br/2024-jul-22/a-extracao-de-minerio-e-petroleo-na-ec-132-e-a-divina-nota-fiscal/",
      "data": "2024-07-22T11:00:29+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3929483d0f",
+   "tipo": "artigo",
+   "titulo": "Imposto seletivo em construção",
+   "resumo": "Pontos positivos e negativos do texto do PLP 68/2024, a ser apreciado pelo Senado, que institui o imposto seletivo, o IBS e a CBS",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "PLP 68/2024"
+   ],
+   "chaves": [
+    "plp 68"
+   ],
+   "data": "2024-07-22T05:10:24-03:00",
+   "atualizada": "2024-07-22T05:10:24-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2024/07/53741898911-4140ea510e-k.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Imposto seletivo em construção",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/imposto-seletivo-em-construcao",
+     "data": "2024-07-22T05:10:24-03:00"
     }
    ]
   },
@@ -46678,6 +46873,36 @@
    ]
   },
   {
+   "id": "f3c57ddfe2",
+   "tipo": "artigo",
+   "titulo": "Comitê Gestor do IBS: participação de procuradores tem de ser igualitária",
+   "resumo": "Advocacia Pública estadual está sub-representada no PLP 108/24, que regulamenta o Comitê Gestor do IBS na reforma tributária",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "PLP 108/2024"
+   ],
+   "chaves": [
+    "plp 108"
+   ],
+   "data": "2024-07-01T12:00:31-03:00",
+   "atualizada": "2024-07-01T12:00:31-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2024/06/53740618052-a87f226d3c-k.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Comitê Gestor do IBS: participação de procuradores tem de ser igualitária",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/participacao-de-procuradores-no-comite-gestor-do-ibs-tem-de-ser-igualitaria",
+     "data": "2024-07-01T12:00:31-03:00"
+    }
+   ]
+  },
+  {
    "id": "046692069a",
    "tipo": "noticia",
    "titulo": "STJ discute se seguro-garantia impede protesto e inscrição do débito no Cadin",
@@ -46701,6 +46926,36 @@
      "titulo": "STJ discute se seguro-garantia impede protesto e inscrição do débito no Cadin",
      "url": "https://conjur.com.br/2024-jun-30/primeira-secao-discute-se-seguro-garantia-impede-protesto-do-titulo-e-inscricao-do-debito-tributario-no-cadin/",
      "data": "2024-06-30T19:30:36+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9f461ef9e5",
+   "tipo": "artigo",
+   "titulo": "O projeto de regime específico de tributação das operações com imóveis",
+   "resumo": "Regulamentação da reforma tributária prevista no PLP 68/24 exige importantes ajustes para o setor imobiliário",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "PLP 68/2024"
+   ],
+   "chaves": [
+    "plp 68"
+   ],
+   "data": "2024-06-29T05:20:37-03:00",
+   "atualizada": "2024-06-29T05:20:37-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2024/04/corretor-imoveis-vinculo-empregaticio.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "O projeto de regime específico de tributação das operações com imóveis",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/o-projeto-de-regime-especifico-de-tributacao-das-operacoes-com-imoveis",
+     "data": "2024-06-29T05:20:37-03:00"
     }
    ]
   },
@@ -46788,10 +47043,40 @@
    ]
   },
   {
-   "id": "4eb9433c4d",
+   "id": "3dab9efb5e",
+   "tipo": "artigo",
+   "titulo": "PLP 108 propõe mudanças significativas na tributação do ITCMD",
+   "resumo": "Possível ampliação da base de cálculo do ITCMD nas transmissões envolvendo quotas ou participações societárias com o PLP 108",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [
+    "PLP 108"
+   ],
+   "chaves": [
+    "plp 108"
+   ],
+   "data": "2024-06-27T05:00:11-03:00",
+   "atualizada": "2024-06-27T05:00:11-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2024/02/plenario-camara-sobras-eleitorais-21-02-24.webp",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "PLP 108 propõe mudanças significativas na tributação do ITCMD",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/plp-108-propoe-mudancas-significativas-na-tributacao-do-itcmd",
+     "data": "2024-06-27T05:00:11-03:00"
+    }
+   ]
+  },
+  {
+   "id": "3bfe36077b",
    "tipo": "noticia",
-   "titulo": "A medida provisória da tragédia tributária para o agronegócio",
-   "resumo": "A Medida Provisória nº 1.227, de 4 de junho de 2024, instituiu condições para a fruição de benefícios fiscais, delegou competência para os municípios e Distrito Federal fiscalizarem, lançarem, cobrarem, instruírem e julgarem os processos administrativos de Imposto sobre a Propriedade Territorial Rural (ITR), proibiu a…",
+   "titulo": "MP 1227: contribuintes deverão informar benefícios fiscais até 20 de julho",
+   "resumo": "Declaração é obrigatória para uma lista de 16 incentivos usufruídos a partir de janeiro de 2024",
    "editoria": "Contencioso administrativo",
    "reforma": true,
    "citacoes": [
@@ -46802,11 +47087,21 @@
     "lei 11250",
     "mp 1227"
    ],
-   "data": "2024-06-23T12:22:34+00:00",
+   "data": "2024-06-21T07:48:13-03:00",
    "atualizada": "2024-06-26T22:39:16+00:00",
-   "n_fontes": 1,
-   "imagem": null,
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2024/06/beneficios-fiscais.jpg",
+    "fonte": "JOTA"
+   },
    "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "MP 1227: contribuintes deverão informar benefícios fiscais até 20 de julho",
+     "url": "https://www.jota.info/tributos/mp-1227-contribuintes-deverao-informar-beneficios-fiscais-ate-20-de-julho",
+     "data": "2024-06-21T07:48:13-03:00"
+    },
     {
      "fonte": "Conjur",
      "categoria": "imprensa",
@@ -46824,6 +47119,13 @@
     {
      "fonte": "Conjur",
      "categoria": "imprensa",
+     "titulo": "Irregularidades da recente declaração de renúncias e benefícios",
+     "url": "https://conjur.com.br/2024-jun-25/irregularidades-da-recente-declaracao-de-beneficios-dirbi-e-suas-irregularidades/",
+     "data": "2024-06-25T20:18:34+00:00"
+    },
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
      "titulo": "Deslocamento da competência para julgar ITR do Carf para conselhos de 1.418 municípios",
      "url": "https://conjur.com.br/2024-jun-26/deslocamento-da-competencia-para-julgar-itr-do-carf-para-conselhos-de-1-418-municipios-conveniados/",
      "data": "2024-06-26T22:39:16+00:00"
@@ -46831,29 +47133,119 @@
    ]
   },
   {
-   "id": "d8fe3896da",
-   "tipo": "noticia",
-   "titulo": "Irregularidades da recente declaração de renúncias e benefícios",
-   "resumo": "A Medida Provisória nº 1.227/2024 causou enorme celeuma quando publicada. A principal razão para tanto foi a tentativa de restringir o direito de utilização de créditos de PIS/Cofins, inclusive os presumidos. Como se sabe, essa parte da MP foi rejeitada pelo Congresso.",
-   "editoria": "Legislativo",
+   "id": "2a5d8e806f",
+   "tipo": "artigo",
+   "titulo": "A polêmica tributação da variação cambial sobre investimento exterior",
+   "resumo": "Falta de clareza da Lei 14.754/23 sobre a tributação da variação cambial de investimento exterior provoca indesejável insegurança jurídica",
+   "editoria": "Mercado e setores",
    "reforma": false,
    "citacoes": [
-    "MP 1.227/2024"
+    "Lei 14.754/2023"
    ],
    "chaves": [
-    "mp 1227"
+    "lei 14754"
    ],
-   "data": "2024-06-25T20:18:34+00:00",
-   "atualizada": "2024-06-25T20:18:34+00:00",
+   "data": "2024-06-26T05:20:08-03:00",
+   "atualizada": "2024-06-26T05:20:08-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2024/06/giorgio-trovato-v-awdjx2g20-unsplash-1.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "A polêmica tributação da variação cambial sobre investimento exterior",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/a-polemica-tributacao-da-variacao-cambial-sobre-investimento-exterior",
+     "data": "2024-06-26T05:20:08-03:00"
+    }
+   ]
+  },
+  {
+   "id": "b3bc49be88",
+   "tipo": "artigo",
+   "titulo": "Lei 14.754/23 e tributação de rendimentos de fundos fechados",
+   "resumo": "Nova sistemática de tributação de fundos fechados foi instituída para corrigir distorção que beneficiava pequeno número de cotistas",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "Lei 14.754/2023"
+   ],
+   "chaves": [
+    "lei 14754"
+   ],
+   "data": "2024-06-26T05:10:32-03:00",
+   "atualizada": "2024-06-26T05:10:32-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2024/06/vladimir-solomianyi-rkpiuxlq29a-unsplash-1.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Lei 14.754/23 e tributação de rendimentos de fundos fechados",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/lei-14-754-23-e-tributacao-de-rendimentos-de-fundos-fechados-vicio-ou-virtude",
+     "data": "2024-06-26T05:10:32-03:00"
+    }
+   ]
+  },
+  {
+   "id": "270e8e1927",
+   "tipo": "artigo",
+   "titulo": "Princípio da anterioridade anual para majoração de alíquota do IBS",
+   "resumo": "PLP 68 merece análise detalhada para evitar que eventuais inconstitucionalidades venham a ser aprovadas pelo Congresso",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "PLP 68"
+   ],
+   "chaves": [
+    "plp 68"
+   ],
+   "data": "2024-06-25T05:25:27-03:00",
+   "atualizada": "2024-06-25T05:25:27-03:00",
    "n_fontes": 1,
    "imagem": null,
    "itens": [
     {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Irregularidades da recente declaração de renúncias e benefícios",
-     "url": "https://conjur.com.br/2024-jun-25/irregularidades-da-recente-declaracao-de-beneficios-dirbi-e-suas-irregularidades/",
-     "data": "2024-06-25T20:18:34+00:00"
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Princípio da anterioridade anual para majoração de alíquota do IBS",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/principio-da-anterioridade-anual-para-majoracao-de-aliquota-do-ibs",
+     "data": "2024-06-25T05:25:27-03:00"
+    }
+   ]
+  },
+  {
+   "id": "468063bdcd",
+   "tipo": "artigo",
+   "titulo": "Novo Perse: dilema entre arrecadação e isonomia tributária",
+   "resumo": "Viés arrecadatório acabou por prevalecer sobre o cunho jurídico da Lei 14.859/24, que trouxe mudanças no Perse",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "Lei 14.859/2024"
+   ],
+   "chaves": [
+    "lei 14859"
+   ],
+   "data": "2024-06-25T05:05:35-03:00",
+   "atualizada": "2024-06-25T05:05:35-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2023/03/jason-leung-poi7delfiva-unsplash.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Novo Perse: dilema entre arrecadação e isonomia tributária",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/novo-perse-dilema-entre-arrecadacao-e-isonomia-tributaria",
+     "data": "2024-06-25T05:05:35-03:00"
     }
    ]
   },
@@ -46885,6 +47277,36 @@
    ]
   },
   {
+   "id": "5c45844634",
+   "tipo": "noticia",
+   "titulo": "Exclusão de ICMS-ST da base de PIS e Cofins vale a partir de março de 2017, decide STJ",
+   "resumo": "Trata-se da data da sessão em que o STF julgou o Tema 69, a 'tese do século'",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "Tema 69"
+   ],
+   "chaves": [
+    "tema 69"
+   ],
+   "data": "2024-06-23T07:52:24-03:00",
+   "atualizada": "2024-06-23T07:52:24-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2024/06/gurgel-de-faria-stj.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Exclusão de ICMS-ST da base de PIS e Cofins vale a partir de março de 2017, decide STJ",
+     "url": "https://www.jota.info/tributos/exclusao-de-icms-st-da-base-de-pis-e-cofins-vale-a-partir-de-marco-de-2017-decide-stj",
+     "data": "2024-06-23T07:52:24-03:00"
+    }
+   ]
+  },
+  {
    "id": "4f81ff6c91",
    "tipo": "noticia",
    "titulo": "O direito administrativo do Comitê Gestor do IBS",
@@ -46908,6 +47330,36 @@
      "titulo": "O direito administrativo do Comitê Gestor do IBS",
      "url": "https://conjur.com.br/2024-jun-19/o-direito-administrativo-do-comite-gestor-do-ibs/",
      "data": "2024-06-19T09:32:57+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fbd6223f23",
+   "tipo": "artigo",
+   "titulo": "Reforma tributária: quem fará o controle externo do Comitê Gestor do IBS?",
+   "resumo": "É fundamental que o Congresso ajuste o PLP 108/24 para evitar que falha de governança acabe prejudicando objetivos da reforma tributária",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "PLP 108/2024"
+   ],
+   "chaves": [
+    "plp 108"
+   ],
+   "data": "2024-06-19T05:00:31-03:00",
+   "atualizada": "2024-06-19T05:00:31-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2024/06/economia-1609210425-01-0-scaled.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Reforma tributária: quem fará o controle externo do Comitê Gestor do IBS?",
+     "url": "https://www.jota.info/opiniao-e-analise/colunas/controle-publico/reforma-tributaria-quem-fara-o-controle-externo-do-comite-gestor-do-ibs",
+     "data": "2024-06-19T05:00:31-03:00"
     }
    ]
   },
@@ -46939,6 +47391,38 @@
    ]
   },
   {
+   "id": "d95bb23cab",
+   "tipo": "noticia",
+   "titulo": "Senado deve votar PL do devedor contumaz em paralelo a projeto da Câmara",
+   "resumo": "O PLP 125 está previsto para ser votado nesta terça-feira (18/6) no Senado, enquanto o PL 15/2024 aguarda análise na Câmara",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [
+    "PL 15/2024",
+    "PLP 125"
+   ],
+   "chaves": [
+    "pl 15",
+    "plp 125"
+   ],
+   "data": "2024-06-17T15:45:17-03:00",
+   "atualizada": "2024-06-17T15:45:17-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2024/06/53789154980-c051b652bb-k.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Senado deve votar PL do devedor contumaz em paralelo a projeto da Câmara",
+     "url": "https://www.jota.info/legislativo/senado-deve-votar-pl-do-devedor-contumaz-em-paralelo-a-projeto-da-camara",
+     "data": "2024-06-17T15:45:17-03:00"
+    }
+   ]
+  },
+  {
    "id": "e6739f851d",
    "tipo": "noticia",
    "titulo": "PIS/Cofins, crédito presumido e MP 1.227/24: efeitos nefastos ao agro",
@@ -46946,15 +47430,20 @@
    "editoria": "STF",
    "reforma": true,
    "citacoes": [
+    "MP 1.127",
     "MP 1.227/2024"
    ],
    "chaves": [
+    "mp 1127",
     "mp 1227"
    ],
    "data": "2024-06-07T11:00:49+00:00",
    "atualizada": "2024-06-17T09:40:49+00:00",
-   "n_fontes": 1,
-   "imagem": null,
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2023/06/fachada-ministerio-mcamgo-abr-100420231818-30.jpg",
+    "fonte": "JOTA"
+   },
    "itens": [
     {
      "fonte": "Conjur",
@@ -46964,6 +47453,13 @@
      "data": "2024-06-07T11:00:49+00:00"
     },
     {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "MP 1227/24: o gravoso revanchismo tributário e seus impactos",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/o-gravoso-revanchismo-tributario-e-impactos-da-mp-1227-24",
+     "data": "2024-06-07T11:05:51-03:00"
+    },
+    {
      "fonte": "Conjur",
      "categoria": "imprensa",
      "titulo": "MP 1.227/2024: a medida provisória do ‘equilíbrio fiscal’",
@@ -46971,11 +47467,25 @@
      "data": "2024-06-07T19:18:31+00:00"
     },
     {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "MP 1227 abre caminho para redução de incentivos tributários",
+     "url": "https://www.jota.info/opiniao-e-analise/colunas/coluna-do-graner/mp-1227-abre-caminho-para-reducao-de-incentivos-tributarios",
+     "data": "2024-06-07T17:10:16-03:00"
+    },
+    {
      "fonte": "Conjur",
      "categoria": "imprensa",
      "titulo": "Inconstitucionalidade da MP 1.227 e insegurança jurídica criada para empresas",
      "url": "https://conjur.com.br/2024-jun-10/inconstitucionalidade-da-mp-1-227-e-inseguranca-juridica-criada-para-empresas/",
      "data": "2024-06-10T14:18:37+00:00"
+    },
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "MP 1127: o fim da compensação de créditos de PIS/Cofins?",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/mp-1127-o-fim-da-compensacao-de-creditos-da-nao-cumulatividade-de-pis-cofins",
+     "data": "2024-06-10T12:50:48-03:00"
     },
     {
      "fonte": "Conjur",
@@ -46990,6 +47500,13 @@
      "titulo": "Juiz veta aplicação imediata de MP que limita uso de créditos de PIS e Cofins",
      "url": "https://conjur.com.br/2024-jun-11/juiz-veta-aplicacao-imediata-de-mp-que-limita-uso-de-creditos-de-pis-e-cofins/",
      "data": "2024-06-11T21:15:02+00:00"
+    },
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Pacheco anuncia devolução parcial da MP 1227, com argumento de que fere a noventena",
+     "url": "https://www.jota.info/tributos/pacheco-anuncia-devolucao-parcial-da-mp-1227-com-argumento-de-que-fere-a-noventena",
+     "data": "2024-06-11T18:29:10-03:00"
     },
     {
      "fonte": "Conjur",
@@ -47071,6 +47588,43 @@
    ]
   },
   {
+   "id": "8681016295",
+   "tipo": "artigo",
+   "titulo": "Fiscalização e contencioso administrativo do IBS à luz do PLP 108",
+   "resumo": "Para que a reforma tributária atinja seus objetivos, é preciso reconsiderar fiscalização e solução de conflitos tanto do IBS quanto da CBS",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "PLP 108/2024"
+   ],
+   "chaves": [
+    "plp 108"
+   ],
+   "data": "2024-06-12T05:30:58-03:00",
+   "atualizada": "2024-06-12T19:02:22-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2024/06/2148411879.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Fiscalização e contencioso administrativo do IBS à luz do PLP 108",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/fiscalizacao-e-contencioso-administrativo-do-ibs-a-luz-do-plp-108",
+     "data": "2024-06-12T05:30:58-03:00"
+    },
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Os principais pontos do 2º PLP da reforma tributária: ouça o PodTax #41",
+     "url": "https://www.jota.info/opiniao-e-analise/colunas/podtax/os-principais-pontos-do-2o-plp-da-reforma-tributaria-ouca-o-podtax-41",
+     "data": "2024-06-12T19:02:22-03:00"
+    }
+   ]
+  },
+  {
    "id": "23ad22e255",
    "tipo": "noticia",
    "titulo": "PLP 68/2024 e o IBS sobre a atividade financeira: requentando normas?",
@@ -47123,6 +47677,36 @@
      "titulo": "Veto 48 e a transferência de mercadorias",
      "url": "https://conjur.com.br/2024-jun-11/veto-48-e-a-transferencia-de-mercadorias/",
      "data": "2024-06-11T09:07:42+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9bfc6097b5",
+   "tipo": "artigo",
+   "titulo": "Reforma tributária e os combustíveis",
+   "resumo": "PLP 68/24, que regulamenta a reforma tributária, prevê tributação favorecida para biocombustíveis e hidrogênio de baixa emissão de carbono",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "PLP 68/2024"
+   ],
+   "chaves": [
+    "plp 68"
+   ],
+   "data": "2024-06-11T05:10:50-03:00",
+   "atualizada": "2024-06-11T05:10:50-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2024/06/reforma-tributaria-combustiveis.webp",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Reforma tributária e os combustíveis",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/reforma-tributaria-e-os-combustiveis",
+     "data": "2024-06-11T05:10:50-03:00"
     }
    ]
   },
@@ -52180,10 +52764,10 @@
    ]
   },
   {
-   "id": "38d20c60f4",
+   "id": "a6be21c472",
    "tipo": "noticia",
-   "titulo": "A reforma da tributação do consumo e o contencioso tributário",
-   "resumo": "Em julho de 2023, a Câmara dos Deputados aprovou a Proposta de Emenda à Constituição (PEC) nº 45/2019, que altera o sistema tributário nacional. Encaminhado ao Senado, em outubro de 2023 o relator, senador Eduardo Braga, apresentou texto substitutivo, que aguarda apreciação da Comissão de Constituição e Justiça para…",
+   "titulo": "Reforma tributária é aprovada na CCJ do Senado e segue para o Plenário",
+   "resumo": "A Comissão de Constituição e Justiça (CCJ) do Senado aprovou nesta terça-feira (7/11), com 20 votos favoráveis e seis contrários, o texto-base da reforma tributária (Proposta de Emenda à Constituição 45/2019). O projeto agora segue para o Plenário e deve ser analisado nesta quarta (8/11).",
    "editoria": "Legislativo",
    "reforma": true,
    "citacoes": [
@@ -52192,18 +52776,11 @@
    "chaves": [
     "pec 45"
    ],
-   "data": "2023-11-05T11:00:00+00:00",
+   "data": "2023-11-07T21:15:00+00:00",
    "atualizada": "2023-11-11T12:19:00+00:00",
    "n_fontes": 1,
    "imagem": null,
    "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "A reforma da tributação do consumo e o contencioso tributário",
-     "url": "https://conjur.com.br/2023-nov-05/processo-tributario-reforma-tributacao-consumo-contencioso-tributario/",
-     "data": "2023-11-05T11:00:00+00:00"
-    },
     {
      "fonte": "Conjur",
      "categoria": "imprensa",
@@ -60098,7 +60675,10 @@
     "776ab4d367",
     "723eba1839",
     "7a6a63b0a6",
+    "9bfc6097b5",
     "23ad22e255",
+    "270e8e1927",
+    "9f461ef9e5",
     "87951cb369",
     "a54df15454",
     "312ac00043",
@@ -60111,6 +60691,7 @@
     "ce7501fa45",
     "3929483d0f",
     "b22df16f56",
+    "539de015c1",
     "0e6387861f",
     "ba9579ba31",
     "628a579349",
@@ -60210,8 +60791,8 @@
     "9d5f1e2de3",
     "99d1c68f93",
     "2f748d927a",
-    "38d20c60f4",
     "09e8c6df76",
+    "a6be21c472",
     "965460840e",
     "2e9b3815dd",
     "850109d9d3",
@@ -60376,8 +60957,12 @@
    "chave": "plp 108",
    "rotulo": "PLP 108/2021",
    "pautas": [
+    "8681016295",
     "8dd09c96bc",
+    "fbd6223f23",
+    "3dab9efb5e",
     "2e9d5046fb",
+    "f3c57ddfe2",
     "d27d73a2fe",
     "7acc89c201",
     "ceeab1c301",
@@ -60408,6 +60993,7 @@
     "d6ca7dfc33",
     "3477db9d87",
     "746f129cee",
+    "cbcd669e19",
     "5d70bc4029",
     "ae3800b275",
     "301054f89b",
@@ -60584,6 +61170,7 @@
     "0a3de4ebf2",
     "56c1022c8e",
     "c2dad727ce",
+    "5c45844634",
     "97a923eecf",
     "33efe1979f",
     "4087a32c3c",
@@ -60621,6 +61208,7 @@
     "073d54a0fd",
     "7b20caa0f8",
     "3cff9a0239",
+    "4aa0b3e2d4",
     "0cc2e67a61",
     "eaa9f1f653",
     "2e898c2a1f",
@@ -60897,6 +61485,28 @@
    "ficha": {}
   },
   {
+   "chave": "lei 14754",
+   "rotulo": "Lei 14.754/2023",
+   "pautas": [
+    "3efc8c7fc4",
+    "e171aed043",
+    "6cc6d97297",
+    "73053725b9",
+    "610bfe5795",
+    "bc067b8012",
+    "b3bc49be88",
+    "2a5d8e806f",
+    "534e0b7ffa",
+    "38b4c699db",
+    "e6e332fee1",
+    "d25efbd911",
+    "b56036e2d1",
+    "e5a437b303",
+    "d07759e9b0"
+   ],
+   "n_artigos": 3
+  },
+  {
    "chave": "mp 1202",
    "rotulo": "MP 1.202/2023",
    "pautas": [
@@ -60961,6 +61571,27 @@
    "n_artigos": 1
   },
   {
+   "chave": "plp 125",
+   "rotulo": "PLP 125/2022",
+   "pautas": [
+    "5b475dbff3",
+    "d95bb23cab",
+    "fb00615dec",
+    "cb6b8d7cc8",
+    "f779561f8a",
+    "282db02284",
+    "7e95a5e498",
+    "2d92d533d0",
+    "28ffce69c7",
+    "c3f9daf4bd",
+    "ae750f354f",
+    "1a5fe0c8e9",
+    "69d7107b74",
+    "8a108e069a"
+   ],
+   "n_artigos": 0
+  },
+  {
    "chave": "tema 1348",
    "rotulo": "Tema 1.348",
    "pautas": [
@@ -61008,44 +61639,23 @@
    "n_artigos": 7
   },
   {
-   "chave": "lei 14754",
-   "rotulo": "Lei 14.754/2023",
+   "chave": "tema 796",
+   "rotulo": "Tema 796",
    "pautas": [
-    "3efc8c7fc4",
-    "e171aed043",
-    "6cc6d97297",
-    "73053725b9",
-    "610bfe5795",
-    "bc067b8012",
-    "534e0b7ffa",
-    "38b4c699db",
-    "e6e332fee1",
-    "d25efbd911",
-    "b56036e2d1",
-    "e5a437b303",
-    "d07759e9b0"
+    "e0835a01d4",
+    "ca55cf2313",
+    "e6c86f6e5d",
+    "a43dfaeaf2",
+    "1bdd6b6aae",
+    "8b4bf9d6d1",
+    "2c6bf8da82",
+    "2cbafe7192",
+    "e3c9c029df",
+    "c929aa5df6",
+    "d09fca8ac0",
+    "504c0eb2ec"
    ],
-   "n_artigos": 3
-  },
-  {
-   "chave": "plp 125",
-   "rotulo": "PLP 125/2022",
-   "pautas": [
-    "5b475dbff3",
-    "fb00615dec",
-    "cb6b8d7cc8",
-    "f779561f8a",
-    "282db02284",
-    "7e95a5e498",
-    "2d92d533d0",
-    "28ffce69c7",
-    "c3f9daf4bd",
-    "ae750f354f",
-    "1a5fe0c8e9",
-    "69d7107b74",
-    "8a108e069a"
-   ],
-   "n_artigos": 0
+   "n_artigos": 1
   },
   {
    "chave": "tema 487",
@@ -61067,24 +61677,6 @@
    "n_artigos": 0
   },
   {
-   "chave": "tema 796",
-   "rotulo": "Tema 796",
-   "pautas": [
-    "e0835a01d4",
-    "ca55cf2313",
-    "e6c86f6e5d",
-    "a43dfaeaf2",
-    "1bdd6b6aae",
-    "8b4bf9d6d1",
-    "2c6bf8da82",
-    "2cbafe7192",
-    "c929aa5df6",
-    "d09fca8ac0",
-    "504c0eb2ec"
-   ],
-   "n_artigos": 1
-  },
-  {
    "chave": "mp 1303",
    "rotulo": "MP 1.303/2025",
    "pautas": [
@@ -61094,6 +61686,7 @@
     "f9085ea1aa",
     "2ed3dc351e",
     "9634e2e360",
+    "22cda3ad8a",
     "f743f581fb",
     "b073b713a8",
     "7af542958b",
@@ -61134,7 +61727,12 @@
     "967b54601e",
     "cb250c53f5"
    ],
-   "n_artigos": 1
+   "n_artigos": 1,
+   "ficha": {
+    "nome": "Teto tributário para itens essenciais",
+    "o_que_e": "A Lei Complementar (LC) nº 194/2022 definiu combustíveis, energia elétrica, gás natural, comunicações e transporte coletivo como bens e serviços essenciais. Com isso, os estados foram impedidos de cobrar alíquotas do Imposto sobre Circulação de Mercadorias e Serviços (ICMS) superiores ao patamar geral e adicionais para fundos contra a pobreza. Na prática, a norma reduz o custo de serviços básicos para os consumidores.",
+    "discussao": "Estados contestam no Supremo Tribunal Federal (STF) a fixação do teto de alíquotas, a exclusão de tarifas de transmissão e distribuição de energia da base tribut"
+   }
   },
   {
    "chave": "lei 7713",
@@ -61184,6 +61782,23 @@
     "3d25d0a7f4",
     "c77c212d4b",
     "dc8e093e67"
+   ],
+   "n_artigos": 0
+  },
+  {
+   "chave": "lc 208",
+   "rotulo": "LC 208/2024",
+   "pautas": [
+    "b54adb8a48",
+    "4aa64bdaa4",
+    "21b0957f69",
+    "dac2a50d53",
+    "dbe23c849c",
+    "0c1cc26ae3",
+    "79b7629a5c",
+    "b67922d1f4",
+    "c04e88cae7",
+    "445d5bcd37"
    ],
    "n_artigos": 0
   },
@@ -61300,22 +61915,6 @@
     "1d6600e38a"
    ],
    "n_artigos": 1
-  },
-  {
-   "chave": "lc 208",
-   "rotulo": "LC 208/2024",
-   "pautas": [
-    "b54adb8a48",
-    "4aa64bdaa4",
-    "21b0957f69",
-    "dac2a50d53",
-    "dbe23c849c",
-    "0c1cc26ae3",
-    "79b7629a5c",
-    "c04e88cae7",
-    "445d5bcd37"
-   ],
-   "n_artigos": 0
   },
   {
    "chave": "tema 118",
@@ -61455,25 +62054,10 @@
    "n_artigos": 0
   },
   {
-   "chave": "mp 1227",
-   "rotulo": "MP 1.227/2024",
-   "pautas": [
-    "e6739f851d",
-    "4eb9433c4d",
-    "ed7791da7d",
-    "d8fe3896da",
-    "1bc7fe7e66",
-    "01f037857a",
-    "a3b9afd5f7",
-    "3e89f50bff"
-   ],
-   "n_artigos": 0
-  },
-  {
    "chave": "tema 1309",
    "rotulo": "Tema 1.309",
    "pautas": [
-    "a4fcc4e51c",
+    "4dff465afe",
     "d48d4a1faa",
     "467caec93b",
     "49c663aaf0",
@@ -61576,6 +62160,20 @@
    "n_artigos": 2
   },
   {
+   "chave": "mp 1227",
+   "rotulo": "MP 1.227/2024",
+   "pautas": [
+    "e6739f851d",
+    "3bfe36077b",
+    "ed7791da7d",
+    "1bc7fe7e66",
+    "01f037857a",
+    "a3b9afd5f7",
+    "3e89f50bff"
+   ],
+   "n_artigos": 0
+  },
+  {
    "chave": "mp 1262",
    "rotulo": "MP 1.262/2024",
    "pautas": [
@@ -61671,6 +62269,19 @@
     "d3ef6a750c",
     "d0a4e17397",
     "c3eb0cf7ad"
+   ],
+   "n_artigos": 0
+  },
+  {
+   "chave": "pl 2488",
+   "rotulo": "PL 2.488/2022",
+   "pautas": [
+    "e15c16d7f4",
+    "5b475dbff3",
+    "6244b0dcac",
+    "845d590b9b",
+    "f79927c6ae",
+    "b67922d1f4"
    ],
    "n_artigos": 0
   },
@@ -61817,14 +62428,14 @@
    "n_artigos": 1
   },
   {
-   "chave": "pl 2488",
-   "rotulo": "PL 2.488/2022",
+   "chave": "lei 14859",
+   "rotulo": "Lei 14.859/2024",
    "pautas": [
-    "e15c16d7f4",
-    "5b475dbff3",
-    "6244b0dcac",
-    "845d590b9b",
-    "f79927c6ae"
+    "5f02f7d491",
+    "efc3770722",
+    "468063bdcd",
+    "8f23ee4a3c",
+    "8bf5f1d98e"
    ],
    "n_artigos": 0
   },
@@ -62109,17 +62720,6 @@
     "7210b32dad",
     "819f96b0ee",
     "feedc5148e"
-   ],
-   "n_artigos": 0
-  },
-  {
-   "chave": "lei 14859",
-   "rotulo": "Lei 14.859/2024",
-   "pautas": [
-    "5f02f7d491",
-    "efc3770722",
-    "8f23ee4a3c",
-    "8bf5f1d98e"
    ],
    "n_artigos": 0
   },
@@ -62466,6 +63066,16 @@
     "93a6afaad6",
     "2120207403",
     "961d11a981"
+   ],
+   "n_artigos": 0
+  },
+  {
+   "chave": "pl 15",
+   "rotulo": "PL 15/2024",
+   "pautas": [
+    "d95bb23cab",
+    "8a322e0660",
+    "1b72615736"
    ],
    "n_artigos": 0
   },
@@ -63441,15 +64051,6 @@
    "n_artigos": 0
   },
   {
-   "chave": "pl 15",
-   "rotulo": "PL 15/2024",
-   "pautas": [
-    "8a322e0660",
-    "1b72615736"
-   ],
-   "n_artigos": 0
-  },
-  {
    "chave": "lei 7689",
    "rotulo": "Lei 7.689/2088",
    "pautas": [
@@ -64148,9 +64749,11 @@
     "912207ffdf",
     "6d336832c3",
     "c33190579f",
+    "cbcd669e19",
     "f329ecf839",
     "3d091cf0d3",
     "13cd7cd8a5",
+    "1083c820ab",
     "c30306c341",
     "43cad94850",
     "d6ca7dfc33",
@@ -64463,10 +65066,9 @@
     "2a9cfff854",
     "06d5d80694",
     "babcc75f50",
-    "c199b0840c",
+    "3985a5c788",
     "2ddd4c24bd",
     "eda52f7f01",
-    "3985a5c788",
     "96da2b2bdf",
     "bc4ecb08d4",
     "de66a44358",
@@ -64869,8 +65471,9 @@
     "628a579349",
     "ba9579ba31",
     "0e6387861f",
-    "3929483d0f",
+    "539de015c1",
     "b22df16f56",
+    "3929483d0f",
     "fbc82c570c",
     "ce7501fa45",
     "85c3e41890",
@@ -64881,7 +65484,10 @@
     "312ac00043",
     "a54df15454",
     "87951cb369",
+    "9f461ef9e5",
+    "270e8e1927",
     "23ad22e255",
+    "9bfc6097b5",
     "7a6a63b0a6",
     "723eba1839",
     "776ab4d367",
@@ -64926,7 +65532,7 @@
     "850109d9d3",
     "2e9b3815dd",
     "965460840e",
-    "38d20c60f4",
+    "a6be21c472",
     "09e8c6df76",
     "2f748d927a",
     "99d1c68f93",
@@ -65117,6 +65723,7 @@
     "301054f89b",
     "ae3800b275",
     "5d70bc4029",
+    "cbcd669e19",
     "746f129cee",
     "3477db9d87",
     "d6ca7dfc33",
@@ -65147,8 +65754,12 @@
     "ceeab1c301",
     "7acc89c201",
     "d27d73a2fe",
+    "f3c57ddfe2",
     "2e9d5046fb",
-    "8dd09c96bc"
+    "3dab9efb5e",
+    "fbd6223f23",
+    "8dd09c96bc",
+    "8681016295"
    ]
   },
   "lc 236": {
@@ -65319,6 +65930,7 @@
     "2e898c2a1f",
     "eaa9f1f653",
     "0cc2e67a61",
+    "4aa0b3e2d4",
     "3cff9a0239",
     "7b20caa0f8",
     "073d54a0fd",
@@ -65358,6 +65970,7 @@
     "4087a32c3c",
     "33efe1979f",
     "97a923eecf",
+    "5c45844634",
     "c2dad727ce",
     "56c1022c8e",
     "0a3de4ebf2",
@@ -65694,6 +66307,35 @@
     "57f03a4052"
    ]
   },
+  "lei 14754": {
+   "chave": "lei 14754",
+   "rotulo": "Lei 14.754/2023",
+   "sigla": "Lei",
+   "tipo": "Lei",
+   "nome": "Lei nº 14.754/2023",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14754.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "d07759e9b0",
+    "e5a437b303",
+    "b56036e2d1",
+    "d25efbd911",
+    "e6e332fee1",
+    "38b4c699db",
+    "534e0b7ffa",
+    "2a5d8e806f",
+    "b3bc49be88",
+    "bc067b8012",
+    "610bfe5795",
+    "73053725b9",
+    "6cc6d97297",
+    "e171aed043",
+    "3efc8c7fc4"
+   ]
+  },
   "mp 1202": {
    "chave": "mp 1202",
    "rotulo": "MP 1.202/2023",
@@ -65779,6 +66421,34 @@
     "c94dfdb0ee"
    ]
   },
+  "plp 125": {
+   "chave": "plp 125",
+   "rotulo": "PLP 125/2022",
+   "sigla": "PLP",
+   "tipo": "Projeto de Lei Complementar",
+   "nome": "Projeto de Lei Complementar nº 125/2022",
+   "data": "",
+   "ementa": "Institui o Código de Defesa do Contribuinte.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2559194",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "direto",
+   "pautas": [
+    "8a108e069a",
+    "69d7107b74",
+    "1a5fe0c8e9",
+    "ae750f354f",
+    "c3f9daf4bd",
+    "28ffce69c7",
+    "2d92d533d0",
+    "7e95a5e498",
+    "282db02284",
+    "f779561f8a",
+    "cb6b8d7cc8",
+    "fb00615dec",
+    "d95bb23cab",
+    "5b475dbff3"
+   ]
+  },
   "mp 1185": {
    "chave": "mp 1185",
    "rotulo": "MP 1.185/2023",
@@ -65834,60 +66504,6 @@
     "2bfb2ea790"
    ]
   },
-  "lei 14754": {
-   "chave": "lei 14754",
-   "rotulo": "Lei 14.754/2023",
-   "sigla": "Lei",
-   "tipo": "Lei",
-   "nome": "Lei nº 14.754/2023",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14754.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "d07759e9b0",
-    "e5a437b303",
-    "b56036e2d1",
-    "d25efbd911",
-    "e6e332fee1",
-    "38b4c699db",
-    "534e0b7ffa",
-    "bc067b8012",
-    "610bfe5795",
-    "73053725b9",
-    "6cc6d97297",
-    "e171aed043",
-    "3efc8c7fc4"
-   ]
-  },
-  "plp 125": {
-   "chave": "plp 125",
-   "rotulo": "PLP 125/2022",
-   "sigla": "PLP",
-   "tipo": "Projeto de Lei Complementar",
-   "nome": "Projeto de Lei Complementar nº 125/2022",
-   "data": "",
-   "ementa": "Institui o Código de Defesa do Contribuinte.",
-   "link": "https://www.camara.leg.br/propostas-legislativas/2559194",
-   "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
-   "pautas": [
-    "8a108e069a",
-    "69d7107b74",
-    "1a5fe0c8e9",
-    "ae750f354f",
-    "c3f9daf4bd",
-    "28ffce69c7",
-    "2d92d533d0",
-    "7e95a5e498",
-    "282db02284",
-    "f779561f8a",
-    "cb6b8d7cc8",
-    "fb00615dec",
-    "5b475dbff3"
-   ]
-  },
   "tema 487": {
    "chave": "tema 487",
    "rotulo": "Tema 487",
@@ -65929,6 +66545,7 @@
     "504c0eb2ec",
     "d09fca8ac0",
     "c929aa5df6",
+    "e3c9c029df",
     "2cbafe7192",
     "2c6bf8da82",
     "8b4bf9d6d1",
@@ -65956,6 +66573,7 @@
     "7af542958b",
     "b073b713a8",
     "f743f581fb",
+    "22cda3ad8a",
     "9634e2e360",
     "2ed3dc351e",
     "f9085ea1aa",
@@ -66034,6 +66652,30 @@
     "52ac87a843",
     "c9bb07f4a8",
     "803e5dd037"
+   ]
+  },
+  "lc 208": {
+   "chave": "lc 208",
+   "rotulo": "LC 208/2024",
+   "sigla": "LC",
+   "tipo": "Lei Complementar",
+   "nome": "Lei Complementar nº 208/2024",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp208.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "445d5bcd37",
+    "c04e88cae7",
+    "b67922d1f4",
+    "79b7629a5c",
+    "0c1cc26ae3",
+    "dbe23c849c",
+    "dac2a50d53",
+    "21b0957f69",
+    "4aa64bdaa4",
+    "b54adb8a48"
    ]
   },
   "lei 5172": {
@@ -66129,29 +66771,6 @@
     "69f0c946f6",
     "06f4856dc7",
     "939f6edf37"
-   ]
-  },
-  "lc 208": {
-   "chave": "lc 208",
-   "rotulo": "LC 208/2024",
-   "sigla": "LC",
-   "tipo": "Lei Complementar",
-   "nome": "Lei Complementar nº 208/2024",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp208.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "445d5bcd37",
-    "c04e88cae7",
-    "79b7629a5c",
-    "0c1cc26ae3",
-    "dbe23c849c",
-    "dac2a50d53",
-    "21b0957f69",
-    "4aa64bdaa4",
-    "b54adb8a48"
    ]
   },
   "lei 14592": {
@@ -66334,7 +66953,7 @@
     "49c663aaf0",
     "467caec93b",
     "d48d4a1faa",
-    "a4fcc4e51c"
+    "4dff465afe"
    ]
   },
   "ec 18": {
@@ -66467,28 +67086,6 @@
     "d9fa82c398",
     "66ff116204",
     "cc787686f8"
-   ]
-  },
-  "mp 1227": {
-   "chave": "mp 1227",
-   "rotulo": "MP 1.227/2024",
-   "sigla": "MP",
-   "tipo": "Medida Provisória",
-   "nome": "Medida Provisória nº 1.227/2024",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/mpv/mpv1227.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "3e89f50bff",
-    "a3b9afd5f7",
-    "01f037857a",
-    "1bc7fe7e66",
-    "4eb9433c4d",
-    "d8fe3896da",
-    "ed7791da7d",
-    "e6739f851d"
    ]
   },
   "re 949297": {
@@ -66682,6 +67279,27 @@
     "5507bf3d26"
    ]
   },
+  "mp 1227": {
+   "chave": "mp 1227",
+   "rotulo": "MP 1.227/2024",
+   "sigla": "MP",
+   "tipo": "Medida Provisória",
+   "nome": "Medida Provisória nº 1.227/2024",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/mpv/mpv1227.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "3e89f50bff",
+    "a3b9afd5f7",
+    "01f037857a",
+    "1bc7fe7e66",
+    "3bfe36077b",
+    "ed7791da7d",
+    "e6739f851d"
+   ]
+  },
   "lc 239": {
    "chave": "lc 239",
    "rotulo": "LC 239/2026",
@@ -66820,6 +67438,26 @@
     "0baf8e47d8",
     "fdb9a0cced",
     "d1fffa8727"
+   ]
+  },
+  "pl 2488": {
+   "chave": "pl 2488",
+   "rotulo": "PL 2.488/2022",
+   "sigla": "PL",
+   "tipo": "Projeto de Lei",
+   "nome": "Projeto de Lei nº 2.488/2022",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+2488%2F2022",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "busca",
+   "pautas": [
+    "b67922d1f4",
+    "f79927c6ae",
+    "845d590b9b",
+    "6244b0dcac",
+    "5b475dbff3",
+    "e15c16d7f4"
    ]
   },
   "lc 204": {
@@ -67109,23 +67747,23 @@
     "a148195413"
    ]
   },
-  "pl 2488": {
-   "chave": "pl 2488",
-   "rotulo": "PL 2.488/2022",
-   "sigla": "PL",
-   "tipo": "Projeto de Lei",
-   "nome": "Projeto de Lei nº 2.488/2022",
+  "lei 14859": {
+   "chave": "lei 14859",
+   "rotulo": "Lei 14.859/2024",
+   "sigla": "Lei",
+   "tipo": "Lei",
+   "nome": "Lei nº 14.859/2024",
    "data": "",
    "ementa": "",
-   "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+2488%2F2022",
-   "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14859.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
    "pautas": [
-    "f79927c6ae",
-    "845d590b9b",
-    "6244b0dcac",
-    "5b475dbff3",
-    "e15c16d7f4"
+    "8bf5f1d98e",
+    "8f23ee4a3c",
+    "468063bdcd",
+    "efc3770722",
+    "5f02f7d491"
    ]
   },
   "lei 9873": {
@@ -67489,24 +68127,6 @@
     "9f47cade74",
     "73d9999808",
     "82b0616c5e"
-   ]
-  },
-  "lei 14859": {
-   "chave": "lei 14859",
-   "rotulo": "Lei 14.859/2024",
-   "sigla": "Lei",
-   "tipo": "Lei",
-   "nome": "Lei nº 14.859/2024",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14859.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "8bf5f1d98e",
-    "8f23ee4a3c",
-    "efc3770722",
-    "5f02f7d491"
    ]
   },
   "eresp 1517492": {
@@ -68399,6 +69019,23 @@
     "bb0c2207c0",
     "f4e4300fb9",
     "4b32481352"
+   ]
+  },
+  "pl 15": {
+   "chave": "pl 15",
+   "rotulo": "PL 15/2024",
+   "sigla": "PL",
+   "tipo": "Projeto de Lei",
+   "nome": "Projeto de Lei nº 15/2024",
+   "data": "",
+   "ementa": "Institui programas de conformidade tributária e aduaneira no âmbito da Secretaria Especial da Receita Federal do Brasil do Ministério da Fazenda e dispõe sobre o devedor contumaz e as condições para fruição de benefícios fiscais.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2416861",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "direto",
+   "pautas": [
+    "1b72615736",
+    "8a322e0660",
+    "d95bb23cab"
    ]
   },
   "lei 14932": {
@@ -69799,22 +70436,6 @@
    "pautas": [
     "cea265c3b5",
     "194e05b699"
-   ]
-  },
-  "pl 15": {
-   "chave": "pl 15",
-   "rotulo": "PL 15/2024",
-   "sigla": "PL",
-   "tipo": "Projeto de Lei",
-   "nome": "Projeto de Lei nº 15/2024",
-   "data": "",
-   "ementa": "Institui programas de conformidade tributária e aduaneira no âmbito da Secretaria Especial da Receita Federal do Brasil do Ministério da Fazenda e dispõe sobre o devedor contumaz e as condições para fruição de benefícios fiscais.",
-   "link": "https://www.camara.leg.br/propostas-legislativas/2416861",
-   "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
-   "pautas": [
-    "1b72615736",
-    "8a322e0660"
    ]
   },
   "decreto 12340": {
@@ -75283,7 +75904,22 @@
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
-    "4eb9433c4d"
+    "3bfe36077b"
+   ]
+  },
+  "in 267": {
+   "chave": "in 267",
+   "rotulo": "IN 267/2002",
+   "sigla": "IN",
+   "tipo": "Instrução Normativa",
+   "nome": "Instrução Normativa nº 267/2002",
+   "data": "",
+   "ementa": "",
+   "link": "http://normas.receita.fazenda.gov.br/sijut2consulta/consulta.action",
+   "fonte_link": "Receita Federal (Sijut)",
+   "tipo_link": "busca",
+   "pautas": [
+    "e4174c4851"
    ]
   },
   "solução de consulta 64": {
@@ -75314,6 +75950,21 @@
    "tipo_link": "direto",
    "pautas": [
     "59a9f99487"
+   ]
+  },
+  "mp 1127": {
+   "chave": "mp 1127",
+   "rotulo": "MP 1.127",
+   "sigla": "MP",
+   "tipo": "Medida Provisória",
+   "nome": "Medida Provisória nº 1.127",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/mpv/mpv1127.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "e6739f851d"
    ]
   },
   "pl 914": {
