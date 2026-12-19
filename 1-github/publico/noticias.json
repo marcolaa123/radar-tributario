@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-19T18:48:25.306572+00:00",
+ "gerado_em": "2026-12-19T19:05:56.054210+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -14545,47 +14545,6 @@
     }
    ],
    "resumo_ia": "O Supremo Tribunal Federal (STF) definiu no Tema 796 que a diferença entre o valor declarado de um imóvel e a avaliação da prefeitura na abertura de empresas não é tributável pelo Imposto sobre a Transmissão de Bens Imóveis (ITBI). Na prática, isso significa que a prefeitura não pode cobrar esse imposto sobre a mera divergência de valores, aliviando o custo para quem transfere imóveis para uma empresa."
-  },
-  {
-   "id": "5145de05ad",
-   "tipo": "noticia",
-   "titulo": "STF – Dispensa de honorários sucumbenciais em acordos tributários – 19/11/2026",
-   "resumo": "Corte julga ação que questiona dispensa de honorários sucumbenciais em acordos e parcelamentos tributários",
-   "editoria": "STF",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-19T11:40:04-03:00",
-   "atualizada": "2026-11-19T18:42:14-03:00",
-   "n_fontes": 2,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2026/11/55657313939-04634b5b78-k.jpg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "STF – Dispensa de honorários sucumbenciais em acordos tributários – 19/11/2026",
-     "url": "https://www.jota.info/stf/do-supremo/stf-ao-vivo-dispensa-de-honorarios-sucumbenciais-em-acordos-tributarios-19-11-2026",
-     "data": "2026-11-19T11:40:04-03:00"
-    },
-    {
-     "fonte": "Migalhas",
-     "categoria": "imprensa",
-     "titulo": "STF tem maioria contra dispensa de honorários em acordos tributários",
-     "url": "https://www.migalhas.com.br/quentes/468970/stf-tem-maioria-contra-dispensa-de-honorarios-em-acordos-tributarios",
-     "data": "2026-11-19T14:01:50-03:00"
-    },
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "STF tem maioria para derrubar dispensa de honorários advocatícios em acordos tributários",
-     "url": "https://www.jota.info/tributos/stf-tem-maioria-para-derrubar-dispensa-de-honorarios-advocaticios-em-acordos-tributarios",
-     "data": "2026-11-19T18:42:14-03:00"
-    }
-   ],
-   "resumo_ia": "O Supremo Tribunal Federal (STF) formou maioria para proibir a dispensa de honorários de sucumbência, que são os valores pagos aos advogados públicos em acordos e parcelamentos de dívidas com o Fisco, em ação proposta pela Ordem dos Advogados do Brasil (OAB). Na prática, a decisão significa que o governo não poderá perdoar ou abrir mão dessas taxas advocatícias ao negociar impostos atrasados com os contribuintes. O julgamento foi suspenso e ainda aguarda os votos de ministros ausentes para definir como e quando a medida começará a valer."
   }
  ],
  "historico": [
@@ -65004,8 +64963,9 @@
    "n_artigos": 2,
    "ficha": {
     "nome": "Reforma do Imposto de Renda",
-    "o_que_e": "O Projeto de Lei (PL) nº 1.087/2025 amplia a faixa de isenção do Imposto de Renda da Pessoa Física (IRPF) para rendimentos de até 5 mil reais mensais e taxa lucros e dividendos. Na prática, trabalhadores com renda inferior a esse limite deixam de pagar imposto, enquanto investidores e sócios passam a recolher tributos sobre os lucros recebidos das empresas.",
-    "discussao": "Empresas, investidores e advogados debatem a segurança jurídica das regras de transição para estoques de lucros, a atratividade dos juros sobre capital próprio (JCP) e os impactos dos"
+    "o_que_e": "O Projeto de Lei (PL) nº 1.087/2025 estabelece isenção do Imposto de Renda de Pessoas Físicas (IRPF) para rendimentos de até cinco mil reais mensais. A proposta também institui a cobrança de tributos sobre a distribuição de lucros e dividendos. Na prática, trabalhadores com salários menores deixam de pagar o imposto, enquanto empresas e investidores passam a ser tributados sobre os rendimentos de capital.",
+    "discussao": "Empresas, investidores e profissionais do direito debatem as regras de transição para estoques de lucros e a taxação de dividendos. A controvérsia inclui também os impactos sobre os juros sobre capital próprio (JCP) e a criação de tributação sobre o setor de apostas.",
+    "recente": "O projeto foi sancionado como Lei nº 15.270/2025, após aprovação pelo Senado, instituindo a tributação mínima para pessoas físicas com altas rendas. Diante do novo cenário legal, famílias empresárias e companhias revisam suas estruturas societárias e a gestão de gastos para se adequarem às regras."
    }
   },
   {
@@ -67299,10 +67259,10 @@
    ],
    "n_artigos": 0,
    "ficha": {
-    "nome": "IPTU cobrado por metragem",
-    "o_que_e": "A norma aborda a cobrança do Imposto sobre a Propriedade Predial e Territorial Urbana (IPTU) com aumento de alíquota pelo tamanho do imóvel. Na prática, isso impede que o proprietário pague mais imposto apenas devido à área física de seu imóvel.",
-    "discussao": "A controvérsia entre municípios e contribuintes questiona o uso da metragem física para aumentar alíquotas. O ponto central é que a elevação baseada estritamente no tamanho representa um critério não autorizado pela Constituição.",
-    "recente": "O Supremo Tribunal Federal (STF) declarou inconstitucional a alíquota do imposto baseada na metragem do imóvel. Com a decisão, os municípios devem revisar seus critérios de cobrança."
+    "nome": "Alíquota de IPTU por metragem",
+    "o_que_e": "Trata-se da cobrança do Imposto sobre a Propriedade Predial e Territorial Urbana (IPTU) com alíquota definida pelo tamanho físico do imóvel. Na prática, a regra afeta proprietários ao impedir que prefeituras cobrem um imposto maior apenas por causa da metragem da propriedade.",
+    "discussao": "O debate ocorre entre municípios e contribuintes sobre a legalidade de elevar a alíquota com base no tamanho do imóvel. A controvérsia gira em torno dos limites da progressividade do tributo e da falta de autorização constitucional para usar a área física como critério.",
+    "recente": "O Supremo Tribunal Federal (STF) declarou inconstitucional a alíquota do imposto baseada na metragem do imóvel. Diante da decisão, os municípios devem revisar seus critérios de cobrança."
    }
   },
   {
