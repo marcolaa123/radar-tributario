@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-19T21:04:22.201497+00:00",
+ "gerado_em": "2026-12-19T23:02:04.917157+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,75 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "55f862cec9",
+   "tipo": "noticia",
+   "titulo": "CNS pede ao STF adiamento da cobrança da CBS em respeito à noventena",
+   "resumo": "Entidade sustenta que contribuição somente poderá ser exigida após 90 dias da publicação do ato que definir a alíquota efetivamente aplicável.",
+   "editoria": "STF",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-12T08:43:01-03:00",
+   "atualizada": "2026-12-19T22:56:00+00:00",
+   "n_fontes": 4,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__MIGA__SL__imagens__SL__2026__SL__12__SL__07__SL__cropped_jmxmusve.qkz.png._PROC_CP75CCH31622400.png?v=20261212084348",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "CNS pede ao STF adiamento da cobrança da CBS em respeito à noventena",
+     "url": "https://www.migalhas.com.br/quentes/470423/cns-pede-ao-stf-adiamento-da-cobranca-da-cbs-em-respeito-a-noventena",
+     "data": "2026-12-12T08:43:01-03:00"
+    },
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Ação no STF cita noventena e pede adiamento da cobrança da CBS para março",
+     "url": "https://conjur.com.br/2026-dez-14/acao-no-stf-cita-noventena-e-pede-adiamento-da-cobranca-da-cbs-para-marco/",
+     "data": "2026-12-14T12:00:00+00:00"
+    },
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Toffoli nega adiamento da reforma tributária e pede sessão extraordinária",
+     "url": "https://conjur.com.br/2026-dez-16/toffoli-nega-adiamento-da-reforma-tributaria-e-pede-sessao-extraordinaria/",
+     "data": "2026-12-16T12:00:00+00:00"
+    },
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "O custo social do adiamento da reforma tributária",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/o-custo-social-do-adiamento-da-reforma-tributaria",
+     "data": "2026-12-17T08:10:15+00:00"
+    },
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "STF julga decisão que negou adiamento da reforma tributária",
+     "url": "https://conjur.com.br/2026-dez-17/embargado-ate-11h-stf-comeca-a-analisar-decisao-que-negou-adiamento-da-reforma-tributaria/",
+     "data": "2026-12-17T12:00:00+00:00"
+    },
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Reforma tributária: STF forma maioria para negar adiamento da aplicação da CBS e IBS",
+     "url": "https://www.jota.info/tributos/reforma-tributaria-stf-forma-maioria-para-negar-adiamento-da-aplicacao-da-cbs-e-ibs",
+     "data": "2026-12-17T23:48:41+00:00"
+    },
+    {
+     "fonte": "Prof. Gabriel Quintanilha",
+     "categoria": "video",
+     "titulo": "Adiamento da Reforma Tributária?",
+     "url": "https://www.youtube.com/watch?v=eFvkkcjVnmI",
+     "data": "2026-12-19T22:56:00+00:00"
+    }
+   ],
+   "resumo_ia": "A Confederação Nacional de Serviços (CNS) pediu ao Supremo Tribunal Federal (STF) o adiamento da cobrança da Contribuição sobre Bens e Serviços (CBS) para março, defendendo o cumprimento de noventa dias após a alíquota ser fixada. Porém, o ministro Toffoli negou o pedido, decidindo que dispensar esse prazo de espera para iniciar a nova tributação não viola a garantia constitucional."
+  },
   {
    "id": "a6a9282aa3",
    "tipo": "video",
@@ -199,6 +268,32 @@
      "titulo": "BC altera restrição para emissão de duplicatas em sistemas previamente autorizados",
      "url": "https://www.jota.info/tributos-e-empresas/mercado/bc-altera-restricao-para-emissao-de-duplicatas-em-sistemas-previamente-autorizados",
      "data": "2026-12-19T19:12:57+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9ddd89c31d",
+   "tipo": "noticia",
+   "titulo": "Governo propõe adiar cobrança de novos tributos para março de 2027",
+   "resumo": "Prorrogação do período de testes por dois meses depende de homologação pelo Supremo. Até lá, permanece válido o calendário de janeiro de 2027.",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-19T18:40:55-03:00",
+   "atualizada": "2026-12-19T18:40:55-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__MIGA__SL__imagens__SL__2026__SL__12__SL__18__SL__cropped_chmzfjmd.mba.jpg._PROC_CP75CCH31622400.jpg?v=20261219185641",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Governo propõe adiar cobrança de novos tributos para março de 2027",
+     "url": "https://www.migalhas.com.br/quentes/470952/governo-propoe-adiar-cobranca-de-novos-tributos-para-marco-de-2027",
+     "data": "2026-12-19T18:40:55-03:00"
     }
    ]
   },
@@ -1259,32 +1354,6 @@
    ]
   },
   {
-   "id": "5c71a9b33c",
-   "tipo": "noticia",
-   "titulo": "Reforma tributária: STF forma maioria para negar adiamento da aplicação da CBS e IBS",
-   "resumo": "Ministros validaram a liminar do ministro Dias Toffoli; com o resultado, CBS começa a valer em 1º de janeiro",
-   "editoria": "STF",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-17T23:48:41+00:00",
-   "atualizada": "2026-12-17T23:48:41+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2026/10/55536642029-e7f4188953-o-150x150.jpg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "Reforma tributária: STF forma maioria para negar adiamento da aplicação da CBS e IBS",
-     "url": "https://www.jota.info/tributos/reforma-tributaria-stf-forma-maioria-para-negar-adiamento-da-aplicacao-da-cbs-e-ibs",
-     "data": "2026-12-17T23:48:41+00:00"
-    }
-   ]
-  },
-  {
    "id": "af690aaadc",
    "tipo": "video",
    "titulo": "Uma semana aumenta tributo, na outra diminui! Quem entende?",
@@ -1953,32 +2022,6 @@
    ]
   },
   {
-   "id": "78d1b7bb0b",
-   "tipo": "noticia",
-   "titulo": "STF julga decisão que negou adiamento da reforma tributária",
-   "resumo": "Ministros decidem se mantêm decisão de Dias Toffoli que negou pedidos de quatro entidades setoriais. Cronograma para 2027 fica mantido",
-   "editoria": "STF",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-17T12:00:00+00:00",
-   "atualizada": "2026-12-17T12:00:00+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2025/08/mg_9368-scaled-1.jpg",
-    "fonte": "Conjur"
-   },
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "STF julga decisão que negou adiamento da reforma tributária",
-     "url": "https://conjur.com.br/2026-dez-17/embargado-ate-11h-stf-comeca-a-analisar-decisao-que-negou-adiamento-da-reforma-tributaria/",
-     "data": "2026-12-17T12:00:00+00:00"
-    }
-   ]
-  },
-  {
    "id": "e8e926fcd6",
    "tipo": "noticia",
    "titulo": "Não há ação contra quem não resiste à pretensão nem tem poderes para cumprir",
@@ -2303,32 +2346,6 @@
      "titulo": "Contencioso tributário brasileiro e uma leitura a partir do relatório da OCDE",
      "url": "https://www.jota.info/opiniao-e-analise/colunas/radar-reforma-tributaria/contencioso-tributario-brasileiro-e-uma-leitura-a-partir-do-relatorio-da-ocde",
      "data": "2026-12-17T08:25:01+00:00"
-    }
-   ]
-  },
-  {
-   "id": "7d9f29282e",
-   "tipo": "artigo",
-   "titulo": "O custo social do adiamento da reforma tributária",
-   "resumo": "Debate sobre prazos de adaptação do setor produtivo precisa incorporar impacto redistributivo da devolução de impostos aos mais pobres",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-17T08:10:15+00:00",
-   "atualizada": "2026-12-17T08:10:15+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2026/01/52807323506-7b18cc41c7-k-150x150.jpg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "analise",
-     "titulo": "O custo social do adiamento da reforma tributária",
-     "url": "https://www.jota.info/opiniao-e-analise/artigos/o-custo-social-do-adiamento-da-reforma-tributaria",
-     "data": "2026-12-17T08:10:15+00:00"
     }
    ]
   },
@@ -2702,47 +2719,6 @@
      "data": "2026-12-16T12:39:00-03:00"
     }
    ]
-  },
-  {
-   "id": "55f862cec9",
-   "tipo": "noticia",
-   "titulo": "CNS pede ao STF adiamento da cobrança da CBS em respeito à noventena",
-   "resumo": "Entidade sustenta que contribuição somente poderá ser exigida após 90 dias da publicação do ato que definir a alíquota efetivamente aplicável.",
-   "editoria": "STF",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-12T08:43:01-03:00",
-   "atualizada": "2026-12-16T12:00:00+00:00",
-   "n_fontes": 2,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__MIGA__SL__imagens__SL__2026__SL__12__SL__07__SL__cropped_jmxmusve.qkz.png._PROC_CP75CCH31622400.png?v=20261212084348",
-    "fonte": "Migalhas"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas",
-     "categoria": "imprensa",
-     "titulo": "CNS pede ao STF adiamento da cobrança da CBS em respeito à noventena",
-     "url": "https://www.migalhas.com.br/quentes/470423/cns-pede-ao-stf-adiamento-da-cobranca-da-cbs-em-respeito-a-noventena",
-     "data": "2026-12-12T08:43:01-03:00"
-    },
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Ação no STF cita noventena e pede adiamento da cobrança da CBS para março",
-     "url": "https://conjur.com.br/2026-dez-14/acao-no-stf-cita-noventena-e-pede-adiamento-da-cobranca-da-cbs-para-marco/",
-     "data": "2026-12-14T12:00:00+00:00"
-    },
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Toffoli nega adiamento da reforma tributária e pede sessão extraordinária",
-     "url": "https://conjur.com.br/2026-dez-16/toffoli-nega-adiamento-da-reforma-tributaria-e-pede-sessao-extraordinaria/",
-     "data": "2026-12-16T12:00:00+00:00"
-    }
-   ],
-   "resumo_ia": "A Confederação Nacional de Serviços (CNS) pediu ao Supremo Tribunal Federal (STF) o adiamento da cobrança da Contribuição sobre Bens e Serviços (CBS) para março, defendendo o cumprimento de noventa dias após a alíquota ser fixada. Porém, o ministro Toffoli negou o pedido, decidindo que dispensar esse prazo de espera para iniciar a nova tributação não viola a garantia constitucional."
   },
   {
    "id": "ccb6ddc0e9",
@@ -40481,6 +40457,33 @@
    ]
   },
   {
+   "id": "415d930409",
+   "tipo": "noticia",
+   "titulo": "Tributação disfarçada de dividendos e distribuição disfarçada de lucros",
+   "resumo": "Foi enviado ao Congresso em março de 2025 o projeto de lei (PLP 1.087/25) que trata de ajustes na tabela do Imposto de Renda das Pessoas Físicas, isentando quem recebe até R$ 5 mil/mês e criando normas financeiras compensatórias decorrentes dessa redução de arrecadação.",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [
+    "PLP 1.087/2025"
+   ],
+   "chaves": [
+    "plp 1087"
+   ],
+   "data": "2025-04-14T11:00:40+00:00",
+   "atualizada": "2025-04-14T11:00:40+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Tributação disfarçada de dividendos e distribuição disfarçada de lucros",
+     "url": "https://conjur.com.br/2025-abr-14/tributacao-disfarcada-de-dividendos-e-distribuicao-disfarcada-de-lucros/",
+     "data": "2025-04-14T11:00:40+00:00"
+    }
+   ]
+  },
+  {
    "id": "59202e0157",
    "tipo": "noticia",
    "titulo": "Juíza afasta crédito de ICMS da base de cálculo do IRPJ e do CSLL mesmo após vigência da Lei 14.789/23",
@@ -40699,6 +40702,82 @@
      "titulo": "Novo contencioso administrativo do IBS: pontos, no mínimo, controvertidos",
      "url": "https://conjur.com.br/2025-abr-05/o-novo-contencioso-administrativo-do-ibs-pontos-no-minimo-controvertidos/",
      "data": "2025-04-05T09:01:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2b4457b409",
+   "tipo": "artigo",
+   "titulo": "Tributação de dividendo PLP 1.087: Desafio para investimento no Brasil",
+   "resumo": "O PLP - Projeto de Lei Complementar 1.087/25, recentemente apresentado pelo governo Federal, propõe uma série de mudanças na tributação da renda no Brasil. Entre os principais pontos, destacam-se a ampliação da faixa de isenção do IRPF - Imposto de Renda da Pessoa Física e a tributação sobre lucros e dividendos…",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [
+    "PLP 1.087/2025"
+   ],
+   "chaves": [
+    "plp 1087"
+   ],
+   "data": "2025-04-04T07:15:28-03:00",
+   "atualizada": "2025-04-04T07:15:28-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC427631AT1AP11.jpg?v=20250403170241",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Tributação de dividendo PLP 1.087: Desafio para investimento no Brasil",
+     "url": "https://www.migalhas.com.br/depeso/427631/tributacao-de-dividendo-plp-1-087-desafio-para-investimento-no-brasil",
+     "data": "2025-04-04T07:15:28-03:00"
+    }
+   ]
+  },
+  {
+   "id": "5387bf5368",
+   "tipo": "noticia",
+   "titulo": "STF: Para maioria, honorário tem preferência sobre crédito tributário",
+   "resumo": "Relator, ministro Dias Toffoli, entendeu que a natureza alimentar desses honorários justifica a prioridade em relação a tributos.",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "RE 1.326.559",
+    "Tema 1.220"
+   ],
+   "chaves": [
+    "re 1326559",
+    "tema 1220"
+   ],
+   "data": "2025-03-29T12:11:00-03:00",
+   "atualizada": "2025-04-02T13:42:25-03:00",
+   "n_fontes": 3,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2025__SL__03__SL__28__SL__cropped_bnxlrhwc.ls5.jpg._PROC_CP75CCH31622400.jpg?v=20250329121202",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "STF: Para maioria, honorário tem preferência sobre crédito tributário",
+     "url": "https://www.migalhas.com.br/quentes/427316/stf-para-maioria-honorario-tem-preferencia-sobre-credito-tributario",
+     "data": "2025-03-29T12:11:00-03:00"
+    },
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "STF reconhece preferência de honorários sobre créditos tributários",
+     "url": "https://www.jota.info/tributos/stf-reconhece-preferencia-de-honorarios-sobre-creditos-tributarios",
+     "data": "2025-03-30T07:43:11-03:00"
+    },
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "STF reconhece preferência dos honorários sobre créditos tributários",
+     "url": "https://www.migalhas.com.br/depeso/427505/stf-reconhece-preferencia-dos-honorarios-sobre-creditos-tributarios",
+     "data": "2025-04-02T13:42:25-03:00"
     }
    ]
   },
@@ -42949,6 +43028,33 @@
      "titulo": "Imunidade do ITBI em integralização de imóveis ao capital social",
      "url": "https://conjur.com.br/2024-dez-08/imunidade-do-itbi-em-integralizacao-de-imoveis-ao-capital-social/",
      "data": "2024-12-08T14:23:16+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9eb5c8be70",
+   "tipo": "noticia",
+   "titulo": "Preferência do crédito tributário, honorários advocatícios e o STF",
+   "resumo": "1. A questão da preferência do crédito tributário objeto do Tema 1.220 do STF [1] Com base na tradição oriunda do direito administrativo, a doutrina do direito tributário defende que a preferência do crédito tributário sobre outros créditos se fundamenta no princípio da superioridade do interesse público sobre o…",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "Tema 1.220"
+   ],
+   "chaves": [
+    "tema 1220"
+   ],
+   "data": "2024-12-08T11:00:42+00:00",
+   "atualizada": "2024-12-08T11:00:42+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Preferência do crédito tributário, honorários advocatícios e o STF",
+     "url": "https://conjur.com.br/2024-dez-08/preferencia-do-credito-tributario-honorarios-advocaticios-e-o-stf/",
+     "data": "2024-12-08T11:00:42+00:00"
     }
    ]
   },
@@ -53132,6 +53238,33 @@
    ]
   },
   {
+   "id": "5ccd9851e9",
+   "tipo": "noticia",
+   "titulo": "Receita Federal implementa terceira etapa de medidas de segurança migrando serviços para acesso exclusivo pela conta gov.br",
+   "resumo": "Medidas atendem às determinações da Lei 14.063/20 e serão realizadas em 3 etapas até o final de janeiro de 2024.",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [
+    "Lei 14.063/2020"
+   ],
+   "chaves": [
+    "lei 14063"
+   ],
+   "data": "2024-01-29T13:55:00-03:00",
+   "atualizada": "2024-01-29T13:55:00-03:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Receita Federal",
+     "categoria": "oficial",
+     "titulo": "Receita Federal implementa terceira etapa de medidas de segurança migrando serviços para acesso exclusivo pela conta gov.br",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2024/janeiro/receita-federal-implementa-terceira-etapa-de-medidas-de-seguranca-migrando-servicos-para-acesso-exclusivo-pela-conta-gov.br",
+     "data": "2024-01-29T13:55:00-03:00"
+    }
+   ]
+  },
+  {
    "id": "76218887f9",
    "tipo": "noticia",
    "titulo": "Cejul traz novo modelo de consensualismo para a pena de perdimento",
@@ -55708,10 +55841,10 @@
    ]
   },
   {
-   "id": "081de0bc4f",
+   "id": "52b910d774",
    "tipo": "noticia",
-   "titulo": "Relatório da reforma tributária é aprovado na CCJ do Senado e segue para plenário",
-   "resumo": "Entre as alterações no texto está a inclusão de empreendimentos sobre hidrogênio verde na lista dos que terão regime diferenciado",
+   "titulo": "O fatiamento da PEC/45 na Câmara é inadmissível",
+   "resumo": "Na última quarta-feira (8/11), o Senado aprovou, com alterações de texto, a PEC 45/19, por meio da qual se propõe a tão propalada reforma tributária do consumo. O exame e votação dessa PEC pelo Senado teve por objeto o texto aprovado pela Câmara dos Deputados, sob o mais absoluto açodamento e com afrontamento sem…",
    "editoria": "Legislativo",
    "reforma": true,
    "citacoes": [
@@ -55720,42 +55853,11 @@
    "chaves": [
     "pec 45"
    ],
-   "data": "2023-11-07T16:08:26-03:00",
+   "data": "2023-11-11T12:19:00+00:00",
    "atualizada": "2023-11-11T12:19:00+00:00",
-   "n_fontes": 3,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2023/11/53316901919-7a3458baf3-k.jpg",
-    "fonte": "JOTA"
-   },
+   "n_fontes": 1,
+   "imagem": null,
    "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "Relatório da reforma tributária é aprovado na CCJ do Senado e segue para plenário",
-     "url": "https://www.jota.info/legislativo/relatorio-da-reforma-tributaria-e-aprovado-na-ccj-do-senado-e-segue-para-plenario",
-     "data": "2023-11-07T16:08:26-03:00"
-    },
-    {
-     "fonte": "Migalhas",
-     "categoria": "imprensa",
-     "titulo": "CCJ do Senado aprova relatório da reforma tributária",
-     "url": "https://www.migalhas.com.br/quentes/396572/ccj-do-senado-aprova-relatorio-da-reforma-tributaria",
-     "data": "2023-11-07T17:50:29-03:00"
-    },
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Reforma tributária é aprovada na CCJ do Senado e segue para o Plenário",
-     "url": "https://conjur.com.br/2023-nov-07/reforma-tributaria-e-aprovada-na-ccj-do-senado-e-segue-para-o-plenario/",
-     "data": "2023-11-07T21:15:00+00:00"
-    },
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "A taxa do agro caiu com a (possível) reforma tributária?",
-     "url": "https://conjur.com.br/2023-nov-08/leonardo-scopel-taxa-agro-caiu-reforma/",
-     "data": "2023-11-08T22:20:00+00:00"
-    },
     {
      "fonte": "Conjur",
      "categoria": "imprensa",
@@ -55824,6 +55926,87 @@
      "titulo": "PLP 124/2022 e as multas tributárias: avanços e pontos a aperfeiçoar",
      "url": "https://www.jota.info/opiniao-e-analise/colunas/pauta-fiscal/plp-124-2022-e-as-multas-tributarias-avancos-e-pontos-a-aperfeicoar",
      "data": "2023-11-10T03:08:49-03:00"
+    }
+   ]
+  },
+  {
+   "id": "505bb0fbba",
+   "tipo": "noticia",
+   "titulo": "Receita Federal implementa segunda etapa de medidas de segurança migrando serviços para acesso exclusivo pela conta gov.br",
+   "resumo": "Medidas atendem às determinações da Lei 14.063/20 e serão realizadas em 3 etapas até o final de janeiro de 2024.",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [
+    "Lei 14.063/2020"
+   ],
+   "chaves": [
+    "lei 14063"
+   ],
+   "data": "2023-11-09T16:11:00-03:00",
+   "atualizada": "2023-11-09T16:11:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2023/novembro/receita-federal-implementa-medidas-de-seguranca-migrando-servicos-para-acesso-exclusivo-pela-conta-gov.br/gov-br-site.png/@@images/e9db8c65-aea4-4b98-8a0d-4fdbfcef66d3.png",
+    "fonte": "Receita Federal"
+   },
+   "itens": [
+    {
+     "fonte": "Receita Federal",
+     "categoria": "oficial",
+     "titulo": "Receita Federal implementa segunda etapa de medidas de segurança migrando serviços para acesso exclusivo pela conta gov.br",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2023/novembro/receita-federal-implementa-medidas-de-seguranca-migrando-servicos-para-acesso-exclusivo-pela-conta-gov.br",
+     "data": "2023-11-09T16:11:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "081de0bc4f",
+   "tipo": "noticia",
+   "titulo": "Relatório da reforma tributária é aprovado na CCJ do Senado e segue para plenário",
+   "resumo": "Entre as alterações no texto está a inclusão de empreendimentos sobre hidrogênio verde na lista dos que terão regime diferenciado",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "PEC 45"
+   ],
+   "chaves": [
+    "pec 45"
+   ],
+   "data": "2023-11-07T16:08:26-03:00",
+   "atualizada": "2023-11-08T22:20:00+00:00",
+   "n_fontes": 3,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2023/11/53316901919-7a3458baf3-k.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Relatório da reforma tributária é aprovado na CCJ do Senado e segue para plenário",
+     "url": "https://www.jota.info/legislativo/relatorio-da-reforma-tributaria-e-aprovado-na-ccj-do-senado-e-segue-para-plenario",
+     "data": "2023-11-07T16:08:26-03:00"
+    },
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "CCJ do Senado aprova relatório da reforma tributária",
+     "url": "https://www.migalhas.com.br/quentes/396572/ccj-do-senado-aprova-relatorio-da-reforma-tributaria",
+     "data": "2023-11-07T17:50:29-03:00"
+    },
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Reforma tributária é aprovada na CCJ do Senado e segue para o Plenário",
+     "url": "https://conjur.com.br/2023-nov-07/reforma-tributaria-e-aprovada-na-ccj-do-senado-e-segue-para-o-plenario/",
+     "data": "2023-11-07T21:15:00+00:00"
+    },
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "A taxa do agro caiu com a (possível) reforma tributária?",
+     "url": "https://conjur.com.br/2023-nov-08/leonardo-scopel-taxa-agro-caiu-reforma/",
+     "data": "2023-11-08T22:20:00+00:00"
     }
    ]
   },
@@ -57898,6 +58081,38 @@
    ]
   },
   {
+   "id": "fc290ebb86",
+   "tipo": "noticia",
+   "titulo": "Juiz permite apurar PIS/Cofins considerando ICMS de aquisição",
+   "resumo": "Magistrado não aplicou as alterações promovidas pela MP 1.159/23, convertida na lei 14.592/23.",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [
+    "Lei 14.592/2023",
+    "MP 1.159/2023"
+   ],
+   "chaves": [
+    "lei 14592",
+    "mp 1159"
+   ],
+   "data": "2023-09-15T08:30:37-03:00",
+   "atualizada": "2023-09-15T08:30:37-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2023__SL__09__SL__15__SL__cropped_tlbmigk3.oe0.jpg._PROC_CP75CCH31622400.jpg?v=20230915083920",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Juiz permite apurar PIS/Cofins considerando ICMS de aquisição",
+     "url": "https://www.migalhas.com.br/quentes/393615/juiz-permite-apurar-pis-cofins-considerando-icms-de-aquisicao",
+     "data": "2023-09-15T08:30:37-03:00"
+    }
+   ]
+  },
+  {
    "id": "4003923080",
    "tipo": "artigo",
    "titulo": "PL 2384: uma reforma silenciosa no contencioso tributário",
@@ -57913,10 +58128,7 @@
    "data": "2023-09-15T05:00:42-03:00",
    "atualizada": "2023-09-15T05:00:42-03:00",
    "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2023/06/moeda-brasil-scaled.jpg",
-    "fonte": "JOTA"
-   },
+   "imagem": null,
    "itens": [
     {
      "fonte": "JOTA",
@@ -58475,6 +58687,50 @@
    ]
   },
   {
+   "id": "84a8587b8a",
+   "tipo": "noticia",
+   "titulo": "Senado aprova PL do Carf",
+   "resumo": "Texto, que retoma o voto de qualidade e prevê redução de multas, vai à sanção",
+   "editoria": "Contencioso administrativo",
+   "reforma": false,
+   "citacoes": [
+    "PL 2.384/2023"
+   ],
+   "chaves": [
+    "pl 2384"
+   ],
+   "data": "2023-08-30T21:15:20-03:00",
+   "atualizada": "2023-08-31T07:10:54-03:00",
+   "n_fontes": 3,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2023/08/senado-federal-pl-do-carf.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Senado aprova PL do Carf",
+     "url": "https://www.jota.info/tributos/senado-aprova-pl-do-carf",
+     "data": "2023-08-30T21:15:20-03:00"
+    },
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Senado aprova retorno do voto de qualidade nos julgamentos do Carf",
+     "url": "https://conjur.com.br/2023-ago-30/senado-aprova-retorno-voto-qualidade-julgamentos-carf/",
+     "data": "2023-08-31T00:59:00+00:00"
+    },
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Senado aprova PL que restabelece voto de qualidade no Carf",
+     "url": "https://www.migalhas.com.br/quentes/392795/senado-aprova-pl-que-restabelece-voto-de-qualidade-no-carf",
+     "data": "2023-08-31T07:10:54-03:00"
+    }
+   ]
+  },
+  {
    "id": "21778f7f3b",
    "tipo": "artigo",
    "titulo": "O silencioso julgamento do Tema 1.262 no STF e repercussões aos contribuintes",
@@ -58501,43 +58757,6 @@
      "titulo": "O silencioso julgamento do Tema 1.262 no STF e repercussões aos contribuintes",
      "url": "https://www.jota.info/opiniao-e-analise/artigos/o-silencioso-julgamento-do-tema-1-262-no-stf-e-repercussoes-aos-contribuintes",
      "data": "2023-08-31T05:00:58-03:00"
-    }
-   ]
-  },
-  {
-   "id": "84a8587b8a",
-   "tipo": "noticia",
-   "titulo": "Senado aprova PL do Carf",
-   "resumo": "Texto, que retoma o voto de qualidade e prevê redução de multas, vai à sanção",
-   "editoria": "Contencioso administrativo",
-   "reforma": false,
-   "citacoes": [
-    "PL 2.384/2023"
-   ],
-   "chaves": [
-    "pl 2384"
-   ],
-   "data": "2023-08-30T21:15:20-03:00",
-   "atualizada": "2023-08-31T00:59:00+00:00",
-   "n_fontes": 2,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2023/08/senado-federal-pl-do-carf.jpg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "Senado aprova PL do Carf",
-     "url": "https://www.jota.info/tributos/senado-aprova-pl-do-carf",
-     "data": "2023-08-30T21:15:20-03:00"
-    },
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Senado aprova retorno do voto de qualidade nos julgamentos do Carf",
-     "url": "https://conjur.com.br/2023-ago-30/senado-aprova-retorno-voto-qualidade-julgamentos-carf/",
-     "data": "2023-08-31T00:59:00+00:00"
     }
    ]
   },
@@ -58675,6 +58894,36 @@
      "titulo": "Leandro Ferreira: Impacto da redução dos créditos de PIS e Cofins",
      "url": "https://conjur.com.br/2023-ago-26/leandro-ferreira-impacto-reducao-creditos-pis-cofins/",
      "data": "2023-08-26T10:04:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "67335b3fc3",
+   "tipo": "noticia",
+   "titulo": "Reforma tributária é tema de evento do Martinelli Advogados",
+   "resumo": "Uma série de indefinições relativas ao texto da PEC 45, que trata da reforma tributária, como a falta de clareza sobre como poderão ser utilizados os créditos acumulados dos tributos e os que serão acumulados no novo modelo, a imprevisibilidade da alíquota padrão e a não cumulatividade tributária, são hoje sérias…",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "PEC 45"
+   ],
+   "chaves": [
+    "pec 45"
+   ],
+   "data": "2023-08-25T13:35:02-03:00",
+   "atualizada": "2023-08-25T13:35:02-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2023__SL__08__SL__25__SL__cropped_lghvujwi.dxb.jpg._PROC_CP75CCH31622400.jpg?v=20230825134654",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Reforma tributária é tema de evento do Martinelli Advogados",
+     "url": "https://www.migalhas.com.br/quentes/392479/reforma-tributaria-e-tema-de-evento-do-martinelli-advogados",
+     "data": "2023-08-25T13:35:02-03:00"
     }
    ]
   },
@@ -59316,6 +59565,36 @@
      "titulo": "Costa e Pacheco: PIS/Cofins sobre importação com software",
      "url": "https://conjur.com.br/2023-ago-04/costae-pacheco-piscofins-importacao-operacoes-software/",
      "data": "2023-08-04T23:51:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "efedc4db51",
+   "tipo": "noticia",
+   "titulo": "SP: É inexigível ICMS em transferência de bem entre a mesma empresa",
+   "resumo": "Magistrada considerou que o caso foi ajuizado em abril de 2023, ou seja, depois da publicação da ata de julgamento da ADC 49.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "ADC 49"
+   ],
+   "chaves": [
+    "adc 49"
+   ],
+   "data": "2023-08-04T17:22:02-03:00",
+   "atualizada": "2023-08-04T17:22:02-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2023__SL__08__SL__04__SL__cropped_2edjdq4a.sqy.jpg._PROC_CP75CCH31622400.jpg?v=20230804170606",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "SP: É inexigível ICMS em transferência de bem entre a mesma empresa",
+     "url": "https://www.migalhas.com.br/quentes/391179/sp-e-inexigivel-icms-em-transferencia-de-bem-entre-a-mesma-empresa",
+     "data": "2023-08-04T17:22:02-03:00"
     }
    ]
   },
@@ -59962,10 +60241,7 @@
    "data": "2023-07-19T14:00:22-03:00",
    "atualizada": "2023-07-19T14:00:22-03:00",
    "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2023/01/real-moedadinheiro-jfcrz-abr-1701220045-1-3.jpg",
-    "fonte": "JOTA"
-   },
+   "imagem": null,
    "itens": [
     {
      "fonte": "JOTA",
@@ -60261,6 +60537,36 @@
    ]
   },
   {
+   "id": "a181a1a156",
+   "tipo": "artigo",
+   "titulo": "Senado é esperança para consertar a reforma tributária",
+   "resumo": "Mudanças de última hora agravaram a desarmonia do texto da PEC 45 em relação aos objetivos originais da reforma tributária",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "PEC 45"
+   ],
+   "chaves": [
+    "pec 45"
+   ],
+   "data": "2023-07-11T00:56:55-03:00",
+   "atualizada": "2023-07-11T00:56:55-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2023/07/53022675802-844e6cc34f-k.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Senado é esperança para consertar a reforma tributária",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/senado-e-esperanca-para-consertar-a-reforma-tributaria",
+     "data": "2023-07-11T00:56:55-03:00"
+    }
+   ]
+  },
+  {
    "id": "fddce91612",
    "tipo": "noticia",
    "titulo": "Prado Bilharinho: Multa tributária e o Tema nº 487/STF",
@@ -60331,8 +60637,11 @@
    ],
    "data": "2023-06-30T19:14:00+00:00",
    "atualizada": "2023-07-09T12:15:00+00:00",
-   "n_fontes": 1,
-   "imagem": null,
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2023/07/img20230706211515513med.jpg",
+    "fonte": "JOTA"
+   },
    "itens": [
     {
      "fonte": "Conjur",
@@ -60354,6 +60663,20 @@
      "titulo": "Câmara dos Deputados aprova reforma tributária em primeiro turno",
      "url": "https://conjur.com.br/2023-jul-06/camara-deputados-aprova-reforma-tributaria-primeiro-turno/",
      "data": "2023-07-07T01:33:00+00:00"
+    },
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Reforma tributária é aprovada em dois turnos na Câmara dos Deputados",
+     "url": "https://www.jota.info/tributos/reforma-tributaria-e-aprovada-em-1o-turno-na-camara-dos-deputados",
+     "data": "2023-07-07T06:15:02-03:00"
+    },
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Reforma tributária AO VIVO - Acompanhe a votação dos destaques na Câmara",
+     "url": "https://www.jota.info/legislativo/camara-ao-vivo-votacao-da-reforma-tributaria-sessao-do-dia-6-7-2023",
+     "data": "2023-07-07T06:23:26-03:00"
     },
     {
      "fonte": "Conjur",
@@ -60424,6 +60747,36 @@
      "titulo": "Exclusão do ICMS do crédito de PIS/Cofins no agronegócio",
      "url": "https://conjur.com.br/2023-jul-07/direito-agronegocio-exclusao-icms-credito-piscofins-agronegocio/",
      "data": "2023-07-07T11:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b189d5f9b5",
+   "tipo": "noticia",
+   "titulo": "Carf: compensação pode incluir débitos não previstos em decisão judicial",
+   "resumo": "Prevaleceu a tese de que a compensação é possível porque sobreveio a Lei 10.637/2002",
+   "editoria": "Contencioso administrativo",
+   "reforma": false,
+   "citacoes": [
+    "Lei 10.637/2002"
+   ],
+   "chaves": [
+    "lei 10637"
+   ],
+   "data": "2023-07-06T06:02:17-03:00",
+   "atualizada": "2023-07-06T06:02:17-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2023/06/mca-abr-18041914516.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Carf: compensação pode incluir débitos não previstos em decisão judicial",
+     "url": "https://www.jota.info/tributos/carf-compensacao-pode-incluir-debitos-nao-previstos-em-decisao-judicial",
+     "data": "2023-07-06T06:02:17-03:00"
     }
    ]
   },
@@ -60576,9 +60929,12 @@
     "tema 985"
    ],
    "data": "2023-06-27T16:52:00+00:00",
-   "atualizada": "2023-06-27T16:52:00+00:00",
-   "n_fontes": 1,
-   "imagem": null,
+   "atualizada": "2023-06-27T17:58:06-03:00",
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2023/06/52851809508-025e33480d-k.jpg",
+    "fonte": "JOTA"
+   },
    "itens": [
     {
      "fonte": "Conjur",
@@ -60586,6 +60942,13 @@
      "titulo": "STF suspende ações que envolvem nova tese do terço constitucional",
      "url": "https://conjur.com.br/2023-jun-27/stf-suspende-acoes-envolvem-tese-terco-constitucional/",
      "data": "2023-06-27T16:52:00+00:00"
+    },
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Mendonça suspende processos sobre tributação do terço de férias em todo o Brasil",
+     "url": "https://www.jota.info/stf/do-supremo/mendonca-suspende-processos-sobre-tributacao-do-terco-de-ferias-em-todo-o-brasil",
+     "data": "2023-06-27T17:58:06-03:00"
     }
    ]
   },
@@ -60613,6 +60976,36 @@
      "titulo": "Raphael Perdomo: Tributação da imagem do atleta",
      "url": "https://conjur.com.br/2023-jun-27/raphael-perdomo-tributacao-imagem-atleta/",
      "data": "2023-06-27T10:12:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1880cf8637",
+   "tipo": "artigo",
+   "titulo": "O fato gerador do Imposto de Exportação de petróleo",
+   "resumo": "MP 1163, que cria imposto de exportação de petróleo, é mais um exemplo de legislação equivocada que aumenta custo Brasil",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [
+    "MP 1.163"
+   ],
+   "chaves": [
+    "mp 1163"
+   ],
+   "data": "2023-06-26T05:15:57-03:00",
+   "atualizada": "2023-06-26T05:15:57-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2017/04/petrobras-scaled.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "O fato gerador do Imposto de Exportação de petróleo",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/o-fato-gerador-do-imposto-de-exportacao-ie-de-petroleo-uma-questao-extrafiscal-de-r-65-bilhoes",
+     "data": "2023-06-26T05:15:57-03:00"
     }
    ]
   },
@@ -63126,6 +63519,33 @@
    ]
   },
   {
+   "id": "de20be9f91",
+   "tipo": "noticia",
+   "titulo": "PL questiona alíquota de imposto de exportação sobre petróleo",
+   "resumo": "O Partido Liberal (PL) acionou o Supremo Tribunal Federal para contestar a alíquota de 9,2% de imposto de exportação (IE) sobre petróleo bruto ou minerais betuminosos, estabelecida pela Medida Provisória 1.163/2023 e com previsão de cobrança até o fim do próximo mês de junho.",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "MP 1.163/2023"
+   ],
+   "chaves": [
+    "mp 1163"
+   ],
+   "data": "2023-03-09T19:48:00+00:00",
+   "atualizada": "2023-03-09T19:48:00+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "PL questiona alíquota de imposto de exportação sobre petróleo",
+     "url": "https://conjur.com.br/2023-mar-09/pl-questiona-aliquota-imposto-exportacao-petroleo/",
+     "data": "2023-03-09T19:48:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "96a3510957",
    "tipo": "noticia",
    "titulo": "Prescrição intercorrente e aduana: uma réplica crítica e grata",
@@ -64732,6 +65152,95 @@
    }
   },
   {
+   "chave": "pec 45",
+   "rotulo": "PEC 45/2019",
+   "pautas": [
+    "b5039957d3",
+    "898792f1f4",
+    "d72e48f424",
+    "7df4a2ae46",
+    "8da44d0d8b",
+    "201d4cda18",
+    "f03bd3f183",
+    "a181a1a156",
+    "047aa5036c",
+    "a524572e5e",
+    "44e95323ce",
+    "3f90a02fdd",
+    "e42f2f7ed1",
+    "4c9a1815e8",
+    "116a8df338",
+    "040a1d0350",
+    "06ba4415d0",
+    "95142f2449",
+    "0e4d5d5e96",
+    "444b2e22b0",
+    "e2943dd3df",
+    "475edefd49",
+    "3fd97aa6ee",
+    "26e7f373cd",
+    "f05d0f2e8d",
+    "28fde2def5",
+    "6ff460c79a",
+    "67335b3fc3",
+    "1101f15736",
+    "0d3f882246",
+    "f89c074e29",
+    "4ee29eed46",
+    "e2f8a421be",
+    "9616a5c695",
+    "a29af2d318",
+    "74179ee850",
+    "a6dfb3d4dd",
+    "d0ec3c7f37",
+    "430644b514",
+    "0fecc60c70",
+    "f3c896f81b",
+    "6ef30f4d5e",
+    "9d5f1e2de3",
+    "2f748d927a",
+    "09e8c6df76",
+    "081de0bc4f",
+    "52b910d774",
+    "965460840e",
+    "5ef381f65d",
+    "850109d9d3",
+    "9c75792109",
+    "931022656d",
+    "759f4efa62",
+    "625bb967eb",
+    "ed061e3c89",
+    "9ae6955bdd",
+    "2d9c2c3b84",
+    "1b0d9cec01",
+    "89f4bf442e",
+    "dff7cce708",
+    "6ccefadf96",
+    "7d6996d1d2",
+    "40f65d4027",
+    "f2b96ef942",
+    "cdbc9a1006",
+    "832e588d91",
+    "a02f59b5da",
+    "6e577d3cb9",
+    "43a07c1a91",
+    "b25c5b4658",
+    "ba516f3754",
+    "3299760d78",
+    "e97424d544",
+    "d0e86fc30c",
+    "bf1f047c4d",
+    "80a9965518"
+   ],
+   "n_artigos": 7,
+   "ficha": {
+    "nome": "Reforma tributária sobre o consumo",
+    "o_que_e": "A Proposta de Emenda à Constituição (PEC) nº 45/2019 reformula o modelo de tributação do consumo no país. Na prática, a proposta prevê a criação da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS), gerando impactos diretos sobre a cobrança de tributos em produtos, serviços e heranças.",
+    "discussao": "O texto-base foi votado e aprovado na Câmara dos Deputados e encaminhado para tramitação no Senado.",
+    "recente": "Em 22 de julho de 2023, foi noticiado que o texto aprovado pelos deputados e enviado aos senadores traz alterações aplicáveis à transmissão de heranças."
+   }
+  },
+  {
    "chave": "lc 227",
    "rotulo": "LC 227/2026",
    "pautas": [
@@ -64818,92 +65327,6 @@
     "o_que_e": "A Lei Complementar (LC) nº 227/2026 regulamenta rotinas do Imposto sobre Bens e Serviços (IBS) e altera a apuração de tributos sobre patrimônio. Na prática, a norma padroniza a cobrança de débitos por cidades, modifica o cálculo de impostos imobiliários e obriga serviços digitais a repassar dados de usuários ao fisco.",
     "discussao": "Municípios e contribuintes divergem sobre a base de cálculo do Imposto sobre a Transmissão de Bens Imóveis (ITBI) em face de teses do Superior Tribunal de Justiça (STJ). Além disso, especialistas e empresas discutem os custos em doações empresariais e os limites da atuação fiscalizatória sobre plataformas.",
     "recente": "As plataformas digitais informam operações ao fisco e só respondem conjuntamente com anfitriões em duas hipóteses legais. Ao mesmo tempo, a mudança na avaliação"
-   }
-  },
-  {
-   "chave": "pec 45",
-   "rotulo": "PEC 45/2019",
-   "pautas": [
-    "b5039957d3",
-    "898792f1f4",
-    "d72e48f424",
-    "7df4a2ae46",
-    "8da44d0d8b",
-    "201d4cda18",
-    "f03bd3f183",
-    "047aa5036c",
-    "a524572e5e",
-    "44e95323ce",
-    "3f90a02fdd",
-    "e42f2f7ed1",
-    "4c9a1815e8",
-    "116a8df338",
-    "040a1d0350",
-    "06ba4415d0",
-    "95142f2449",
-    "0e4d5d5e96",
-    "444b2e22b0",
-    "e2943dd3df",
-    "475edefd49",
-    "3fd97aa6ee",
-    "26e7f373cd",
-    "f05d0f2e8d",
-    "28fde2def5",
-    "6ff460c79a",
-    "1101f15736",
-    "0d3f882246",
-    "f89c074e29",
-    "4ee29eed46",
-    "e2f8a421be",
-    "9616a5c695",
-    "a29af2d318",
-    "74179ee850",
-    "a6dfb3d4dd",
-    "d0ec3c7f37",
-    "430644b514",
-    "0fecc60c70",
-    "f3c896f81b",
-    "6ef30f4d5e",
-    "9d5f1e2de3",
-    "2f748d927a",
-    "09e8c6df76",
-    "081de0bc4f",
-    "965460840e",
-    "5ef381f65d",
-    "850109d9d3",
-    "9c75792109",
-    "931022656d",
-    "759f4efa62",
-    "625bb967eb",
-    "ed061e3c89",
-    "9ae6955bdd",
-    "2d9c2c3b84",
-    "1b0d9cec01",
-    "89f4bf442e",
-    "dff7cce708",
-    "6ccefadf96",
-    "7d6996d1d2",
-    "40f65d4027",
-    "f2b96ef942",
-    "cdbc9a1006",
-    "832e588d91",
-    "a02f59b5da",
-    "6e577d3cb9",
-    "43a07c1a91",
-    "b25c5b4658",
-    "ba516f3754",
-    "3299760d78",
-    "e97424d544",
-    "d0e86fc30c",
-    "bf1f047c4d",
-    "80a9965518"
-   ],
-   "n_artigos": 7,
-   "ficha": {
-    "nome": "Reforma tributária sobre o consumo",
-    "o_que_e": "A Proposta de Emenda à Constituição (PEC) nº 45/2019 reformula o modelo de tributação do consumo no país. Na prática, a proposta prevê a criação da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS), gerando impactos diretos sobre a cobrança de tributos em produtos, serviços e heranças.",
-    "discussao": "O texto-base foi votado e aprovado na Câmara dos Deputados e encaminhado para tramitação no Senado.",
-    "recente": "Em 22 de julho de 2023, foi noticiado que o texto aprovado pelos deputados e enviado aos senadores traz alterações aplicáveis à transmissão de heranças."
    }
   },
   {
@@ -65454,6 +65877,37 @@
    }
   },
   {
+   "chave": "adc 49",
+   "rotulo": "ADC 49",
+   "pautas": [
+    "caabacde7a",
+    "36f7f0ad49",
+    "572b8a1b7e",
+    "db3c658039",
+    "4a257c2bfb",
+    "efedc4db51",
+    "2bfbc7cd25",
+    "5e54743006",
+    "a7aa6f6218",
+    "b40d57a73a",
+    "78cb444095",
+    "d0a4e17397",
+    "78d685f3c2",
+    "6515973317",
+    "d1af61e666",
+    "d0fd00e61a",
+    "e8da710c60",
+    "f8416daf4c",
+    "1795bb7129",
+    "83b4c5d59f",
+    "c6ceff6774",
+    "1dbc1c57fb",
+    "f8e8156e6e",
+    "9ba324d2f3"
+   ],
+   "n_artigos": 0
+  },
+  {
    "chave": "tema 1182",
    "rotulo": "Tema 1.182",
    "pautas": [
@@ -65482,36 +65936,6 @@
     "f7f32fe49d"
    ],
    "n_artigos": 1
-  },
-  {
-   "chave": "adc 49",
-   "rotulo": "ADC 49",
-   "pautas": [
-    "caabacde7a",
-    "36f7f0ad49",
-    "572b8a1b7e",
-    "db3c658039",
-    "4a257c2bfb",
-    "2bfbc7cd25",
-    "5e54743006",
-    "a7aa6f6218",
-    "b40d57a73a",
-    "78cb444095",
-    "d0a4e17397",
-    "78d685f3c2",
-    "6515973317",
-    "d1af61e666",
-    "d0fd00e61a",
-    "e8da710c60",
-    "f8416daf4c",
-    "1795bb7129",
-    "83b4c5d59f",
-    "c6ceff6774",
-    "1dbc1c57fb",
-    "f8e8156e6e",
-    "9ba324d2f3"
-   ],
-   "n_artigos": 0
   },
   {
    "chave": "mp 1202",
@@ -66059,6 +66483,23 @@
    }
   },
   {
+   "chave": "lei 14592",
+   "rotulo": "Lei 14.592/2023",
+   "pautas": [
+    "0e67aec56a",
+    "f8a344dab7",
+    "6ac1b34512",
+    "ce3db748e5",
+    "fc290ebb86",
+    "1fe0f26da3",
+    "e7d5e6b8a1",
+    "9a6bef753b",
+    "dc0df43798",
+    "dcc65b07ea"
+   ],
+   "n_artigos": 1
+  },
+  {
    "chave": "pl 2384",
    "rotulo": "PL 2.384/2023",
    "pautas": [
@@ -66188,6 +66629,22 @@
    "n_artigos": 1
   },
   {
+   "chave": "mp 1159",
+   "rotulo": "MP 1.159/2023",
+   "pautas": [
+    "4b32481352",
+    "f4e4300fb9",
+    "7688d133b8",
+    "d22b58a0b1",
+    "f8a344dab7",
+    "0b4738b669",
+    "ce3db748e5",
+    "fc290ebb86",
+    "6642f9580e"
+   ],
+   "n_artigos": 0
+  },
+  {
    "chave": "decreto 70235",
    "rotulo": "Decreto 70.235/1972",
    "pautas": [
@@ -66202,22 +66659,6 @@
     "128b5b8c19"
    ],
    "n_artigos": 0
-  },
-  {
-   "chave": "lei 14592",
-   "rotulo": "Lei 14.592/2023",
-   "pautas": [
-    "0e67aec56a",
-    "f8a344dab7",
-    "6ac1b34512",
-    "ce3db748e5",
-    "1fe0f26da3",
-    "e7d5e6b8a1",
-    "9a6bef753b",
-    "dc0df43798",
-    "dcc65b07ea"
-   ],
-   "n_artigos": 1
   },
   {
    "chave": "tema 985",
@@ -66279,21 +66720,6 @@
     "0424f78bfb",
     "ef0fdf64e7",
     "36a3f9a7fe"
-   ],
-   "n_artigos": 0
-  },
-  {
-   "chave": "mp 1159",
-   "rotulo": "MP 1.159/2023",
-   "pautas": [
-    "4b32481352",
-    "f4e4300fb9",
-    "7688d133b8",
-    "d22b58a0b1",
-    "f8a344dab7",
-    "0b4738b669",
-    "ce3db748e5",
-    "6642f9580e"
    ],
    "n_artigos": 0
   },
@@ -66740,6 +67166,18 @@
    "n_artigos": 9
   },
   {
+   "chave": "lei 10637",
+   "rotulo": "Lei 10.637/2002",
+   "pautas": [
+    "97df3d1ad4",
+    "b189d5f9b5",
+    "0a15ebed1b",
+    "e45943897f",
+    "88f5cf3cb8"
+   ],
+   "n_artigos": 0
+  },
+  {
    "chave": "pl 4173",
    "rotulo": "PL 4.173/2023",
    "pautas": [
@@ -66975,17 +67413,6 @@
     "1c32fbb95e",
     "b078df5cfc",
     "42f6805e47"
-   ],
-   "n_artigos": 0
-  },
-  {
-   "chave": "lei 10637",
-   "rotulo": "Lei 10.637/2002",
-   "pautas": [
-    "97df3d1ad4",
-    "0a15ebed1b",
-    "e45943897f",
-    "88f5cf3cb8"
    ],
    "n_artigos": 0
   },
@@ -67895,6 +68322,15 @@
    "n_artigos": 0
   },
   {
+   "chave": "mp 1163",
+   "rotulo": "MP 1.163/2023",
+   "pautas": [
+    "de20be9f91",
+    "1880cf8637"
+   ],
+   "n_artigos": 0
+  },
+  {
    "chave": "adi 4905",
    "rotulo": "ADI 4.905",
    "pautas": [
@@ -68264,6 +68700,15 @@
    "n_artigos": 0
   },
   {
+   "chave": "lei 14063",
+   "rotulo": "Lei 14.063/2020",
+   "pautas": [
+    "505bb0fbba",
+    "5ccd9851e9"
+   ],
+   "n_artigos": 0
+  },
+  {
    "chave": "solução de consulta 253",
    "rotulo": "Solução de Consulta 253/2023",
    "pautas": [
@@ -68588,6 +69033,15 @@
    "n_artigos": 1
   },
   {
+   "chave": "tema 1220",
+   "rotulo": "Tema 1.220",
+   "pautas": [
+    "9eb5c8be70",
+    "5387bf5368"
+   ],
+   "n_artigos": 0
+  },
+  {
    "chave": "ec 33",
    "rotulo": "EC 33/2001",
    "pautas": [
@@ -68665,6 +69119,15 @@
    "pautas": [
     "93d0f8cb6a",
     "d55f9e9507"
+   ],
+   "n_artigos": 0
+  },
+  {
+   "chave": "plp 1087",
+   "rotulo": "PLP 1.087/2025",
+   "pautas": [
+    "2b4457b409",
+    "415d930409"
    ],
    "n_artigos": 0
   },
@@ -69387,6 +69850,7 @@
     "7bf8802b7a",
     "69e91f3c30",
     "332fe3f962",
+    "9ab1aa872b",
     "b82f51506a",
     "50060b9bc0",
     "d41c1d278f",
@@ -69510,7 +69974,11 @@
     "495870792c",
     "234868466d",
     "1b0d9cec01"
-   ]
+   ],
+   "ia": {
+    "simples": "As notícias informam que a Emenda Constitucional (EC) nº 132/2023 promoveu uma profunda transformação no sistema tributário brasileiro, focando na não cumulatividade e incluindo a defesa do meio ambiente entre os princípios nacionais. Na prática, a norma criou o Imposto Seletivo (IS) sobre produtos e serviços prejudiciais à saúde ou ao meio ambiente, previu a substituição do PIS, da Cofins, do IPI e do IOF-Seguros pela CBS, e submeteu os regimes diferenciados do IBS e da CBS a avaliações quinquenais de custo-benefício.",
+    "discussao": "Os artigos discutem os impactos da reforma no setor da saúde e no contencioso tributário administrativo, questionando"
+   }
   },
   "lc 214": {
    "chave": "lc 214",
@@ -69773,9 +70241,13 @@
     "e804c82f91",
     "902425de1b",
     "e3c950863a",
+    "c71e7b533f",
+    "b7442865af",
     "b82f51506a",
     "76ebd91e8b",
+    "cda20b7e84",
     "d41c1d278f",
+    "66f2e0980b",
     "42a7d45a72",
     "6591fa03ea",
     "782c63d279",
@@ -69994,6 +70466,96 @@
     "discussao": "As notícias debatem a tese municipal de que as mudanças no ITBI teriam superado as decisões do Superior Tribunal de Justiça (STJ) no Tema 1.113 e a consequente necessidade de revisão de estratégias patrimoniais e sucessórias. Além disso, questionam-se a cobrança do estoque do Imposto Sobre Serviços (ISS) pelas procuradorias após 2033 e as hipóteses de responsabilidade conjunta de plataformas como o Airbnb perante a Receita."
    }
   },
+  "pec 45": {
+   "chave": "pec 45",
+   "rotulo": "PEC 45/2019",
+   "sigla": "PEC",
+   "tipo": "Proposta de Emenda à Constituição",
+   "nome": "Proposta de Emenda à Constituição nº 45/2019",
+   "data": "",
+   "ementa": "Altera o Sistema Tributário Nacional e dá outras providências.  NOVA EMENTA: Altera o Sistema Tributário Nacional.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2196833",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "direto",
+   "pautas": [
+    "80a9965518",
+    "bf1f047c4d",
+    "d0e86fc30c",
+    "e97424d544",
+    "3299760d78",
+    "ba516f3754",
+    "b25c5b4658",
+    "43a07c1a91",
+    "6e577d3cb9",
+    "a02f59b5da",
+    "832e588d91",
+    "cdbc9a1006",
+    "f2b96ef942",
+    "40f65d4027",
+    "7d6996d1d2",
+    "6ccefadf96",
+    "dff7cce708",
+    "89f4bf442e",
+    "1b0d9cec01",
+    "2d9c2c3b84",
+    "9ae6955bdd",
+    "ed061e3c89",
+    "625bb967eb",
+    "759f4efa62",
+    "931022656d",
+    "9c75792109",
+    "5ef381f65d",
+    "850109d9d3",
+    "965460840e",
+    "52b910d774",
+    "081de0bc4f",
+    "09e8c6df76",
+    "2f748d927a",
+    "6ef30f4d5e",
+    "9d5f1e2de3",
+    "f3c896f81b",
+    "0fecc60c70",
+    "430644b514",
+    "d0ec3c7f37",
+    "a6dfb3d4dd",
+    "74179ee850",
+    "a29af2d318",
+    "9616a5c695",
+    "e2f8a421be",
+    "4ee29eed46",
+    "f89c074e29",
+    "0d3f882246",
+    "1101f15736",
+    "67335b3fc3",
+    "6ff460c79a",
+    "f05d0f2e8d",
+    "28fde2def5",
+    "475edefd49",
+    "26e7f373cd",
+    "3fd97aa6ee",
+    "e2943dd3df",
+    "0e4d5d5e96",
+    "444b2e22b0",
+    "95142f2449",
+    "06ba4415d0",
+    "040a1d0350",
+    "116a8df338",
+    "4c9a1815e8",
+    "e42f2f7ed1",
+    "3f90a02fdd",
+    "44e95323ce",
+    "a524572e5e",
+    "047aa5036c",
+    "a181a1a156",
+    "7df4a2ae46",
+    "f03bd3f183",
+    "201d4cda18",
+    "8da44d0d8b",
+    "d72e48f424",
+    "898792f1f4",
+    "b5039957d3"
+   ]
+  },
   "plp 68": {
    "chave": "plp 68",
    "rotulo": "PLP 68/2024",
@@ -70084,93 +70646,6 @@
     "simples": "O Projeto de Lei Complementar (PLP) nº 68/2024 institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), além de dar outras providências. A norma visa regulamentar a criação e a cobrança desses novos tributos no sistema fiscal brasileiro. Na prática, ela estabelece os regramentos necessários para a implementação das novas exações sobre o consumo.",
     "discussao": "Os textos debatem o impacto das regras em bares, restaurantes e fundos de investimento, além de analisarem se a trava da alíquota de referência gera segurança jurídica ou risco de instabilidade. Também são discutidos os desafios do contencioso administrativo tributário, o reequilíbrio de contratos administrativos e os reflexos na avaliação de ativos empresariais."
    }
-  },
-  "pec 45": {
-   "chave": "pec 45",
-   "rotulo": "PEC 45/2019",
-   "sigla": "PEC",
-   "tipo": "Proposta de Emenda à Constituição",
-   "nome": "Proposta de Emenda à Constituição nº 45/2019",
-   "data": "",
-   "ementa": "Altera o Sistema Tributário Nacional e dá outras providências.  NOVA EMENTA: Altera o Sistema Tributário Nacional.",
-   "link": "https://www.camara.leg.br/propostas-legislativas/2196833",
-   "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
-   "pautas": [
-    "80a9965518",
-    "bf1f047c4d",
-    "d0e86fc30c",
-    "e97424d544",
-    "3299760d78",
-    "ba516f3754",
-    "b25c5b4658",
-    "43a07c1a91",
-    "6e577d3cb9",
-    "a02f59b5da",
-    "832e588d91",
-    "cdbc9a1006",
-    "f2b96ef942",
-    "40f65d4027",
-    "7d6996d1d2",
-    "6ccefadf96",
-    "dff7cce708",
-    "89f4bf442e",
-    "1b0d9cec01",
-    "2d9c2c3b84",
-    "9ae6955bdd",
-    "ed061e3c89",
-    "625bb967eb",
-    "759f4efa62",
-    "931022656d",
-    "9c75792109",
-    "5ef381f65d",
-    "850109d9d3",
-    "965460840e",
-    "081de0bc4f",
-    "09e8c6df76",
-    "2f748d927a",
-    "6ef30f4d5e",
-    "9d5f1e2de3",
-    "f3c896f81b",
-    "0fecc60c70",
-    "430644b514",
-    "d0ec3c7f37",
-    "a6dfb3d4dd",
-    "74179ee850",
-    "a29af2d318",
-    "9616a5c695",
-    "e2f8a421be",
-    "4ee29eed46",
-    "f89c074e29",
-    "0d3f882246",
-    "1101f15736",
-    "6ff460c79a",
-    "f05d0f2e8d",
-    "28fde2def5",
-    "475edefd49",
-    "26e7f373cd",
-    "3fd97aa6ee",
-    "e2943dd3df",
-    "0e4d5d5e96",
-    "444b2e22b0",
-    "95142f2449",
-    "06ba4415d0",
-    "040a1d0350",
-    "116a8df338",
-    "4c9a1815e8",
-    "e42f2f7ed1",
-    "3f90a02fdd",
-    "44e95323ce",
-    "a524572e5e",
-    "047aa5036c",
-    "7df4a2ae46",
-    "f03bd3f183",
-    "201d4cda18",
-    "8da44d0d8b",
-    "d72e48f424",
-    "898792f1f4",
-    "b5039957d3"
-   ]
   },
   "plp 108": {
    "chave": "plp 108",
@@ -70642,6 +71117,44 @@
     "59c517bb6e"
    ]
   },
+  "adc 49": {
+   "chave": "adc 49",
+   "rotulo": "ADC 49",
+   "sigla": "ADC",
+   "tipo": "Ação Declaratória de Constitucionalidade",
+   "nome": "Ação Declaratória de Constitucionalidade nº 49",
+   "data": "",
+   "ementa": "",
+   "link": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADC&numeroProcesso=49",
+   "fonte_link": "STF",
+   "tipo_link": "direto",
+   "pautas": [
+    "9ba324d2f3",
+    "f8e8156e6e",
+    "1dbc1c57fb",
+    "c6ceff6774",
+    "83b4c5d59f",
+    "1795bb7129",
+    "f8416daf4c",
+    "e8da710c60",
+    "d0fd00e61a",
+    "d1af61e666",
+    "6515973317",
+    "78d685f3c2",
+    "d0a4e17397",
+    "78cb444095",
+    "b40d57a73a",
+    "a7aa6f6218",
+    "5e54743006",
+    "2bfbc7cd25",
+    "efedc4db51",
+    "4a257c2bfb",
+    "db3c658039",
+    "572b8a1b7e",
+    "36f7f0ad49",
+    "caabacde7a"
+   ]
+  },
   "tema 1182": {
    "chave": "tema 1182",
    "rotulo": "Tema 1.182",
@@ -70677,43 +71190,6 @@
     "b86374e84b",
     "bf8526e5ec",
     "e371a515a8"
-   ]
-  },
-  "adc 49": {
-   "chave": "adc 49",
-   "rotulo": "ADC 49",
-   "sigla": "ADC",
-   "tipo": "Ação Declaratória de Constitucionalidade",
-   "nome": "Ação Declaratória de Constitucionalidade nº 49",
-   "data": "",
-   "ementa": "",
-   "link": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADC&numeroProcesso=49",
-   "fonte_link": "STF",
-   "tipo_link": "direto",
-   "pautas": [
-    "9ba324d2f3",
-    "f8e8156e6e",
-    "1dbc1c57fb",
-    "c6ceff6774",
-    "83b4c5d59f",
-    "1795bb7129",
-    "f8416daf4c",
-    "e8da710c60",
-    "d0fd00e61a",
-    "d1af61e666",
-    "6515973317",
-    "78d685f3c2",
-    "d0a4e17397",
-    "78cb444095",
-    "b40d57a73a",
-    "a7aa6f6218",
-    "5e54743006",
-    "2bfbc7cd25",
-    "4a257c2bfb",
-    "db3c658039",
-    "572b8a1b7e",
-    "36f7f0ad49",
-    "caabacde7a"
    ]
   },
   "mp 1202": {
@@ -71401,6 +71877,30 @@
     "9aee6ba7d9"
    ]
   },
+  "lei 14592": {
+   "chave": "lei 14592",
+   "rotulo": "Lei 14.592/2023",
+   "sigla": "Lei",
+   "tipo": "Lei",
+   "nome": "Lei nº 14.592/2023",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14592.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "dcc65b07ea",
+    "dc0df43798",
+    "9a6bef753b",
+    "e7d5e6b8a1",
+    "1fe0f26da3",
+    "fc290ebb86",
+    "ce3db748e5",
+    "6ac1b34512",
+    "f8a344dab7",
+    "0e67aec56a"
+   ]
+  },
   "plp 124": {
    "chave": "plp 124",
    "rotulo": "PLP 124/2022",
@@ -71495,29 +71995,6 @@
     "2558587893",
     "8eb6692dc4",
     "9b32204a9d"
-   ]
-  },
-  "lei 14592": {
-   "chave": "lei 14592",
-   "rotulo": "Lei 14.592/2023",
-   "sigla": "Lei",
-   "tipo": "Lei",
-   "nome": "Lei nº 14.592/2023",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14592.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "dcc65b07ea",
-    "dc0df43798",
-    "9a6bef753b",
-    "e7d5e6b8a1",
-    "1fe0f26da3",
-    "ce3db748e5",
-    "6ac1b34512",
-    "f8a344dab7",
-    "0e67aec56a"
    ]
   },
   "tema 1113": {
@@ -71656,6 +72133,29 @@
     "c0e377bb52",
     "3a74019bb9",
     "c790ef518e"
+   ]
+  },
+  "mp 1159": {
+   "chave": "mp 1159",
+   "rotulo": "MP 1.159/2023",
+   "sigla": "MP",
+   "tipo": "Medida Provisória",
+   "nome": "Medida Provisória nº 1.159/2023",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/mpv/mpv1159.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "6642f9580e",
+    "fc290ebb86",
+    "ce3db748e5",
+    "0b4738b669",
+    "f8a344dab7",
+    "d22b58a0b1",
+    "7688d133b8",
+    "f4e4300fb9",
+    "4b32481352"
    ]
   },
   "tema 1309": {
@@ -71876,28 +72376,6 @@
     "29343cc1cd",
     "1dbaf302d7",
     "a59337288d"
-   ]
-  },
-  "mp 1159": {
-   "chave": "mp 1159",
-   "rotulo": "MP 1.159/2023",
-   "sigla": "MP",
-   "tipo": "Medida Provisória",
-   "nome": "Medida Provisória nº 1.159/2023",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/mpv/mpv1159.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "6642f9580e",
-    "ce3db748e5",
-    "0b4738b669",
-    "f8a344dab7",
-    "d22b58a0b1",
-    "7688d133b8",
-    "f4e4300fb9",
-    "4b32481352"
    ]
   },
   "lei 15079": {
@@ -72533,6 +73011,25 @@
     "a148195413"
    ]
   },
+  "lei 10637": {
+   "chave": "lei 10637",
+   "rotulo": "Lei 10.637/2002",
+   "sigla": "Lei",
+   "tipo": "Lei",
+   "nome": "Lei nº 10.637/2002",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/leis/l10637.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "88f5cf3cb8",
+    "e45943897f",
+    "0a15ebed1b",
+    "b189d5f9b5",
+    "97df3d1ad4"
+   ]
+  },
   "lei 9873": {
    "chave": "lei 9873",
    "rotulo": "Lei 9.873/2099",
@@ -72840,24 +73337,6 @@
     "2120207403",
     "fcda57f929",
     "93a6afaad6"
-   ]
-  },
-  "lei 10637": {
-   "chave": "lei 10637",
-   "rotulo": "Lei 10.637/2002",
-   "sigla": "Lei",
-   "tipo": "Lei",
-   "nome": "Lei nº 10.637/2002",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/leis/l10637.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "88f5cf3cb8",
-    "e45943897f",
-    "0a15ebed1b",
-    "97df3d1ad4"
    ]
   },
   "tema 677": {
@@ -75339,6 +75818,38 @@
     "194e05b699"
    ]
   },
+  "plp 1087": {
+   "chave": "plp 1087",
+   "rotulo": "PLP 1.087/2025",
+   "sigla": "PLP",
+   "tipo": "Projeto de Lei Complementar",
+   "nome": "Projeto de Lei Complementar nº 1.087/2025",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PLP+1087%2F2025",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "direto",
+   "pautas": [
+    "415d930409",
+    "2b4457b409"
+   ]
+  },
+  "tema 1220": {
+   "chave": "tema 1220",
+   "rotulo": "Tema 1.220",
+   "sigla": "Tema",
+   "tipo": "Tema de repercussão geral (STF)",
+   "nome": "Tema 1.220 da Repercussão Geral do STF",
+   "data": "",
+   "ementa": "",
+   "link": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
+   "fonte_link": "STF",
+   "tipo_link": "busca",
+   "pautas": [
+    "5387bf5368",
+    "9eb5c8be70"
+   ]
+  },
   "decreto 12340": {
    "chave": "decreto 12340",
    "rotulo": "Decreto 12.340",
@@ -75771,6 +76282,22 @@
     "e67f9190a1"
    ]
   },
+  "lei 14063": {
+   "chave": "lei 14063",
+   "rotulo": "Lei 14.063/2020",
+   "sigla": "Lei",
+   "tipo": "Lei",
+   "nome": "Lei nº 14.063/2020",
+   "data": "23 de setembro de 2020",
+   "ementa": "Dispõe sobre o uso de assinaturas eletrônicas em",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l14063.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "5ccd9851e9",
+    "505bb0fbba"
+   ]
+  },
   "lei 14651": {
    "chave": "lei 14651",
    "rotulo": "Lei 14.651",
@@ -76073,6 +76600,22 @@
    "pautas": [
     "4215c1a2cb",
     "d425035718"
+   ]
+  },
+  "mp 1163": {
+   "chave": "mp 1163",
+   "rotulo": "MP 1.163/2023",
+   "sigla": "MP",
+   "tipo": "Medida Provisória",
+   "nome": "Medida Provisória nº 1.163/2023",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/mpv/mpv1163.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "1880cf8637",
+    "de20be9f91"
    ]
   },
   "mp 1147": {
@@ -79717,21 +80260,6 @@
     "e4e43008c1"
    ]
   },
-  "plp 1087": {
-   "chave": "plp 1087",
-   "rotulo": "PLP 1.087/2025",
-   "sigla": "PLP",
-   "tipo": "Projeto de Lei Complementar",
-   "nome": "Projeto de Lei Complementar nº 1.087/2025",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PLP+1087%2F2025",
-   "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
-   "pautas": [
-    "415d930409"
-   ]
-  },
   "lei 11053": {
    "chave": "lei 11053",
    "rotulo": "Lei 11.053",
@@ -79760,6 +80288,36 @@
    "tipo_link": "busca",
    "pautas": [
     "fecbc8c18a"
+   ]
+  },
+  "aresp 2607634": {
+   "chave": "aresp 2607634",
+   "rotulo": "AREsp 2.607.634",
+   "sigla": "AREsp",
+   "tipo": "Agravo em Recurso Especial",
+   "nome": "Agravo em Recurso Especial nº 2.607.634",
+   "data": "",
+   "ementa": "",
+   "link": "https://consulta-processo.web.stj.jus.br/",
+   "fonte_link": "STJ",
+   "tipo_link": "busca",
+   "pautas": [
+    "6b7aef86de"
+   ]
+  },
+  "re 1326559": {
+   "chave": "re 1326559",
+   "rotulo": "RE 1.326.559",
+   "sigla": "RE",
+   "tipo": "Recurso Extraordinário",
+   "nome": "Recurso Extraordinário nº 1.326.559",
+   "data": "",
+   "ementa": "",
+   "link": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=RE&numeroProcesso=1326559",
+   "fonte_link": "STF",
+   "tipo_link": "direto",
+   "pautas": [
+    "5387bf5368"
    ]
   },
   "decreto 9580": {
@@ -80210,21 +80768,6 @@
    "tipo_link": "busca",
    "pautas": [
     "7896e0ce3e"
-   ]
-  },
-  "tema 1220": {
-   "chave": "tema 1220",
-   "rotulo": "Tema 1.220",
-   "sigla": "Tema",
-   "tipo": "Tema de repercussão geral (STF)",
-   "nome": "Tema 1.220 da Repercussão Geral do STF",
-   "data": "",
-   "ementa": "",
-   "link": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
-   "fonte_link": "STF",
-   "tipo_link": "busca",
-   "pautas": [
-    "9eb5c8be70"
    ]
   },
   "adi 5": {
@@ -81790,21 +82333,6 @@
     "f11c86c5c4"
    ]
   },
-  "lei 14063": {
-   "chave": "lei 14063",
-   "rotulo": "Lei 14.063/2020",
-   "sigla": "Lei",
-   "tipo": "Lei",
-   "nome": "Lei nº 14.063/2020",
-   "data": "23 de setembro de 2020",
-   "ementa": "Dispõe sobre o uso de assinaturas eletrônicas em",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l14063.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "5ccd9851e9"
-   ]
-  },
   "lei 87": {
    "chave": "lei 87",
    "rotulo": "Lei 87/1996",
@@ -82858,6 +83386,24 @@
     "3457476634"
    ]
   },
+  "tema 520": {
+   "chave": "tema 520",
+   "rotulo": "Tema 520",
+   "sigla": "Tema",
+   "tipo": "Tema",
+   "nome": "Tema 520",
+   "data": "",
+   "ementa": "",
+   "link": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=520&cod_tema_final=520",
+   "fonte_link": "STJ",
+   "tipo_link": "direto",
+   "pautas": [
+    "01cc794e32"
+   ],
+   "link2": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
+   "fonte_link2": "STF",
+   "tipo_link2": "busca"
+  },
   "lei 9003": {
    "chave": "lei 9003",
    "rotulo": "Lei 9.003",
@@ -83246,21 +83792,6 @@
    "tipo_link": "direto",
    "pautas": [
     "14c0837c3c"
-   ]
-  },
-  "mp 1163": {
-   "chave": "mp 1163",
-   "rotulo": "MP 1.163/2023",
-   "sigla": "MP",
-   "tipo": "Medida Provisória",
-   "nome": "Medida Provisória nº 1.163/2023",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/mpv/mpv1163.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "de20be9f91"
    ]
   },
   "lei 14253": {
