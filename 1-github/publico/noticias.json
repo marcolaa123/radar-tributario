@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-19T19:05:56.054210+00:00",
+ "gerado_em": "2026-12-19T21:04:22.201497+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,193 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "a6a9282aa3",
+   "tipo": "video",
+   "titulo": "O Imposto Seletivo na Reforma Tributária: incidência e fato gerador (parte 3)",
+   "resumo": "Dentre as mudanças tributárias promovidas pela Emenda Constitucional n.º 132/2023, regulamentada pela Lei Complementar n.º 214/2025 e complementada pela Medida Provisória n.º 1.399/2026, está o Imposto Seletivo, que se configura como um novo tributo na realidade brasileira. Link do artigo: https://agorafiscal.com.br/o-imposto-seletivo-parte-3/ Diagnóstico preliminar da Reforma Tributária para a sua empresa: https://agorafiscal.com.br/diagnostico/?utm_source=youtube&utm_medium=descricao&utm_campaign=diagnostico Biblioteca da Ágora Fiscal: https://chk.eduzz.com/n3sdcix5?utm_source=youtub",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [
+    "EC 132/2023",
+    "LC 214/2025",
+    "LC 227/2026",
+    "MP 1.399/2026"
+   ],
+   "chaves": [
+    "ec 132",
+    "lc 214",
+    "lc 227",
+    "mp 1399"
+   ],
+   "data": "2026-11-30T10:00:17+00:00",
+   "atualizada": "2026-12-19T20:00:26+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "O Imposto Seletivo na Reforma Tributária: incidência e fato gerador (parte 3)",
+     "url": "https://www.youtube.com/watch?v=iC_w6HHAbAc",
+     "data": "2026-11-30T10:00:17+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: só incide sobre o que a Lei Complementar 214/2025 lista",
+     "url": "https://www.youtube.com/shorts/g6wOmla091U",
+     "data": "2026-12-01T20:00:02+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: sobre quais bens e serviços ele incide, segundo a Lei Complementar 214",
+     "url": "https://www.youtube.com/shorts/fK69j4yK-aE",
+     "data": "2026-12-03T20:00:33+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: onde ele não incide (energia, telecomunicações e redução de 60%)",
+     "url": "https://www.youtube.com/shorts/i0x27L6505M",
+     "data": "2026-12-04T20:00:32+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo e os bens com redução de 100%: uma questão em aberto",
+     "url": "https://www.youtube.com/shorts/2RDMYuwYUhM",
+     "data": "2026-12-05T20:00:04+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo e a exportação: venda à comercial exportadora e o limite de 1% na extração",
+     "url": "https://www.youtube.com/shorts/xderIG_gkIA",
+     "data": "2026-12-06T20:00:31+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "O Imposto Seletivo na Reforma Tributária: base de cálculo e alíquotas (parte 4)",
+     "url": "https://www.youtube.com/watch?v=fwTKPtg50h0",
+     "data": "2026-12-07T10:00:25+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: qual é a base de cálculo, segundo a Lei Complementar 214",
+     "url": "https://www.youtube.com/shorts/hg0aZBuuDOY",
+     "data": "2026-12-08T20:00:38+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: o que não entra na base de cálculo (CBS, IBS, descontos, ICMS e ISS)",
+     "url": "https://www.youtube.com/shorts/YQpszEydlqA",
+     "data": "2026-12-10T20:00:32+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: as alíquotas por produto e pela NCM, na Medida Provisória 1.399/2026",
+     "url": "https://www.youtube.com/shorts/GS2DXEZFqBw",
+     "data": "2026-12-11T20:00:12+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: alíquotas de zero a 66,7%, dos refrigerantes aos cigarros",
+     "url": "https://www.youtube.com/shorts/wOT_ksecjEs",
+     "data": "2026-12-12T20:00:08+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: a base de cálculo na LC 214/2025 e as alíquotas na MP 1.399/2026",
+     "url": "https://www.youtube.com/shorts/QyQQ5ztZzpk",
+     "data": "2026-12-13T20:00:13+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "O Imposto Seletivo na Reforma Tributária: contribuintes, responsáveis e apuração (parte 5)",
+     "url": "https://www.youtube.com/watch?v=RmPIQ8zs6FY",
+     "data": "2026-12-14T10:00:39+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: quando o fabricante é contribuinte, segundo a Lei Complementar 214",
+     "url": "https://www.youtube.com/shorts/z1UsWN-Aotc",
+     "data": "2026-12-15T20:00:07+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: transportador e possuidor sem documento fiscal respondem pelo imposto",
+     "url": "https://www.youtube.com/shorts/K7Kn1Viqhxc",
+     "data": "2026-12-18T20:00:16+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: o produto que saiu imune para exportação e ficou no país",
+     "url": "https://www.youtube.com/shorts/ef6dEhogxtM",
+     "data": "2026-12-19T20:00:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "00fbc17d45",
+   "tipo": "video",
+   "titulo": "ACORDÃO PARA ADIAR A REFORMA.",
+   "resumo": "“NOTA CONJUNTA À IMPRENSA O Ministério da Fazenda, em conjunto com a Advocacia Geral da União e o Comitê Gestor do IBS, informam que acolheram pedido das Confederações Nacionais representativas de todos os setores econômicos brasileiros para proporem ao Supremo Tribunal Federal um Acordo Judicial nos processos que questionam o início da Reforma Tributária em 1º de janeiro de 2027. Caso o Acordo seja acolhido pelo Supremo Tribunal Federal, o período de testes da Reforma será prorrogado até 1º de março de 2027, data em que começará plenamente a cobrança da CBS, do IBS e do Imposto Seletivo.",
+   "editoria": "STF",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-19T19:18:33+00:00",
+   "atualizada": "2026-12-19T19:18:33+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Flávia Holanda Gaeta",
+     "categoria": "video",
+     "titulo": "ACORDÃO PARA ADIAR A REFORMA.",
+     "url": "https://www.youtube.com/shorts/GRfO60jgeB4",
+     "data": "2026-12-19T19:18:33+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9a862a546b",
+   "tipo": "noticia",
+   "titulo": "BC altera restrição para emissão de duplicatas em sistemas previamente autorizados",
+   "resumo": "Regulador também atualizou regras de ativos virtuais e arranjos de pagamento",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-19T19:12:57+00:00",
+   "atualizada": "2026-12-19T19:12:57+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2024/07/fachada-banco-central-do-brasil-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "BC altera restrição para emissão de duplicatas em sistemas previamente autorizados",
+     "url": "https://www.jota.info/tributos-e-empresas/mercado/bc-altera-restricao-para-emissao-de-duplicatas-em-sistemas-previamente-autorizados",
+     "data": "2026-12-19T19:12:57+00:00"
+    }
+   ]
+  },
   {
    "id": "a9eb7a61b4",
    "tipo": "noticia",
@@ -61,7 +248,7 @@
      "data": "2026-12-19T18:14:16+00:00"
     }
    ],
-   "resumo_ia": "A Receita Federal e o Comitê Gestor do Imposto sobre Bens e Serviços (IBS) instituíram um regime transitório para a Contribuição sobre Bens e Serviços (CBS) e o IBS em 2027. Na prática, os contribuintes terão mais tempo para quitar o saldo definitivo referente ao período de janeiro a outubro, precisando recolher apenas um valor estimado no mês seguinte ao de cada apuração. Não há divergências entre as fontes divulgadas."
+   "resumo_ia": "A Receita Federal e o Comitê Gestor instituíram um regime transitório que amplia o prazo de pagamento da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS) de janeiro a outubro de 2027. Na prática, as empresas ganham mais tempo para quitar o saldo definitivo desses tributos, recolhendo apenas um valor estimado no mês seguinte ao de cada apuração. Não há divergência entre as fontes."
   },
   {
    "id": "961fd63327",
@@ -285,137 +472,6 @@
     }
    ],
    "resumo_ia": "A Receita Federal disponibilizou uma página para orientar pessoas físicas sobre o Cadastro Nacional da Pessoa Jurídica (CNPJ) técnico. Na prática, o espaço ajuda o cidadão a identificar se está sujeito à obrigatoriedade por meio de um guia interativo e de uma seção de perguntas e respostas."
-  },
-  {
-   "id": "a6a9282aa3",
-   "tipo": "video",
-   "titulo": "O Imposto Seletivo na Reforma Tributária: incidência e fato gerador (parte 3)",
-   "resumo": "Dentre as mudanças tributárias promovidas pela Emenda Constitucional n.º 132/2023, regulamentada pela Lei Complementar n.º 214/2025 e complementada pela Medida Provisória n.º 1.399/2026, está o Imposto Seletivo, que se configura como um novo tributo na realidade brasileira. Link do artigo: https://agorafiscal.com.br/o-imposto-seletivo-parte-3/ Diagnóstico preliminar da Reforma Tributária para a sua empresa: https://agorafiscal.com.br/diagnostico/?utm_source=youtube&utm_medium=descricao&utm_campaign=diagnostico Biblioteca da Ágora Fiscal: https://chk.eduzz.com/n3sdcix5?utm_source=youtub",
-   "editoria": "Normas e Fisco",
-   "reforma": true,
-   "citacoes": [
-    "EC 132/2023",
-    "LC 214/2025",
-    "LC 227/2026",
-    "MP 1.399/2026"
-   ],
-   "chaves": [
-    "ec 132",
-    "lc 214",
-    "lc 227",
-    "mp 1399"
-   ],
-   "data": "2026-11-30T10:00:17+00:00",
-   "atualizada": "2026-12-18T20:00:16+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "O Imposto Seletivo na Reforma Tributária: incidência e fato gerador (parte 3)",
-     "url": "https://www.youtube.com/watch?v=iC_w6HHAbAc",
-     "data": "2026-11-30T10:00:17+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: só incide sobre o que a Lei Complementar 214/2025 lista",
-     "url": "https://www.youtube.com/shorts/g6wOmla091U",
-     "data": "2026-12-01T20:00:02+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: sobre quais bens e serviços ele incide, segundo a Lei Complementar 214",
-     "url": "https://www.youtube.com/shorts/fK69j4yK-aE",
-     "data": "2026-12-03T20:00:33+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: onde ele não incide (energia, telecomunicações e redução de 60%)",
-     "url": "https://www.youtube.com/shorts/i0x27L6505M",
-     "data": "2026-12-04T20:00:32+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo e os bens com redução de 100%: uma questão em aberto",
-     "url": "https://www.youtube.com/shorts/2RDMYuwYUhM",
-     "data": "2026-12-05T20:00:04+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo e a exportação: venda à comercial exportadora e o limite de 1% na extração",
-     "url": "https://www.youtube.com/shorts/xderIG_gkIA",
-     "data": "2026-12-06T20:00:31+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "O Imposto Seletivo na Reforma Tributária: base de cálculo e alíquotas (parte 4)",
-     "url": "https://www.youtube.com/watch?v=fwTKPtg50h0",
-     "data": "2026-12-07T10:00:25+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: qual é a base de cálculo, segundo a Lei Complementar 214",
-     "url": "https://www.youtube.com/shorts/hg0aZBuuDOY",
-     "data": "2026-12-08T20:00:38+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: o que não entra na base de cálculo (CBS, IBS, descontos, ICMS e ISS)",
-     "url": "https://www.youtube.com/shorts/YQpszEydlqA",
-     "data": "2026-12-10T20:00:32+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: as alíquotas por produto e pela NCM, na Medida Provisória 1.399/2026",
-     "url": "https://www.youtube.com/shorts/GS2DXEZFqBw",
-     "data": "2026-12-11T20:00:12+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: alíquotas de zero a 66,7%, dos refrigerantes aos cigarros",
-     "url": "https://www.youtube.com/shorts/wOT_ksecjEs",
-     "data": "2026-12-12T20:00:08+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: a base de cálculo na LC 214/2025 e as alíquotas na MP 1.399/2026",
-     "url": "https://www.youtube.com/shorts/QyQQ5ztZzpk",
-     "data": "2026-12-13T20:00:13+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "O Imposto Seletivo na Reforma Tributária: contribuintes, responsáveis e apuração (parte 5)",
-     "url": "https://www.youtube.com/watch?v=RmPIQ8zs6FY",
-     "data": "2026-12-14T10:00:39+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: quando o fabricante é contribuinte, segundo a Lei Complementar 214",
-     "url": "https://www.youtube.com/shorts/z1UsWN-Aotc",
-     "data": "2026-12-15T20:00:07+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: transportador e possuidor sem documento fiscal respondem pelo imposto",
-     "url": "https://www.youtube.com/shorts/K7Kn1Viqhxc",
-     "data": "2026-12-18T20:00:16+00:00"
-    }
-   ]
   },
   {
    "id": "e8f9ccd4f9",
@@ -14481,33 +14537,9 @@
      "data": "2026-11-19T23:50:09-03:00"
     }
    ]
-  },
-  {
-   "id": "f8aaee7389",
-   "tipo": "noticia",
-   "titulo": "Presumida ou comprovada, interposição fraudulenta não se troca no julgamento",
-   "resumo": "Se capitulou a presumida, pode cair antes mesmo da contraprova, bastando demonstrar que a presunção não chegou a nascer",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-19T20:24:11+00:00",
-   "atualizada": "2026-11-19T20:24:11+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2024/07/17300530326_3b06edb00e_k-300x200-1.jpg",
-    "fonte": "Conjur"
-   },
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Presumida ou comprovada, interposição fraudulenta não se troca no julgamento",
-     "url": "https://conjur.com.br/2026-nov-19/presumida-ou-comprovada-interposicao-fraudulenta-nao-se-troca-no-julgamento/",
-     "data": "2026-11-19T20:24:11+00:00"
-    }
-   ]
-  },
+  }
+ ],
+ "historico": [
   {
    "id": "504c0eb2ec",
    "tipo": "artigo",
@@ -14543,11 +14575,8 @@
      "url": "https://www.jota.info/opiniao-e-analise/artigos/itbi-na-integralizacao-de-capital-diferenca-entre-valores-nao-e-excesso-tributavel",
      "data": "2026-11-19T19:30:37-03:00"
     }
-   ],
-   "resumo_ia": "O Supremo Tribunal Federal (STF) definiu no Tema 796 que a diferença entre o valor declarado de um imóvel e a avaliação da prefeitura na abertura de empresas não é tributável pelo Imposto sobre a Transmissão de Bens Imóveis (ITBI). Na prática, isso significa que a prefeitura não pode cobrar esse imposto sobre a mera divergência de valores, aliviando o custo para quem transfere imóveis para uma empresa."
-  }
- ],
- "historico": [
+   ]
+  },
   {
    "id": "577b413071",
    "tipo": "artigo",
@@ -39739,6 +39768,36 @@
    ]
   },
   {
+   "id": "cd75948e75",
+   "tipo": "artigo",
+   "titulo": "Dividendos, AVJ e o limite da realização tributável",
+   "resumo": "A utilização da AVJ - Avaliação a Valor Justo — prevista nas normas contábeis brasileiras e referenciada na lei 12.973/14 — permite ajustar o valor contábil de ativos ao seu valor de mercado.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "Lei 12.973/2014"
+   ],
+   "chaves": [
+    "lei 12973"
+   ],
+   "data": "2025-05-05T15:02:16-03:00",
+   "atualizada": "2025-05-05T15:02:16-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC429420AT1AP11.jpg?v=20250505145904",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Dividendos, AVJ e o limite da realização tributável",
+     "url": "https://www.migalhas.com.br/depeso/429420/dividendos-avj-e-o-limite-da-realizacao-tributavel",
+     "data": "2025-05-05T15:02:16-03:00"
+    }
+   ]
+  },
+  {
    "id": "c66f52a41a",
    "tipo": "noticia",
    "titulo": "O PL 1.087/2025 e a instituição do Imposto de Renda sobre dividendos",
@@ -39936,6 +39995,36 @@
    ]
   },
   {
+   "id": "539d1b3528",
+   "tipo": "artigo",
+   "titulo": "PL 1.087/25: Alteração na tributação da pessoa física",
+   "resumo": "Por Thais Ribeiro Bernardes Casado. PL 1.087/25 propõe redução do IRPF para baixa renda e cria nova tributação mínima sobre altas rendas e dividendos, incluindo não residentes.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "PL 1.087/2025"
+   ],
+   "chaves": [
+    "pl 1087"
+   ],
+   "data": "2025-04-25T07:15:33-03:00",
+   "atualizada": "2025-04-25T07:15:33-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC428939AT1AP11.jpg?v=20250424143823",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "PL 1.087/25: Alteração na tributação da pessoa física",
+     "url": "https://www.migalhas.com.br/depeso/428939/pl-1-087-25-alteracao-na-tributacao-da-pessoa-fisica",
+     "data": "2025-04-25T07:15:33-03:00"
+    }
+   ]
+  },
+  {
    "id": "2c6bf8da82",
    "tipo": "noticia",
    "titulo": "Análise do Tema 796/STF e da interpretação extensiva aplicada pelos tribunais",
@@ -39959,6 +40048,36 @@
      "titulo": "Análise do Tema 796/STF e da interpretação extensiva aplicada pelos tribunais",
      "url": "https://conjur.com.br/2025-abr-24/analise-do-tema-796-stf-e-da-interpretacao-extensiva-aplicada-pelos-tribunais/",
      "data": "2025-04-24T16:19:57+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1fd7c311be",
+   "tipo": "artigo",
+   "titulo": "A exclusão do IRPJ e da CSLL da base do PIS e da Cofins",
+   "resumo": "Com base em uma premissa histórica, a sistemática de “incidência em cascata” na apuração de tributos no regime do lucro presumido sempre foi alvo de críticas pelos contribuintes, acadêmicos e juristas nacionais.",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "Tema 69"
+   ],
+   "chaves": [
+    "tema 69"
+   ],
+   "data": "2025-04-24T07:55:08-03:00",
+   "atualizada": "2025-04-24T07:55:08-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC428911AT1AP11.jpg?v=20250423142706",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "A exclusão do IRPJ e da CSLL da base do PIS e da Cofins",
+     "url": "https://www.migalhas.com.br/depeso/428911/a-exclusao-do-irpj-e-da-csll-da-base-do-pis-e-da-cofins",
+     "data": "2025-04-24T07:55:08-03:00"
     }
    ]
   },
@@ -39988,6 +40107,36 @@
      "titulo": "(In)constitucionalidade do §4° do art. 4° da Lei 13.988/20: limites à transação tributária",
      "url": "https://conjur.com.br/2025-abr-23/a-inconstitucionalidade-do-%c2%a74-do-artigo-4-da-lei-no-13-988-2020-limites-formais-e-materiais-a-transacao-tributaria/",
      "data": "2025-04-23T22:39:44+00:00"
+    }
+   ]
+  },
+  {
+   "id": "53fcd8b1fc",
+   "tipo": "artigo",
+   "titulo": "Tributação dos ganhos no exterior",
+   "resumo": "Por Kiyoshi Harada. A lei 14.754/23 reinstitui a tributação de renda no exterior, gerando críticas por violar o princípio da territorialidade e arriscar bitributação.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "Lei 14.754/2023"
+   ],
+   "chaves": [
+    "lei 14754"
+   ],
+   "data": "2025-04-23T07:18:54-03:00",
+   "atualizada": "2025-04-23T07:18:54-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC428797AT1AP11.jpg?v=20250422151552",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Tributação dos ganhos no exterior",
+     "url": "https://www.migalhas.com.br/depeso/428797/tributacao-dos-ganhos-no-exterior",
+     "data": "2025-04-23T07:18:54-03:00"
     }
    ]
   },
@@ -40241,6 +40390,36 @@
      "titulo": "Cinco anos da transação tributária: marco na regularização tributária e na resolução de conflitos",
      "url": "https://conjur.com.br/2025-abr-16/cinco-anos-da-transacao-tributaria/",
      "data": "2025-04-16T16:24:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ae9b7d02be",
+   "tipo": "artigo",
+   "titulo": "A nova tributação sobre rendimentos superiores a R$ 50 mil",
+   "resumo": "Por Vitor Hugo Lopes. O governo Federal apresentou a PL 1087/25 com o objetivo de promover a ampliação da alíquota de imposto de renda para aqueles que recebem R$ 50 mil por mês.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "PL 1.087/2025"
+   ],
+   "chaves": [
+    "pl 1087"
+   ],
+   "data": "2025-04-16T14:02:03-03:00",
+   "atualizada": "2025-04-16T14:02:03-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC428452AT1AP11.jpg?v=20250416133658",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "A nova tributação sobre rendimentos superiores a R$ 50 mil",
+     "url": "https://www.migalhas.com.br/depeso/428452/a-nova-tributacao-sobre-rendimentos-superiores-a-r-50-mil",
+     "data": "2025-04-16T14:02:03-03:00"
     }
    ]
   },
@@ -54512,6 +54691,36 @@
    ]
   },
   {
+   "id": "63309774de",
+   "tipo": "noticia",
+   "titulo": "Receita Federal regulamenta Lei n° 14.754/2023, que alterou as regras de tributação dos fundos fechados no Brasil",
+   "resumo": "Medida está publicada em edição extra do Diário Oficial da União",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [
+    "Lei 14.754/2023"
+   ],
+   "chaves": [
+    "lei 14754"
+   ],
+   "data": "2023-12-15T21:48:24-03:00",
+   "atualizada": "2023-12-15T21:48:24-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2023/dezembro/receita-federal-regulamenta-lei-ndeg14-754-2023-que-alterou-as-regras-de-tributacao-dos-fundos-fechados-no-brasil/microsoftteams-image-200.png/@@images/595d6b5b-1e20-4011-b958-04b574ce30e1.png",
+    "fonte": "Receita Federal"
+   },
+   "itens": [
+    {
+     "fonte": "Receita Federal",
+     "categoria": "oficial",
+     "titulo": "Receita Federal regulamenta Lei n° 14.754/2023, que alterou as regras de tributação dos fundos fechados no Brasil",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2023/dezembro/receita-federal-regulamenta-lei-ndeg14-754-2023-que-alterou-as-regras-de-tributacao-dos-fundos-fechados-no-brasil",
+     "data": "2023-12-15T21:48:24-03:00"
+    }
+   ]
+  },
+  {
    "id": "ef0fdf64e7",
    "tipo": "noticia",
    "titulo": "Os desdobramentos tributários no país neste ano",
@@ -56946,29 +57155,71 @@
    ]
   },
   {
-   "id": "f305b4cefa",
+   "id": "23454f6a4f",
    "tipo": "noticia",
-   "titulo": "STJ: ministros consideram regular a IN 243/02, sobre preços de transferência",
-   "resumo": "Esta foi a primeira vez que a 2ª turma analisou o tema, que tem precedente favorável ao contribuinte na 1ª Turma",
+   "titulo": "STJ valida cálculo da Receita Federal de preços de transferência",
+   "resumo": "Para colegiado, a instrução normativa 243/22, da secretaria da Receita Federal, consubstanciou a correta interpretação do artigo 18 da lei 9.430/96.",
    "editoria": "STJ",
    "reforma": false,
    "citacoes": [
-    "IN 243/2002"
+    "IN 243/2002",
+    "Lei 9.430/2096"
    ],
    "chaves": [
-    "in 243"
+    "in 243",
+    "lei 9430"
    ],
-   "data": "2023-10-03T10:20:50-03:00",
+   "data": "2023-10-02T18:32:37-03:00",
    "atualizada": "2023-10-03T10:20:50-03:00",
-   "n_fontes": 1,
-   "imagem": null,
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2023__SL__10__SL__02__SL__cropped_re5zsxlg.5uh.jpg._PROC_CP75CCH31622400.jpg?v=20231003071645",
+    "fonte": "Migalhas"
+   },
    "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "STJ valida cálculo da Receita Federal de preços de transferência",
+     "url": "https://www.migalhas.com.br/quentes/394573/stj-valida-calculo-da-receita-federal-de-precos-de-transferencia",
+     "data": "2023-10-02T18:32:37-03:00"
+    },
     {
      "fonte": "JOTA",
      "categoria": "imprensa",
      "titulo": "STJ: ministros consideram regular a IN 243/02, sobre preços de transferência",
      "url": "https://www.jota.info/tributos/stj-ministros-consideram-regular-a-in-243-02-sobre-precos-de-transferencia",
      "data": "2023-10-03T10:20:50-03:00"
+    }
+   ]
+  },
+  {
+   "id": "113fb6aff0",
+   "tipo": "noticia",
+   "titulo": "STF valida voto de qualidade do Carf em caso de R$ 1,86 bilhão",
+   "resumo": "O processo é anterior à lei 14.689/23, sancionada em setembro.",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "Lei 14.689/2023"
+   ],
+   "chaves": [
+    "lei 14689"
+   ],
+   "data": "2023-10-03T08:34:45-03:00",
+   "atualizada": "2023-10-03T08:34:45-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2023__SL__10__SL__03__SL__cropped_3unt054g.e2v.jpg._PROC_CP75CCH31622400.jpg?v=20231003091552",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "STF valida voto de qualidade do Carf em caso de R$ 1,86 bilhão",
+     "url": "https://www.migalhas.com.br/quentes/394588/stf-valida-voto-de-qualidade-do-carf-em-caso-de-r-1-86-bilhao",
+     "data": "2023-10-03T08:34:45-03:00"
     }
    ]
   },
@@ -57406,10 +57657,10 @@
    ]
   },
   {
-   "id": "ec32971aab",
+   "id": "a758c70b43",
    "tipo": "noticia",
-   "titulo": "Sancionada lei que traz retorno do voto de qualidade no Carf",
-   "resumo": "Foi publicada, nesta quinta-feira (21/9), a Lei 14.689/2023, que estabelece o retorno do voto de qualidade no Conselho Administrativo de Recursos Fiscais (Carf). O vice-presidente Geraldo Alckmin (PSB), no exercício da Presidência, sancionou a norma nesta quarta-feira (20/9), com 15 vetos.",
+   "titulo": "Sancionada, com vetos, lei que restabelece voto de qualidade no Carf",
+   "resumo": "A norma foi sancionada pelo presidente em exercício, Geraldo Alckmin.",
    "editoria": "Contencioso administrativo",
    "reforma": false,
    "citacoes": [
@@ -57418,11 +57669,21 @@
    "chaves": [
     "lei 14689"
    ],
-   "data": "2023-09-21T14:44:00+00:00",
+   "data": "2023-09-21T08:00:38-03:00",
    "atualizada": "2023-09-21T17:47:54-03:00",
-   "n_fontes": 2,
-   "imagem": null,
+   "n_fontes": 3,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2023__SL__09__SL__21__SL__cropped_lrl0r1ev.yln.jpg._PROC_CP75CCH31622400.jpg?v=20230921121244",
+    "fonte": "Migalhas"
+   },
    "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Sancionada, com vetos, lei que restabelece voto de qualidade no Carf",
+     "url": "https://www.migalhas.com.br/quentes/393914/sancionada-com-vetos-lei-que-restabelece-voto-de-qualidade-no-carf",
+     "data": "2023-09-21T08:00:38-03:00"
+    },
     {
      "fonte": "Conjur",
      "categoria": "imprensa",
@@ -58914,6 +59175,33 @@
    ]
   },
   {
+   "id": "e2943dd3df",
+   "tipo": "artigo",
+   "titulo": "Reforma tributária brasileira com IVA norueguês e economia de 3º mundo",
+   "resumo": "'Profetizo' que teremos um sistema tributário futuro tão peculiar quanto o atual com a reforma tributária aprovada pela Câmara na PEC 45",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "PEC 45"
+   ],
+   "chaves": [
+    "pec 45"
+   ],
+   "data": "2023-08-08T05:05:10-03:00",
+   "atualizada": "2023-08-08T05:05:10-03:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Reforma tributária brasileira com IVA norueguês e economia de 3º mundo",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/reforma-tributaria-brasileira-com-iva-noruegues-e-economia-de-3o-mundo",
+     "data": "2023-08-08T05:05:10-03:00"
+    }
+   ]
+  },
+  {
    "id": "0e4d5d5e96",
    "tipo": "noticia",
    "titulo": "Opinião: Impacto da reforma tributária na advocacia",
@@ -58944,6 +59232,36 @@
      "titulo": "Crítica construtiva sobre o supérfluo Imposto Seletivo da PEC 45",
      "url": "https://conjur.com.br/2023-ago-07/justica-tributaria-critica-construtiva-superfluo-imposto-seletivo-pec45/",
      "data": "2023-08-07T11:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4d62c1d1fb",
+   "tipo": "artigo",
+   "titulo": "A regulamentação e tributação das ‘bets’",
+   "resumo": "Bets: o que muda na tributação das apostas de quotas fixas com a MP 1182/23, dado que até sua publicação elas não eram tributadas?",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [
+    "MP 1.182/2023"
+   ],
+   "chaves": [
+    "mp 1182"
+   ],
+   "data": "2023-08-07T05:00:56-03:00",
+   "atualizada": "2023-08-07T05:00:56-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2021/05/dan-gold-ny0kbnxhhu-unsplash-scaled.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "A regulamentação e tributação das ‘bets’",
+     "url": "https://www.jota.info/opiniao-e-analise/colunas/coluna-da-abdf/a-regulamentacao-e-tributacao-das-bets",
+     "data": "2023-08-07T05:00:56-03:00"
     }
    ]
   },
@@ -59052,6 +59370,36 @@
      "titulo": "Hugo Uelze: Hely Lopes Meirelles e a reforma tributária",
      "url": "https://conjur.com.br/2023-ago-03/hugo-uelze-hely-lopes-meirelles-reforma-tributaria/",
      "data": "2023-08-03T14:24:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "95142f2449",
+   "tipo": "artigo",
+   "titulo": "O ITCMD e a reforma tributária",
+   "resumo": "Aprovação da PEC 45 (reforma tributária) na Câmara dá margem para mudanças mais significativas na tributação de heranças por meio do ITCMD",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "PEC 45"
+   ],
+   "chaves": [
+    "pec 45"
+   ],
+   "data": "2023-08-02T15:05:49-03:00",
+   "atualizada": "2023-08-02T15:05:49-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2022/07/real-moeda-020120a84t47535211-2.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "O ITCMD e a reforma tributária",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/o-itcmd-e-a-reforma-tributaria",
+     "data": "2023-08-02T15:05:49-03:00"
     }
    ]
   },
@@ -59224,6 +59572,73 @@
    ]
   },
   {
+   "id": "42f6805e47",
+   "tipo": "noticia",
+   "titulo": "Pessoa e Guedes: MP 1.171 e planejamento sucessório",
+   "resumo": "Recentemente foi editada a Medida Provisória nº 1.171/23, instituindo novas regras de tributação sobre a renda no exterior de entidades estrangeiras controladas por pessoas físicas residentes no Brasil.",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [
+    "MP 1.171/2023"
+   ],
+   "chaves": [
+    "mp 1171"
+   ],
+   "data": "2023-07-27T10:07:00+00:00",
+   "atualizada": "2023-07-31T07:51:13-03:00",
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2022/03/calculator-gc74dd82ef-1920.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Pessoa e Guedes: MP 1.171 e planejamento sucessório",
+     "url": "https://conjur.com.br/2023-jul-27/pessoae-guedes-mp-1171-planejamento-sucessorio/",
+     "data": "2023-07-27T10:07:00+00:00"
+    },
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Tributação de controladas no exterior: flexibilização da disponibilidade da renda?",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/tributacao-de-controladas-no-exterior-flexibilizacao-da-disponibilidade-da-renda",
+     "data": "2023-07-31T07:51:13-03:00"
+    }
+   ]
+  },
+  {
+   "id": "9e06b495f7",
+   "tipo": "artigo",
+   "titulo": "As emendas ao PL da Arbitragem Tributária",
+   "resumo": "PL 2486, o PL da Arbitragem Tributária, foi elaborado por comissão de juristas no Senado e recebeu seis emendas",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [
+    "PL 2.486"
+   ],
+   "chaves": [
+    "pl 2486"
+   ],
+   "data": "2023-07-30T05:00:20-03:00",
+   "atualizada": "2023-07-30T05:00:20-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2023/07/53039249841-88c51f7752-k.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "As emendas ao PL da Arbitragem Tributária",
+     "url": "https://www.jota.info/opiniao-e-analise/colunas/pauta-fiscal/as-emendas-ao-pl-da-arbitragem-tributaria",
+     "data": "2023-07-30T05:00:20-03:00"
+    }
+   ]
+  },
+  {
    "id": "040a1d0350",
    "tipo": "noticia",
    "titulo": "Xavier e Maia: Provocações sobre o imposto seletivo da PEC 45",
@@ -59278,29 +59693,32 @@
    ]
   },
   {
-   "id": "42f6805e47",
-   "tipo": "noticia",
-   "titulo": "Pessoa e Guedes: MP 1.171 e planejamento sucessório",
-   "resumo": "Recentemente foi editada a Medida Provisória nº 1.171/23, instituindo novas regras de tributação sobre a renda no exterior de entidades estrangeiras controladas por pessoas físicas residentes no Brasil.",
-   "editoria": "Normas e Fisco",
+   "id": "526acf56b7",
+   "tipo": "artigo",
+   "titulo": "ITBI: equívocos na interpretação fixada no Tema 796 e decisões do STF",
+   "resumo": "STF tem perpetuado os equívocos sobre ITBI ao não fazer o necessário exame das peculiaridades dos casos sob julgamento",
+   "editoria": "STF",
    "reforma": false,
    "citacoes": [
-    "MP 1.171/2023"
+    "Tema 796"
    ],
    "chaves": [
-    "mp 1171"
+    "tema 796"
    ],
-   "data": "2023-07-27T10:07:00+00:00",
-   "atualizada": "2023-07-27T10:07:00+00:00",
+   "data": "2023-07-28T05:00:56-03:00",
+   "atualizada": "2023-07-28T05:00:56-03:00",
    "n_fontes": 1,
-   "imagem": null,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2022/03/base-de-calculo-itbi.jpg",
+    "fonte": "JOTA"
+   },
    "itens": [
     {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Pessoa e Guedes: MP 1.171 e planejamento sucessório",
-     "url": "https://conjur.com.br/2023-jul-27/pessoae-guedes-mp-1171-planejamento-sucessorio/",
-     "data": "2023-07-27T10:07:00+00:00"
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "ITBI: equívocos na interpretação fixada no Tema 796 e decisões do STF",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/itbi-equivocos-na-interpretacao-fixada-no-tema-796-e-as-decisoes-do-stf",
+     "data": "2023-07-28T05:00:56-03:00"
     }
    ]
   },
@@ -59529,6 +59947,36 @@
    ]
   },
   {
+   "id": "3f90a02fdd",
+   "tipo": "artigo",
+   "titulo": "ICMS: 'jabuti' na reforma tributária permite continuidade de fundos",
+   "resumo": "Artigo na PEC 45 (reforma tributária) permite que estados com fundos ligados ao ICMS instituam contribuição com validade até 2043",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "PEC 45"
+   ],
+   "chaves": [
+    "pec 45"
+   ],
+   "data": "2023-07-19T14:00:22-03:00",
+   "atualizada": "2023-07-19T14:00:22-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2023/01/real-moedadinheiro-jfcrz-abr-1701220045-1-3.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "ICMS: 'jabuti' na reforma tributária permite continuidade de fundos",
+     "url": "https://www.jota.info/opiniao-e-analise/colunas/coluna-barbara-mengardo/jabuti-na-pec-45-permite-continuidade-de-fundos-ligados-ao-icms",
+     "data": "2023-07-19T14:00:22-03:00"
+    }
+   ]
+  },
+  {
    "id": "0c34b2a181",
    "tipo": "noticia",
    "titulo": "Opinião: Lei 14.596 e o limite à dedutibilidade dos royalties",
@@ -59669,6 +60117,36 @@
      "titulo": "Reforma, administração tributária e os direitos do contribuinte",
      "url": "https://conjur.com.br/2023-jul-17/publico-privado-reforma-administracao-tributaria-direitos-contribuinte/",
      "data": "2023-07-17T21:58:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9b32204a9d",
+   "tipo": "artigo",
+   "titulo": "PL do Carf: qual contribuinte aceitaria transação sigilosa entre o concorrente e a Receita?",
+   "resumo": "PL do Carf (PL 2384/23) sofreu alterações que comprometem estrutura de garantias públicas e privadas na transação tributária",
+   "editoria": "Contencioso administrativo",
+   "reforma": false,
+   "citacoes": [
+    "PL 2.384/2023"
+   ],
+   "chaves": [
+    "pl 2384"
+   ],
+   "data": "2023-07-17T05:00:43-03:00",
+   "atualizada": "2023-07-17T05:00:43-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2022/04/mcam20022020.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "PL do Carf: qual contribuinte aceitaria transação sigilosa entre o concorrente e a Receita?",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/qual-contribuinte-aceitaria-transacao-sigilosa-entre-o-concorrente-e-a-receita",
+     "data": "2023-07-17T05:00:43-03:00"
     }
    ]
   },
@@ -64343,6 +64821,92 @@
    }
   },
   {
+   "chave": "pec 45",
+   "rotulo": "PEC 45/2019",
+   "pautas": [
+    "b5039957d3",
+    "898792f1f4",
+    "d72e48f424",
+    "7df4a2ae46",
+    "8da44d0d8b",
+    "201d4cda18",
+    "f03bd3f183",
+    "047aa5036c",
+    "a524572e5e",
+    "44e95323ce",
+    "3f90a02fdd",
+    "e42f2f7ed1",
+    "4c9a1815e8",
+    "116a8df338",
+    "040a1d0350",
+    "06ba4415d0",
+    "95142f2449",
+    "0e4d5d5e96",
+    "444b2e22b0",
+    "e2943dd3df",
+    "475edefd49",
+    "3fd97aa6ee",
+    "26e7f373cd",
+    "f05d0f2e8d",
+    "28fde2def5",
+    "6ff460c79a",
+    "1101f15736",
+    "0d3f882246",
+    "f89c074e29",
+    "4ee29eed46",
+    "e2f8a421be",
+    "9616a5c695",
+    "a29af2d318",
+    "74179ee850",
+    "a6dfb3d4dd",
+    "d0ec3c7f37",
+    "430644b514",
+    "0fecc60c70",
+    "f3c896f81b",
+    "6ef30f4d5e",
+    "9d5f1e2de3",
+    "2f748d927a",
+    "09e8c6df76",
+    "081de0bc4f",
+    "965460840e",
+    "5ef381f65d",
+    "850109d9d3",
+    "9c75792109",
+    "931022656d",
+    "759f4efa62",
+    "625bb967eb",
+    "ed061e3c89",
+    "9ae6955bdd",
+    "2d9c2c3b84",
+    "1b0d9cec01",
+    "89f4bf442e",
+    "dff7cce708",
+    "6ccefadf96",
+    "7d6996d1d2",
+    "40f65d4027",
+    "f2b96ef942",
+    "cdbc9a1006",
+    "832e588d91",
+    "a02f59b5da",
+    "6e577d3cb9",
+    "43a07c1a91",
+    "b25c5b4658",
+    "ba516f3754",
+    "3299760d78",
+    "e97424d544",
+    "d0e86fc30c",
+    "bf1f047c4d",
+    "80a9965518"
+   ],
+   "n_artigos": 7,
+   "ficha": {
+    "nome": "Reforma tributária sobre o consumo",
+    "o_que_e": "A Proposta de Emenda à Constituição (PEC) nº 45/2019 reformula o modelo de tributação do consumo no país. Na prática, a proposta prevê a criação da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS), gerando impactos diretos sobre a cobrança de tributos em produtos, serviços e heranças.",
+    "discussao": "O texto-base foi votado e aprovado na Câmara dos Deputados e encaminhado para tramitação no Senado.",
+    "recente": "Em 22 de julho de 2023, foi noticiado que o texto aprovado pelos deputados e enviado aos senadores traz alterações aplicáveis à transmissão de heranças."
+   }
+  },
+  {
    "chave": "plp 68",
    "rotulo": "PLP 68/2024",
    "pautas": [
@@ -64426,89 +64990,6 @@
     "o_que_e": "O Projeto de Lei Complementar (PLP) nº 68/2024 foi apresentado pelo Poder Executivo para regulamentar a Emenda Constitucional (EC) nº 132/2023 da reforma tributária. O texto prevê a instituição do Imposto sobre Bens e Serviços (IBS), da Contribuição sobre Bens e Serviços (CBS) e do Imposto Seletivo (IS). O efeito prático é fixar as regras de cobrança desses tributos sobre o fornecimento de bens e serviços no país.",
     "discussao": "O debate reúne controvérsias sobre a tributação de fundos de investimento, a incidência sobre locações por pessoas físicas e os impactos da alíquota de referência de 26,5%.",
     "recente": "O presidente Lula sancionou com vetos a Lei Complementar (LC) nº 214/2025, originada da proposta, instituindo o IBS e a CBS no ordenamento nacional."
-   }
-  },
-  {
-   "chave": "pec 45",
-   "rotulo": "PEC 45/2019",
-   "pautas": [
-    "b5039957d3",
-    "898792f1f4",
-    "d72e48f424",
-    "7df4a2ae46",
-    "8da44d0d8b",
-    "201d4cda18",
-    "f03bd3f183",
-    "047aa5036c",
-    "a524572e5e",
-    "44e95323ce",
-    "e42f2f7ed1",
-    "4c9a1815e8",
-    "116a8df338",
-    "040a1d0350",
-    "06ba4415d0",
-    "0e4d5d5e96",
-    "444b2e22b0",
-    "475edefd49",
-    "3fd97aa6ee",
-    "26e7f373cd",
-    "f05d0f2e8d",
-    "28fde2def5",
-    "6ff460c79a",
-    "1101f15736",
-    "0d3f882246",
-    "f89c074e29",
-    "4ee29eed46",
-    "e2f8a421be",
-    "9616a5c695",
-    "a29af2d318",
-    "74179ee850",
-    "a6dfb3d4dd",
-    "d0ec3c7f37",
-    "430644b514",
-    "0fecc60c70",
-    "f3c896f81b",
-    "6ef30f4d5e",
-    "9d5f1e2de3",
-    "2f748d927a",
-    "09e8c6df76",
-    "081de0bc4f",
-    "965460840e",
-    "5ef381f65d",
-    "850109d9d3",
-    "9c75792109",
-    "931022656d",
-    "759f4efa62",
-    "625bb967eb",
-    "ed061e3c89",
-    "9ae6955bdd",
-    "2d9c2c3b84",
-    "1b0d9cec01",
-    "89f4bf442e",
-    "dff7cce708",
-    "6ccefadf96",
-    "7d6996d1d2",
-    "40f65d4027",
-    "f2b96ef942",
-    "cdbc9a1006",
-    "832e588d91",
-    "a02f59b5da",
-    "6e577d3cb9",
-    "43a07c1a91",
-    "b25c5b4658",
-    "ba516f3754",
-    "3299760d78",
-    "e97424d544",
-    "d0e86fc30c",
-    "bf1f047c4d",
-    "80a9965518"
-   ],
-   "n_artigos": 7,
-   "ficha": {
-    "nome": "Reforma tributária sobre o consumo",
-    "o_que_e": "A Proposta de Emenda à Constituição (PEC) nº 45/2019 reformula o modelo de tributação do consumo no país. Na prática, a proposta prevê a criação da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS), gerando impactos diretos sobre a cobrança de tributos em produtos, serviços e heranças.",
-    "discussao": "O texto-base foi votado e aprovado na Câmara dos Deputados e encaminhado para tramitação no Senado.",
-    "recente": "Em 22 de julho de 2023, foi noticiado que o texto aprovado pelos deputados e enviado aos senadores traz alterações aplicáveis à transmissão de heranças."
    }
   },
   {
@@ -64804,12 +65285,13 @@
    "chave": "lei 14689",
    "rotulo": "Lei 14.689/2023",
    "pautas": [
-    "ec32971aab",
+    "a758c70b43",
     "58ec89614d",
     "772ae24b86",
     "39e626d350",
     "a5c393f7d4",
     "b8070e4bdf",
+    "113fb6aff0",
     "bf9718ad90",
     "c650bee694",
     "50639a9d6c",
@@ -64889,53 +65371,15 @@
    }
   },
   {
-   "chave": "tema 69",
-   "rotulo": "Tema 69",
-   "pautas": [
-    "59c517bb6e",
-    "3a74019bb9",
-    "4fcfb92085",
-    "6ac1b34512",
-    "6642f9580e",
-    "fcfe28c119",
-    "9c4e3b4000",
-    "1dc372999d",
-    "990551f66c",
-    "abcf2dae5a",
-    "0a3de4ebf2",
-    "56c1022c8e",
-    "c2dad727ce",
-    "5c45844634",
-    "97a923eecf",
-    "33efe1979f",
-    "4087a32c3c",
-    "f863281aec",
-    "75eb79754c",
-    "8c06a4c8db",
-    "80977e8685",
-    "dbe6db2c12",
-    "2f65538ace",
-    "ff961bf7c1",
-    "490b3b932a",
-    "0fe4d2c4b5",
-    "fab79ae0fc"
-   ],
-   "n_artigos": 0,
-   "ficha": {
-    "nome": "Exclusão do ICMS de tributos federais",
-    "o_que_e": "O Supremo Tribunal Federal (STF) decidiu que o Imposto sobre Circulação de Mercadorias e Serviços (ICMS) não integra a base de cálculo do Programa de Integração Social (PIS) e da Contribuição para o Financiamento da Seguridade Social (COFINS). Na prática, a regra reduz a tributação cobrada sobre as empresas e permite a recuperação de valores pagos indevidamente no passado.",
-    "discussao": "A União e os contribuintes disputam a validade de ações rescisórias e a extensão do entendimento para outros impostos, como o Imposto Sobre Serviços (ISS), além da obrigatoriedade do repasse de créditos entre empresas.",
-    "recente": "A Fazenda pede a suspensão nacional dos processos relativos à exclusão do ISS da base do PIS e da COFINS. O Conselho Administrativo de Recursos Fiscais (CARF) admite os créditos decorrentes da decisão do STF, mas nega pedidos de compensação que não foram homologados."
-   }
-  },
-  {
    "chave": "pl 1087",
    "rotulo": "PL 1.087/2025",
    "pautas": [
     "78a926d8b5",
     "78c4292a9e",
     "50060b9bc0",
+    "ae9b7d02be",
     "f160a24203",
+    "539d1b3528",
     "c66f52a41a",
     "13db5d6f1c",
     "1316d9dba2",
@@ -64966,6 +65410,47 @@
     "o_que_e": "O Projeto de Lei (PL) nº 1.087/2025 estabelece isenção do Imposto de Renda de Pessoas Físicas (IRPF) para rendimentos de até cinco mil reais mensais. A proposta também institui a cobrança de tributos sobre a distribuição de lucros e dividendos. Na prática, trabalhadores com salários menores deixam de pagar o imposto, enquanto empresas e investidores passam a ser tributados sobre os rendimentos de capital.",
     "discussao": "Empresas, investidores e profissionais do direito debatem as regras de transição para estoques de lucros e a taxação de dividendos. A controvérsia inclui também os impactos sobre os juros sobre capital próprio (JCP) e a criação de tributação sobre o setor de apostas.",
     "recente": "O projeto foi sancionado como Lei nº 15.270/2025, após aprovação pelo Senado, instituindo a tributação mínima para pessoas físicas com altas rendas. Diante do novo cenário legal, famílias empresárias e companhias revisam suas estruturas societárias e a gestão de gastos para se adequarem às regras."
+   }
+  },
+  {
+   "chave": "tema 69",
+   "rotulo": "Tema 69",
+   "pautas": [
+    "59c517bb6e",
+    "3a74019bb9",
+    "4fcfb92085",
+    "6ac1b34512",
+    "6642f9580e",
+    "fcfe28c119",
+    "9c4e3b4000",
+    "1dc372999d",
+    "990551f66c",
+    "abcf2dae5a",
+    "0a3de4ebf2",
+    "56c1022c8e",
+    "c2dad727ce",
+    "5c45844634",
+    "97a923eecf",
+    "33efe1979f",
+    "4087a32c3c",
+    "f863281aec",
+    "75eb79754c",
+    "8c06a4c8db",
+    "80977e8685",
+    "1fd7c311be",
+    "dbe6db2c12",
+    "2f65538ace",
+    "ff961bf7c1",
+    "490b3b932a",
+    "0fe4d2c4b5",
+    "fab79ae0fc"
+   ],
+   "n_artigos": 0,
+   "ficha": {
+    "nome": "Exclusão do ICMS de tributos federais",
+    "o_que_e": "O Supremo Tribunal Federal (STF) decidiu que o Imposto sobre Circulação de Mercadorias e Serviços (ICMS) não integra a base de cálculo do Programa de Integração Social (PIS) e da Contribuição para o Financiamento da Seguridade Social (COFINS). Na prática, a regra reduz a tributação cobrada sobre as empresas e permite a recuperação de valores pagos indevidamente no passado.",
+    "discussao": "A União e os contribuintes disputam a validade de ações rescisórias e a extensão do entendimento para outros impostos, como o Imposto Sobre Serviços (ISS), além da obrigatoriedade do repasse de créditos entre empresas.",
+    "recente": "A Fazenda pede a suspensão nacional dos processos relativos à exclusão do ISS da base do PIS e da COFINS. O Conselho Administrativo de Recursos Fiscais (CARF) admite os créditos decorrentes da decisão do STF, mas nega pedidos de compensação que não foram homologados."
    }
   },
   {
@@ -65073,6 +65558,7 @@
     "89136cfb5b",
     "8a960d404a",
     "7d27d662c1",
+    "cd75948e75",
     "fb1a128761",
     "5910d5c7e1",
     "12f493a07c",
@@ -65081,6 +65567,58 @@
     "14dc541709"
    ],
    "n_artigos": 29
+  },
+  {
+   "chave": "lei 14754",
+   "rotulo": "Lei 14.754/2023",
+   "pautas": [
+    "63309774de",
+    "3efc8c7fc4",
+    "60dea4870d",
+    "e171aed043",
+    "6cc6d97297",
+    "73053725b9",
+    "610bfe5795",
+    "7d945ae5b6",
+    "bc067b8012",
+    "b3bc49be88",
+    "2a5d8e806f",
+    "534e0b7ffa",
+    "38b4c699db",
+    "e6e332fee1",
+    "53fcd8b1fc",
+    "507136d64c",
+    "ac3bf56650",
+    "b56036e2d1",
+    "e5a437b303",
+    "d07759e9b0"
+   ],
+   "n_artigos": 3
+  },
+  {
+   "chave": "lei 9430",
+   "rotulo": "Lei 9.430/2096",
+   "pautas": [
+    "ddda82c811",
+    "433e05cc71",
+    "6895804a2c",
+    "2069faedce",
+    "4215c1a2cb",
+    "23454f6a4f",
+    "60b3fa15bc",
+    "28b06cb812",
+    "4343ac3e46",
+    "9f4ce437d7",
+    "ceacdeb931",
+    "7b15d5312a",
+    "f44982eba2",
+    "b0f5f6bd8c",
+    "0e6bb5116d",
+    "807741b643",
+    "015088c129",
+    "3751b7de54"
+   ],
+   "n_artigos": 14
   },
   {
    "chave": "lei 6830",
@@ -65112,55 +65650,6 @@
     "discussao": "Contribuintes e o Fisco debatem regras sobre a aceitação de seguros e fianças como garantia da dívida, a aplicação da prescrição e o alcance de bens de terceiros. Essas controvérsias são discutidas perante a Justiça em execuções fiscais e recursos judiciais.",
     "recente": "O Superior Tribunal de Justiça"
    }
-  },
-  {
-   "chave": "lei 14754",
-   "rotulo": "Lei 14.754/2023",
-   "pautas": [
-    "3efc8c7fc4",
-    "60dea4870d",
-    "e171aed043",
-    "6cc6d97297",
-    "73053725b9",
-    "610bfe5795",
-    "7d945ae5b6",
-    "bc067b8012",
-    "b3bc49be88",
-    "2a5d8e806f",
-    "534e0b7ffa",
-    "38b4c699db",
-    "e6e332fee1",
-    "507136d64c",
-    "ac3bf56650",
-    "b56036e2d1",
-    "e5a437b303",
-    "d07759e9b0"
-   ],
-   "n_artigos": 3
-  },
-  {
-   "chave": "lei 9430",
-   "rotulo": "Lei 9.430/2096",
-   "pautas": [
-    "ddda82c811",
-    "433e05cc71",
-    "6895804a2c",
-    "2069faedce",
-    "4215c1a2cb",
-    "60b3fa15bc",
-    "28b06cb812",
-    "4343ac3e46",
-    "9f4ce437d7",
-    "ceacdeb931",
-    "7b15d5312a",
-    "f44982eba2",
-    "b0f5f6bd8c",
-    "0e6bb5116d",
-    "807741b643",
-    "015088c129",
-    "3751b7de54"
-   ],
-   "n_artigos": 14
   },
   {
    "chave": "mp 1160",
@@ -65405,6 +65894,7 @@
     "e0835a01d4",
     "ca55cf2313",
     "e6c86f6e5d",
+    "526acf56b7",
     "a43dfaeaf2",
     "1bdd6b6aae",
     "8b4bf9d6d1",
@@ -65569,6 +66059,23 @@
    }
   },
   {
+   "chave": "pl 2384",
+   "rotulo": "PL 2.384/2023",
+   "pautas": [
+    "9b32204a9d",
+    "8eb6692dc4",
+    "2558587893",
+    "ea906be220",
+    "84a8587b8a",
+    "ec6e014798",
+    "41c9426f43",
+    "4003923080",
+    "c650bee694",
+    "10462d47d0"
+   ],
+   "n_artigos": 0
+  },
+  {
    "chave": "lei 10925",
    "rotulo": "Lei 10.925/2004",
    "pautas": [
@@ -65729,22 +66236,6 @@
    "n_artigos": 1
   },
   {
-   "chave": "pl 2384",
-   "rotulo": "PL 2.384/2023",
-   "pautas": [
-    "8eb6692dc4",
-    "2558587893",
-    "ea906be220",
-    "84a8587b8a",
-    "ec6e014798",
-    "41c9426f43",
-    "4003923080",
-    "c650bee694",
-    "10462d47d0"
-   ],
-   "n_artigos": 0
-  },
-  {
    "chave": "lei 14740",
    "rotulo": "Lei 14.740/2023",
    "pautas": [
@@ -65820,6 +66311,21 @@
     "60c9fd0102"
    ],
    "n_artigos": 5
+  },
+  {
+   "chave": "pl 2486",
+   "rotulo": "PL 2.486/2022",
+   "pautas": [
+    "5507bf3d26",
+    "9e06b495f7",
+    "5b475dbff3",
+    "11592a52ba",
+    "62cfa8285c",
+    "05072d4616",
+    "7c97bf63f0",
+    "7c936b22ea"
+   ],
+   "n_artigos": 0
   },
   {
    "chave": "tema 1258",
@@ -65959,20 +66465,6 @@
     "8f67eff61c"
    ],
    "n_artigos": 1
-  },
-  {
-   "chave": "pl 2486",
-   "rotulo": "PL 2.486/2022",
-   "pautas": [
-    "5507bf3d26",
-    "5b475dbff3",
-    "11592a52ba",
-    "62cfa8285c",
-    "05072d4616",
-    "7c97bf63f0",
-    "7c936b22ea"
-   ],
-   "n_artigos": 0
   },
   {
    "chave": "lei 14596",
@@ -66509,6 +67001,17 @@
    "n_artigos": 0
   },
   {
+   "chave": "mp 1182",
+   "rotulo": "MP 1.182/2023",
+   "pautas": [
+    "a9fdf35f57",
+    "4d62c1d1fb",
+    "be1b0576ce",
+    "3c6f14f1fc"
+   ],
+   "n_artigos": 0
+  },
+  {
    "chave": "mp 1184",
    "rotulo": "MP 1.184/2023",
    "pautas": [
@@ -66856,16 +67359,6 @@
    "n_artigos": 0
   },
   {
-   "chave": "mp 1182",
-   "rotulo": "MP 1.182/2023",
-   "pautas": [
-    "a9fdf35f57",
-    "be1b0576ce",
-    "3c6f14f1fc"
-   ],
-   "n_artigos": 0
-  },
-  {
    "chave": "lei 13606",
    "rotulo": "Lei 13.606/2018",
    "pautas": [
@@ -66880,7 +67373,7 @@
    "rotulo": "IN 243/2002",
    "pautas": [
     "2c3a492b2d",
-    "f305b4cefa",
+    "23454f6a4f",
     "ceacdeb931"
    ],
    "n_artigos": 0
@@ -68893,6 +69386,7 @@
     "902425de1b",
     "7bf8802b7a",
     "69e91f3c30",
+    "332fe3f962",
     "b82f51506a",
     "50060b9bc0",
     "d41c1d278f",
@@ -69016,11 +69510,7 @@
     "495870792c",
     "234868466d",
     "1b0d9cec01"
-   ],
-   "ia": {
-    "simples": "A Emenda Constitucional (EC) nº 132/2023 promoveu uma profunda transformação no sistema tributário brasileiro, focando na tributação sobre o consumo e incluindo a defesa do meio ambiente entre os princípios do sistema. Na prática, a norma instituiu o Imposto Seletivo (IS) para onerar bens e serviços prejudiciais à saúde ou ao meio ambiente, além de prever a substituição de tributos antigos.",
-    "discussao": "As notícias discutem os impactos da reforma no setor da saúde, no contencioso administrativo e na avaliação quinquenal de custo-benefício dos regimes favorecidos. Além disso, questiona-se o potencial aumento da carga tributária em descumprimento às promessas iniciais e o uso do tributo seletivo com finalidade arrecadatória."
-   }
+   ]
   },
   "lc 214": {
    "chave": "lc 214",
@@ -69034,8 +69524,8 @@
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
-    "c86c690b23",
     "a6a9282aa3",
+    "c86c690b23",
     "e8f9ccd4f9",
     "382dd4be10",
     "871454863e",
@@ -69280,6 +69770,7 @@
     "3bd7a7644c",
     "c498a22944",
     "a6c6b8705b",
+    "e804c82f91",
     "902425de1b",
     "e3c950863a",
     "b82f51506a",
@@ -69289,6 +69780,7 @@
     "6591fa03ea",
     "782c63d279",
     "67abbf72b9",
+    "b0898016de",
     "8a77e4a660",
     "b5acc0530c",
     "1cad8ed081",
@@ -69308,8 +69800,8 @@
     "eabd53b3d4"
    ],
    "ia": {
-    "simples": "A Lei Complementar (LC) nº 214/2025 regulamenta a reforma tributária, disciplinando o Imposto Seletivo (IS), o regime tributário dos combustíveis e normas sobre operações imobiliárias. Na prática, o texto define a incidência desses tributos e estabelece o prazo de noventa dias para a revisão de contratos públicos.",
-    "discussao": "As notícias debatem a inclusão de optantes do Simples Nacional e do Microempreendedor Individual (MEI) no novo imposto, a perda de créditos na transição dos combustíveis e o risco de vácuo normativo na integralização de imóveis. Também são analisados os impactos no fluxo de caixa no recolhimento da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS)."
+    "simples": "A Lei Complementar (LC) nº 214/2025 regulamenta a reforma tributária da Emenda Constitucional (EC) nº 132/2023, disciplinando a instituição do Imposto Seletivo (IS) e a tributação monofásica de combustíveis. A norma fixa critérios e o prazo de noventa dias para a revisão de contratos públicos diante das mudanças fiscais. Na prática, a legislação define as regras e a abrangência dos contribuintes do novo tributo, alcançando inclusive optantes do Simples Nacional e do Microempreendedor Individual (MEI).",
+    "discussao": "As matérias analisam os desafios do reequilíbrio em contratos públicos, a incidência do imposto sobre optantes do Simples Nacional fora do recolhimento unificado e o risco de vácuo normativo no redutor de ajuste para a integralização de imóveis. Além disso, debatem a perda silenciosa de créditos tributários na aquisição de combustíveis durante o período de transição da reforma."
    }
   },
   "lc 224": {
@@ -69496,7 +69988,11 @@
     "d8ce04d3d5",
     "1212091d68",
     "59e6b39742"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias indicam que a Lei Complementar nº 227/2026 alterou o Código Tributário Nacional (CTN) quanto aos critérios da base de cálculo do Imposto sobre Transmissão de Bens Imóveis (ITBI) e tratou do dever de plataformas informarem operações. Na prática, a norma também regulamenta a cobrança judicial do Imposto sobre Bens e Serviços (IBS) pelas procuradorias e altera a avaliação de participações societárias para a incidência do Imposto sobre Transmissão Causa Mortis e Doação (ITCMD).",
+    "discussao": "As notícias debatem a tese municipal de que as mudanças no ITBI teriam superado as decisões do Superior Tribunal de Justiça (STJ) no Tema 1.113 e a consequente necessidade de revisão de estratégias patrimoniais e sucessórias. Além disso, questionam-se a cobrança do estoque do Imposto Sobre Serviços (ISS) pelas procuradorias após 2033 e as hipóteses de responsabilidade conjunta de plataformas como o Airbnb perante a Receita."
+   }
   },
   "plp 68": {
    "chave": "plp 68",
@@ -69583,7 +70079,11 @@
     "018f77e597",
     "a12b38e91e",
     "bb3efff736"
-   ]
+   ],
+   "ia": {
+    "simples": "O Projeto de Lei Complementar (PLP) nº 68/2024 institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), além de dar outras providências. A norma visa regulamentar a criação e a cobrança desses novos tributos no sistema fiscal brasileiro. Na prática, ela estabelece os regramentos necessários para a implementação das novas exações sobre o consumo.",
+    "discussao": "Os textos debatem o impacto das regras em bares, restaurantes e fundos de investimento, além de analisarem se a trava da alíquota de referência gera segurança jurídica ou risco de instabilidade. Também são discutidos os desafios do contencioso administrativo tributário, o reequilíbrio de contratos administrativos e os reflexos na avaliação de ativos empresariais."
+   }
   },
   "pec 45": {
    "chave": "pec 45",
@@ -69650,13 +70150,16 @@
     "475edefd49",
     "26e7f373cd",
     "3fd97aa6ee",
+    "e2943dd3df",
     "0e4d5d5e96",
     "444b2e22b0",
+    "95142f2449",
     "06ba4415d0",
     "040a1d0350",
     "116a8df338",
     "4c9a1815e8",
     "e42f2f7ed1",
+    "3f90a02fdd",
     "44e95323ce",
     "a524572e5e",
     "047aa5036c",
@@ -70000,12 +70503,13 @@
     "50639a9d6c",
     "c650bee694",
     "bf9718ad90",
+    "113fb6aff0",
     "b8070e4bdf",
     "a5c393f7d4",
     "39e626d350",
     "772ae24b86",
     "58ec89614d",
-    "ec32971aab"
+    "a758c70b43"
    ]
   },
   "lei 14789": {
@@ -70088,7 +70592,9 @@
     "1316d9dba2",
     "13db5d6f1c",
     "c66f52a41a",
+    "539d1b3528",
     "f160a24203",
+    "ae9b7d02be",
     "50060b9bc0",
     "78a926d8b5",
     "78c4292a9e"
@@ -70112,6 +70618,7 @@
     "ff961bf7c1",
     "2f65538ace",
     "dbe6db2c12",
+    "1fd7c311be",
     "80977e8685",
     "8c06a4c8db",
     "75eb79754c",
@@ -70244,6 +70751,40 @@
     "3ed3e6945c"
    ]
   },
+  "lei 14754": {
+   "chave": "lei 14754",
+   "rotulo": "Lei 14.754/2023",
+   "sigla": "Lei",
+   "tipo": "Lei",
+   "nome": "Lei nº 14.754/2023",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14754.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "d07759e9b0",
+    "e5a437b303",
+    "b56036e2d1",
+    "ac3bf56650",
+    "507136d64c",
+    "53fcd8b1fc",
+    "e6e332fee1",
+    "38b4c699db",
+    "534e0b7ffa",
+    "2a5d8e806f",
+    "b3bc49be88",
+    "bc067b8012",
+    "7d945ae5b6",
+    "610bfe5795",
+    "73053725b9",
+    "6cc6d97297",
+    "e171aed043",
+    "60dea4870d",
+    "3efc8c7fc4",
+    "63309774de"
+   ]
+  },
   "lei 12973": {
    "chave": "lei 12973",
    "rotulo": "Lei 12.973/2014",
@@ -70262,6 +70803,7 @@
     "12f493a07c",
     "5910d5c7e1",
     "fb1a128761",
+    "cd75948e75",
     "7d27d662c1",
     "8a960d404a",
     "89136cfb5b",
@@ -70309,38 +70851,6 @@
     "4ad7f02ec4"
    ]
   },
-  "lei 14754": {
-   "chave": "lei 14754",
-   "rotulo": "Lei 14.754/2023",
-   "sigla": "Lei",
-   "tipo": "Lei",
-   "nome": "Lei nº 14.754/2023",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14754.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "d07759e9b0",
-    "e5a437b303",
-    "b56036e2d1",
-    "ac3bf56650",
-    "507136d64c",
-    "e6e332fee1",
-    "38b4c699db",
-    "534e0b7ffa",
-    "2a5d8e806f",
-    "b3bc49be88",
-    "bc067b8012",
-    "7d945ae5b6",
-    "610bfe5795",
-    "73053725b9",
-    "6cc6d97297",
-    "e171aed043",
-    "60dea4870d",
-    "3efc8c7fc4"
-   ]
-  },
   "lei 9430": {
    "chave": "lei 9430",
    "rotulo": "Lei 9.430/2096",
@@ -70365,6 +70875,7 @@
     "4343ac3e46",
     "28b06cb812",
     "60b3fa15bc",
+    "23454f6a4f",
     "4215c1a2cb",
     "2069faedce",
     "6895804a2c",
@@ -70665,6 +71176,33 @@
     "7162c56a3f"
    ]
   },
+  "tema 796": {
+   "chave": "tema 796",
+   "rotulo": "Tema 796",
+   "sigla": "Tema",
+   "tipo": "Tema de repercussão geral (STF)",
+   "nome": "Tema 796 da Repercussão Geral do STF",
+   "data": "",
+   "ementa": "",
+   "link": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
+   "fonte_link": "STF",
+   "tipo_link": "busca",
+   "pautas": [
+    "504c0eb2ec",
+    "d09fca8ac0",
+    "c929aa5df6",
+    "e3c9c029df",
+    "2cbafe7192",
+    "2c6bf8da82",
+    "8b4bf9d6d1",
+    "1bdd6b6aae",
+    "a43dfaeaf2",
+    "526acf56b7",
+    "e6c86f6e5d",
+    "ca55cf2313",
+    "e0835a01d4"
+   ]
+  },
   "lc 194": {
    "chave": "lc 194",
    "rotulo": "LC 194/2022",
@@ -70715,32 +71253,6 @@
     "99e17c7e64",
     "c9293666cf",
     "fddce91612"
-   ]
-  },
-  "tema 796": {
-   "chave": "tema 796",
-   "rotulo": "Tema 796",
-   "sigla": "Tema",
-   "tipo": "Tema de repercussão geral (STF)",
-   "nome": "Tema 796 da Repercussão Geral do STF",
-   "data": "",
-   "ementa": "",
-   "link": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
-   "fonte_link": "STF",
-   "tipo_link": "busca",
-   "pautas": [
-    "504c0eb2ec",
-    "d09fca8ac0",
-    "c929aa5df6",
-    "e3c9c029df",
-    "2cbafe7192",
-    "2c6bf8da82",
-    "8b4bf9d6d1",
-    "1bdd6b6aae",
-    "a43dfaeaf2",
-    "e6c86f6e5d",
-    "ca55cf2313",
-    "e0835a01d4"
    ]
   },
   "lei 7713": {
@@ -70961,6 +71473,30 @@
     "53082f4a8a"
    ]
   },
+  "pl 2384": {
+   "chave": "pl 2384",
+   "rotulo": "PL 2.384/2023",
+   "sigla": "PL",
+   "tipo": "Projeto de Lei",
+   "nome": "Projeto de Lei nº 2.384/2023",
+   "data": "",
+   "ementa": "Disciplina a proclamação de resultados de julgamentos, na hipótese de empate na votação no âmbito do Conselho Administrativo de Recursos Fiscais, e dispõe sobre conformidade tributária no âmbito da Secretaria Especial da Receita Federal do Brasil do Ministério da Fazenda e sobre o contencioso administrativo fiscal de baixa complexidade.  NOVA EMENTA: Disciplina a proclamação de resultados de julgamentos na hipótese de empate na votação no âmbito do Conselho Administrativo de Recursos Fiscais (Carf); dispõe sobre a autorregularização de débitos e a conformidade tributária no âmbito da Secretaria Especial da Receita Federal do Brasil do Ministério da Fazenda, sobre o contencioso administrativo fiscal e sobre a transação na cobrança de créditos da Fazenda Pública; altera o Decreto nº 70.235, de 6 de março de 1972, e as Leis nºs 6.830, de 22 de setembro de 1980 (Lei de Execução Fiscal), 9.430, de 27 de dezembro de 1996, 13.988, de 14 de abril de 2020, 5.764, de 16 de dezembro de 1971, 9.249, de 26 de dezembro de 1995, e 10.150, de 21 de dezembro de 2000; e revoga dispositivo da Lei nº 10.522, de 19 de julho de 2002.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2360503",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "direto",
+   "pautas": [
+    "10462d47d0",
+    "c650bee694",
+    "4003923080",
+    "41c9426f43",
+    "ec6e014798",
+    "84a8587b8a",
+    "ea906be220",
+    "2558587893",
+    "8eb6692dc4",
+    "9b32204a9d"
+   ]
+  },
   "lei 14592": {
    "chave": "lei 14592",
    "rotulo": "Lei 14.592/2023",
@@ -71122,29 +71658,6 @@
     "c790ef518e"
    ]
   },
-  "pl 2384": {
-   "chave": "pl 2384",
-   "rotulo": "PL 2.384/2023",
-   "sigla": "PL",
-   "tipo": "Projeto de Lei",
-   "nome": "Projeto de Lei nº 2.384/2023",
-   "data": "",
-   "ementa": "Disciplina a proclamação de resultados de julgamentos, na hipótese de empate na votação no âmbito do Conselho Administrativo de Recursos Fiscais, e dispõe sobre conformidade tributária no âmbito da Secretaria Especial da Receita Federal do Brasil do Ministério da Fazenda e sobre o contencioso administrativo fiscal de baixa complexidade.  NOVA EMENTA: Disciplina a proclamação de resultados de julgamentos na hipótese de empate na votação no âmbito do Conselho Administrativo de Recursos Fiscais (Carf); dispõe sobre a autorregularização de débitos e a conformidade tributária no âmbito da Secretaria Especial da Receita Federal do Brasil do Ministério da Fazenda, sobre o contencioso administrativo fiscal e sobre a transação na cobrança de créditos da Fazenda Pública; altera o Decreto nº 70.235, de 6 de março de 1972, e as Leis nºs 6.830, de 22 de setembro de 1980 (Lei de Execução Fiscal), 9.430, de 27 de dezembro de 1996, 13.988, de 14 de abril de 2020, 5.764, de 16 de dezembro de 1971, 9.249, de 26 de dezembro de 1995, e 10.150, de 21 de dezembro de 2000; e revoga dispositivo da Lei nº 10.522, de 19 de julho de 2002.",
-   "link": "https://www.camara.leg.br/propostas-legislativas/2360503",
-   "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
-   "pautas": [
-    "10462d47d0",
-    "c650bee694",
-    "4003923080",
-    "41c9426f43",
-    "ec6e014798",
-    "84a8587b8a",
-    "ea906be220",
-    "2558587893",
-    "8eb6692dc4"
-   ]
-  },
   "tema 1309": {
    "chave": "tema 1309",
    "rotulo": "Tema 1.309",
@@ -71275,6 +71788,28 @@
     "137b009fef",
     "8c439ee62c",
     "4ac82320a7"
+   ]
+  },
+  "pl 2486": {
+   "chave": "pl 2486",
+   "rotulo": "PL 2.486/2022",
+   "sigla": "PL",
+   "tipo": "Projeto de Lei",
+   "nome": "Projeto de Lei nº 2.486/2022",
+   "data": "",
+   "ementa": "Dispõe sobre a arbitragem em matéria tributária e aduaneira.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2442506",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "direto",
+   "pautas": [
+    "7c936b22ea",
+    "7c97bf63f0",
+    "05072d4616",
+    "62cfa8285c",
+    "11592a52ba",
+    "5b475dbff3",
+    "9e06b495f7",
+    "5507bf3d26"
    ]
   },
   "pl 2488": {
@@ -71468,27 +72003,6 @@
     "d7263d5e95",
     "7b15d5312a",
     "0c34b2a181"
-   ]
-  },
-  "pl 2486": {
-   "chave": "pl 2486",
-   "rotulo": "PL 2.486/2022",
-   "sigla": "PL",
-   "tipo": "Projeto de Lei",
-   "nome": "Projeto de Lei nº 2.486/2022",
-   "data": "",
-   "ementa": "Dispõe sobre a arbitragem em matéria tributária e aduaneira.",
-   "link": "https://www.camara.leg.br/propostas-legislativas/2442506",
-   "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
-   "pautas": [
-    "7c936b22ea",
-    "7c97bf63f0",
-    "05072d4616",
-    "62cfa8285c",
-    "11592a52ba",
-    "5b475dbff3",
-    "5507bf3d26"
    ]
   },
   "mp 1227": {
@@ -72454,6 +72968,24 @@
     "7cbcd5bcc6"
    ]
   },
+  "mp 1182": {
+   "chave": "mp 1182",
+   "rotulo": "MP 1.182/2023",
+   "sigla": "MP",
+   "tipo": "Medida Provisória",
+   "nome": "Medida Provisória nº 1.182/2023",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/mpv/mpv1182.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "3c6f14f1fc",
+    "be1b0576ce",
+    "4d62c1d1fb",
+    "a9fdf35f57"
+   ]
+  },
   "tema 885": {
    "chave": "tema 885",
    "rotulo": "Tema 885",
@@ -72508,23 +73040,6 @@
     "372a99f944"
    ]
   },
-  "ec 143": {
-   "chave": "ec 143",
-   "rotulo": "EC 143/2026",
-   "sigla": "EC",
-   "tipo": "Emenda Constitucional",
-   "nome": "Emenda Constitucional nº 143/2026",
-   "data": "",
-   "ementa": "Constituição Federal para dispor sobre a transparência remuneratória, o",
-   "link": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "cbc9463add",
-    "ca49a16821",
-    "e9cb9daecc"
-   ]
-  },
   "mp 1399": {
    "chave": "mp 1399",
    "rotulo": "MP 1.399/2026",
@@ -72540,6 +73055,23 @@
     "a6a9282aa3",
     "3eb5fb02ef",
     "695f9269b8"
+   ]
+  },
+  "ec 143": {
+   "chave": "ec 143",
+   "rotulo": "EC 143/2026",
+   "sigla": "EC",
+   "tipo": "Emenda Constitucional",
+   "nome": "Emenda Constitucional nº 143/2026",
+   "data": "",
+   "ementa": "Constituição Federal para dispor sobre a transparência remuneratória, o",
+   "link": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "cbc9463add",
+    "ca49a16821",
+    "e9cb9daecc"
    ]
   },
   "lc 105": {
@@ -73388,25 +73920,8 @@
    "tipo_link": "busca",
    "pautas": [
     "ceacdeb931",
-    "f305b4cefa",
+    "23454f6a4f",
     "2c3a492b2d"
-   ]
-  },
-  "mp 1182": {
-   "chave": "mp 1182",
-   "rotulo": "MP 1.182/2023",
-   "sigla": "MP",
-   "tipo": "Medida Provisória",
-   "nome": "Medida Provisória nº 1.182/2023",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/mpv/mpv1182.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "3c6f14f1fc",
-    "be1b0576ce",
-    "a9fdf35f57"
    ]
   },
   "decreto 11374": {
@@ -79097,6 +79612,36 @@
     "366a905c14"
    ]
   },
+  "tema 980": {
+   "chave": "tema 980",
+   "rotulo": "Tema 980",
+   "sigla": "Tema",
+   "tipo": "Tema repetitivo (STJ)",
+   "nome": "Tema 980 dos Recursos Repetitivos do STJ",
+   "data": "",
+   "ementa": "",
+   "link": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=980&cod_tema_final=980",
+   "fonte_link": "STJ",
+   "tipo_link": "direto",
+   "pautas": [
+    "c38eae287b"
+   ]
+  },
+  "solução de consulta 63": {
+   "chave": "solução de consulta 63",
+   "rotulo": "Solução de Consulta 63/2025",
+   "sigla": "Solução de Consulta",
+   "tipo": "Solução de Consulta",
+   "nome": "Solução de Consulta nº 63/2025",
+   "data": "",
+   "ementa": "",
+   "link": "http://normas.receita.fazenda.gov.br/sijut2consulta/consulta.action",
+   "fonte_link": "Receita Federal (Sijut)",
+   "tipo_link": "busca",
+   "pautas": [
+    "d451d0726c"
+   ]
+  },
   "re 1355870": {
    "chave": "re 1355870",
    "rotulo": "RE 1.355.870",
@@ -79125,6 +79670,21 @@
    "tipo_link": "direto",
    "pautas": [
     "c55c8fd317"
+   ]
+  },
+  "decreto 11249": {
+   "chave": "decreto 11249",
+   "rotulo": "Decreto 11.249/2022",
+   "sigla": "Decreto",
+   "tipo": "Decreto",
+   "nome": "Decreto nº 11.249/2022",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/d11249.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "5ead9a7cb1"
    ]
   },
   "tema 1386": {
@@ -81228,6 +81788,21 @@
    "tipo_link": "direto",
    "pautas": [
     "f11c86c5c4"
+   ]
+  },
+  "lei 14063": {
+   "chave": "lei 14063",
+   "rotulo": "Lei 14.063/2020",
+   "sigla": "Lei",
+   "tipo": "Lei",
+   "nome": "Lei nº 14.063/2020",
+   "data": "23 de setembro de 2020",
+   "ementa": "Dispõe sobre o uso de assinaturas eletrônicas em",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l14063.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "5ccd9851e9"
    ]
   },
   "lei 87": {
