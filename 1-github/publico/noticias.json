@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-19T01:18:10.783641+00:00",
+ "gerado_em": "2026-12-19T01:34:50.243792+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -293,7 +293,7 @@
      "data": "2026-12-18T16:45:00-03:00"
     }
    ],
-   "resumo_ia": "A Receita Federal abre na terça-feira (22) a consulta ao lote residual de restituição do Imposto de Renda da Pessoa Física (IRPF) de 2026, permitindo que os cidadãos verifiquem se têm dinheiro a receber de volta. As fontes divergem sobre o número de restituições, citando 141 mil ou 141.594, mas confirmam o pagamento total de R$ 498,5 milhões no dia 30 de dezembro."
+   "resumo_ia": "A Receita Federal abrirá na terça-feira (22) a consulta ao lote residual de restituição do Imposto de Renda da Pessoa Física (IRPF) de 2026, com pagamento de R$ 498,5 milhões previsto para 30 de dezembro. Na prática, os contribuintes contemplados receberão o pagamento da devolução nessa data. As fontes divergem sobre o total de restituições, apontando 141.594 em uma e 141 mil em outra."
   },
   {
    "id": "c3e6dddd6a",
@@ -604,7 +604,7 @@
      "data": "2026-12-18T12:00:00+00:00"
     }
    ],
-   "resumo_ia": "O Congresso derrubou vetos do presidente Luiz Inácio Lula da Silva na quinta-feira, incluindo a exigência de inscrição no Cadastro Nacional de Torcedores para frequentar estádios com capacidade superior a 20 mil pessoas. Na prática, a mudança obriga quem gosta de futebol profissional a fazer esse registro oficial para conseguir assistir aos jogos presencialmente nesses locais. As fontes concordam totalmente sobre o ocorrido, sem apresentar divergências."
+   "resumo_ia": "O Congresso derrubou vetos do presidente Luiz Inácio Lula da Silva a dez dispositivos da Lei Geral do Esporte. Com a mudança, os torcedores de futebol profissional terão de se inscrever no Cadastro Nacional de Torcedores para frequentar estádios com capacidade superior a 20 mil pessoas. Na prática, a regra exige esse registro prévio para acesso aos jogos nesses locais."
   },
   {
    "id": "199a2881e1",
@@ -59559,10 +59559,10 @@
    ],
    "n_artigos": 2,
    "ficha": {
-    "nome": "Redução de incentivos fiscais federais",
-    "o_que_e": "A Lei Complementar (LC) nº 224/2025 estabelece a redução linear de incentivos e benefícios fiscais concedidos pela União. Na prática, a norma atinge setores como o agronegócio e aumenta a carga de tributos para empresas que utilizam o regime do lucro presumido ao elevar em 10% as margens de cálculo da tributação.",
-    "discussao": "A controvérsia trata de possíveis inconstitucionalidades, insegurança jurídica e violação de direitos adquiridos, com decisão liminar na Justiça Federal suspendendo o aumento de 10% na apuração do lucro presumido.",
-    "recente": "Em 3 de fevereiro de 2026, análises apontaram que o mecanismo de corte linear de benefícios fiscais promove um aumento difuso da carga tributária sobre as empresas."
+    "nome": "Redução de incentivos tributários federais",
+    "o_que_e": "A Lei Complementar (LC) nº 224/2025 reduz incentivos fiscais federais e reonera operações antes submetidas à alíquota zero. Na prática, a medida aumenta a carga tributária de empresas do lucro presumido, do agronegócio e de clínicas médicas.",
+    "discussao": "Contribuintes e advogados discutem na Justiça se o lucro presumido é benefício fiscal ou regime de apuração, além de questionarem a vedação aos créditos do Programa de Integração Social (PIS) e da Contribuição para o Financiamento da Seguridade Social (Cofins).",
+    "recente": "A Justiça afastou o acréscimo do Imposto de Renda da Pessoa Jurídica (IRPJ) e da Contribuição Social sobre o Lucro Líquido (CSLL) para uma clínica médica. Os tribunais continuam a julgar a legalidade da reoneração das alíquotas e do aproveitamento de créditos das empresas."
    }
   },
   {
