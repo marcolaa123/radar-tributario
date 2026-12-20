@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T15:05:47.140744+00:00",
+ "gerado_em": "2026-12-20T17:01:48.089898+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -58,6 +58,39 @@
      "titulo": "IBS e CBS: contribuinte já sabe onde ajuizar sua ação e quantas vezes?",
      "url": "https://conjur.com.br/2026-dez-20/ibs-e-cbs-em-2027-o-contribuinte-ja-sabe-onde-ajuizar-sua-acao-e-quantas-vezes/",
      "data": "2026-12-20T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "eaa0fefdb0",
+   "tipo": "noticia",
+   "titulo": "STF forma maioria para aprovar súmula contra pautas-bomba",
+   "resumo": "Verbete prevê a inconstitucionalidade de normas que criem despesas ou impliquem renúncia de receitas sem estimativa de impacto fiscal e exige a observância da lei de responsabilidade fiscal.",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-18T15:09:00-03:00",
+   "atualizada": "2026-12-20T11:56:59-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__12__SL__18__SL__cropped_chmzfjmd.mba.jpg._PROC_CP75CCH31622400.jpg?v=20261218151348",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "STF forma maioria para aprovar súmula contra pautas-bomba",
+     "url": "https://www.migalhas.com.br/quentes/470917/stf-forma-maioria-para-aprovar-sumula-contra-pautas-bomba",
+     "data": "2026-12-18T15:09:00-03:00"
+    },
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "STF aprova súmula vinculante para barrar pautas-bomba no Congresso",
+     "url": "https://www.migalhas.com.br/quentes/470956/stf-aprova-sumula-vinculante-para-barrar-pautas-bomba-no-congresso",
+     "data": "2026-12-20T11:56:59-03:00"
     }
    ]
   },
@@ -997,32 +1030,6 @@
     }
    ],
    "resumo_ia": "A Receita Federal publicou o edital de um concurso público para a Carreira Tributária e Aduaneira. Na prática, a medida abre uma seleção oficial de trabalho para quem deseja ingressar no órgão. Ao todo, são disponibilizadas 146 vagas, sendo 30 para o cargo de Auditor-Fiscal e 116 para Analista-Tributário."
-  },
-  {
-   "id": "eaa0fefdb0",
-   "tipo": "noticia",
-   "titulo": "STF forma maioria para aprovar súmula contra pautas-bomba",
-   "resumo": "Verbete prevê a inconstitucionalidade de normas que criem despesas ou impliquem renúncia de receitas sem estimativa de impacto fiscal e exige a observância da lei de responsabilidade fiscal.",
-   "editoria": "STF",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-18T15:09:00-03:00",
-   "atualizada": "2026-12-18T15:09:00-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__12__SL__18__SL__cropped_chmzfjmd.mba.jpg._PROC_CP75CCH31622400.jpg?v=20261218151348",
-    "fonte": "Migalhas"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas",
-     "categoria": "imprensa",
-     "titulo": "STF forma maioria para aprovar súmula contra pautas-bomba",
-     "url": "https://www.migalhas.com.br/quentes/470917/stf-forma-maioria-para-aprovar-sumula-contra-pautas-bomba",
-     "data": "2026-12-18T15:09:00-03:00"
-    }
-   ]
   },
   {
    "id": "f2b585bd45",
@@ -14453,32 +14460,6 @@
      "titulo": "Indefinição sobre Justiça competente para IBS e CBS preocupa Marcus Abraham",
      "url": "https://conjur.com.br/2026-nov-20/indefinicao-sobre-justica-competente-para-ibs-e-cbs-preocupa-desembargador/",
      "data": "2026-11-20T21:32:23+00:00"
-    }
-   ]
-  },
-  {
-   "id": "4329ce8520",
-   "tipo": "artigo",
-   "titulo": "Da omissão ao crédito: a reforma tributária e os crimes empresariais",
-   "resumo": "Na reforma tributária, com o IBS, a CBS e o split payment, em crimes contra a ordem tributária, em vez de discutir se o tributo é devido, pode-se questionar se a operação descrita no documento fiscal de fato existiu.",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-20T15:32:40-03:00",
-   "atualizada": "2026-11-20T15:32:40-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2026/08/nota-fiscal-reforma-tributaria-magnific.jpg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "analise",
-     "titulo": "Da omissão ao crédito: a reforma tributária e os crimes empresariais",
-     "url": "https://www.jota.info/opiniao-e-analise/artigos/da-omissao-ao-credito-a-reforma-tributaria-e-os-crimes-empresariais",
-     "data": "2026-11-20T15:32:40-03:00"
     }
    ]
   }
@@ -73762,7 +73743,11 @@
     "2716edbce4",
     "2bfb2ea790",
     "172235196a"
-   ]
+   ],
+   "ia": {
+    "simples": "Segundo as notícias, a Lei nº 9.249/1995 estabeleceu a isenção tributária sobre a distribuição de lucros e dividendos e introduziu os Juros sobre Capital Próprio (JCP). Na prática, a legislação possibilitou remunerar sócios e incentivar a capitalização das empresas, além de autorizar a compensação de imposto pago no exterior e conceder redução de bases tributárias por meio da equiparação hospitalar.",
+    "discussao": "Os textos debatem as disputas judiciais e os impactos da retomada da tributação de dividendos, além de polêmicas envolvendo cobrança previdenciária e limites ao cálculo do JCP. Também se discute a ocorrência de uso indevido do benefício fiscal de equiparação hospitalar."
+   }
   },
   "tema 1348": {
    "chave": "tema 1348",
@@ -73971,7 +73956,11 @@
     "c9bb07f4a8",
     "4caf619ee4",
     "803e5dd037"
-   ]
+   ],
+   "ia": {
+    "simples": "Segundo as notícias, a Lei nº 7.713/1988 prevê a isenção do Imposto de Renda (IR) sobre os proventos de aposentadoria para portadores de moléstia profissional e doenças graves. Na prática, a medida busca preservar a renda de pessoas na inatividade para que possam suportar os custos do próprio adoecimento.",
+    "discussao": "As notícias debatem a interpretação restritiva da Fazenda Nacional de condicionar a isenção por moléstia profissional à aposentadoria por invalidez, exigência afastada pelo Tribunal Regional Federal da 1ª Região (TRF-1). Também são discutidos o enquadramento de diagnósticos como Alzheimer e cegueira monocular, além da reanálise no contencioso tributário de decisões já firmadas na esfera trabalhista."
+   }
   },
   "decreto 12955": {
    "chave": "decreto 12955",
@@ -73995,7 +73984,11 @@
     "87f5347e69",
     "f73de18837",
     "d11fc34503"
-   ]
+   ],
+   "ia": {
+    "simples": "As notícias informam que o Decreto nº 12.955/2026 funciona como o regulamento da Contribuição sobre Bens e Serviços (CBS). Na prática, a norma estabelece a estrutura operacional do tributo, disciplinando o pagamento fracionado (split payment), o valor de mercado entre partes relacionadas e regras específicas para setores como imóveis e combustíveis.",
+    "discussao": "Os artigos analisam os impactos da norma na arrematação judicial de imóveis, no tratamento tributário de perdas técnicas e na não inclusão da CBS e do Imposto sobre Bens e Serviços (IBS) na base de outros impostos no lucro presumido. Além disso, debatem-se a operacionalização da cessão de recebíveis e os critérios para aplicação do valor de mercado nas operações imobiliárias."
+   }
   },
   "tema 118": {
    "chave": "tema 118",
@@ -74019,7 +74012,11 @@
     "ff1b69a7a2",
     "06f4856dc7",
     "939f6edf37"
-   ]
+   ],
+   "ia": {
+    "simples": "Segundo as notícias, o Tema 118 da repercussão geral do Supremo Tribunal Federal (STF) afastou o Imposto sobre Serviços (ISS) da base de cálculo do PIS e da Cofins. O efeito prático é que o entendimento deverá ser seguido por todos os tribunais, podendo garantir a recuperação tributária às empresas.",
+    "discussao": "As notícias tratam do pedido da Fazenda por suspensão nacional dos processos e da modulação de efeitos para definir o alcance temporal da decisão. Além disso, são debatidas a insegurança jurídica decorrente da demora no julgamento e as abordagens contábeis e jurisprudenciais sobre o tema."
+   }
   },
   "lc 208": {
    "chave": "lc 208",
@@ -74043,7 +74040,11 @@
     "21b0957f69",
     "4aa64bdaa4",
     "b54adb8a48"
-   ]
+   ],
+   "ia": {
+    "simples": "Como não há ementa oficial disponível, as notícias indicam que a Lei Complementar (LC) nº 208/2024 autoriza a União, os estados, o Distrito Federal e os municípios a realizarem a cessão onerosa e a securitização de direitos creditórios tributários e não tributários. A norma também estabelece o protesto extrajudicial da certidão de dívida ativa como causa de interrupção da prescrição tributária, alterando o Código Tributário Nacional (CTN). Com isso, busca-se conferir maior eficiência e ampliar a capacidade do Estado na recuperação de créditos públicos.",
+    "discussao": "As notícias debatem se a interrupção da prescrição por protesto extrajudicial atinge débitos anteriores à publicação da LC 208/2024, além de apontarem a falta de regulamentação para a securitização. Questiona-se também se a cessão de créditos é uma solução estrutural para a cobrança da dívida ativa ou se configura apenas antecipação de caixa e liquidação do patrimônio público sem resolver a baixa recuperação fiscal."
+   }
   },
   "lei 5172": {
    "chave": "lei 5172",
@@ -74067,7 +74068,11 @@
     "298af589ed",
     "cd49de0537",
     "9aee6ba7d9"
-   ]
+   ],
+   "ia": {
+    "simples": "Como não há ementa disponível, as notícias informam que a norma é o Código Tributário Nacional (CTN), diploma que veicula as normas gerais em matéria tributária no Estado brasileiro. Seu efeito prático é atuar como regulador do sistema tributário, prevendo regras para procedimentos fiscais, obrigações e prazos de prescrição e decadência.",
+    "discussao": "Os artigos discutem as alterações no CTN feitas pela Lei Complementar (LC) nº 208/2024 e pela LC nº 236/2026 sobre protesto extrajudicial, soluções de consulta e solução de controvérsias. Também são debatidos a exigência de dolo para aplicação da decadência e os limites para a revogação de benefícios fiscais antes do prazo previsto no artigo 178."
+   }
   },
   "lei 14592": {
    "chave": "lei 14592",
@@ -74091,7 +74096,11 @@
     "6ac1b34512",
     "f8a344dab7",
     "0e67aec56a"
-   ]
+   ],
+   "ia": {
+    "simples": "Fruto da conversão da Medida Provisória (MP) nº 1.159/2023, a legislação alterou regras tributárias e dispositivos do Programa Emergencial de Retomada do Setor de Eventos (Perse). A norma impede a inclusão do Imposto sobre Circulação de Mercadorias e Serviços (ICMS) no cômputo dos créditos do Programa de Integração Social (PIS) e da Contribuição para o Financiamento da Seguridade Social (Cofins) no regime não cumulativo. Com isso, o efeito prático é a redução da base de apuração desses créditos pelos contribuintes.",
+    "discussao": "As notícias tratam dos impactos da exclusão do ICMS da base dos créditos e das disputas judiciais decorrentes, destacando a confirmação da vedação pela Primeira Seção do Superior Tribunal de Justiça (STJ) em contraste com decisões de instâncias inferiores. Também são debatidas críticas à Receita Federal por desconsiderar a lei ao editar a Solução de Consulta (SC) nº 21 e controvérsias referentes às alterações nos benefícios fiscais voltados ao setor de eventos."
+   }
   },
   "tema 1113": {
    "chave": "tema 1113",
@@ -74115,7 +74124,11 @@
     "f58b453ab0",
     "95f8ff18d5",
     "761fc59f4e"
-   ]
+   ],
+   "ia": {
+    "simples": "As notícias informam que o entendimento fixado pelo Superior Tribunal de Justiça (STJ) no Tema 1.113 estabelece que a base de cálculo do Imposto sobre a Transmissão de Bens Imóveis (ITBI) deve ser o valor real da transação declarado pelo contribuinte. Como efeito prático, a tese vedou o arbitramento unilateral de valores pelos municípios e abriu espaço para a repetição do indébito em cobranças indevidas.",
+    "discussao": "As notícias discutem o impacto da Lei Complementar (LC) nº 227/2026, que alterou o artigo 38 do Código Tributário Nacional (CTN), e se essa mudança teria superado as teses do Tema 1.113. Enquanto os municípios sustentam a superação do entendimento, argumenta-se que a nova legislação não revoga a essência da tese nem convalida automaticamente os parâmetros municipais preexistentes."
+   }
   },
   "plp 124": {
    "chave": "plp 124",
