@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T11:28:52.309842+00:00",
+ "gerado_em": "2026-12-20T12:33:00.223467+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,29 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "a7b942a199",
+   "tipo": "video",
+   "titulo": "Tributologia # 336 - Quais créditos a Receita aceita para pagar a CBS em 2027?",
+   "resumo": "Sua empresa ganhou na Justiça o direito de recuperar PIS e Cofins. Pode usar esse valor para pagar a CBS em 2027? Segundo a Receita Federal, a resposta depende da origem do crédito. No Parecer Cosit nº 23/2026, divulgado em 16 de dezembro, a Receita afastou, como regra, o uso de créditos de outros tributos federais para quitar a CBS. Para quem tem créditos de PIS e Cofins, dois exemplos mostram como essa interpretação afeta o caixa. ✅ Crédito sobre insumos.",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-20T12:15:16+00:00",
+   "atualizada": "2026-12-20T12:15:16+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Prof. Gabriel Quintanilha",
+     "categoria": "video",
+     "titulo": "Tributologia # 336 - Quais créditos a Receita aceita para pagar a CBS em 2027?",
+     "url": "https://www.youtube.com/watch?v=6Kjd5O6dkLE",
+     "data": "2026-12-20T12:15:16+00:00"
+    }
+   ]
+  },
   {
    "id": "e647213199",
    "tipo": "noticia",
@@ -4290,7 +4313,7 @@
      "data": "2026-12-14T12:00:00+00:00"
     }
    ],
-   "resumo_ia": "O Supremo Tribunal Federal (STF) formou maioria para manter a decisão do ministro Dias Toffoli que rejeitou o adiamento da reforma tributária, solicitado pela Confederação Nacional de Serviços (CNS) e outras entidades setoriais. Com esse resultado, o efeito prático é que a cobrança da Contribuição sobre Bens e Serviços (CBS) começará a valer em 1º de janeiro, ficando mantido o cronograma previsto para 2027 sem o prazo de noventa dias."
+   "resumo_ia": "A Confederação Nacional de Serviços (CNS) pediu ao Supremo Tribunal Federal (STF) o adiamento da cobrança da Contribuição sobre Bens e Serviços (CBS). Na prática, a entidade busca evitar o pagamento imediato da contribuição antes do prazo legal de 90 dias após a definição da alíquota. As fontes divergem ligeiramente, pois uma aponta o adiamento para março e a outra não especifica o mês."
   },
   {
    "id": "3a89f281f0",
@@ -14456,32 +14479,6 @@
      "titulo": "Da omissão ao crédito: a reforma tributária e os crimes empresariais",
      "url": "https://www.jota.info/opiniao-e-analise/artigos/da-omissao-ao-credito-a-reforma-tributaria-e-os-crimes-empresariais",
      "data": "2026-11-20T15:32:40-03:00"
-    }
-   ]
-  },
-  {
-   "id": "efd5030e98",
-   "tipo": "noticia",
-   "titulo": "STJ avalia barrar recursos sobre extinção de execuções fiscais em lote",
-   "resumo": "Ministro Herman Benjamin retirou de pauta caso que poderia levar a tese negativa, barrando recursos como o da extinção de execuções fiscais",
-   "editoria": "STJ",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-20T11:54:45+00:00",
-   "atualizada": "2026-11-20T11:54:45+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2023/11/superior-tribunal-justica.jpeg",
-    "fonte": "Conjur"
-   },
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "STJ avalia barrar recursos sobre extinção de execuções fiscais em lote",
-     "url": "https://conjur.com.br/2026-nov-20/stj-avalia-barrar-recursos-sobre-extincao-de-execucoes-fiscais-em-lote/",
-     "data": "2026-11-20T11:54:45+00:00"
     }
    ]
   }
@@ -44608,23 +44605,49 @@
    ]
   },
   {
-   "id": "c8b9abffc3",
+   "id": "76d7750839",
    "tipo": "noticia",
-   "titulo": "Reforma tributária: PLP 68 limita acesso ao fundo de compensação, afirma parecer",
-   "resumo": "Fundo visa compensar os contribuintes pela redução de benefícios fiscais do ICMS com a mudança no sistema. Entenda.",
+   "titulo": "PLP 68/2024: relatório final do GT da CAE é apresentado",
+   "resumo": "Relatório do PLP 68/2024 está previsto para ser lido dia 27/11 na CCJ pelo relatr da reforma, senador Eduardo Braga (MDB-AM)",
    "editoria": "Legislativo",
    "reforma": true,
    "citacoes": [
+    "EC 132/2023",
     "PLP 68"
    ],
    "chaves": [
+    "ec 132",
     "plp 68"
    ],
-   "data": "2024-11-01T16:45:13-03:00",
+   "data": "2024-10-30T07:56:31-03:00",
    "atualizada": "2024-11-01T16:45:13-03:00",
-   "n_fontes": 1,
-   "imagem": null,
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2024/10/congresso-nacional.jpg",
+    "fonte": "JOTA"
+   },
    "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "PLP 68/2024: relatório final do GT da CAE é apresentado",
+     "url": "https://www.jota.info/tributos/plp-68-2024-relatorio-final-do-gt-da-cae-e-apresentado",
+     "data": "2024-10-30T07:56:31-03:00"
+    },
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Split payment: principais propostas de emenda ao PLP 68 no Senado",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/split-payment-principais-propostas-de-emenda-ao-plp-68-no-senado",
+     "data": "2024-10-31T12:10:09-03:00"
+    },
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Reforma tributária e agronegócio: o Brasil age diferente de outros países?",
+     "url": "https://conjur.com.br/2024-nov-01/reforma-tributaria-e-agronegocio-o-brasil-age-diferente-de-outros-paises/",
+     "data": "2024-11-01T11:00:07+00:00"
+    },
     {
      "fonte": "JOTA",
      "categoria": "imprensa",
@@ -44658,52 +44681,6 @@
      "titulo": "O momento para a impetração do mandado de segurança preventivo",
      "url": "https://conjur.com.br/2024-nov-01/o-momento-para-impetracao-do-mandado-de-seguranca-preventivo/",
      "data": "2024-11-01T16:23:36+00:00"
-    }
-   ]
-  },
-  {
-   "id": "76d7750839",
-   "tipo": "noticia",
-   "titulo": "PLP 68/2024: relatório final do GT da CAE é apresentado",
-   "resumo": "Relatório do PLP 68/2024 está previsto para ser lido dia 27/11 na CCJ pelo relatr da reforma, senador Eduardo Braga (MDB-AM)",
-   "editoria": "Legislativo",
-   "reforma": true,
-   "citacoes": [
-    "EC 132/2023",
-    "PLP 68/2024"
-   ],
-   "chaves": [
-    "ec 132",
-    "plp 68"
-   ],
-   "data": "2024-10-30T07:56:31-03:00",
-   "atualizada": "2024-11-01T11:00:07+00:00",
-   "n_fontes": 2,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2024/10/congresso-nacional.jpg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "PLP 68/2024: relatório final do GT da CAE é apresentado",
-     "url": "https://www.jota.info/tributos/plp-68-2024-relatorio-final-do-gt-da-cae-e-apresentado",
-     "data": "2024-10-30T07:56:31-03:00"
-    },
-    {
-     "fonte": "JOTA",
-     "categoria": "analise",
-     "titulo": "Split payment: principais propostas de emenda ao PLP 68 no Senado",
-     "url": "https://www.jota.info/opiniao-e-analise/artigos/split-payment-principais-propostas-de-emenda-ao-plp-68-no-senado",
-     "data": "2024-10-31T12:10:09-03:00"
-    },
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Reforma tributária e agronegócio: o Brasil age diferente de outros países?",
-     "url": "https://conjur.com.br/2024-nov-01/reforma-tributaria-e-agronegocio-o-brasil-age-diferente-de-outros-paises/",
-     "data": "2024-11-01T11:00:07+00:00"
     }
    ]
   },
@@ -65966,6 +65943,36 @@
    ]
   },
   {
+   "id": "a401e9869c",
+   "tipo": "noticia",
+   "titulo": "Litígio Zero: Medida Provisória 1.160/2023 mantém duplo grau de jurisdição e não traz prejuízos aos pequenos contribuintes",
+   "resumo": "A Receita Federal publica apresentação onde aborda aspectos do Programa Litígio Zero.",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [
+    "MP 1.160/2023"
+   ],
+   "chaves": [
+    "mp 1160"
+   ],
+   "data": "2023-02-10T09:52:43-03:00",
+   "atualizada": "2023-02-10T09:52:43-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2023/fevereiro/litigio-zero-medida-provisoria-1-160-2023-mantem-duplo-grau-de-jurisdicao-e-nao-traz-prejuizos-aos-pequenos-contribuintes/litigio-zero.jpeg/@@images/5e3db72c-b08f-4d95-a6f2-0db6787537c0.jpeg",
+    "fonte": "Receita Federal"
+   },
+   "itens": [
+    {
+     "fonte": "Receita Federal",
+     "categoria": "oficial",
+     "titulo": "Litígio Zero: Medida Provisória 1.160/2023 mantém duplo grau de jurisdição e não traz prejuízos aos pequenos contribuintes",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2023/fevereiro/litigio-zero-medida-provisoria-1-160-2023-mantem-duplo-grau-de-jurisdicao-e-nao-traz-prejuizos-aos-pequenos-contribuintes",
+     "data": "2023-02-10T09:52:43-03:00"
+    }
+   ]
+  },
+  {
    "id": "5c3edcb859",
    "tipo": "noticia",
    "titulo": "Rômulo Saraiva: Tema 885/STF e quebra da coisa julgada tributária",
@@ -67010,97 +67017,6 @@
    }
   },
   {
-   "chave": "plp 68",
-   "rotulo": "PLP 68/2024",
-   "pautas": [
-    "a12b38e91e",
-    "bb3efff736",
-    "018f77e597",
-    "776ab4d367",
-    "723eba1839",
-    "7a6a63b0a6",
-    "9bfc6097b5",
-    "23ad22e255",
-    "270e8e1927",
-    "9f461ef9e5",
-    "87951cb369",
-    "a54df15454",
-    "312ac00043",
-    "f16276951d",
-    "0a66d3311a",
-    "85c3e41890",
-    "9f988ff235",
-    "c652826e10",
-    "fbc82c570c",
-    "ce7501fa45",
-    "3929483d0f",
-    "b22df16f56",
-    "539de015c1",
-    "0e6387861f",
-    "ba9579ba31",
-    "628a579349",
-    "f058c6338c",
-    "de0bf3f007",
-    "6a2048504e",
-    "ee55b848b1",
-    "7428075f14",
-    "19a7aeaf84",
-    "4377f06794",
-    "3907473b52",
-    "7883e1ef34",
-    "0e86ec4006",
-    "c37103af5d",
-    "ce8ea4ab34",
-    "97b5a3d225",
-    "f2ad93aef0",
-    "456174e44f",
-    "1d5eaae871",
-    "2209888ea9",
-    "c9f7892d05",
-    "76d7750839",
-    "c8b9abffc3",
-    "fd378d0f81",
-    "0b4a52892a",
-    "862c8dba3c",
-    "702d175f6d",
-    "e8cd049f72",
-    "8e1c090915",
-    "dcc6c6d58f",
-    "90539c3e21",
-    "943c10c56e",
-    "bbe1483643",
-    "02593c5051",
-    "45e66d3243",
-    "63bd6aceb5",
-    "1640269f22",
-    "6f80e6a7a0",
-    "31a201a686",
-    "f6dfb06c28",
-    "eced1cfa56",
-    "706f2eaae3",
-    "f068cbaee1",
-    "e97424d544",
-    "9e77b9a51a",
-    "48baad1c1d",
-    "b5acc0530c",
-    "a61bcc16eb",
-    "9b6be65450",
-    "42113dc44f",
-    "dbce3dc768",
-    "3f34bd379b",
-    "4ebbc36876",
-    "18410cb8c2",
-    "11ad4bad4f"
-   ],
-   "n_artigos": 2,
-   "ficha": {
-    "nome": "Regulamentação da reforma tributária",
-    "o_que_e": "O Projeto de Lei Complementar (PLP) nº 68/2024 foi apresentado pelo Poder Executivo para regulamentar a Emenda Constitucional (EC) nº 132/2023 da reforma tributária. O texto prevê a instituição do Imposto sobre Bens e Serviços (IBS), da Contribuição sobre Bens e Serviços (CBS) e do Imposto Seletivo (IS). O efeito prático é fixar as regras de cobrança desses tributos sobre o fornecimento de bens e serviços no país.",
-    "discussao": "O debate reúne controvérsias sobre a tributação de fundos de investimento, a incidência sobre locações por pessoas físicas e os impactos da alíquota de referência de 26,5%.",
-    "recente": "O presidente Lula sancionou com vetos a Lei Complementar (LC) nº 214/2025, originada da proposta, instituindo o IBS e a CBS no ordenamento nacional."
-   }
-  },
-  {
    "chave": "pec 45",
    "rotulo": "PEC 45/2019",
    "pautas": [
@@ -67188,6 +67104,96 @@
     "o_que_e": "A Proposta de Emenda à Constituição (PEC) nº 45/2019 reformula o modelo de tributação do consumo no país. Na prática, a proposta prevê a criação da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS), gerando impactos diretos sobre a cobrança de tributos em produtos, serviços e heranças.",
     "discussao": "O texto-base foi votado e aprovado na Câmara dos Deputados e encaminhado para tramitação no Senado.",
     "recente": "Em 22 de julho de 2023, foi noticiado que o texto aprovado pelos deputados e enviado aos senadores traz alterações aplicáveis à transmissão de heranças."
+   }
+  },
+  {
+   "chave": "plp 68",
+   "rotulo": "PLP 68/2024",
+   "pautas": [
+    "a12b38e91e",
+    "bb3efff736",
+    "018f77e597",
+    "776ab4d367",
+    "723eba1839",
+    "7a6a63b0a6",
+    "9bfc6097b5",
+    "23ad22e255",
+    "270e8e1927",
+    "9f461ef9e5",
+    "87951cb369",
+    "a54df15454",
+    "312ac00043",
+    "f16276951d",
+    "0a66d3311a",
+    "85c3e41890",
+    "9f988ff235",
+    "c652826e10",
+    "fbc82c570c",
+    "ce7501fa45",
+    "3929483d0f",
+    "b22df16f56",
+    "539de015c1",
+    "0e6387861f",
+    "ba9579ba31",
+    "628a579349",
+    "f058c6338c",
+    "de0bf3f007",
+    "6a2048504e",
+    "ee55b848b1",
+    "7428075f14",
+    "19a7aeaf84",
+    "4377f06794",
+    "3907473b52",
+    "7883e1ef34",
+    "0e86ec4006",
+    "c37103af5d",
+    "ce8ea4ab34",
+    "97b5a3d225",
+    "f2ad93aef0",
+    "456174e44f",
+    "1d5eaae871",
+    "2209888ea9",
+    "c9f7892d05",
+    "76d7750839",
+    "fd378d0f81",
+    "0b4a52892a",
+    "862c8dba3c",
+    "702d175f6d",
+    "e8cd049f72",
+    "8e1c090915",
+    "dcc6c6d58f",
+    "90539c3e21",
+    "943c10c56e",
+    "bbe1483643",
+    "02593c5051",
+    "45e66d3243",
+    "63bd6aceb5",
+    "1640269f22",
+    "6f80e6a7a0",
+    "31a201a686",
+    "f6dfb06c28",
+    "eced1cfa56",
+    "706f2eaae3",
+    "f068cbaee1",
+    "e97424d544",
+    "9e77b9a51a",
+    "48baad1c1d",
+    "b5acc0530c",
+    "a61bcc16eb",
+    "9b6be65450",
+    "42113dc44f",
+    "dbce3dc768",
+    "3f34bd379b",
+    "4ebbc36876",
+    "18410cb8c2",
+    "11ad4bad4f"
+   ],
+   "n_artigos": 2,
+   "ficha": {
+    "nome": "Regulamentação da reforma tributária",
+    "o_que_e": "O Projeto de Lei Complementar (PLP) nº 68/2024 foi apresentado pelo Poder Executivo para regulamentar a Emenda Constitucional (EC) nº 132/2023 da reforma tributária. O texto prevê a instituição do Imposto sobre Bens e Serviços (IBS), da Contribuição sobre Bens e Serviços (CBS) e do Imposto Seletivo (IS). O efeito prático é fixar as regras de cobrança desses tributos sobre o fornecimento de bens e serviços no país.",
+    "discussao": "O debate reúne controvérsias sobre a tributação de fundos de investimento, a incidência sobre locações por pessoas físicas e os impactos da alíquota de referência de 26,5%.",
+    "recente": "O presidente Lula sancionou com vetos a Lei Complementar (LC) nº 214/2025, originada da proposta, instituindo o IBS e a CBS no ordenamento nacional."
    }
   },
   {
@@ -67870,6 +67876,33 @@
    "n_artigos": 1
   },
   {
+   "chave": "mp 1160",
+   "rotulo": "MP 1.160/2023",
+   "pautas": [
+    "a2e0ffa230",
+    "afaf025e6c",
+    "bba969a2cc",
+    "389f501575",
+    "59b3853ab9",
+    "be2e56b057",
+    "a401e9869c",
+    "f50401835e",
+    "3b0731e617",
+    "ed0e09bf33",
+    "55995350e8",
+    "8518b3c83f",
+    "3382521359",
+    "9231a9c37f",
+    "c05e943029",
+    "5c38d71439",
+    "6a4cdca895",
+    "e8ef6a1ab2",
+    "6b21dac6be",
+    "3e74cba49e"
+   ],
+   "n_artigos": 0
+  },
+  {
    "chave": "lei 12973",
    "rotulo": "Lei 12.973/2014",
    "pautas": [
@@ -67895,32 +67928,6 @@
     "14dc541709"
    ],
    "n_artigos": 29
-  },
-  {
-   "chave": "mp 1160",
-   "rotulo": "MP 1.160/2023",
-   "pautas": [
-    "a2e0ffa230",
-    "afaf025e6c",
-    "bba969a2cc",
-    "389f501575",
-    "59b3853ab9",
-    "be2e56b057",
-    "f50401835e",
-    "3b0731e617",
-    "ed0e09bf33",
-    "55995350e8",
-    "8518b3c83f",
-    "3382521359",
-    "9231a9c37f",
-    "c05e943029",
-    "5c38d71439",
-    "6a4cdca895",
-    "e8ef6a1ab2",
-    "6b21dac6be",
-    "3e74cba49e"
-   ],
-   "n_artigos": 0
   },
   {
    "chave": "lei 9430",
@@ -72438,7 +72445,6 @@
     "862c8dba3c",
     "0b4a52892a",
     "fd378d0f81",
-    "c8b9abffc3",
     "76d7750839",
     "c9f7892d05",
     "2209888ea9",
@@ -73184,7 +73190,11 @@
     "78a926d8b5",
     "78c4292a9e",
     "e41290ca40"
-   ]
+   ],
+   "ia": {
+    "simples": "O Projeto de Lei nº 1.087/2025 altera a legislação do imposto sobre a renda para instituir uma tributação mínima para pessoas físicas que recebem altas rendas. Com efeito prático nas apurações dos contribuintes, a medida também estabelece a redução do tributo devido nas bases de cálculo mensal e anual.",
+    "discussao": "Os textos debatem a instituição da tributação de lucros e dividendos, com foco nas incertezas das regras de transição sobre estoques de lucros e na necessidade de revisar estruturas empresariais. Também abordam como o projeto, aliado a decisões judiciais, torna o pagamento de juros sobre o capital próprio (JCP) um mecanismo mais atrativo para empresas e investidores."
+   }
   },
   "tema 69": {
    "chave": "tema 69",
@@ -73383,7 +73393,11 @@
     "8f162e7bcd",
     "827b678b71",
     "9d3c4e172b"
-   ]
+   ],
+   "ia": {
+    "simples": "Segundo as notícias, a Lei nº 12.973/2014 regulava a tributação federal sobre a utilização de subvenções e benefícios fiscais, além de fazer referência à Avaliação a Valor Justo (AVJ) para ajustar o valor contábil de ativos ao valor de mercado. A norma também instituiu a tributação automática dos lucros de empresas controladas no exterior para coibir o diferimento indefinido da tributação por multinacionais.",
+    "discussao": "Os textos debatem a revogação do artigo 30 da norma pela Lei nº 14.789/2023 e as cobranças da Receita Federal sobre subvenções após decisões do Superior Tribunal de Justiça (STJ). Também se questionam a inconstitucionalidade da tributação automática de lucros gerados fora do país e a produção de efeitos fiscais no uso da avaliação a valor justo."
+   }
   },
   "mp 1160": {
    "chave": "mp 1160",
@@ -73410,13 +73424,18 @@
     "ed0e09bf33",
     "3b0731e617",
     "f50401835e",
+    "a401e9869c",
     "59b3853ab9",
     "be2e56b057",
     "389f501575",
     "bba969a2cc",
     "a2e0ffa230",
     "afaf025e6c"
-   ]
+   ],
+   "ia": {
+    "simples": "Editada em 12 de janeiro de 2023, a Medida Provisória (MP) nº 1.160 promoveu alterações no processo administrativo tributário federal, restabelecendo o voto de qualidade para desempates no Conselho Administrativo de Recursos Fiscais (Carf). A norma também modificou os limites de ascensão de processos e o valor de alçada para recursos voluntários. No entanto, a medida não foi convertida em lei.",
+    "discussao": "As notícias abordam a insegurança jurídica decorrente da não conversão da norma em lei, os ruídos na relação entre o governo e o Congresso Nacional e as ações no Poder Judiciário para impedir julgamentos. Também são debatidos aspectos como a afronta à igualdade tributária e o cumprimento dos pressupostos constitucionais de relevância e urgência."
+   }
   },
   "lei 6830": {
    "chave": "lei 6830",
@@ -73448,7 +73467,11 @@
     "bcde1ee03f",
     "265115aaa4",
     "4ad7f02ec4"
-   ]
+   ],
+   "ia": {
+    "simples": "As notícias informam que a Lei nº 6.830/1980, denominada Lei de Execuções Fiscais (LEF), disciplina a cobrança judicial da dívida ativa da Fazenda Pública e de créditos tributários. Na prática, a norma estabelece o rito para o Estado cobrar débitos judicialmente e prevê meios para o devedor assegurar a execução, como a apólice de seguro garantia e a fiança bancária.",
+    "discussao": "Os textos discutem a impossibilidade de recusa de seguro garantia e fiança bancária pela ordem de preferência legal, segundo o Superior Tribunal de Justiça (STJ), e as regras de prescrição e prescrição intercorrente. Também são debatidos o cabimento do incidente de desconsideração da personalidade jurídica (IDPJ), a fixação de honorários advocatícios em exceção de pré-executividade e a eficiência do modelo de cobrança tributária."
+   }
   },
   "lei 9430": {
    "chave": "lei 9430",
@@ -73480,7 +73503,11 @@
     "6895804a2c",
     "433e05cc71",
     "ddda82c811"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que a legislação estabelece hipóteses de qualificação de multas, regras para compensação tributária e acréscimos aplicáveis aos pagamentos em atraso. Além disso, a norma abrange a presunção de omissão de receitas a partir de depósitos bancários e critérios relativos a preços de transferência e partes vinculadas.",
+    "discussao": "Os textos discutem a revogação de multa qualificada no Imposto sobre Bens e Serviços (IBS) e na Contribuição Social sobre Bens e Serviços (CBS) pela Lei Complementar (LC) nº 236/2026, além do entendimento do Superior Tribunal de Justiça (STJ) sobre a distinção entre encontro de contas e compensação. Analisa-se também a legalidade de instrução normativa sobre preços de transferência, a dedutibilidade de juros de mora no Imposto sobre a Renda das Pessoas Jurídicas (IRPJ) e na Contribuição Social sobre o Lucro Líquido (CSLL), e a aplicação da omissão de receita pelo Conselho Administrativo de Recursos Fiscais (CARF)."
+   }
   },
   "lei 14148": {
    "chave": "lei 14148",
@@ -73512,7 +73539,11 @@
     "96ad4b8fc3",
     "4d6f1b2399",
     "4f5692b9d6"
-   ]
+   ],
+   "ia": {
+    "simples": "A Lei nº 14.148/2021 instituiu o Programa Emergencial de Retomada do Setor de Eventos (Perse) com o objetivo de apoiar empresas dos setores de eventos, turismo e entretenimento. Como efeito prático, a norma concedeu às empresas desses setores a aplicação de alíquota zero de IRPJ, CSLL, PIS e Cofins pelo prazo de 60 meses.",
+    "discussao": "As notícias tratam do exame de controvérsias pelo Superior Tribunal de Justiça (STJ) sobre a inclusão no programa e seus direitos, além da revogação antecipada do benefício e de alterações legislativas como a Lei nº 14.859/2024. Discute-se também o entendimento da Receita Federal de negar a exoneração tributária a sociedades frutos de cisão constituídas após março de 2022."
+   }
   },
   "lei 10522": {
    "chave": "lei 10522",
@@ -73542,7 +73573,11 @@
     "59b3853ab9",
     "bba969a2cc",
     "a2e0ffa230"
-   ]
+   ],
+   "ia": {
+    "simples": "Como não há ementa oficial disponível, as notícias informam que a lei trata de parcelamentos ordinários de débitos tributários federais e consolida o Cadastro Informativo de Créditos Não Quitados (Cadin). Além disso, a norma dispõe sobre regras de cobrança, oferta de garantias, hipóteses de dispensa de honorários de sucumbência e aplicação do voto de qualidade.",
+    "discussao": "Os textos discutem o alcance da dispensa de honorários à Fazenda Nacional perante o Superior Tribunal de Justiça (STJ) e a alegada inconstitucionalidade do Procedimento Administrativo de Reconhecimento de Responsabilidade (Parr). Também se debatem os impactos de alterações recentes no Cadin sobre a segurança jurídica e a definitividade da exclusão de multas vinculadas ao voto de qualidade."
+   }
   },
   "lei 11101": {
    "chave": "lei 11101",
@@ -73572,7 +73607,11 @@
     "08bfbce8d3",
     "52827d7a4b",
     "c94dfdb0ee"
-   ]
+   ],
+   "ia": {
+    "simples": "As notícias informam que a Lei nº 11.101/2005, denominada Lei de Recuperação Judicial e Falência (LRF), prevê mecanismos para a superação de crises econômico-financeiras e para a preservação da empresa. O efeito prático é permitir o soerguimento da atividade empresarial por meio de um plano de recuperação judicial (PRJ) que demonstre a sua viabilidade econômica.",
+    "discussao": "As matérias debatem a tributação do deságio, os impactos do mecanismo de split payment e a gestão do passivo fiscal no processo de recuperação. Além disso, abordam a não automaticidade da convolação em falência diante do inadimplemento tributário e os critérios para que uma execução fiscal frustrada possa fundamentar um pedido de falência pela União."
+   }
   },
   "plp 125": {
    "chave": "plp 125",
@@ -73660,7 +73699,11 @@
     "d1173d54a3",
     "32d0c5de92",
     "795c9d7b9f"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que a norma passou a classificar itens como combustíveis, energia elétrica e telefonia como essenciais. Na prática, a alteração afastou a incidência do adicional do Imposto sobre Circulação de Mercadorias e Serviços (ICMS) destinado ao Fundo Estadual de Combate e Erradicação da Pobreza (FECP) sobre esses itens. Adicionalmente, a regra excluiu a Tarifa de Uso do Sistema de Transmissão (TUST) e a Tarifa de Uso do Sistema de Distribuição (TUSD) da base de cálculo do imposto.",
+    "discussao": "Os textos tratam de julgamentos no Supremo Tribunal Federal (STF) e no Superior Tribunal de Justiça (STJ) sobre a restituição ou manutenção do adicional do FECP e a tributação da TUST e TUSD em períodos anteriores à lei. Também é discutida a compensação financeira devida pela União aos entes federativos pelas perdas de arrecadação provocadas pela aplicação da norma."
+   }
   },
   "lei 9249": {
    "chave": "lei 9249",
