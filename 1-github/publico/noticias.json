@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T20:55:48.122591+00:00",
+ "gerado_em": "2026-12-20T21:45:03.151173+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -14496,32 +14496,6 @@
      "titulo": "Transação tributária e devedor contumaz",
      "url": "https://www.jota.info/opiniao-e-analise/artigos/transacao-tributaria-e-devedor-contumaz",
      "data": "2026-11-21T03:55:46-03:00"
-    }
-   ]
-  },
-  {
-   "id": "d0de05997f",
-   "tipo": "noticia",
-   "titulo": "Indefinição sobre Justiça competente para IBS e CBS preocupa Marcus Abraham",
-   "resumo": "Para o desembargador Marcus Abraham, reforma tributária tem virtudes, mas a implementação tem sido marcada pela falta de segurança jurídica.",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-20T21:32:23+00:00",
-   "atualizada": "2026-11-20T21:32:23+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2015/06/marcus-abraham3.jpeg",
-    "fonte": "Conjur"
-   },
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Indefinição sobre Justiça competente para IBS e CBS preocupa Marcus Abraham",
-     "url": "https://conjur.com.br/2026-nov-20/indefinicao-sobre-justica-competente-para-ibs-e-cbs-preocupa-desembargador/",
-     "data": "2026-11-20T21:32:23+00:00"
     }
    ]
   }
@@ -74436,7 +74410,11 @@
     "7943b42bf2",
     "0467685ae3",
     "a162538acb"
-   ]
+   ],
+   "ia": {
+    "simples": "A Lei nº 14.740/2023 criou o Programa de Autorregularização Incentivada (PAI) para reduzir o estoque de cobranças e ampliar a arrecadação tributária. Na prática, a norma permite a regularização de débitos administrados pela Receita Federal mediante o pagamento com prejuízo fiscal, base de cálculo negativa e parcelamento.",
+    "discussao": "Os textos debatem a interpretação da norma como anistia fiscal perante o Código Tributário Nacional (CTN) e a restrição a débitos vencidos antes de sua vigência, tema analisado pelo Superior Tribunal de Justiça (STJ). Também são abordadas liminares contra restrições da Receita Federal e autuações envolvendo crédito de Imposto sobre Produtos Industrializados (IPI) em operações de importação por encomenda."
+   }
   },
   "lei 14859": {
    "chave": "lei 14859",
