@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T09:14:52.430936+00:00",
+ "gerado_em": "2026-12-20T11:28:52.309842+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,55 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "e647213199",
+   "tipo": "noticia",
+   "titulo": "IBS e CBS: contribuinte já sabe onde ajuizar sua ação e quantas vezes?",
+   "resumo": "O contribuinte proporia uma única ação sobre IBS e CBS da mesma operação, na Justiça estadual ou na Federal",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-20T12:00:00+00:00",
+   "atualizada": "2026-12-20T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "IBS e CBS: contribuinte já sabe onde ajuizar sua ação e quantas vezes?",
+     "url": "https://conjur.com.br/2026-dez-20/ibs-e-cbs-em-2027-o-contribuinte-ja-sabe-onde-ajuizar-sua-acao-e-quantas-vezes/",
+     "data": "2026-12-20T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fce65d3174",
+   "tipo": "noticia",
+   "titulo": "Carf derruba cobrança de Cide contra Apple",
+   "resumo": "Cobrança se refere a remessas ao exterior realizadas em 2020",
+   "editoria": "Contencioso administrativo",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-20T10:12:48+00:00",
+   "atualizada": "2026-12-20T10:12:48+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2026/06/dennis-brendel-ylnmxzxk8zs-unsplash-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Carf derruba cobrança de Cide contra Apple",
+     "url": "https://www.jota.info/tributos/carf-derruba-cobranca-de-cide-contra-apple",
+     "data": "2026-12-20T10:12:48+00:00"
+    }
+   ]
+  },
   {
    "id": "3e4c0cfc33",
    "tipo": "video",
@@ -127,36 +176,22 @@
    ]
   },
   {
-   "id": "55f862cec9",
+   "id": "118ea7ceee",
    "tipo": "noticia",
-   "titulo": "CNS pede ao STF adiamento da cobrança da CBS em respeito à noventena",
-   "resumo": "Entidade sustenta que contribuição somente poderá ser exigida após 90 dias da publicação do ato que definir a alíquota efetivamente aplicável.",
+   "titulo": "Toffoli nega adiamento da reforma tributária e pede sessão extraordinária",
+   "resumo": "Para o ministro, afastamento da noventena para início da nova tributação não viola núcleo essencial da garantia constitucional",
    "editoria": "STF",
    "reforma": true,
    "citacoes": [],
    "chaves": [],
-   "data": "2026-12-12T08:43:01-03:00",
+   "data": "2026-12-16T12:00:00+00:00",
    "atualizada": "2026-12-19T22:56:00+00:00",
-   "n_fontes": 4,
+   "n_fontes": 3,
    "imagem": {
-    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__MIGA__SL__imagens__SL__2026__SL__12__SL__07__SL__cropped_jmxmusve.qkz.png._PROC_CP75CCH31622400.png?v=20261212084348",
-    "fonte": "Migalhas"
+    "src": "https://conjur.com.br/wp-content/uploads/2024/11/taxa-cobranca-imposto-tributo-300x200-1.jpeg",
+    "fonte": "Conjur"
    },
    "itens": [
-    {
-     "fonte": "Migalhas",
-     "categoria": "imprensa",
-     "titulo": "CNS pede ao STF adiamento da cobrança da CBS em respeito à noventena",
-     "url": "https://www.migalhas.com.br/quentes/470423/cns-pede-ao-stf-adiamento-da-cobranca-da-cbs-em-respeito-a-noventena",
-     "data": "2026-12-12T08:43:01-03:00"
-    },
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Ação no STF cita noventena e pede adiamento da cobrança da CBS para março",
-     "url": "https://conjur.com.br/2026-dez-14/acao-no-stf-cita-noventena-e-pede-adiamento-da-cobranca-da-cbs-para-marco/",
-     "data": "2026-12-14T12:00:00+00:00"
-    },
     {
      "fonte": "Conjur",
      "categoria": "imprensa",
@@ -193,7 +228,7 @@
      "data": "2026-12-19T22:56:00+00:00"
     }
    ],
-   "resumo_ia": "O Supremo Tribunal Federal (STF) formou maioria para manter a decisão do ministro Dias Toffoli que rejeitou o adiamento da reforma tributária, solicitado pela Confederação Nacional de Serviços (CNS) e outras entidades setoriais. Com esse resultado, o efeito prático é que a cobrança da Contribuição sobre Bens e Serviços (CBS) começará a valer em 1º de janeiro, ficando mantido o cronograma previsto para 2027 sem o prazo de noventa dias."
+   "resumo_ia": "O Supremo Tribunal Federal (STF) formou maioria para negar o adiamento da reforma tributária, validando a decisão do ministro Dias Toffoli. Na prática, a nova tributação não será adiada para o setor produtivo. As fontes divergem quanto às datas, pois uma relata que o início ocorre em 1º de janeiro, enquanto outra informa que o cronograma para 2027 foi mantido."
   },
   {
    "id": "a6a9282aa3",
@@ -4222,6 +4257,40 @@
      "data": "2026-12-14T12:39:43-03:00"
     }
    ]
+  },
+  {
+   "id": "55f862cec9",
+   "tipo": "noticia",
+   "titulo": "CNS pede ao STF adiamento da cobrança da CBS em respeito à noventena",
+   "resumo": "Entidade sustenta que contribuição somente poderá ser exigida após 90 dias da publicação do ato que definir a alíquota efetivamente aplicável.",
+   "editoria": "STF",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-12T08:43:01-03:00",
+   "atualizada": "2026-12-14T12:00:00+00:00",
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__MIGA__SL__imagens__SL__2026__SL__12__SL__07__SL__cropped_jmxmusve.qkz.png._PROC_CP75CCH31622400.png?v=20261212084348",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "CNS pede ao STF adiamento da cobrança da CBS em respeito à noventena",
+     "url": "https://www.migalhas.com.br/quentes/470423/cns-pede-ao-stf-adiamento-da-cobranca-da-cbs-em-respeito-a-noventena",
+     "data": "2026-12-12T08:43:01-03:00"
+    },
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Ação no STF cita noventena e pede adiamento da cobrança da CBS para março",
+     "url": "https://conjur.com.br/2026-dez-14/acao-no-stf-cita-noventena-e-pede-adiamento-da-cobranca-da-cbs-para-marco/",
+     "data": "2026-12-14T12:00:00+00:00"
+    }
+   ],
+   "resumo_ia": "O Supremo Tribunal Federal (STF) formou maioria para manter a decisão do ministro Dias Toffoli que rejeitou o adiamento da reforma tributária, solicitado pela Confederação Nacional de Serviços (CNS) e outras entidades setoriais. Com esse resultado, o efeito prático é que a cobrança da Contribuição sobre Bens e Serviços (CBS) começará a valer em 1º de janeiro, ficando mantido o cronograma previsto para 2027 sem o prazo de noventa dias."
   },
   {
    "id": "3a89f281f0",
@@ -14413,55 +14482,6 @@
      "titulo": "STJ avalia barrar recursos sobre extinção de execuções fiscais em lote",
      "url": "https://conjur.com.br/2026-nov-20/stj-avalia-barrar-recursos-sobre-extincao-de-execucoes-fiscais-em-lote/",
      "data": "2026-11-20T11:54:45+00:00"
-    }
-   ]
-  },
-  {
-   "id": "d000301674",
-   "tipo": "artigo",
-   "titulo": "Reforma tributária: Como proteger os créditos de IBS e CBS",
-   "resumo": "Por Aurélio Longo Guerzoni. A reforma tributária exigirá a revisão dos contratos com fornecedores para proteger os créditos de IBS e CBS, inclusive mediante o RAD - Recolhimento pelo Adquirente.",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-20T10:10:00-03:00",
-   "atualizada": "2026-11-20T10:10:00-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC468351AT1AP11.jpg?v=20261117140705",
-    "fonte": "Migalhas de Peso"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas de Peso",
-     "categoria": "analise",
-     "titulo": "Reforma tributária: Como proteger os créditos de IBS e CBS",
-     "url": "https://www.migalhas.com.br/depeso/468351/reforma-tributaria-como-proteger-os-creditos-de-ibs-e-cbs",
-     "data": "2026-11-20T10:10:00-03:00"
-    }
-   ]
-  },
-  {
-   "id": "0d1e48fdd6",
-   "tipo": "noticia",
-   "titulo": "Reforma tributária não pode restringir autonomia federativa",
-   "resumo": "A questão é saber se a reforma promoveu concentração de poderes incompatível com a cláusula pétrea federativa",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-20T09:33:40+00:00",
-   "atualizada": "2026-11-20T09:33:40+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Reforma tributária não pode restringir autonomia federativa",
-     "url": "https://conjur.com.br/2026-nov-20/reforma-tributaria-nao-pode-restringir-autonomia-federativa/",
-     "data": "2026-11-20T09:33:40+00:00"
     }
    ]
   }
@@ -42814,6 +42834,36 @@
    ]
   },
   {
+   "id": "6f80e6a7a0",
+   "tipo": "artigo",
+   "titulo": "Descomplicando o momento do fato gerador do IBS e CBS",
+   "resumo": "A reforma tributária de 2025 trouxe diversas mudanças importantes para as empresas, especialmente no que diz respeito ao IBS - Imposto sobre Bens e Serviços e à CBS - Contribuição sobre Bens e Serviços. Um dos pontos cruciais é o art. 10 do PLP 68/24, que define o momento do fato gerador desses tributos.",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "PLP 68/2024"
+   ],
+   "chaves": [
+    "plp 68"
+   ],
+   "data": "2025-01-14T14:02:31-03:00",
+   "atualizada": "2025-01-14T14:02:31-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC422883AT1AP11.jpg?v=20250114135216",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Descomplicando o momento do fato gerador do IBS e CBS",
+     "url": "https://www.migalhas.com.br/depeso/422883/descomplicando-o-momento-do-fato-gerador-do-ibs-e-cbs",
+     "data": "2025-01-14T14:02:31-03:00"
+    }
+   ]
+  },
+  {
    "id": "4b32dddaf1",
    "tipo": "artigo",
    "titulo": "Pix acima de R$ 5.000: por que é ilegal exigência da Receita Federal?",
@@ -42894,6 +42944,36 @@
      "titulo": "O Pilar 2 da OCDE e os desafios à sua compatibilidade com o Direito brasileiro",
      "url": "https://conjur.com.br/2025-jan-13/o-pilar-2-da-ocde-e-os-desafios-a-sua-compatibilidade-com-o-direito-brasileiro-2/",
      "data": "2025-01-13T18:17:03+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1640269f22",
+   "tipo": "artigo",
+   "titulo": "Aspectos gerais do IBS - Imposto sobre bens e serviços",
+   "resumo": "Por Giovanna Semprini Ferreira. PLP 68/24, aprovado, introduz o IBS, substituindo ICMS e ISS. Testes começam em 2026; impactos serão sentidos por empresas, preços e consumidores.",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "PLP 68/2024"
+   ],
+   "chaves": [
+    "plp 68"
+   ],
+   "data": "2025-01-13T07:14:34-03:00",
+   "atualizada": "2025-01-13T07:14:34-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC422735AT1AP11.jpg?v=20250110092304",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Aspectos gerais do IBS - Imposto sobre bens e serviços",
+     "url": "https://www.migalhas.com.br/depeso/422735/aspectos-gerais-do-ibs--imposto-sobre-bens-e-servicos",
+     "data": "2025-01-13T07:14:34-03:00"
     }
    ]
   },
@@ -52424,10 +52504,7 @@
    "data": "2024-03-07T08:01:31-03:00",
    "atualizada": "2024-03-07T08:01:31-03:00",
    "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2022/10/chris-briggs-vk7jxtoteum-unsplash-2.jpg",
-    "fonte": "JOTA"
-   },
+   "imagem": null,
    "itens": [
     {
      "fonte": "JOTA",
@@ -53277,10 +53354,7 @@
    "data": "2024-02-16T05:20:04-03:00",
    "atualizada": "2024-02-16T05:20:04-03:00",
    "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2022/01/real-calculadora.jpg",
-    "fonte": "JOTA"
-   },
+   "imagem": null,
    "itens": [
     {
      "fonte": "JOTA",
@@ -57677,7 +57751,7 @@
    ],
    "data": "2023-10-06T08:27:27-03:00",
    "atualizada": "2023-10-11T05:00:56-03:00",
-   "n_fontes": 2,
+   "n_fontes": 1,
    "imagem": {
     "src": "https://images.jota.info/wp-content/uploads/2023/10/notas-de-euros.jpg",
     "fonte": "JOTA"
@@ -57689,13 +57763,6 @@
      "titulo": "Carf mantém, por voto de qualidade, autuações sobre JCP e trava de 30%",
      "url": "https://www.jota.info/tributos/carf-mantem-por-voto-de-qualidade-autuacoes-sobre-jcp-e-trava-de-30",
      "data": "2023-10-06T08:27:27-03:00"
-    },
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "No retorno do voto de qualidade, como ficaram as multas?",
-     "url": "https://conjur.com.br/2023-out-10/territorio-aduaneiro-retorno-voto-qualidade-ficaram-multas/",
-     "data": "2023-10-10T11:00:00+00:00"
     },
     {
      "fonte": "JOTA",
@@ -57730,6 +57797,33 @@
      "titulo": "IOF não se limita a empréstimos no mercado financeiro, decide STF",
      "url": "https://conjur.com.br/2023-out-10/iof-nao-limita-emprestimos-mercado-financeiro-decide-stf/",
      "data": "2023-10-10T11:22:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e69c9ca972",
+   "tipo": "noticia",
+   "titulo": "No retorno do voto de qualidade, como ficaram as multas?",
+   "resumo": "No último dia 20 de setembro, entrou em vigência a Lei nº 14.689/2023, que restabeleceu o voto de qualidade no Carf e trouxe outras disposições importantes, com significativo impacto no julgamento em geral, incluindo as matérias aduaneiras. SpaccaNesta coluna, já tivemos dois textos acerca do conteúdo da nova lei.",
+   "editoria": "Contencioso administrativo",
+   "reforma": false,
+   "citacoes": [
+    "Lei 14.689/2023"
+   ],
+   "chaves": [
+    "lei 14689"
+   ],
+   "data": "2023-10-10T11:00:00+00:00",
+   "atualizada": "2023-10-10T11:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "No retorno do voto de qualidade, como ficaram as multas?",
+     "url": "https://conjur.com.br/2023-out-10/territorio-aduaneiro-retorno-voto-qualidade-ficaram-multas/",
+     "data": "2023-10-10T11:00:00+00:00"
     }
    ]
   },
@@ -60953,10 +61047,7 @@
    "data": "2023-07-17T05:00:43-03:00",
    "atualizada": "2023-07-17T05:00:43-03:00",
    "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2022/04/mcam20022020.jpg",
-    "fonte": "JOTA"
-   },
+   "imagem": null,
    "itens": [
     {
      "fonte": "JOTA",
@@ -66022,6 +66113,35 @@
    ]
   },
   {
+   "id": "30b51e2696",
+   "tipo": "artigo",
+   "titulo": "ICMS na base de créditos de PIS/Cofins, Tema 756 e a MP 1159",
+   "resumo": "Medida Provisória viola dispositivos constitucionais e contraria a decisão do STF em julgamento do Tema 756. Clique aqui para ler mais.",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "MP 1.159",
+    "Tema 756"
+   ],
+   "chaves": [
+    "mp 1159",
+    "tema 756"
+   ],
+   "data": "2023-02-06T01:01:21-03:00",
+   "atualizada": "2023-02-06T01:01:21-03:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "ICMS na base de créditos de PIS/Cofins, Tema 756 e a MP 1159",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/icms-na-base-de-creditos-de-pis-cofins-tema-756-da-repercussao-geral-e-a-mp-1159",
+     "data": "2023-02-06T01:01:21-03:00"
+    }
+   ]
+  },
+  {
    "id": "59c517bb6e",
    "tipo": "noticia",
    "titulo": "Rafael Pandolfo: Tema 69 e as ações ajuizadas pela União",
@@ -66316,6 +66436,36 @@
    ]
   },
   {
+   "id": "5cef1aef6d",
+   "tipo": "artigo",
+   "titulo": "Impactos da LC 192/2022 sobre créditos de PIS/COFINS dos combustíveis",
+   "resumo": "Revogação de dispositivo da LC 192/2022 que previu a possibilidade de créditos deve observar a anterioridade nonagesimal.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "LC 192/2022"
+   ],
+   "chaves": [
+    "lc 192"
+   ],
+   "data": "2023-01-26T00:46:39-03:00",
+   "atualizada": "2023-01-26T00:46:39-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2023/01/3674645607-fd4b1eeec6-o-768x576-1.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Impactos da LC 192/2022 sobre créditos de PIS/COFINS dos combustíveis",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/impactos-da-lc-192-2022-sobre-creditos-de-pis-cofins-dos-combustiveis",
+     "data": "2023-01-26T00:46:39-03:00"
+    }
+   ]
+  },
+  {
    "id": "f583d0036d",
    "tipo": "noticia",
    "titulo": "Ernane Santos: Apontamentos sobre a sociedade limitada unipessoal",
@@ -66455,10 +66605,10 @@
    ]
   },
   {
-   "id": "1eae7f1ac9",
+   "id": "a2e0ffa230",
    "tipo": "noticia",
-   "titulo": "Calcini, Neto e Simas: O retorno do voto de qualidade no Carf",
-   "resumo": "Houve recente edição da Medida Provisória nº 1.160, de 12 de janeiro de 2023, compondo um “pacote de medidas de recuperação fiscal”, onde se revoga o artigo 19-E da Lei nº 10.522/2002 [1], estabelecendo, expressamente, em seu artigo 1º que: “Na hipótese de empate na votação no âmbito do Conselho Administrativo de…",
+   "titulo": "Lula assina MP que restabelece voto de qualidade no Carf",
+   "resumo": "Desde 2020, havia uma regra que favorecia o contribuinte em eventuais empates em julgamentos no Conselho.",
    "editoria": "Contencioso administrativo",
    "reforma": false,
    "citacoes": [
@@ -66469,11 +66619,42 @@
     "lei 10522",
     "mp 1160"
    ],
-   "data": "2023-01-19T09:15:00+00:00",
+   "data": "2023-01-13T08:12:26-03:00",
    "atualizada": "2023-01-19T09:15:00+00:00",
-   "n_fontes": 1,
-   "imagem": null,
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2023__SL__01__SL__13__SL__cropped_lx4kdzwm.5vl.jpg._PROC_CP75CCH31622400.jpg?v=20230113130230",
+    "fonte": "Migalhas"
+   },
    "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Lula assina MP que restabelece voto de qualidade no Carf",
+     "url": "https://www.migalhas.com.br/quentes/379951/lula-assina-mp-que-restabelece-voto-de-qualidade-no-carf",
+     "data": "2023-01-13T08:12:26-03:00"
+    },
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Voto de qualidade do Carf volta à pauta; entenda o antigo debate",
+     "url": "https://www.migalhas.com.br/quentes/380009/voto-de-qualidade-do-carf-volta-a-pauta-entenda-o-antigo-debate",
+     "data": "2023-01-13T13:54:30-03:00"
+    },
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "OAB repudia volta do voto de qualidade no Carf",
+     "url": "https://www.migalhas.com.br/quentes/380051/oab-repudia-volta-do-voto-de-qualidade-no-carf",
+     "data": "2023-01-16T10:38:49-03:00"
+    },
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Voto de qualidade no Carf: Advogado defende decisão pró-contribuinte",
+     "url": "https://www.migalhas.com.br/quentes/380078/voto-de-qualidade-no-carf-advogado-defende-decisao-pro-contribuinte",
+     "data": "2023-01-17T07:10:00-03:00"
+    },
     {
      "fonte": "Conjur",
      "categoria": "imprensa",
@@ -66507,6 +66688,33 @@
      "titulo": "Considerações sobre a MP 1.160/23 e a restrição de acesso ao Carf",
      "url": "https://conjur.com.br/2023-jan-18/consultor-tributario-consideracoes-mp-116023-restricao-acesso-carf/",
      "data": "2023-01-18T11:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3bf64f4085",
+   "tipo": "artigo",
+   "titulo": "O ressarcimento de créditos extemporâneos de IPI: lei é lei e regulamento é regulamento",
+   "resumo": "Lei 9.779/1999 reconheceu a possibilidade de ressarcimento ou compensação de créditos escriturais de IPI acumulados no trimestre",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "Lei 9.779/1999"
+   ],
+   "chaves": [
+    "lei 9779"
+   ],
+   "data": "2023-01-17T04:33:46-03:00",
+   "atualizada": "2023-01-17T04:33:46-03:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "O ressarcimento de créditos extemporâneos de IPI: lei é lei e regulamento é regulamento",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/o-ressarcimento-de-creditos-extemporaneos-de-ipi-lei-e-lei-e-regulamento-e-regulamento",
+     "data": "2023-01-17T04:33:46-03:00"
     }
    ]
   },
@@ -66802,6 +67010,97 @@
    }
   },
   {
+   "chave": "plp 68",
+   "rotulo": "PLP 68/2024",
+   "pautas": [
+    "a12b38e91e",
+    "bb3efff736",
+    "018f77e597",
+    "776ab4d367",
+    "723eba1839",
+    "7a6a63b0a6",
+    "9bfc6097b5",
+    "23ad22e255",
+    "270e8e1927",
+    "9f461ef9e5",
+    "87951cb369",
+    "a54df15454",
+    "312ac00043",
+    "f16276951d",
+    "0a66d3311a",
+    "85c3e41890",
+    "9f988ff235",
+    "c652826e10",
+    "fbc82c570c",
+    "ce7501fa45",
+    "3929483d0f",
+    "b22df16f56",
+    "539de015c1",
+    "0e6387861f",
+    "ba9579ba31",
+    "628a579349",
+    "f058c6338c",
+    "de0bf3f007",
+    "6a2048504e",
+    "ee55b848b1",
+    "7428075f14",
+    "19a7aeaf84",
+    "4377f06794",
+    "3907473b52",
+    "7883e1ef34",
+    "0e86ec4006",
+    "c37103af5d",
+    "ce8ea4ab34",
+    "97b5a3d225",
+    "f2ad93aef0",
+    "456174e44f",
+    "1d5eaae871",
+    "2209888ea9",
+    "c9f7892d05",
+    "76d7750839",
+    "c8b9abffc3",
+    "fd378d0f81",
+    "0b4a52892a",
+    "862c8dba3c",
+    "702d175f6d",
+    "e8cd049f72",
+    "8e1c090915",
+    "dcc6c6d58f",
+    "90539c3e21",
+    "943c10c56e",
+    "bbe1483643",
+    "02593c5051",
+    "45e66d3243",
+    "63bd6aceb5",
+    "1640269f22",
+    "6f80e6a7a0",
+    "31a201a686",
+    "f6dfb06c28",
+    "eced1cfa56",
+    "706f2eaae3",
+    "f068cbaee1",
+    "e97424d544",
+    "9e77b9a51a",
+    "48baad1c1d",
+    "b5acc0530c",
+    "a61bcc16eb",
+    "9b6be65450",
+    "42113dc44f",
+    "dbce3dc768",
+    "3f34bd379b",
+    "4ebbc36876",
+    "18410cb8c2",
+    "11ad4bad4f"
+   ],
+   "n_artigos": 2,
+   "ficha": {
+    "nome": "Regulamentação da reforma tributária",
+    "o_que_e": "O Projeto de Lei Complementar (PLP) nº 68/2024 foi apresentado pelo Poder Executivo para regulamentar a Emenda Constitucional (EC) nº 132/2023 da reforma tributária. O texto prevê a instituição do Imposto sobre Bens e Serviços (IBS), da Contribuição sobre Bens e Serviços (CBS) e do Imposto Seletivo (IS). O efeito prático é fixar as regras de cobrança desses tributos sobre o fornecimento de bens e serviços no país.",
+    "discussao": "O debate reúne controvérsias sobre a tributação de fundos de investimento, a incidência sobre locações por pessoas físicas e os impactos da alíquota de referência de 26,5%.",
+    "recente": "O presidente Lula sancionou com vetos a Lei Complementar (LC) nº 214/2025, originada da proposta, instituindo o IBS e a CBS no ordenamento nacional."
+   }
+  },
+  {
    "chave": "pec 45",
    "rotulo": "PEC 45/2019",
    "pautas": [
@@ -66889,95 +67188,6 @@
     "o_que_e": "A Proposta de Emenda à Constituição (PEC) nº 45/2019 reformula o modelo de tributação do consumo no país. Na prática, a proposta prevê a criação da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS), gerando impactos diretos sobre a cobrança de tributos em produtos, serviços e heranças.",
     "discussao": "O texto-base foi votado e aprovado na Câmara dos Deputados e encaminhado para tramitação no Senado.",
     "recente": "Em 22 de julho de 2023, foi noticiado que o texto aprovado pelos deputados e enviado aos senadores traz alterações aplicáveis à transmissão de heranças."
-   }
-  },
-  {
-   "chave": "plp 68",
-   "rotulo": "PLP 68/2024",
-   "pautas": [
-    "a12b38e91e",
-    "bb3efff736",
-    "018f77e597",
-    "776ab4d367",
-    "723eba1839",
-    "7a6a63b0a6",
-    "9bfc6097b5",
-    "23ad22e255",
-    "270e8e1927",
-    "9f461ef9e5",
-    "87951cb369",
-    "a54df15454",
-    "312ac00043",
-    "f16276951d",
-    "0a66d3311a",
-    "85c3e41890",
-    "9f988ff235",
-    "c652826e10",
-    "fbc82c570c",
-    "ce7501fa45",
-    "3929483d0f",
-    "b22df16f56",
-    "539de015c1",
-    "0e6387861f",
-    "ba9579ba31",
-    "628a579349",
-    "f058c6338c",
-    "de0bf3f007",
-    "6a2048504e",
-    "ee55b848b1",
-    "7428075f14",
-    "19a7aeaf84",
-    "4377f06794",
-    "3907473b52",
-    "7883e1ef34",
-    "0e86ec4006",
-    "c37103af5d",
-    "ce8ea4ab34",
-    "97b5a3d225",
-    "f2ad93aef0",
-    "456174e44f",
-    "1d5eaae871",
-    "2209888ea9",
-    "c9f7892d05",
-    "76d7750839",
-    "c8b9abffc3",
-    "fd378d0f81",
-    "0b4a52892a",
-    "862c8dba3c",
-    "702d175f6d",
-    "e8cd049f72",
-    "8e1c090915",
-    "dcc6c6d58f",
-    "90539c3e21",
-    "943c10c56e",
-    "bbe1483643",
-    "02593c5051",
-    "45e66d3243",
-    "63bd6aceb5",
-    "31a201a686",
-    "f6dfb06c28",
-    "eced1cfa56",
-    "706f2eaae3",
-    "f068cbaee1",
-    "e97424d544",
-    "9e77b9a51a",
-    "48baad1c1d",
-    "b5acc0530c",
-    "a61bcc16eb",
-    "9b6be65450",
-    "42113dc44f",
-    "dbce3dc768",
-    "3f34bd379b",
-    "4ebbc36876",
-    "18410cb8c2",
-    "11ad4bad4f"
-   ],
-   "n_artigos": 2,
-   "ficha": {
-    "nome": "Regulamentação da reforma tributária",
-    "o_que_e": "O Projeto de Lei Complementar (PLP) nº 68/2024 foi apresentado pelo Poder Executivo para regulamentar a Emenda Constitucional (EC) nº 132/2023 da reforma tributária. O texto prevê a instituição do Imposto sobre Bens e Serviços (IBS), da Contribuição sobre Bens e Serviços (CBS) e do Imposto Seletivo (IS). O efeito prático é fixar as regras de cobrança desses tributos sobre o fornecimento de bens e serviços no país.",
-    "discussao": "O debate reúne controvérsias sobre a tributação de fundos de investimento, a incidência sobre locações por pessoas físicas e os impactos da alíquota de referência de 26,5%.",
-    "recente": "O presidente Lula sancionou com vetos a Lei Complementar (LC) nº 214/2025, originada da proposta, instituindo o IBS e a CBS no ordenamento nacional."
    }
   },
   {
@@ -67361,6 +67571,52 @@
    }
   },
   {
+   "chave": "lei 14689",
+   "rotulo": "Lei 14.689/2023",
+   "pautas": [
+    "a758c70b43",
+    "58ec89614d",
+    "772ae24b86",
+    "39e626d350",
+    "a5c393f7d4",
+    "b8070e4bdf",
+    "113fb6aff0",
+    "bf9718ad90",
+    "e69c9ca972",
+    "c650bee694",
+    "50639a9d6c",
+    "40fdd2f259",
+    "a079d71485",
+    "8c4add940c",
+    "9b8940c2f8",
+    "2922d6606b",
+    "10462d47d0",
+    "05f9fdee4b",
+    "b805c93636",
+    "b9fcbff60d",
+    "7e2bf50192",
+    "baba20d00c",
+    "6363d829ad",
+    "a74a8b5b62",
+    "5fdcee9544",
+    "333b8925cf",
+    "c2044d1ba4",
+    "f5057456a9",
+    "7bad1dd89a",
+    "fd4c66f2a9",
+    "54a9c9e98a",
+    "b31d42ed66",
+    "cf12b2ca13"
+   ],
+   "n_artigos": 2,
+   "ficha": {
+    "nome": "Retorno do voto de qualidade",
+    "o_que_e": "A Lei 14.689/2023 restabeleceu o voto de qualidade para desempatar disputas no Conselho Administrativo de Recursos Fiscais (Carf). Na prática, o mecanismo define empates a favor do governo na cobrança de tributos. Como contrapartida, a regra oferece vantagens para os contribuintes derrotados, como a exclusão de penalidades financeiras.",
+    "discussao": "Contribuintes e o próprio poder público divergem sobre quais multas podem ser canceladas e discutem a extensão de garantias nos processos fiscais.",
+    "recente": "A 1ª Turma do Superior Tribunal de Justiça (STJ) vai julgar se os benefícios da legislação são aplicáveis quando o voto de qualidade no Carf é utilizado unicamente para avaliar o fim do prazo de cobrança do tributo."
+   }
+  },
+  {
    "chave": "adc 49",
    "rotulo": "ADC 49",
    "pautas": [
@@ -67398,51 +67654,6 @@
     "9ba324d2f3"
    ],
    "n_artigos": 0
-  },
-  {
-   "chave": "lei 14689",
-   "rotulo": "Lei 14.689/2023",
-   "pautas": [
-    "a758c70b43",
-    "58ec89614d",
-    "772ae24b86",
-    "39e626d350",
-    "a5c393f7d4",
-    "b8070e4bdf",
-    "113fb6aff0",
-    "bf9718ad90",
-    "c650bee694",
-    "50639a9d6c",
-    "40fdd2f259",
-    "a079d71485",
-    "8c4add940c",
-    "9b8940c2f8",
-    "2922d6606b",
-    "10462d47d0",
-    "05f9fdee4b",
-    "b805c93636",
-    "b9fcbff60d",
-    "7e2bf50192",
-    "baba20d00c",
-    "6363d829ad",
-    "a74a8b5b62",
-    "5fdcee9544",
-    "333b8925cf",
-    "c2044d1ba4",
-    "f5057456a9",
-    "7bad1dd89a",
-    "fd4c66f2a9",
-    "54a9c9e98a",
-    "b31d42ed66",
-    "cf12b2ca13"
-   ],
-   "n_artigos": 2,
-   "ficha": {
-    "nome": "Retorno do voto de qualidade",
-    "o_que_e": "A Lei 14.689/2023 restabeleceu o voto de qualidade para desempatar disputas no Conselho Administrativo de Recursos Fiscais (Carf). Na prática, o mecanismo define empates a favor do governo na cobrança de tributos. Como contrapartida, a regra oferece vantagens para os contribuintes derrotados, como a exclusão de penalidades financeiras.",
-    "discussao": "Contribuintes e o próprio poder público divergem sobre quais multas podem ser canceladas e discutem a extensão de garantias nos processos fiscais.",
-    "recente": "A 1ª Turma do Superior Tribunal de Justiça (STJ) vai julgar se os benefícios da legislação são aplicáveis quando o voto de qualidade no Carf é utilizado unicamente para avaliar o fim do prazo de cobrança do tributo."
-   }
   },
   {
    "chave": "lei 14789",
@@ -67689,8 +67900,8 @@
    "chave": "mp 1160",
    "rotulo": "MP 1.160/2023",
    "pautas": [
+    "a2e0ffa230",
     "afaf025e6c",
-    "1eae7f1ac9",
     "bba969a2cc",
     "389f501575",
     "59b3853ab9",
@@ -67825,7 +68036,7 @@
    "chave": "lei 10522",
    "rotulo": "Lei 10.522/2002",
    "pautas": [
-    "1eae7f1ac9",
+    "a2e0ffa230",
     "bba969a2cc",
     "59b3853ab9",
     "5c38d71439",
@@ -68119,6 +68330,23 @@
    "n_artigos": 1
   },
   {
+   "chave": "mp 1159",
+   "rotulo": "MP 1.159/2023",
+   "pautas": [
+    "30b51e2696",
+    "1baf9265fa",
+    "f4e4300fb9",
+    "7688d133b8",
+    "d22b58a0b1",
+    "f8a344dab7",
+    "0b4738b669",
+    "ce3db748e5",
+    "fc290ebb86",
+    "6642f9580e"
+   ],
+   "n_artigos": 0
+  },
+  {
    "chave": "lc 116",
    "rotulo": "LC 116/2003",
    "pautas": [
@@ -68304,22 +68532,6 @@
     "75eb79754c"
    ],
    "n_artigos": 3
-  },
-  {
-   "chave": "mp 1159",
-   "rotulo": "MP 1.159/2023",
-   "pautas": [
-    "1baf9265fa",
-    "f4e4300fb9",
-    "7688d133b8",
-    "d22b58a0b1",
-    "f8a344dab7",
-    "0b4738b669",
-    "ce3db748e5",
-    "fc290ebb86",
-    "6642f9580e"
-   ],
-   "n_artigos": 0
   },
   {
    "chave": "decreto 70235",
@@ -68689,6 +68901,19 @@
    "n_artigos": 0
   },
   {
+   "chave": "lc 192",
+   "rotulo": "LC 192/2022",
+   "pautas": [
+    "5cef1aef6d",
+    "4ab0a9c66a",
+    "749456a622",
+    "87f5347e69",
+    "5fd510e10c",
+    "3d594cdd8a"
+   ],
+   "n_artigos": 0
+  },
+  {
    "chave": "re 955227",
    "rotulo": "RE 955.227",
    "pautas": [
@@ -68822,6 +69047,18 @@
     "70b9abf8c2"
    ],
    "n_artigos": 7
+  },
+  {
+   "chave": "lei 9779",
+   "rotulo": "Lei 9.779/1999",
+   "pautas": [
+    "3bf64f4085",
+    "0517fc59cf",
+    "42dddf51a8",
+    "e2245a6cdf",
+    "74bb779e23"
+   ],
+   "n_artigos": 3
   },
   {
    "chave": "resp 1517492",
@@ -68988,18 +69225,6 @@
     "66bff7e49b",
     "210f0b066e",
     "766a515895"
-   ],
-   "n_artigos": 0
-  },
-  {
-   "chave": "lc 192",
-   "rotulo": "LC 192/2022",
-   "pautas": [
-    "4ab0a9c66a",
-    "749456a622",
-    "87f5347e69",
-    "5fd510e10c",
-    "3d594cdd8a"
    ],
    "n_artigos": 0
   },
@@ -69282,17 +69507,6 @@
     "discussao": "O Supremo Tribunal Federal (STF) debate, no Recurso Extraordinário (RE) 592.616 do Tema 118, se o Imposto Sobre Serviços (ISS) compõe a base do Programa de Integração Social (PIS) e da Contribuição para o Financiamento da Seguridade Social (Cofins). A controvérsia envolve também a proposta de modulação dos efeitos.",
     "recente": "O STF concluiu"
    }
-  },
-  {
-   "chave": "lei 9779",
-   "rotulo": "Lei 9.779/1999",
-   "pautas": [
-    "0517fc59cf",
-    "42dddf51a8",
-    "e2245a6cdf",
-    "74bb779e23"
-   ],
-   "n_artigos": 3
   },
   {
    "chave": "lei 12016",
@@ -71641,6 +71855,7 @@
     "eced1cfa56",
     "6933bdb38c",
     "8c76bef1e1",
+    "755095990b",
     "a2488a65cd",
     "b63c09aa11",
     "02593c5051",
@@ -72179,6 +72394,102 @@
     "discussao": "As notícias discutem a contro"
    }
   },
+  "plp 68": {
+   "chave": "plp 68",
+   "rotulo": "PLP 68/2024",
+   "sigla": "PLP",
+   "tipo": "Projeto de Lei Complementar",
+   "nome": "Projeto de Lei Complementar nº 68/2024",
+   "data": "",
+   "ementa": "Institui o Imposto sobre Bens e Serviços - IBS, a Contribuição Social sobre Bens e Serviços - CBS e o Imposto Seletivo - IS e dá outras providências.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2430143",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "direto",
+   "pautas": [
+    "11ad4bad4f",
+    "18410cb8c2",
+    "4ebbc36876",
+    "3f34bd379b",
+    "dbce3dc768",
+    "42113dc44f",
+    "9b6be65450",
+    "a61bcc16eb",
+    "b5acc0530c",
+    "48baad1c1d",
+    "9e77b9a51a",
+    "e97424d544",
+    "f068cbaee1",
+    "706f2eaae3",
+    "eced1cfa56",
+    "31a201a686",
+    "f6dfb06c28",
+    "6f80e6a7a0",
+    "1640269f22",
+    "63bd6aceb5",
+    "02593c5051",
+    "45e66d3243",
+    "90539c3e21",
+    "bbe1483643",
+    "943c10c56e",
+    "dcc6c6d58f",
+    "8e1c090915",
+    "e8cd049f72",
+    "702d175f6d",
+    "862c8dba3c",
+    "0b4a52892a",
+    "fd378d0f81",
+    "c8b9abffc3",
+    "76d7750839",
+    "c9f7892d05",
+    "2209888ea9",
+    "1d5eaae871",
+    "456174e44f",
+    "f2ad93aef0",
+    "97b5a3d225",
+    "ce8ea4ab34",
+    "c37103af5d",
+    "0e86ec4006",
+    "7883e1ef34",
+    "3907473b52",
+    "4377f06794",
+    "19a7aeaf84",
+    "7428075f14",
+    "ee55b848b1",
+    "6a2048504e",
+    "de0bf3f007",
+    "f058c6338c",
+    "628a579349",
+    "ba9579ba31",
+    "0e6387861f",
+    "539de015c1",
+    "b22df16f56",
+    "3929483d0f",
+    "fbc82c570c",
+    "ce7501fa45",
+    "85c3e41890",
+    "9f988ff235",
+    "c652826e10",
+    "0a66d3311a",
+    "f16276951d",
+    "312ac00043",
+    "a54df15454",
+    "87951cb369",
+    "9f461ef9e5",
+    "270e8e1927",
+    "23ad22e255",
+    "9bfc6097b5",
+    "7a6a63b0a6",
+    "723eba1839",
+    "776ab4d367",
+    "018f77e597",
+    "a12b38e91e",
+    "bb3efff736"
+   ],
+   "ia": {
+    "simples": "O Projeto de Lei Complementar (PLP) nº 68/2024 institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), além de dar outras providências. A norma visa regulamentar a criação e a cobrança desses novos tributos no sistema fiscal brasileiro. Na prática, ela estabelece os regramentos necessários para a implementação das novas exações sobre o consumo.",
+    "discussao": "Os textos debatem o impacto das regras em bares, restaurantes e fundos de investimento, além de analisarem se a trava da alíquota de referência gera segurança jurídica ou risco de instabilidade. Também são discutidos os desafios do contencioso administrativo tributário, o reequilíbrio de contratos administrativos e os reflexos na avaliação de ativos empresariais."
+   }
+  },
   "pec 45": {
    "chave": "pec 45",
    "rotulo": "PEC 45/2019",
@@ -72366,100 +72677,6 @@
    "ia": {
     "simples": "Como a ementa oficial não está disponível, as notícias indicam que a Lei Complementar nº 227/2026 alterou o Código Tributário Nacional (CTN) quanto aos critérios da base de cálculo do Imposto sobre Transmissão de Bens Imóveis (ITBI) e tratou do dever de plataformas informarem operações. Na prática, a norma também regulamenta a cobrança judicial do Imposto sobre Bens e Serviços (IBS) pelas procuradorias e altera a avaliação de participações societárias para a incidência do Imposto sobre Transmissão Causa Mortis e Doação (ITCMD).",
     "discussao": "As notícias debatem a tese municipal de que as mudanças no ITBI teriam superado as decisões do Superior Tribunal de Justiça (STJ) no Tema 1.113 e a consequente necessidade de revisão de estratégias patrimoniais e sucessórias. Além disso, questionam-se a cobrança do estoque do Imposto Sobre Serviços (ISS) pelas procuradorias após 2033 e as hipóteses de responsabilidade conjunta de plataformas como o Airbnb perante a Receita."
-   }
-  },
-  "plp 68": {
-   "chave": "plp 68",
-   "rotulo": "PLP 68/2024",
-   "sigla": "PLP",
-   "tipo": "Projeto de Lei Complementar",
-   "nome": "Projeto de Lei Complementar nº 68/2024",
-   "data": "",
-   "ementa": "Institui o Imposto sobre Bens e Serviços - IBS, a Contribuição Social sobre Bens e Serviços - CBS e o Imposto Seletivo - IS e dá outras providências.",
-   "link": "https://www.camara.leg.br/propostas-legislativas/2430143",
-   "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
-   "pautas": [
-    "11ad4bad4f",
-    "18410cb8c2",
-    "4ebbc36876",
-    "3f34bd379b",
-    "dbce3dc768",
-    "42113dc44f",
-    "9b6be65450",
-    "a61bcc16eb",
-    "b5acc0530c",
-    "48baad1c1d",
-    "9e77b9a51a",
-    "e97424d544",
-    "f068cbaee1",
-    "706f2eaae3",
-    "eced1cfa56",
-    "31a201a686",
-    "f6dfb06c28",
-    "63bd6aceb5",
-    "02593c5051",
-    "45e66d3243",
-    "90539c3e21",
-    "bbe1483643",
-    "943c10c56e",
-    "dcc6c6d58f",
-    "8e1c090915",
-    "e8cd049f72",
-    "702d175f6d",
-    "862c8dba3c",
-    "0b4a52892a",
-    "fd378d0f81",
-    "c8b9abffc3",
-    "76d7750839",
-    "c9f7892d05",
-    "2209888ea9",
-    "1d5eaae871",
-    "456174e44f",
-    "f2ad93aef0",
-    "97b5a3d225",
-    "ce8ea4ab34",
-    "c37103af5d",
-    "0e86ec4006",
-    "7883e1ef34",
-    "3907473b52",
-    "4377f06794",
-    "19a7aeaf84",
-    "7428075f14",
-    "ee55b848b1",
-    "6a2048504e",
-    "de0bf3f007",
-    "f058c6338c",
-    "628a579349",
-    "ba9579ba31",
-    "0e6387861f",
-    "539de015c1",
-    "b22df16f56",
-    "3929483d0f",
-    "fbc82c570c",
-    "ce7501fa45",
-    "85c3e41890",
-    "9f988ff235",
-    "c652826e10",
-    "0a66d3311a",
-    "f16276951d",
-    "312ac00043",
-    "a54df15454",
-    "87951cb369",
-    "9f461ef9e5",
-    "270e8e1927",
-    "23ad22e255",
-    "9bfc6097b5",
-    "7a6a63b0a6",
-    "723eba1839",
-    "776ab4d367",
-    "018f77e597",
-    "a12b38e91e",
-    "bb3efff736"
-   ],
-   "ia": {
-    "simples": "O Projeto de Lei Complementar (PLP) nº 68/2024 institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), além de dar outras providências. A norma visa regulamentar a criação e a cobrança desses novos tributos no sistema fiscal brasileiro. Na prática, ela estabelece os regramentos necessários para a implementação das novas exações sobre o consumo.",
-    "discussao": "Os textos debatem o impacto das regras em bares, restaurantes e fundos de investimento, além de analisarem se a trava da alíquota de referência gera segurança jurídica ou risco de instabilidade. Também são discutidos os desafios do contencioso administrativo tributário, o reequilíbrio de contratos administrativos e os reflexos na avaliação de ativos empresariais."
    }
   },
   "plp 108": {
@@ -72815,6 +73032,7 @@
     "50639a9d6c",
     "c650bee694",
     "bf9718ad90",
+    "e69c9ca972",
     "113fb6aff0",
     "b8070e4bdf",
     "a5c393f7d4",
@@ -73088,7 +73306,11 @@
     "60dea4870d",
     "3efc8c7fc4",
     "63309774de"
-   ]
+   ],
+   "ia": {
+    "simples": "Conhecida como Lei das Offshores, a norma estabelece regras para a tributação de aplicações no exterior e de fundos de investimentos no país, incluindo a tributação automática de lucros de entidades estrangeiras controladas por pessoas físicas. Na prática, a legislação simplifica a tributação sobre rendimentos externos com alíquota única de 15% centralizada na Declaração de Ajuste Anual (DAA). O regramento também introduz a sistemática periódica de imposto de renda antecipado em fundos, mecanismo chamado de come-cota.",
+    "discussao": "Os textos debatem a inconstitucionalidade e a afronta à irretroatividade na cobrança antecipada sobre fundos por representar uma projeção artificial de ganho, além de apontarem críticas sobre potencial bitributação e ofensa ao princípio da territorialidade na renda externa. Analisam-se ainda o alcance legal sobre trusts instituídos no exterior e as inseguranças práticas geradas por falhas e ausência de orientações claras no programa da Receita Federal."
+   }
   },
   "mp 1202": {
    "chave": "mp 1202",
@@ -73123,7 +73345,11 @@
     "60b3fa15bc",
     "68dcc1160d",
     "3ed3e6945c"
-   ]
+   ],
+   "ia": {
+    "simples": "As notícias informam que a Medida Provisória (MP) nº 1.202/2023 trata de compensações tributárias e limita a compensação de créditos acima de R$ 10 milhões reconhecidos judicialmente. Na prática, o texto prevê que a restituição a empresas de créditos transitados em julgado seja parcelada por 60 meses. A proposição também previu a revogação de benefícios fiscais do Programa Emergencial de Retomada do Setor de Eventos (Perse).",
+    "discussao": "Os textos discutem alegações de inconstitucionalidade e impactos negativos da restrição de compensação sobre investimentos e a economia, além de decisões judiciais como a do Tribunal Regional Federal da 3ª Região (TRF-3), que considerou a revogação do Perse uma afronta ao Código Tributário Nacional (CTN). Também é debatida a tramitação legislativa da medida, que foi aprovada em comissão mista e pela Câmara dos Deputados sem a revogação do Perse."
+   }
   },
   "lei 12973": {
    "chave": "lei 12973",
@@ -73188,7 +73414,7 @@
     "be2e56b057",
     "389f501575",
     "bba969a2cc",
-    "1eae7f1ac9",
+    "a2e0ffa230",
     "afaf025e6c"
    ]
   },
@@ -73315,7 +73541,7 @@
     "5c38d71439",
     "59b3853ab9",
     "bba969a2cc",
-    "1eae7f1ac9"
+    "a2e0ffa230"
    ]
   },
   "lei 11101": {
@@ -73894,6 +74120,30 @@
     "9b32204a9d"
    ]
   },
+  "mp 1159": {
+   "chave": "mp 1159",
+   "rotulo": "MP 1.159/2023",
+   "sigla": "MP",
+   "tipo": "Medida Provisória",
+   "nome": "Medida Provisória nº 1.159/2023",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/mpv/mpv1159.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "6642f9580e",
+    "fc290ebb86",
+    "ce3db748e5",
+    "0b4738b669",
+    "f8a344dab7",
+    "d22b58a0b1",
+    "7688d133b8",
+    "f4e4300fb9",
+    "1baf9265fa",
+    "30b51e2696"
+   ]
+  },
   "tema 985": {
    "chave": "tema 985",
    "rotulo": "Tema 985",
@@ -74030,29 +74280,6 @@
     "c0e377bb52",
     "3a74019bb9",
     "c790ef518e"
-   ]
-  },
-  "mp 1159": {
-   "chave": "mp 1159",
-   "rotulo": "MP 1.159/2023",
-   "sigla": "MP",
-   "tipo": "Medida Provisória",
-   "nome": "Medida Provisória nº 1.159/2023",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/mpv/mpv1159.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "6642f9580e",
-    "fc290ebb86",
-    "ce3db748e5",
-    "0b4738b669",
-    "f8a344dab7",
-    "d22b58a0b1",
-    "7688d133b8",
-    "f4e4300fb9",
-    "1baf9265fa"
    ]
   },
   "tema 1309": {
@@ -74483,6 +74710,26 @@
     "435fd94033"
    ]
   },
+  "lc 192": {
+   "chave": "lc 192",
+   "rotulo": "LC 192/2022",
+   "sigla": "LC",
+   "tipo": "Lei Complementar",
+   "nome": "Lei Complementar nº 192/2022",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp192.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "3d594cdd8a",
+    "5fd510e10c",
+    "87f5347e69",
+    "749456a622",
+    "4ab0a9c66a",
+    "5cef1aef6d"
+   ]
+  },
   "tema 914": {
    "chave": "tema 914",
    "rotulo": "Tema 914",
@@ -74757,25 +75004,6 @@
     "fc23ca6c5d"
    ]
   },
-  "lc 192": {
-   "chave": "lc 192",
-   "rotulo": "LC 192/2022",
-   "sigla": "LC",
-   "tipo": "Lei Complementar",
-   "nome": "Lei Complementar nº 192/2022",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp192.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "3d594cdd8a",
-    "5fd510e10c",
-    "87f5347e69",
-    "749456a622",
-    "4ab0a9c66a"
-   ]
-  },
   "lei 9868": {
    "chave": "lei 9868",
    "rotulo": "Lei 9.868/1999",
@@ -74945,6 +75173,25 @@
     "66bff7e49b",
     "c326004c02",
     "a148195413"
+   ]
+  },
+  "lei 9779": {
+   "chave": "lei 9779",
+   "rotulo": "Lei 9.779/1999",
+   "sigla": "Lei",
+   "tipo": "Lei",
+   "nome": "Lei nº 9.779/1999",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/leis/l9779.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "74bb779e23",
+    "e2245a6cdf",
+    "42dddf51a8",
+    "0517fc59cf",
+    "3bf64f4085"
    ]
   },
   "lei 10637": {
@@ -75254,24 +75501,6 @@
     "a2e1012a6d",
     "80102ea40f",
     "c55d4087d1"
-   ]
-  },
-  "lei 9779": {
-   "chave": "lei 9779",
-   "rotulo": "Lei 9.779/1999",
-   "sigla": "Lei",
-   "tipo": "Lei",
-   "nome": "Lei nº 9.779/1999",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/leis/l9779.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "74bb779e23",
-    "e2245a6cdf",
-    "42dddf51a8",
-    "0517fc59cf"
    ]
   },
   "lei 12846": {
@@ -86142,6 +86371,21 @@
    "tipo_link": "direto",
    "pautas": [
     "552324c7d2"
+   ]
+  },
+  "tema 756": {
+   "chave": "tema 756",
+   "rotulo": "Tema 756",
+   "sigla": "Tema",
+   "tipo": "Tema de repercussão geral (STF)",
+   "nome": "Tema 756 da Repercussão Geral do STF",
+   "data": "",
+   "ementa": "",
+   "link": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
+   "fonte_link": "STF",
+   "tipo_link": "busca",
+   "pautas": [
+    "30b51e2696"
    ]
   },
   "are 1407595": {
