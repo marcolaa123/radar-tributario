@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T13:00:15.804408+00:00",
+ "gerado_em": "2026-12-20T15:05:47.140744+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -56439,10 +56439,10 @@
    ]
   },
   {
-   "id": "38d20c60f4",
+   "id": "52b910d774",
    "tipo": "noticia",
-   "titulo": "A reforma da tributação do consumo e o contencioso tributário",
-   "resumo": "Em julho de 2023, a Câmara dos Deputados aprovou a Proposta de Emenda à Constituição (PEC) nº 45/2019, que altera o sistema tributário nacional. Encaminhado ao Senado, em outubro de 2023 o relator, senador Eduardo Braga, apresentou texto substitutivo, que aguarda apreciação da Comissão de Constituição e Justiça para…",
+   "titulo": "O fatiamento da PEC/45 na Câmara é inadmissível",
+   "resumo": "Na última quarta-feira (8/11), o Senado aprovou, com alterações de texto, a PEC 45/19, por meio da qual se propõe a tão propalada reforma tributária do consumo. O exame e votação dessa PEC pelo Senado teve por objeto o texto aprovado pela Câmara dos Deputados, sob o mais absoluto açodamento e com afrontamento sem…",
    "editoria": "Legislativo",
    "reforma": true,
    "citacoes": [
@@ -56451,49 +56451,11 @@
    "chaves": [
     "pec 45"
    ],
-   "data": "2023-11-05T11:00:00+00:00",
+   "data": "2023-11-11T12:19:00+00:00",
    "atualizada": "2023-11-11T12:19:00+00:00",
-   "n_fontes": 3,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2023/11/53316901919-7a3458baf3-k.jpg",
-    "fonte": "JOTA"
-   },
+   "n_fontes": 1,
+   "imagem": null,
    "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "A reforma da tributação do consumo e o contencioso tributário",
-     "url": "https://conjur.com.br/2023-nov-05/processo-tributario-reforma-tributacao-consumo-contencioso-tributario/",
-     "data": "2023-11-05T11:00:00+00:00"
-    },
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "Relatório da reforma tributária é aprovado na CCJ do Senado e segue para plenário",
-     "url": "https://www.jota.info/legislativo/relatorio-da-reforma-tributaria-e-aprovado-na-ccj-do-senado-e-segue-para-plenario",
-     "data": "2023-11-07T16:08:26-03:00"
-    },
-    {
-     "fonte": "Migalhas",
-     "categoria": "imprensa",
-     "titulo": "CCJ do Senado aprova relatório da reforma tributária",
-     "url": "https://www.migalhas.com.br/quentes/396572/ccj-do-senado-aprova-relatorio-da-reforma-tributaria",
-     "data": "2023-11-07T17:50:29-03:00"
-    },
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Reforma tributária é aprovada na CCJ do Senado e segue para o Plenário",
-     "url": "https://conjur.com.br/2023-nov-07/reforma-tributaria-e-aprovada-na-ccj-do-senado-e-segue-para-o-plenario/",
-     "data": "2023-11-07T21:15:00+00:00"
-    },
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "A taxa do agro caiu com a (possível) reforma tributária?",
-     "url": "https://conjur.com.br/2023-nov-08/leonardo-scopel-taxa-agro-caiu-reforma/",
-     "data": "2023-11-08T22:20:00+00:00"
-    },
     {
      "fonte": "Conjur",
      "categoria": "imprensa",
@@ -56592,6 +56554,64 @@
      "titulo": "Receita Federal implementa segunda etapa de medidas de segurança migrando serviços para acesso exclusivo pela conta gov.br",
      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2023/novembro/receita-federal-implementa-medidas-de-seguranca-migrando-servicos-para-acesso-exclusivo-pela-conta-gov.br",
      "data": "2023-11-09T16:11:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "38d20c60f4",
+   "tipo": "noticia",
+   "titulo": "A reforma da tributação do consumo e o contencioso tributário",
+   "resumo": "Em julho de 2023, a Câmara dos Deputados aprovou a Proposta de Emenda à Constituição (PEC) nº 45/2019, que altera o sistema tributário nacional. Encaminhado ao Senado, em outubro de 2023 o relator, senador Eduardo Braga, apresentou texto substitutivo, que aguarda apreciação da Comissão de Constituição e Justiça para…",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "PEC 45"
+   ],
+   "chaves": [
+    "pec 45"
+   ],
+   "data": "2023-11-05T11:00:00+00:00",
+   "atualizada": "2023-11-08T22:20:00+00:00",
+   "n_fontes": 3,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2023/11/53316901919-7a3458baf3-k.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "A reforma da tributação do consumo e o contencioso tributário",
+     "url": "https://conjur.com.br/2023-nov-05/processo-tributario-reforma-tributacao-consumo-contencioso-tributario/",
+     "data": "2023-11-05T11:00:00+00:00"
+    },
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Relatório da reforma tributária é aprovado na CCJ do Senado e segue para plenário",
+     "url": "https://www.jota.info/legislativo/relatorio-da-reforma-tributaria-e-aprovado-na-ccj-do-senado-e-segue-para-plenario",
+     "data": "2023-11-07T16:08:26-03:00"
+    },
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "CCJ do Senado aprova relatório da reforma tributária",
+     "url": "https://www.migalhas.com.br/quentes/396572/ccj-do-senado-aprova-relatorio-da-reforma-tributaria",
+     "data": "2023-11-07T17:50:29-03:00"
+    },
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Reforma tributária é aprovada na CCJ do Senado e segue para o Plenário",
+     "url": "https://conjur.com.br/2023-nov-07/reforma-tributaria-e-aprovada-na-ccj-do-senado-e-segue-para-o-plenario/",
+     "data": "2023-11-07T21:15:00+00:00"
+    },
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "A taxa do agro caiu com a (possível) reforma tributária?",
+     "url": "https://conjur.com.br/2023-nov-08/leonardo-scopel-taxa-agro-caiu-reforma/",
+     "data": "2023-11-08T22:20:00+00:00"
     }
    ]
   },
@@ -67068,6 +67088,7 @@
     "2f748d927a",
     "38d20c60f4",
     "09e8c6df76",
+    "52b910d774",
     "965460840e",
     "5ef381f65d",
     "850109d9d3",
@@ -72401,6 +72422,102 @@
     "discussao": "As notícias discutem a contro"
    }
   },
+  "pec 45": {
+   "chave": "pec 45",
+   "rotulo": "PEC 45/2019",
+   "sigla": "PEC",
+   "tipo": "Proposta de Emenda à Constituição",
+   "nome": "Proposta de Emenda à Constituição nº 45/2019",
+   "data": "",
+   "ementa": "Altera o Sistema Tributário Nacional e dá outras providências.  NOVA EMENTA: Altera o Sistema Tributário Nacional.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2196833",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "direto",
+   "pautas": [
+    "80a9965518",
+    "bf1f047c4d",
+    "d0e86fc30c",
+    "e97424d544",
+    "3299760d78",
+    "ba516f3754",
+    "b25c5b4658",
+    "43a07c1a91",
+    "6e577d3cb9",
+    "a02f59b5da",
+    "832e588d91",
+    "cdbc9a1006",
+    "f2b96ef942",
+    "40f65d4027",
+    "7d6996d1d2",
+    "6ccefadf96",
+    "dff7cce708",
+    "89f4bf442e",
+    "1b0d9cec01",
+    "2d9c2c3b84",
+    "9ae6955bdd",
+    "ed061e3c89",
+    "625bb967eb",
+    "759f4efa62",
+    "931022656d",
+    "9c75792109",
+    "5ef381f65d",
+    "850109d9d3",
+    "965460840e",
+    "52b910d774",
+    "38d20c60f4",
+    "09e8c6df76",
+    "2f748d927a",
+    "6ef30f4d5e",
+    "9d5f1e2de3",
+    "f3c896f81b",
+    "0fecc60c70",
+    "430644b514",
+    "d0ec3c7f37",
+    "a6dfb3d4dd",
+    "74179ee850",
+    "a29af2d318",
+    "9616a5c695",
+    "e2f8a421be",
+    "4ee29eed46",
+    "f89c074e29",
+    "0d3f882246",
+    "1101f15736",
+    "67335b3fc3",
+    "6ff460c79a",
+    "f05d0f2e8d",
+    "28fde2def5",
+    "475edefd49",
+    "26e7f373cd",
+    "3fd97aa6ee",
+    "e2943dd3df",
+    "0e4d5d5e96",
+    "444b2e22b0",
+    "95142f2449",
+    "06ba4415d0",
+    "040a1d0350",
+    "116a8df338",
+    "4c9a1815e8",
+    "e42f2f7ed1",
+    "3f90a02fdd",
+    "44e95323ce",
+    "a524572e5e",
+    "047aa5036c",
+    "a181a1a156",
+    "7df4a2ae46",
+    "f03bd3f183",
+    "201d4cda18",
+    "8da44d0d8b",
+    "d72e48f424",
+    "898792f1f4",
+    "6b2650d03e",
+    "17df36e529",
+    "b5039957d3"
+   ],
+   "ia": {
+    "simples": "A Proposta de Emenda à Constituição (PEC) nº 45/2019 altera o Sistema Tributário Nacional. A medida tem como foco a simplificação do sistema tributário e deu origem à Emenda Constitucional (EC) nº 132/2023. O texto estabelece regras para a reformulação da tributação no país e prevê um período de transição para o novo regime.",
+    "discussao": "As notícias debatem a perda de competências de estados e municípios, a incidência do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS) na base do Imposto sobre Circulação de Mercadorias e Serviços (ICMS) e sobre locações por pessoas físicas. Também são abordados a isenção de alimentos, os impactos nas entidades do terceiro setor e a aplicação dos precedentes do Supremo Tribunal Federal (STF)."
+   }
+  },
   "plp 68": {
    "chave": "plp 68",
    "rotulo": "PLP 68/2024",
@@ -72494,101 +72611,6 @@
    "ia": {
     "simples": "O Projeto de Lei Complementar (PLP) nº 68/2024 institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), além de dar outras providências. A norma visa regulamentar a criação e a cobrança desses novos tributos no sistema fiscal brasileiro. Na prática, ela estabelece os regramentos necessários para a implementação das novas exações sobre o consumo.",
     "discussao": "Os textos debatem o impacto das regras em bares, restaurantes e fundos de investimento, além de analisarem se a trava da alíquota de referência gera segurança jurídica ou risco de instabilidade. Também são discutidos os desafios do contencioso administrativo tributário, o reequilíbrio de contratos administrativos e os reflexos na avaliação de ativos empresariais."
-   }
-  },
-  "pec 45": {
-   "chave": "pec 45",
-   "rotulo": "PEC 45/2019",
-   "sigla": "PEC",
-   "tipo": "Proposta de Emenda à Constituição",
-   "nome": "Proposta de Emenda à Constituição nº 45/2019",
-   "data": "",
-   "ementa": "Altera o Sistema Tributário Nacional e dá outras providências.  NOVA EMENTA: Altera o Sistema Tributário Nacional.",
-   "link": "https://www.camara.leg.br/propostas-legislativas/2196833",
-   "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
-   "pautas": [
-    "80a9965518",
-    "bf1f047c4d",
-    "d0e86fc30c",
-    "e97424d544",
-    "3299760d78",
-    "ba516f3754",
-    "b25c5b4658",
-    "43a07c1a91",
-    "6e577d3cb9",
-    "a02f59b5da",
-    "832e588d91",
-    "cdbc9a1006",
-    "f2b96ef942",
-    "40f65d4027",
-    "7d6996d1d2",
-    "6ccefadf96",
-    "dff7cce708",
-    "89f4bf442e",
-    "1b0d9cec01",
-    "2d9c2c3b84",
-    "9ae6955bdd",
-    "ed061e3c89",
-    "625bb967eb",
-    "759f4efa62",
-    "931022656d",
-    "9c75792109",
-    "5ef381f65d",
-    "850109d9d3",
-    "965460840e",
-    "38d20c60f4",
-    "09e8c6df76",
-    "2f748d927a",
-    "6ef30f4d5e",
-    "9d5f1e2de3",
-    "f3c896f81b",
-    "0fecc60c70",
-    "430644b514",
-    "d0ec3c7f37",
-    "a6dfb3d4dd",
-    "74179ee850",
-    "a29af2d318",
-    "9616a5c695",
-    "e2f8a421be",
-    "4ee29eed46",
-    "f89c074e29",
-    "0d3f882246",
-    "1101f15736",
-    "67335b3fc3",
-    "6ff460c79a",
-    "f05d0f2e8d",
-    "28fde2def5",
-    "475edefd49",
-    "26e7f373cd",
-    "3fd97aa6ee",
-    "e2943dd3df",
-    "0e4d5d5e96",
-    "444b2e22b0",
-    "95142f2449",
-    "06ba4415d0",
-    "040a1d0350",
-    "116a8df338",
-    "4c9a1815e8",
-    "e42f2f7ed1",
-    "3f90a02fdd",
-    "44e95323ce",
-    "a524572e5e",
-    "047aa5036c",
-    "a181a1a156",
-    "7df4a2ae46",
-    "f03bd3f183",
-    "201d4cda18",
-    "8da44d0d8b",
-    "d72e48f424",
-    "898792f1f4",
-    "6b2650d03e",
-    "17df36e529",
-    "b5039957d3"
-   ],
-   "ia": {
-    "simples": "A Proposta de Emenda à Constituição (PEC) nº 45/2019 altera o Sistema Tributário Nacional. A medida tem como foco a simplificação do sistema tributário e deu origem à Emenda Constitucional (EC) nº 132/2023. O texto estabelece regras para a reformulação da tributação no país e prevê um período de transição para o novo regime.",
-    "discussao": "As notícias debatem a perda de competências de estados e municípios, a incidência do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS) na base do Imposto sobre Circulação de Mercadorias e Serviços (ICMS) e sobre locações por pessoas físicas. Também são abordados a isenção de alimentos, os impactos nas entidades do terceiro setor e a aplicação dos precedentes do Supremo Tribunal Federal (STF)."
    }
   },
   "lc 227": {
@@ -73860,7 +73882,11 @@
     "dbf9f2d1f5",
     "8d11ddb4a9",
     "7162c56a3f"
-   ]
+   ],
+   "ia": {
+    "simples": "A Medida Provisória (MP) nº 1.185/2023 alterou o tratamento tributário aplicado às subvenções e benefícios fiscais concedidos a pessoas jurídicas para implantação ou expansão de empreendimentos econômicos. Com a revogação de dispositivos legais anteriores, esses incentivos passam a ser submetidos à incidência do Imposto sobre a Renda das Pessoas Jurídicas (IRPJ) e da Contribuição Social sobre o Lucro Líquido (CSLL), além de haver a disciplina sobre a concessão de crédito fiscal.",
+    "discussao": "As notícias abordam controvérsias sobre a inconstitucionalidade das mudanças, destacando questionamentos sobre a violação ao pacto federativo e a inclusão das subvenções na base de cálculo tributária. Também são debatidos a intenção governamental de aumentar a arrecadação para atingir a meta de déficit fiscal zero, os impactos nos Juros sobre o Capital Próprio (JCP) e a continuidade da eficácia de entendimentos judiciais anteriores."
+   }
   },
   "tema 487": {
    "chave": "tema 487",
@@ -73886,7 +73912,11 @@
     "99e17c7e64",
     "c9293666cf",
     "fddce91612"
-   ]
+   ],
+   "ia": {
+    "simples": "O Tema 487 do Supremo Tribunal Federal (STF) fixou limites e novos parâmetros para o cálculo de multas tributárias isoladas decorrentes do descumprimento de obrigações acessórias, fundamentando-se no princípio do não confisco. Na prática, a decisão busca reduzir arbitrariedades fiscais na definição dessas sanções relativas a deveres instrumentais.",
+    "discussao": "As notícias tratam do afastamento do tema pelo Conselho Administrativo de Recursos Fiscais (CARF) em casos de multas regulamentares do Imposto sobre Produtos Industrializados (IPI) e substitutivas da pena de perdimento. Além disso, debatem-se o alcance da consunção e do ne bis in idem, bem como dúvidas sobre quem deve definir as sanções tributárias."
+   }
   },
   "lc 190": {
    "chave": "lc 190",
@@ -73912,7 +73942,11 @@
     "30e2eed2de",
     "da6d2342e6",
     "0c1937481d"
-   ]
+   ],
+   "ia": {
+    "simples": "As notícias informam que a Lei Complementar 190 de 2022 (LC 190/2022) disciplina a cobrança do diferencial de alíquota (Difal) em operações interestaduais destinadas a consumidores finais. Na prática, a norma estabelece regras para a exigência do tributo entre os estados, gerando disputas judiciais sobre o momento em que a cobrança pode ser realizada.",
+    "discussao": "Os textos tratam da decisão do Superior Tribunal de Justiça (STJ) de permitir a cobrança antes da norma com base na Lei Kandir e do entendimento do Supremo Tribunal Federal (STF) sobre a anterioridade nonagesimal. Discute-se também a necessidade de os estados e o Distrito Federal editarem leis locais após a promulgação da lei complementar para validar a exigência."
+   }
   },
   "lei 7713": {
    "chave": "lei 7713",
