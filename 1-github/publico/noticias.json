@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T17:01:48.089898+00:00",
+ "gerado_em": "2026-12-20T17:28:18.650716+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -73775,7 +73775,11 @@
     "f463e9f38c",
     "712639f831",
     "4908652896"
-   ]
+   ],
+   "ia": {
+    "simples": "O Tema 1.348 do Supremo Tribunal Federal (STF) trata da não incidência do Imposto sobre a Transmissão de Bens Imóveis (ITBI) na transferência de bens imóveis para a integralização de capital social. De acordo com as notícias, essa imunidade se aplica mesmo que a pessoa jurídica tenha como atividade preponderante a locação ou compra e venda desses bens. O efeito prático é a garantia da imunidade tributária aos contribuintes ao transferirem imóveis para empresas.",
+    "discussao": "Os textos discutem se o limite da imunidade se restringe ao capital efetivamente integralizado e se o entendimento deve ser estendido aos Fundos de Investimento Imobiliário (FII). Além disso, abordam a estabilidade da matéria, a oportunidade de realizar planejamentos imobiliários e o risco de modulação de efeitos pela Corte."
+   }
   },
   "tema 796": {
    "chave": "tema 796",
@@ -74152,7 +74156,11 @@
     "5b475dbff3",
     "4646c92def",
     "958969851a"
-   ]
+   ],
+   "ia": {
+    "simples": "O Projeto de Lei Complementar (PLP) nº 124/2022 altera o Código Tributário Nacional (CTN) para dispor sobre normas gerais para solução de controvérsias, consensualidade e processo administrativo em matéria tributária e aduaneira. Na prática, a medida estabelece novas regras para a resolução de conflitos entre o Fisco e os contribuintes e para a condução dos processos administrativos fiscais.",
+    "discussao": "As notícias abordam a sanção da Lei Complementar (LC) nº 236/2026 e destacam avanços na consensualidade, arbitragem tributária e denúncia espontânea no Imposto sobre Bens e Serviços (IBS) e na Contribuição sobre Bens e Serviços (CBS). Também se discutem pontos controversos, como a falta de definição legal para a reincidência tributária e críticas de que as novas regras de suspensão e garantias promovem um barateamento seletivo do litígio."
+   }
   },
   "lei 10925": {
    "chave": "lei 10925",
@@ -74200,7 +74208,11 @@
     "176fe19edb",
     "5bb3b643c3",
     "53082f4a8a"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que a lei disciplina o Imposto Sobre Serviços de Qualquer Natureza (ISS), definindo o preço do serviço como sua base de cálculo. O texto estabelece uma lista de serviços tributáveis, fixa o local do estabelecimento prestador como regra de recolhimento e prevê a não incidência sobre exportações. Seu efeito prático é determinar quais serviços são tributados e onde o imposto municipal deve ser pago.",
+    "discussao": "As matérias discutem a ilegalidade da inclusão do imposto em sua própria base de cálculo, o conceito de estabelecimento prestador em serviços médicos e o local devido em serviços de guincho. Além disso, tratam de propostas e decisões sobre a não incidência do tributo em honorários, cessão de direitos autorais, obras de engenharia sanitária e exportação de serviços."
+   }
   },
   "pl 2384": {
    "chave": "pl 2384",
