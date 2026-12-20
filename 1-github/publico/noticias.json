@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T17:28:18.650716+00:00",
+ "gerado_em": "2026-12-20T19:04:11.769609+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,35 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "82097e428b",
+   "tipo": "video",
+   "titulo": "Li o acordo inteiro: os termos propostos ao STF para adiar a CBS e o IBS",
+   "resumo": "Li o acordo que pode adiar a cobrança da CBS e do IBS para março. Termos propostos ao STF: 1) a cobrança da CBS, do IBS de 0,1% e do Imposto Seletivo passaria de 1º/01/2027 para 1º/03/2027; 2) em janeiro e fevereiro valeria o regime de 2026 (PIS, Cofins, IPI, IOF-Seguros, ICMS e ISS); 3) o STF suspenderia temporariamente as normas da EC 132 e da LC 214 que mudam a tributação em janeiro, sem lei nova, sem emenda e sem novo prazo de anterioridade; 4) prazo único e improrrogável, com compromisso das confederações de não pedir de novo a suspensão geral do cronograma; 5) 2027 como ano de…",
+   "editoria": "STF",
+   "reforma": true,
+   "citacoes": [
+    "EC 132",
+    "LC 214"
+   ],
+   "chaves": [
+    "ec 132",
+    "lc 214"
+   ],
+   "data": "2026-12-20T18:00:08+00:00",
+   "atualizada": "2026-12-20T18:00:08+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Auditor Jefferson Valentin",
+     "categoria": "video",
+     "titulo": "Li o acordo inteiro: os termos propostos ao STF para adiar a CBS e o IBS",
+     "url": "https://www.youtube.com/shorts/uTYq6m9MIuo",
+     "data": "2026-12-20T18:00:08+00:00"
+    }
+   ]
+  },
   {
    "id": "a7b942a199",
    "tipo": "video",
@@ -71517,6 +71546,7 @@
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
+    "82097e428b",
     "a6a9282aa3",
     "e9cb9daecc",
     "481a646aed",
@@ -71974,8 +72004,8 @@
     "1b0d9cec01"
    ],
    "ia": {
-    "simples": "A Emenda Constitucional (EC) nº 132/2023 promoveu alterações no sistema tributário brasileiro ao instituir a Contribuição sobre Bens e Serviços (CBS) em substituição a tributos anteriores e criar o Imposto Seletivo (IS) para incidir sobre bens e serviços prejudiciais à saúde ou ao meio ambiente. Na prática, o texto inseriu a defesa ambiental entre os princípios constitucionais e determinou a avaliação periódica de custo-benefício para os regimes favorecidos da nova contribuição e do Imposto sobre Bens e Serviços (IBS).",
-    "discussao": "Os textos discutem se a transição para o novo modelo trará aumento da carga tributária contrariando o previsto, além de criticarem o uso do tributo seletivo como mecanismo arrecadatório sobre a atividade mineral e avaliarem os reflexos práticos na área da saúde e no contencioso administrativo."
+    "simples": "A Emenda Constitucional (EC) nº 132/2023 promoveu uma reforma tributária voltada à simplificação da tributação sobre o consumo e à não cumulatividade. Na prática, a norma cria o Imposto Seletivo, prevê a substituição de tributos antigos sem elevar a carga tributária e submete regimes diferenciados a avaliações quinquenais de custo-benefício.",
+    "discussao": "As publicações discutem termos propostos para adiar a cobrança de novos tributos de janeiro para março de 2027, preservando temporariamente as regras anteriores. Além disso, debatem os impactos no contencioso administrativo, no setor da saúde e as críticas quanto a um possível aumento da carga sobre os contribuintes."
    }
   },
   "lc 214": {
@@ -71990,6 +72020,7 @@
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
+    "82097e428b",
     "3e4c0cfc33",
     "a6a9282aa3",
     "c86c690b23",
@@ -74184,7 +74215,11 @@
     "49e767d7f5",
     "e7d5e6b8a1",
     "c9c7161485"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias indicam que a norma concede benefícios fiscais de alíquota zero e crédito presumido do Programa de Integração Social (PIS) e da Contribuição para o Financiamento da Seguridade Social (Cofins) para o agronegócio e outros setores. Seu efeito prático engloba a desoneração na receita de venda de insumos para fertilizantes, na importação de aeronaves e no incentivo a segmentos como o de laticínios.",
+    "discussao": "Os artigos analisam o direito ao crédito presumido na cadeia da cana-de-açúcar e do café, além de julgamentos do Superior Tribunal de Justiça (STJ) e do Conselho Administrativo de Recursos Fiscais (CARF) sobre a aplicação da alíquota zero. Também são debatidos os impactos e requisitos de regularidade fiscal introduzidos na legislação para o Programa Mais Leite Saudável."
+   }
   },
   "lc 116": {
    "chave": "lc 116",
@@ -74236,7 +74271,11 @@
     "2558587893",
     "8eb6692dc4",
     "9b32204a9d"
-   ]
+   ],
+   "ia": {
+    "simples": "O Projeto de Lei (PL) nº 2.384/2023 disciplina a proclamação de resultados em casos de empate de votações no Conselho Administrativo de Recursos Fiscais (Carf). A proposta trata da autorregularização de débitos, da conformidade tributária na Secretaria Especial da Receita Federal do Brasil, do contencioso administrativo fiscal e da transação de créditos da Fazenda Pública. Como efeito prático, a norma altera regras do processo administrativo tributário e ajusta diversas legislações fiscais federais.",
+    "discussao": "As notícias debatem a retomada do voto de qualidade no Carf e a redução de multas, dividindo opiniões entre o potencial de reequilibrar o processo tributário e as críticas sobre a transformação do conselho em órgão arrecadador. Além disso, os textos discutem as alterações profundas no processo administrativo e judicial tributário resultantes da aprovação do projeto e sua sanção parcial com vetos."
+   }
   },
   "mp 1159": {
    "chave": "mp 1159",
@@ -74283,7 +74322,11 @@
     "130b18cd7d",
     "568a2e3548",
     "03dbae7088"
-   ]
+   ],
+   "ia": {
+    "simples": "As notícias informam que o Tema 985 do Supremo Tribunal Federal (STF) trata da inclusão do terço constitucional de férias no cálculo da contribuição previdenciária patronal. Na prática, a tese estabeleceu a incidência desse tributo sobre a folha de pagamento dos trabalhadores.",
+    "discussao": "Os textos discutem a modulação dos efeitos do julgamento pelo STF a partir da publicação da ata, a aplicação do princípio da confiança legítima e os impactos do entendimento em ações rescisórias, no sobrestamento de feitos e no contencioso administrativo."
+   }
   },
   "lei 14973": {
    "chave": "lei 14973",
