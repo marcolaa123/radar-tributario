@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T12:33:00.223467+00:00",
+ "gerado_em": "2026-12-20T13:00:15.804408+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -73641,7 +73641,11 @@
     "5b475dbff3",
     "f2769cf6ee",
     "e2dfba8e44"
-   ]
+   ],
+   "ia": {
+    "simples": "O Projeto de Lei Complementar (PLP) nº 125/2022 institui o Código de Defesa do Contribuinte. Seu efeito prático é a implementação oficial desse código legal dedicado à defesa dos contribuintes.",
+    "discussao": "As notícias analisam a diferenciação no tratamento dos devedores e as regras sobre o devedor contumaz para isolar a sonegação e o crime organizado, com aplicação também no setor aduaneiro. Debate-se ainda a conformidade tributária e as consequências penais da medida, com restrições à suspensão da pretensão punitiva e vedações à extinção da punibilidade."
+   }
   },
   "lc 123": {
    "chave": "lc 123",
@@ -73670,7 +73674,11 @@
     "8562befae2",
     "f661626eda",
     "57f03a4052"
-   ]
+   ],
+   "ia": {
+    "simples": "Conforme as notícias, a Lei Complementar (LC) nº 123/2006 disciplina o regime do Simples Nacional e prevê o Microempreendedor Individual (MEI). Além do modelo tributário, a norma assegura às microempresas e empresas de pequeno porte proteção jurídica, menos burocracia, fiscalização orientadora e acesso favorecido a mercados. O texto legal também estabelece critérios para a apuração mensal de receitas e concede isenção na distribuição de lucros aos sócios.",
+    "discussao": "Os textos debatem a insegurança jurídica e possíveis conflitos sobre a manutenção da isenção de lucros do artigo 14 frente a exigências de retenção do Imposto de Renda (IR). Discute"
+   }
   },
   "lc 194": {
    "chave": "lc 194",
@@ -73788,7 +73796,11 @@
     "daff152c96",
     "ca55cf2313",
     "e0835a01d4"
-   ]
+   ],
+   "ia": {
+    "simples": "As notícias informam que o Tema 796 do Supremo Tribunal Federal (STF) fixou a tese de que a imunidade do Imposto sobre Transmissão de Bens Imóveis (ITBI) na integralização de imóveis ao capital social não alcança o valor dos bens destinado à reserva de capital. Na prática, o entendimento estabelece que o excesso voltado para essa reserva não goza da garantia constitucional, não tratando a mera diferença entre valores do imóvel como excesso tributável.",
+    "discussao": "Os artigos debatem a insegurança jurídica gerada por interpretações apressadas, equivocadas e extensivas do precedente por tribunais e fiscos, que passaram a usar a decisão como pretexto para exigências fiscais sobre a diferença de valores dos bens. Também são abordados novos esclarecimentos prestados pelo tribunal em recursos posteriores e a diferenciação entre os fundamentos determinantes da tese e os argumentos de passagem contidos no acórdão."
+   }
   },
   "mp 1303": {
    "chave": "mp 1303",
@@ -73816,7 +73828,11 @@
     "56f3a5aa22",
     "da8b8e56a5",
     "231c241237"
-   ]
+   ],
+   "ia": {
+    "simples": "Diante da ausência de ementa oficial, as notícias informam que a Medida Provisória (MP) nº 1.303/2025 altera a tributação de investimentos, unifica a alíquota do Imposto de Renda (IR) em 17,5% e modifica a taxação de ativos virtuais e instituições financeiras. Na prática, a norma revê isenções em aplicações financeiras com o objetivo de arrecadar R$ 20 bilhões para o ajuste fiscal do governo federal.",
+    "discussao": "As matérias destacam a forte resistência enfrentada no Congresso Nacional, o risco de perda de vigência da norma e a apreensão no setor econômico provocada pela falta de previsibilidade tributária. Além disso, debatem-se as alterações nas alíquotas para investimentos e a presença de um vácuo legal na regulação de ativos virtuais em comparação com outros países."
+   }
   },
   "mp 1185": {
    "chave": "mp 1185",
