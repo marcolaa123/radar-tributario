@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T03:05:00.901556+00:00",
+ "gerado_em": "2026-12-20T05:01:39.781849+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -41822,6 +41822,36 @@
    ]
   },
   {
+   "id": "f58b453ab0",
+   "tipo": "artigo",
+   "titulo": "ITBI e leilões: Decisão do STJ (Tema 1.113) pode reduzir o imposto",
+   "resumo": "Por João Pedro Ramos, Everson Soto Brugnara. STJ – Tema 1.113: Base de cálculo do ITBI deve ser o valor da transação. Municípios não podem arbitrar valores unilateralmente.",
+   "editoria": "STJ",
+   "reforma": false,
+   "citacoes": [
+    "Tema 1.113"
+   ],
+   "chaves": [
+    "tema 1113"
+   ],
+   "data": "2025-02-26T14:38:00-03:00",
+   "atualizada": "2025-02-26T14:38:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC425253AT1AP11.jpg?v=20250226143742",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "ITBI e leilões: Decisão do STJ (Tema 1.113) pode reduzir o imposto",
+     "url": "https://www.migalhas.com.br/depeso/425253/itbi-e-leiloes-decisao-do-stj-tema-1-113-pode-reduzir-o-imposto",
+     "data": "2025-02-26T14:38:00-03:00"
+    }
+   ]
+  },
+  {
    "id": "9e77b9a51a",
    "tipo": "noticia",
    "titulo": "O futuro político do imposto seletivo",
@@ -42012,6 +42042,36 @@
      "titulo": "Tema 1.237/STJ: o inusitado salto quântico parcial tributário ou de quando o acessório não segue o principal",
      "url": "https://conjur.com.br/2025-fev-20/o-inusitado-salto-quantico-parcial-tributario-ou-de-quando-o-acessorio-nao-segue-o-principal-conforme-o-stj-no-tema-1-237/",
      "data": "2025-02-20T09:30:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": "22fe070f0c",
+   "tipo": "artigo",
+   "titulo": "Feitiço do tempo tributário",
+   "resumo": "Por Thais Folgosi Françoso. O PLP 16/2025 busca evitar tributo sobre tributo, garantindo segurança jurídica na reforma tributária e promovendo mais clareza e simplicidade.",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "PLP 16/2025"
+   ],
+   "chaves": [
+    "plp 16"
+   ],
+   "data": "2025-02-20T07:17:27-03:00",
+   "atualizada": "2025-02-20T07:17:27-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC424921AT1AP11.jpg?v=20250219085341",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Feitiço do tempo tributário",
+     "url": "https://www.migalhas.com.br/depeso/424921/feitico-do-tempo-tributario",
+     "data": "2025-02-20T07:17:27-03:00"
     }
    ]
   },
@@ -49990,10 +50050,7 @@
    "data": "2024-05-16T05:00:27-03:00",
    "atualizada": "2024-05-16T05:00:27-03:00",
    "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2021/04/dsfg.jpg",
-    "fonte": "JOTA"
-   },
+   "imagem": null,
    "itens": [
     {
      "fonte": "JOTA",
@@ -62642,6 +62699,43 @@
    ]
   },
   {
+   "id": "6e2a8bfefb",
+   "tipo": "noticia",
+   "titulo": "ADC 84: maioria mantém suspensas decisões de PIS/Cofins sobre receitas financeiras",
+   "resumo": "Segundo a AGU, o decreto do governo anterior significaria um corte de R$ 5,8 bilhões na receita federal",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "ADC 84"
+   ],
+   "chaves": [
+    "adc 84"
+   ],
+   "data": "2023-05-08T18:39:03-03:00",
+   "atualizada": "2023-05-09T07:39:50-03:00",
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2023/05/46826464635-b1b1c137fb-k.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "ADC 84: maioria mantém suspensas decisões de PIS/Cofins sobre receitas financeiras",
+     "url": "https://www.jota.info/tributos/adc-84-maioria-mantem-suspensas-decisoes-de-pis-cofins-sobre-receitas-financeiras",
+     "data": "2023-05-08T18:39:03-03:00"
+    },
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "STF: Maioria valida decreto que vetou redução de PIS e Cofins",
+     "url": "https://www.migalhas.com.br/quentes/386127/stf-maioria-valida-decreto-que-vetou-reducao-de-pis-e-cofins",
+     "data": "2023-05-09T07:39:50-03:00"
+    }
+   ]
+  },
+  {
    "id": "3e0808696f",
    "tipo": "artigo",
    "titulo": "O indeterminado conceito de serviço para tributação",
@@ -62722,36 +62816,6 @@
      "titulo": "STJ vai disciplinar benefício para quitação de débito fiscal",
      "url": "https://conjur.com.br/2023-mai-08/stj-disciplinar-beneficio-quitacao-debito-fiscal/",
      "data": "2023-05-08T22:53:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "6e2a8bfefb",
-   "tipo": "noticia",
-   "titulo": "ADC 84: maioria mantém suspensas decisões de PIS/Cofins sobre receitas financeiras",
-   "resumo": "Segundo a AGU, o decreto do governo anterior significaria um corte de R$ 5,8 bilhões na receita federal",
-   "editoria": "Normas e Fisco",
-   "reforma": false,
-   "citacoes": [
-    "ADC 84"
-   ],
-   "chaves": [
-    "adc 84"
-   ],
-   "data": "2023-05-08T18:39:03-03:00",
-   "atualizada": "2023-05-08T18:39:03-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2023/05/46826464635-b1b1c137fb-k.jpg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "ADC 84: maioria mantém suspensas decisões de PIS/Cofins sobre receitas financeiras",
-     "url": "https://www.jota.info/tributos/adc-84-maioria-mantem-suspensas-decisoes-de-pis-cofins-sobre-receitas-financeiras",
-     "data": "2023-05-08T18:39:03-03:00"
     }
    ]
   },
@@ -62986,6 +63050,33 @@
    ]
   },
   {
+   "id": "801995e648",
+   "tipo": "noticia",
+   "titulo": "Phelippe Oliveira: Mais um capítulo na novela do Refis",
+   "resumo": "No final do mês passado, a poucos dias de sua aposentadoria, o ministro Ricardo Lewandowski, relator da ADC nº 77, decidiu, em sede de cautelar, pela impossibilidade de exclusão dos contribuintes do Refis em razão do pagamento de parcelas ínfimas.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "ADC 77"
+   ],
+   "chaves": [
+    "adc 77"
+   ],
+   "data": "2023-04-29T18:18:00+00:00",
+   "atualizada": "2023-04-29T18:18:00+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Phelippe Oliveira: Mais um capítulo na novela do Refis",
+     "url": "https://conjur.com.br/2023-abr-29/phelippe-oliveira-capitulo-novela-refis/",
+     "data": "2023-04-29T18:18:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "955cfd31bd",
    "tipo": "noticia",
    "titulo": "STJ valida IRPJ/CSLL sobre benefícios de ICMS se empresas descumprirem LC 160/17",
@@ -63158,6 +63249,36 @@
    ]
   },
   {
+   "id": "31ffe72d9d",
+   "tipo": "noticia",
+   "titulo": "STJ mantém decisão que afastou ISS sobre combustíveis no serviço de construção",
+   "resumo": "Para maioria dos ministros, mérito do recurso envolve questão constitucional, já apreciada no Tema 247",
+   "editoria": "STJ",
+   "reforma": false,
+   "citacoes": [
+    "Tema 247"
+   ],
+   "chaves": [
+    "tema 247"
+   ],
+   "data": "2023-04-25T07:16:06-03:00",
+   "atualizada": "2023-04-25T07:16:06-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2023/04/posto-de-combustivel.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "STJ mantém decisão que afastou ISS sobre combustíveis no serviço de construção",
+     "url": "https://www.jota.info/tributos/stj-mantem-decisao-que-afastou-iss-sobre-combustiveis-no-servico-de-construcao",
+     "data": "2023-04-25T07:16:06-03:00"
+    }
+   ]
+  },
+  {
    "id": "b86374e84b",
    "tipo": "noticia",
    "titulo": "Gustavo Leite: Jurisprudência sobre a exclusão do crédito presumido",
@@ -63212,6 +63333,36 @@
      "titulo": "Opinião: Pleito à repetição de valores pagos a título de ITBI",
      "url": "https://conjur.com.br/2023-abr-21/opiniao-pleito-repeticao-valores-pagos-titulo-itbi/",
      "data": "2023-04-22T00:22:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4fbb2df3a0",
+   "tipo": "noticia",
+   "titulo": "ADC 49: STF define que decisão que afastou ICMS vale a partir de 2024",
+   "resumo": "Modulação de feitos da ADC 49 é importante sobretudo para empresas varejistas. Clique aqui para entender a decisão do STF",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "ADC 49"
+   ],
+   "chaves": [
+    "adc 49"
+   ],
+   "data": "2023-04-20T08:02:57-03:00",
+   "atualizada": "2023-04-20T08:02:57-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2023/04/mercado-adc-49-scaled.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "ADC 49: STF define que decisão que afastou ICMS vale a partir de 2024",
+     "url": "https://www.jota.info/tributos/adc-49-stf-define-que-decisao-que-afastou-icms-vale-a-partir-de-2024",
+     "data": "2023-04-20T08:02:57-03:00"
     }
    ]
   },
@@ -63351,6 +63502,73 @@
    ]
   },
   {
+   "id": "6134c06dea",
+   "tipo": "noticia",
+   "titulo": "STF modula decisão sobre taxa de segurança e dá indício de resultado na ADC 49",
+   "resumo": "No caso, modulação foi feita com base em uma tese aprovada por apenas seis votos",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "ADC 49"
+   ],
+   "chaves": [
+    "adc 49"
+   ],
+   "data": "2023-04-14T17:02:59-03:00",
+   "atualizada": "2023-04-14T17:02:59-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2023/04/plenario-do-stf-modulacao-de-efeitos.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "STF modula decisão sobre taxa de segurança e dá indício de resultado na ADC 49",
+     "url": "https://www.jota.info/tributos/stf-modula-decisao-sobre-taxa-de-seguranca-e-da-indicio-de-resultado-na-adc-49",
+     "data": "2023-04-14T17:02:59-03:00"
+    }
+   ]
+  },
+  {
+   "id": "5e7722829b",
+   "tipo": "noticia",
+   "titulo": "ADC 49: STF finaliza julgamento sobre transferência de créditos de ICMS, mas incerteza permanece",
+   "resumo": "Com um placar de 6X5, porém, não é possível saber o que será definido como resultado do julgamento",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "ADC 49"
+   ],
+   "chaves": [
+    "adc 49"
+   ],
+   "data": "2023-04-13T14:00:13-03:00",
+   "atualizada": "2023-04-14T14:25:31-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2023/04/51532030993-a873728d47-k.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "ADC 49: STF finaliza julgamento sobre transferência de créditos de ICMS, mas incerteza permanece",
+     "url": "https://www.jota.info/tributos/stf-finaliza-julgamento-sobre-transferencia-de-creditos-de-icms-mas-incerteza-permanece",
+     "data": "2023-04-13T14:00:13-03:00"
+    },
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "ADC 49: julgamento é suspenso para proclamação de resultado no plenário físico",
+     "url": "https://www.jota.info/tributos/adc-49-julgamento-e-suspenso-para-proclamacao-de-resultado-no-plenario-fisico",
+     "data": "2023-04-14T14:25:31-03:00"
+    }
+   ]
+  },
+  {
    "id": "bf8526e5ec",
    "tipo": "noticia",
    "titulo": "Barbosa e Mainardes: STJ pacificará entendimento sobre Tema 1.182",
@@ -63374,6 +63592,36 @@
      "titulo": "Barbosa e Mainardes: STJ pacificará entendimento sobre Tema 1.182",
      "url": "https://conjur.com.br/2023-abr-12/barbosae-mainardes-stj-pacificara-entendimento-tema-1182/",
      "data": "2023-04-12T23:37:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0c1937481d",
+   "tipo": "noticia",
+   "titulo": "STF - Difal do ICMS - sessão do dia 12/4/2023",
+   "resumo": "Plenário do STF julga ações que questionam parte da Lei Complementar 190/2022 que regulamenta a cobrança do Difal do ICMS",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "LC 190/2022"
+   ],
+   "chaves": [
+    "lc 190"
+   ],
+   "data": "2023-04-12T12:41:32-03:00",
+   "atualizada": "2023-04-12T12:41:32-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2023/02/plenario-do-supremo.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "STF - Difal do ICMS - sessão do dia 12/4/2023",
+     "url": "https://www.jota.info/stf/do-supremo/stf-ao-vivo-difal-do-icms-sessao-do-dia-12-4-2023",
+     "data": "2023-04-12T12:41:32-03:00"
     }
    ]
   },
@@ -63405,11 +63653,41 @@
    ]
   },
   {
+   "id": "daff152c96",
+   "tipo": "artigo",
+   "titulo": "ITBI, integralização de imóveis no capital social e o Tema 796 do STF",
+   "resumo": "Uma interpretação equivocada dos municípios no caso da incidência do ITBI",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "Tema 796"
+   ],
+   "chaves": [
+    "tema 796"
+   ],
+   "data": "2023-04-11T05:20:15-03:00",
+   "atualizada": "2023-04-11T05:20:15-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2023/04/brandon-griggs-wr11kbab86u-unsplash.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "ITBI, integralização de imóveis no capital social e o Tema 796 do STF",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/itbi-integralizacao-de-imoveis-no-capital-social-e-o-tema-796-do-stf",
+     "data": "2023-04-11T05:20:15-03:00"
+    }
+   ]
+  },
+  {
    "id": "6a4cdca895",
    "tipo": "noticia",
    "titulo": "Contagem do prazo decadencial, solidariedade e voto de qualidade",
    "resumo": "Com a edição da Medida Provisória nº 1.160, de 12 de janeiro de 2023, que restabeleceu o voto de qualidade, muitos recorreram ao Poder Judiciário na tentativa de impedir o julgamento de processos no âmbito do Carf, enquanto as modificações trazidas na MP não sejam definitivamente apreciadas pelo Congresso Nacional.",
-   "editoria": "Contencioso administrativo",
+   "editoria": "STF",
    "reforma": false,
    "citacoes": [
     "Lei 13.988/2020",
@@ -63421,8 +63699,11 @@
    ],
    "data": "2023-04-05T11:00:00+00:00",
    "atualizada": "2023-04-07T16:13:00+00:00",
-   "n_fontes": 1,
-   "imagem": null,
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2023/04/stf-carf-oab.jpg",
+    "fonte": "JOTA"
+   },
    "itens": [
     {
      "fonte": "Conjur",
@@ -63432,11 +63713,48 @@
      "data": "2023-04-05T11:00:00+00:00"
     },
     {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "OAB pede ao STF suspensão da proclamação de resultados do Carf",
+     "url": "https://www.jota.info/tributos/oab-pede-ao-stf-suspensao-da-proclamacao-de-resultados-do-carf",
+     "data": "2023-04-05T20:55:24-03:00"
+    },
+    {
      "fonte": "Conjur",
      "categoria": "imprensa",
      "titulo": "Natália Dib: A cortina de fumaça causada pelo voto de qualidade",
      "url": "https://conjur.com.br/2023-abr-07/natalia-dib-cortina-fumaca-causada-voto-qualidade/",
      "data": "2023-04-07T16:13:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0d80001b79",
+   "tipo": "noticia",
+   "titulo": "Em reversão de entendimento, Carf tributa PLR paga a diretor de empresa",
+   "resumo": "Os diretores não se caracterizam como “empregados”, e portanto não se encaixariam no artigo 2ª da Lei 10.101/00",
+   "editoria": "Contencioso administrativo",
+   "reforma": false,
+   "citacoes": [
+    "Lei 10.101/2000"
+   ],
+   "chaves": [
+    "lei 10101"
+   ],
+   "data": "2023-04-07T06:33:30-03:00",
+   "atualizada": "2023-04-07T06:33:30-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2023/03/terno.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Em reversão de entendimento, Carf tributa PLR paga a diretor de empresa",
+     "url": "https://www.jota.info/tributos/em-reversao-de-entendimento-carf-tributa-plr-paga-a-diretor-de-empresa",
+     "data": "2023-04-07T06:33:30-03:00"
     }
    ]
   },
@@ -63551,6 +63869,36 @@
      "titulo": "Deonísio Koch: Direito à exclusão do ICMS-ST da base PIS-Cofins",
      "url": "https://conjur.com.br/2023-abr-01/artx-opiniao-direito-exclusao-icms-st-base-pis-cofins/",
      "data": "2023-04-01T15:17:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a288274bf6",
+   "tipo": "noticia",
+   "titulo": "Lewandowski mantém no Refis empresas consideradas inadimplentes pela Fazenda",
+   "resumo": "Medida vale até o exame de mérito da ADC 77, ainda sem data marcada. Ação foi ajuizada pela OAB",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "ADC 77"
+   ],
+   "chaves": [
+    "adc 77"
+   ],
+   "data": "2023-03-31T07:14:14-03:00",
+   "atualizada": "2023-03-31T07:14:14-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2023/03/ricardo-lewandowski-ministro-stf.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Lewandowski mantém no Refis empresas consideradas inadimplentes pela Fazenda",
+     "url": "https://www.jota.info/tributos/lewandowski-mantem-no-refis-empresas-consideradas-inadimplentes-pela-fazenda",
+     "data": "2023-03-31T07:14:14-03:00"
     }
    ]
   },
@@ -66562,6 +66910,9 @@
    "chave": "adc 49",
    "rotulo": "ADC 49",
    "pautas": [
+    "5e7722829b",
+    "6134c06dea",
+    "4fbb2df3a0",
     "caabacde7a",
     "36f7f0ad49",
     "572b8a1b7e",
@@ -66905,6 +67256,32 @@
    "ficha": {}
   },
   {
+   "chave": "tema 796",
+   "rotulo": "Tema 796",
+   "pautas": [
+    "e0835a01d4",
+    "ca55cf2313",
+    "daff152c96",
+    "e6c86f6e5d",
+    "526acf56b7",
+    "a43dfaeaf2",
+    "1bdd6b6aae",
+    "8b4bf9d6d1",
+    "2c6bf8da82",
+    "2cbafe7192",
+    "e3c9c029df",
+    "c929aa5df6",
+    "d09fca8ac0",
+    "504c0eb2ec"
+   ],
+   "n_artigos": 1,
+   "ficha": {
+    "nome": "Imposto sobre imóveis de empresas",
+    "o_que_e": "O Supremo Tribunal Federal (STF) fixou que a imunidade do Imposto sobre a Transmissão de Bens Imóveis (ITBI) não alcança o valor dos bens que exceder o limite do capital da pessoa jurídica. Na prática, quem transfere imóveis para integralizar o patrimônio de uma empresa fica livre desse tributo municipal, exceto sobre a quantia que ultrapassar a cota social. A medida visa proteger a formação das empresas, mas autoriza a tributação sobre montantes excedentes.",
+    "discussao": "Contribuintes e prefeituras municipais disputam a tributação de valores excedentes e de diferenças de valor de imóveis entregues ao patrimônio empresarial. As discuss"
+   }
+  },
+  {
    "chave": "mp 1185",
    "rotulo": "MP 1.185/2023",
    "pautas": [
@@ -66995,31 +67372,6 @@
    "n_artigos": 0
   },
   {
-   "chave": "tema 796",
-   "rotulo": "Tema 796",
-   "pautas": [
-    "e0835a01d4",
-    "ca55cf2313",
-    "e6c86f6e5d",
-    "526acf56b7",
-    "a43dfaeaf2",
-    "1bdd6b6aae",
-    "8b4bf9d6d1",
-    "2c6bf8da82",
-    "2cbafe7192",
-    "e3c9c029df",
-    "c929aa5df6",
-    "d09fca8ac0",
-    "504c0eb2ec"
-   ],
-   "n_artigos": 1,
-   "ficha": {
-    "nome": "Imposto sobre imóveis de empresas",
-    "o_que_e": "O Supremo Tribunal Federal (STF) fixou que a imunidade do Imposto sobre a Transmissão de Bens Imóveis (ITBI) não alcança o valor dos bens que exceder o limite do capital da pessoa jurídica. Na prática, quem transfere imóveis para integralizar o patrimônio de uma empresa fica livre desse tributo municipal, exceto sobre a quantia que ultrapassar a cota social. A medida visa proteger a formação das empresas, mas autoriza a tributação sobre montantes excedentes.",
-    "discussao": "Contribuintes e prefeituras municipais disputam a tributação de valores excedentes e de diferenças de valor de imóveis entregues ao patrimônio empresarial. As discuss"
-   }
-  },
-  {
    "chave": "lc 194",
    "rotulo": "LC 194/2022",
    "pautas": [
@@ -67044,6 +67396,25 @@
     "discussao": "Os estados contestam no Supremo Tribunal Federal (STF) o teto da alíquota, regras de compensação e a retirada da Tarifa de Uso do Sistema de Transmissão de Energia Elétrica (TUST) e da Tarifa de Uso do Sistema de Distribuição de Energia Elétrica (TUSD) da base de cálculo. Discute-se também a restituição do adicional do Fundo de Combate e Erradicação da Pobreza (FECP).",
     "recente": "O STF proibiu a cobrança do adicional do fundo em Sergipe a partir de 2027 na Ação Direta de In"
    }
+  },
+  {
+   "chave": "lc 190",
+   "rotulo": "LC 190/2022",
+   "pautas": [
+    "0c1937481d",
+    "da6d2342e6",
+    "30e2eed2de",
+    "ccdaf11a16",
+    "0785935f59",
+    "cdec9126ae",
+    "4e0a385395",
+    "eb1515c8a4",
+    "7311a4982d",
+    "f5b60f3588",
+    "bd9646371c",
+    "4da276449b"
+   ],
+   "n_artigos": 1
   },
   {
    "chave": "tema 487",
@@ -67093,20 +67464,19 @@
    }
   },
   {
-   "chave": "lc 190",
-   "rotulo": "LC 190/2022",
+   "chave": "tema 1113",
+   "rotulo": "Tema 1.113",
    "pautas": [
-    "da6d2342e6",
-    "30e2eed2de",
-    "ccdaf11a16",
-    "0785935f59",
-    "cdec9126ae",
-    "4e0a385395",
-    "eb1515c8a4",
-    "7311a4982d",
-    "f5b60f3588",
-    "bd9646371c",
-    "4da276449b"
+    "761fc59f4e",
+    "95f8ff18d5",
+    "f58b453ab0",
+    "8d6500bebf",
+    "50bfb49645",
+    "70aeed68a4",
+    "35c3d24229",
+    "105e178fe9",
+    "9baf0a9b66",
+    "3616f0e087"
    ],
    "n_artigos": 1
   },
@@ -67296,22 +67666,6 @@
     "75eb79754c"
    ],
    "n_artigos": 3
-  },
-  {
-   "chave": "tema 1113",
-   "rotulo": "Tema 1.113",
-   "pautas": [
-    "761fc59f4e",
-    "95f8ff18d5",
-    "8d6500bebf",
-    "50bfb49645",
-    "70aeed68a4",
-    "35c3d24229",
-    "105e178fe9",
-    "9baf0a9b66",
-    "3616f0e087"
-   ],
-   "n_artigos": 1
   },
   {
    "chave": "mp 1159",
@@ -67968,6 +68322,24 @@
    }
   },
   {
+   "chave": "plp 16",
+   "rotulo": "PLP 16/2025",
+   "pautas": [
+    "22fe070f0c",
+    "ab3b83f699",
+    "e604f349f7",
+    "fe61c930bc",
+    "301d84be08"
+   ],
+   "n_artigos": 0,
+   "ficha": {
+    "nome": "Cobrança de tributo sobre tributo",
+    "o_que_e": "O Projeto de Lei Complementar (PLP) nº 16/2025 retira novos tributos da base de cálculo de outros impostos durante o período de transição da reforma tributária. A proposta busca a neutralidade fiscal e previne a tributação em cascata. Na prática, a regra impede que o cidadão pague imposto sobre imposto.",
+    "discussao": "Pernambuco defende que o Imposto sobre Bens e Serviços (IBS) e a Contribuição sobre Bens e Serviços (CBS) entrem no cálculo do Imposto sobre Circulação de Mercadorias e Serviços (ICMS). Especialistas apontam risco de judicialização caso o Congresso não avance com a proposta.",
+    "recente": "Uma comissão da Câmara debate a exclusão do IBS e da CBS da base de cálculo do ICMS."
+   }
+  },
+  {
    "chave": "tema 1293",
    "rotulo": "Tema 1.293",
    "pautas": [
@@ -68082,6 +68454,17 @@
     "09fb9b0ac8"
    ],
    "n_artigos": 0
+  },
+  {
+   "chave": "lei 10101",
+   "rotulo": "Lei 10.101/2000",
+   "pautas": [
+    "0d80001b79",
+    "12de6ffd3d",
+    "9a2b51716d",
+    "e1e1d8f0b0"
+   ],
+   "n_artigos": 2
   },
   {
    "chave": "eresp 1517492",
@@ -68289,23 +68672,6 @@
    "n_artigos": 0
   },
   {
-   "chave": "plp 16",
-   "rotulo": "PLP 16/2025",
-   "pautas": [
-    "ab3b83f699",
-    "e604f349f7",
-    "fe61c930bc",
-    "301d84be08"
-   ],
-   "n_artigos": 0,
-   "ficha": {
-    "nome": "Cobrança de tributo sobre tributo",
-    "o_que_e": "O Projeto de Lei Complementar (PLP) nº 16/2025 retira novos tributos da base de cálculo de outros impostos durante o período de transição da reforma tributária. A proposta busca a neutralidade fiscal e previne a tributação em cascata. Na prática, a regra impede que o cidadão pague imposto sobre imposto.",
-    "discussao": "Pernambuco defende que o Imposto sobre Bens e Serviços (IBS) e a Contribuição sobre Bens e Serviços (CBS) entrem no cálculo do Imposto sobre Circulação de Mercadorias e Serviços (ICMS). Especialistas apontam risco de judicialização caso o Congresso não avance com a proposta.",
-    "recente": "Uma comissão da Câmara debate a exclusão do IBS e da CBS da base de cálculo do ICMS."
-   }
-  },
-  {
    "chave": "tema 1391",
    "rotulo": "Tema 1.391",
    "pautas": [
@@ -68452,6 +68818,16 @@
    "n_artigos": 0
   },
   {
+   "chave": "tema 247",
+   "rotulo": "Tema 247",
+   "pautas": [
+    "31ffe72d9d",
+    "80f996157f",
+    "3ce6901cd9"
+   ],
+   "n_artigos": 0
+  },
+  {
    "chave": "tema 816",
    "rotulo": "Tema 816",
    "pautas": [
@@ -68459,7 +68835,12 @@
     "b633c9d2b1",
     "a6a4c326e3"
    ],
-   "n_artigos": 1
+   "n_artigos": 1,
+   "ficha": {
+    "nome": "Tributação da industrialização por encomenda",
+    "o_que_e": "O entendimento estabelece que o Imposto Sobre Serviços de Qualquer Natureza (ISSQN) não incide sobre serviços de beneficiamento, entendidos como industrialização por encomenda, quando realizados ao longo de uma cadeia produtiva. Na prática, a medida impede a cobrança desse imposto municipal sobre essa etapa intermediária da produção. A definição gera reflexos diretos na tributação e nos custos de setores como a agroindústria.",
+    "discussao": "O Supremo Tribunal Federal (STF) e os contribuintes debatem o conceito de serviço para a incidência tributária do imposto. A disputa envolve a aplicação desse critério na agroindústria e no setor da construção civil, especialmente quanto à dedução de materiais"
+   }
   },
   {
    "chave": "lc 118",
@@ -68611,16 +68992,6 @@
     "15a25df5df"
    ],
    "n_artigos": 0
-  },
-  {
-   "chave": "lei 10101",
-   "rotulo": "Lei 10.101/2000",
-   "pautas": [
-    "12de6ffd3d",
-    "9a2b51716d",
-    "e1e1d8f0b0"
-   ],
-   "n_artigos": 2
   },
   {
    "chave": "tema 1224",
@@ -69088,6 +69459,15 @@
    "n_artigos": 0
   },
   {
+   "chave": "adc 77",
+   "rotulo": "ADC 77",
+   "pautas": [
+    "a288274bf6",
+    "801995e648"
+   ],
+   "n_artigos": 0
+  },
+  {
    "chave": "mp 899",
    "rotulo": "MP 899/2019",
    "pautas": [
@@ -69471,15 +69851,6 @@
    "pautas": [
     "10f67be925",
     "0c2d362b77"
-   ],
-   "n_artigos": 0
-  },
-  {
-   "chave": "tema 247",
-   "rotulo": "Tema 247",
-   "pautas": [
-    "80f996157f",
-    "3ce6901cd9"
    ],
    "n_artigos": 0
   },
@@ -71016,10 +71387,14 @@
     "1cad8ed081",
     "7ca9996852",
     "19c94f8148",
-    "da29f23b46",
+    "fff66ed1db",
+    "6a50c2dc79",
+    "48134b3e9a",
+    "a55c0bbc6d",
     "bfc29082f7",
     "0f0154d5bd",
     "cc15b7b78e",
+    "3a96edb56d",
     "650162868f",
     "9b49c3c842",
     "b3bebb462a",
@@ -71923,7 +72298,10 @@
     "0660a8b2de",
     "572b8a1b7e",
     "36f7f0ad49",
-    "caabacde7a"
+    "caabacde7a",
+    "4fbb2df3a0",
+    "6134c06dea",
+    "5e7722829b"
    ]
   },
   "tema 1182": {
@@ -72339,6 +72717,34 @@
     "4908652896"
    ]
   },
+  "tema 796": {
+   "chave": "tema 796",
+   "rotulo": "Tema 796",
+   "sigla": "Tema",
+   "tipo": "Tema de repercussão geral (STF)",
+   "nome": "Tema 796 da Repercussão Geral do STF",
+   "data": "",
+   "ementa": "",
+   "link": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
+   "fonte_link": "STF",
+   "tipo_link": "busca",
+   "pautas": [
+    "504c0eb2ec",
+    "d09fca8ac0",
+    "c929aa5df6",
+    "e3c9c029df",
+    "2cbafe7192",
+    "2c6bf8da82",
+    "8b4bf9d6d1",
+    "1bdd6b6aae",
+    "a43dfaeaf2",
+    "526acf56b7",
+    "e6c86f6e5d",
+    "daff152c96",
+    "ca55cf2313",
+    "e0835a01d4"
+   ]
+  },
   "lei 9249": {
    "chave": "lei 9249",
    "rotulo": "Lei 9.249/1995",
@@ -72450,33 +72856,6 @@
     "32d0c5de92"
    ]
   },
-  "tema 796": {
-   "chave": "tema 796",
-   "rotulo": "Tema 796",
-   "sigla": "Tema",
-   "tipo": "Tema de repercussão geral (STF)",
-   "nome": "Tema 796 da Repercussão Geral do STF",
-   "data": "",
-   "ementa": "",
-   "link": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
-   "fonte_link": "STF",
-   "tipo_link": "busca",
-   "pautas": [
-    "504c0eb2ec",
-    "d09fca8ac0",
-    "c929aa5df6",
-    "e3c9c029df",
-    "2cbafe7192",
-    "2c6bf8da82",
-    "8b4bf9d6d1",
-    "1bdd6b6aae",
-    "a43dfaeaf2",
-    "526acf56b7",
-    "e6c86f6e5d",
-    "ca55cf2313",
-    "e0835a01d4"
-   ]
-  },
   "tema 487": {
    "chave": "tema 487",
    "rotulo": "Tema 487",
@@ -72503,6 +72882,32 @@
     "fddce91612"
    ]
   },
+  "lc 190": {
+   "chave": "lc 190",
+   "rotulo": "LC 190/2022",
+   "sigla": "LC",
+   "tipo": "Lei Complementar",
+   "nome": "Lei Complementar nº 190/2022",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp190.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "4da276449b",
+    "bd9646371c",
+    "f5b60f3588",
+    "7311a4982d",
+    "eb1515c8a4",
+    "4e0a385395",
+    "cdec9126ae",
+    "0785935f59",
+    "ccdaf11a16",
+    "30e2eed2de",
+    "da6d2342e6",
+    "0c1937481d"
+   ]
+  },
   "lei 7713": {
    "chave": "lei 7713",
    "rotulo": "Lei 7.713/1988",
@@ -72526,31 +72931,6 @@
     "c9bb07f4a8",
     "4caf619ee4",
     "803e5dd037"
-   ]
-  },
-  "lc 190": {
-   "chave": "lc 190",
-   "rotulo": "LC 190/2022",
-   "sigla": "LC",
-   "tipo": "Lei Complementar",
-   "nome": "Lei Complementar nº 190/2022",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp190.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "4da276449b",
-    "bd9646371c",
-    "f5b60f3588",
-    "7311a4982d",
-    "eb1515c8a4",
-    "4e0a385395",
-    "cdec9126ae",
-    "0785935f59",
-    "ccdaf11a16",
-    "30e2eed2de",
-    "da6d2342e6"
    ]
   },
   "decreto 12955": {
@@ -72673,6 +73053,30 @@
     "0e67aec56a"
    ]
   },
+  "tema 1113": {
+   "chave": "tema 1113",
+   "rotulo": "Tema 1.113",
+   "sigla": "Tema",
+   "tipo": "Tema repetitivo (STJ)",
+   "nome": "Tema 1.113 dos Recursos Repetitivos do STJ",
+   "data": "",
+   "ementa": "",
+   "link": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1113&cod_tema_final=1113",
+   "fonte_link": "STJ",
+   "tipo_link": "direto",
+   "pautas": [
+    "3616f0e087",
+    "9baf0a9b66",
+    "105e178fe9",
+    "35c3d24229",
+    "70aeed68a4",
+    "50bfb49645",
+    "8d6500bebf",
+    "f58b453ab0",
+    "95f8ff18d5",
+    "761fc59f4e"
+   ]
+  },
   "plp 124": {
    "chave": "plp 124",
    "rotulo": "PLP 124/2022",
@@ -72767,29 +73171,6 @@
     "2558587893",
     "8eb6692dc4",
     "9b32204a9d"
-   ]
-  },
-  "tema 1113": {
-   "chave": "tema 1113",
-   "rotulo": "Tema 1.113",
-   "sigla": "Tema",
-   "tipo": "Tema repetitivo (STJ)",
-   "nome": "Tema 1.113 dos Recursos Repetitivos do STJ",
-   "data": "",
-   "ementa": "",
-   "link": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1113&cod_tema_final=1113",
-   "fonte_link": "STJ",
-   "tipo_link": "direto",
-   "pautas": [
-    "3616f0e087",
-    "9baf0a9b66",
-    "105e178fe9",
-    "35c3d24229",
-    "70aeed68a4",
-    "50bfb49645",
-    "8d6500bebf",
-    "95f8ff18d5",
-    "761fc59f4e"
    ]
   },
   "tema 985": {
@@ -73520,6 +73901,25 @@
     "aebd32fad3"
    ]
   },
+  "plp 16": {
+   "chave": "plp 16",
+   "rotulo": "PLP 16/2025",
+   "sigla": "PLP",
+   "tipo": "Projeto de Lei Complementar",
+   "nome": "Projeto de Lei Complementar nº 16/2025",
+   "data": "",
+   "ementa": "Altera a Lei Complementar nº 87, de 13 de setembro de 1996, e a Lei Complementar nº 214, de 16 de janeiro de 2025, para cumprimento do art. 149-B e para aplicação do princípio da neutralidade de que trata o § 1º do art. 156-A, ambos da Constituição Federal.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2483205",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "direto",
+   "pautas": [
+    "301d84be08",
+    "fe61c930bc",
+    "e604f349f7",
+    "ab3b83f699",
+    "22fe070f0c"
+   ]
+  },
   "tema 1412": {
    "chave": "tema 1412",
    "rotulo": "Tema 1.412",
@@ -73899,24 +74299,6 @@
     "9315567776"
    ]
   },
-  "plp 16": {
-   "chave": "plp 16",
-   "rotulo": "PLP 16/2025",
-   "sigla": "PLP",
-   "tipo": "Projeto de Lei Complementar",
-   "nome": "Projeto de Lei Complementar nº 16/2025",
-   "data": "",
-   "ementa": "Altera a Lei Complementar nº 87, de 13 de setembro de 1996, e a Lei Complementar nº 214, de 16 de janeiro de 2025, para cumprimento do art. 149-B e para aplicação do princípio da neutralidade de que trata o § 1º do art. 156-A, ambos da Constituição Federal.",
-   "link": "https://www.camara.leg.br/propostas-legislativas/2483205",
-   "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
-   "pautas": [
-    "301d84be08",
-    "fe61c930bc",
-    "e604f349f7",
-    "ab3b83f699"
-   ]
-  },
   "lei 9250": {
    "chave": "lei 9250",
    "rotulo": "Lei 9.250/1995",
@@ -74077,6 +74459,24 @@
     "2344ae9604",
     "702444c12b",
     "d5332cb1e3"
+   ]
+  },
+  "lei 10101": {
+   "chave": "lei 10101",
+   "rotulo": "Lei 10.101/2000",
+   "sigla": "Lei",
+   "tipo": "Lei",
+   "nome": "Lei nº 10.101/2000",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/leis/l10101.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "e1e1d8f0b0",
+    "9a2b51716d",
+    "12de6ffd3d",
+    "0d80001b79"
    ]
   },
   "lei 14395": {
@@ -74790,23 +75190,6 @@
     "fddce91612"
    ]
   },
-  "lei 10101": {
-   "chave": "lei 10101",
-   "rotulo": "Lei 10.101/2000",
-   "sigla": "Lei",
-   "tipo": "Lei",
-   "nome": "Lei nº 10.101/2000",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/leis/l10101.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "e1e1d8f0b0",
-    "9a2b51716d",
-    "12de6ffd3d"
-   ]
-  },
   "tema 1209": {
    "chave": "tema 1209",
    "rotulo": "Tema 1.209",
@@ -75145,6 +75528,23 @@
     "bb0c2207c0",
     "f4e4300fb9",
     "4b32481352"
+   ]
+  },
+  "tema 247": {
+   "chave": "tema 247",
+   "rotulo": "Tema 247",
+   "sigla": "Tema",
+   "tipo": "Tema de repercussão geral (STF)",
+   "nome": "Tema 247 da Repercussão Geral do STF",
+   "data": "",
+   "ementa": "",
+   "link": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
+   "fonte_link": "STF",
+   "tipo_link": "busca",
+   "pautas": [
+    "3ce6901cd9",
+    "80f996157f",
+    "31ffe72d9d"
    ]
   },
   "tema 1191": {
@@ -76903,22 +77303,6 @@
     "b016efdddf"
    ]
   },
-  "tema 247": {
-   "chave": "tema 247",
-   "rotulo": "Tema 247",
-   "sigla": "Tema",
-   "tipo": "Tema de repercussão geral (STF)",
-   "nome": "Tema 247 da Repercussão Geral do STF",
-   "data": "",
-   "ementa": "",
-   "link": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
-   "fonte_link": "STF",
-   "tipo_link": "busca",
-   "pautas": [
-    "3ce6901cd9",
-    "80f996157f"
-   ]
-  },
   "pl 2483": {
    "chave": "pl 2483",
    "rotulo": "PL 2.483/2022",
@@ -77541,6 +77925,22 @@
    "pautas": [
     "3f524dffb8",
     "6b2650d03e"
+   ]
+  },
+  "adc 77": {
+   "chave": "adc 77",
+   "rotulo": "ADC 77",
+   "sigla": "ADC",
+   "tipo": "Ação Declaratória de Constitucionalidade",
+   "nome": "Ação Declaratória de Constitucionalidade nº 77",
+   "data": "",
+   "ementa": "",
+   "link": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADC&numeroProcesso=77",
+   "fonte_link": "STF",
+   "tipo_link": "direto",
+   "pautas": [
+    "801995e648",
+    "a288274bf6"
    ]
   },
   "decreto 11322": {
@@ -81409,6 +81809,21 @@
     "48f0f43fcc"
    ]
   },
+  "lei 24756": {
+   "chave": "lei 24756",
+   "rotulo": "Lei 24.756",
+   "sigla": "Lei",
+   "tipo": "Lei",
+   "nome": "Lei nº 24.756",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l24756.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "aa2f213174"
+   ]
+  },
   "ec 135": {
    "chave": "ec 135",
    "rotulo": "EC 135/2024",
@@ -81422,6 +81837,36 @@
    "tipo_link": "direto",
    "pautas": [
     "e48d262d6c"
+   ]
+  },
+  "re 1495108": {
+   "chave": "re 1495108",
+   "rotulo": "RE 1.495.108",
+   "sigla": "RE",
+   "tipo": "Recurso Extraordinário",
+   "nome": "Recurso Extraordinário nº 1.495.108",
+   "data": "",
+   "ementa": "",
+   "link": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=RE&numeroProcesso=1495108",
+   "fonte_link": "STF",
+   "tipo_link": "direto",
+   "pautas": [
+    "bb69ce6c00"
+   ]
+  },
+  "lei 214": {
+   "chave": "lei 214",
+   "rotulo": "Lei 214/2025",
+   "sigla": "Lei",
+   "tipo": "Lei",
+   "nome": "Lei nº 214/2025",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l214.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "e7b4d7cb61"
    ]
   },
   "tema 1367": {
@@ -84538,21 +84983,6 @@
     "0c6b98574f"
    ]
   },
-  "adc 77": {
-   "chave": "adc 77",
-   "rotulo": "ADC 77",
-   "sigla": "ADC",
-   "tipo": "Ação Declaratória de Constitucionalidade",
-   "nome": "Ação Declaratória de Constitucionalidade nº 77",
-   "data": "",
-   "ementa": "",
-   "link": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADC&numeroProcesso=77",
-   "fonte_link": "STF",
-   "tipo_link": "direto",
-   "pautas": [
-    "801995e648"
-   ]
-  },
   "in 2136": {
    "chave": "in 2136",
    "rotulo": "IN 2.136",
@@ -84626,6 +85056,21 @@
    "tipo_link": "direto",
    "pautas": [
     "b504fc5cd1"
+   ]
+  },
+  "solução de consulta 43": {
+   "chave": "solução de consulta 43",
+   "rotulo": "Solução de Consulta 43/2023",
+   "sigla": "Solução de Consulta",
+   "tipo": "Solução de Consulta",
+   "nome": "Solução de Consulta nº 43/2023",
+   "data": "",
+   "ementa": "",
+   "link": "http://normas.receita.fazenda.gov.br/sijut2consulta/consulta.action",
+   "fonte_link": "Receita Federal (Sijut)",
+   "tipo_link": "busca",
+   "pautas": [
+    "3f6c4e6c04"
    ]
   },
   "re 636562": {
