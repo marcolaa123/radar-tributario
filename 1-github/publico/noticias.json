@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-21T20:57:23.434702+00:00",
+ "gerado_em": "2026-12-21T23:07:09.460535+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,29 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "7f517ee88c",
+   "tipo": "video",
+   "titulo": "PIX Será Taxado em 2027? Veja o Que Realmente Vai Acontecer! SPLIT PAYMENT",
+   "resumo": "#PIX #splitpayment #imposto",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-21T21:53:50+00:00",
+   "atualizada": "2026-12-21T21:53:50+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Aprendendo Contabilidade",
+     "categoria": "video",
+     "titulo": "PIX Será Taxado em 2027? Veja o Que Realmente Vai Acontecer! SPLIT PAYMENT",
+     "url": "https://www.youtube.com/watch?v=O11OB6tlhLU",
+     "data": "2026-12-21T21:53:50+00:00"
+    }
+   ]
+  },
   {
    "id": "bde5595bfc",
    "tipo": "video",
@@ -75085,7 +75108,11 @@
     "137b009fef",
     "8c439ee62c",
     "4ac82320a7"
-   ]
+   ],
+   "ia": {
+    "simples": "As notícias informam que a Lei nº 8.137/1990 tipifica os crimes contra a ordem tributária, punindo condutas voltadas a suprimir ou reduzir tributos por meio de expedientes fraudulentos. Na prática, a norma exige a presença de dolo para a ocorrência do crime, de forma que a mera negligência ou imprudência na gestão empresarial não configura sonegação fiscal.",
+    "discussao": "As publicações debatem a necessidade da constituição definitiva do crédito tributário na esfera administrativa antes da persecução penal por crime material contra a ordem tributária. Além disso, abordam entendimentos do Superior Tribunal de Justiça (STJ) sobre a exigência de dolo, a atipicidade da redução de crédito presumido e o fato de a crise financeira não excluir a culpabilidade no não pagamento do Imposto sobre Circulação de Mercadorias e Serviços (ICMS)."
+   }
   },
   "pl 2486": {
    "chave": "pl 2486",
@@ -75107,7 +75134,11 @@
     "5b475dbff3",
     "9e06b495f7",
     "5507bf3d26"
-   ]
+   ],
+   "ia": {
+    "simples": "O Projeto de Lei (PL) nº 2.486/2022 dispõe sobre a arbitragem em matéria tributária e aduaneira. A proposta prevê a utilização do mecanismo da arbitragem para a resolução de disputas fiscais com a aplicação de regras específicas.",
+    "discussao": "As notícias debatem críticas relativas à recuperação dos valores debatidos e à forma de escolha dos árbitros, além de analisarem a necessária observância de precedentes judiciais. Também são abordados o recebimento de emendas no Senado e o protocolo de um texto substitutivo na Comissão de Constituição e Justiça e de Cidadania (CCJC) da Câmara dos Deputados."
+   }
   },
   "pl 2488": {
    "chave": "pl 2488",
@@ -75129,7 +75160,11 @@
     "e15c16d7f4",
     "0fb9ecff6d",
     "eb435d59b9"
-   ]
+   ],
+   "ia": {
+    "simples": "O Projeto de Lei (PL) nº 2.488/2022 busca atualizar o rito de cobrança judicial e extrajudicial da dívida ativa e dos créditos tributários da União, dos estados, do Distrito Federal, dos municípios e de suas autarquias e fundações de direito público. O texto visa criar uma via extrajudicial mais rápida e sem custo para o Estado, alterando a disciplina atual das execuções fiscais.",
+    "discussao": "As notícias abordam as inovações trazidas pelo projeto para a reforma do processo tributário, incluindo a defesa na execução fiscal, a cobrança de pequeno valor e a responsabilidade de grupos econômicos. Também são debatidos pontos como o uso de seguro-garantia antes da inscrição em dívida ativa e a necessidade de aperfeiçoamento em hipótese de indeferimento da petição inicial."
+   }
   },
   "lei 8981": {
    "chave": "lei 8981",
@@ -75151,7 +75186,11 @@
     "d9fa82c398",
     "66ff116204",
     "cc787686f8"
-   ]
+   ],
+   "ia": {
+    "simples": "As notícias informam que o artigo 61 da lei estabelece a cobrança do Imposto de Renda Retido na Fonte (IRRF) de 35% sobre pagamentos a beneficiários não identificados ou decorrentes de operações sem causa e não comprovadas. Como efeito prático, a norma autoriza a exigência desse imposto diretamente da fonte pagadora nessas situações.",
+    "discussao": "As matérias analisam as controvérsias jurídicas e a aplicabilidade concreta do dispositivo no Conselho Administrativo de Recursos Fiscais (Carf). Também é debatida a atuação das autoridades fiscais ao aplicarem a norma em casos da esfera criminal envolvendo propina, investigações, condenações e acordos de leniência."
+   }
   },
   "re 949297": {
    "chave": "re 949297",
@@ -75173,7 +75212,11 @@
     "29343cc1cd",
     "1dbaf302d7",
     "a59337288d"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias indicam que o Recurso Extraordinário (RE) 949.297, julgado pelo Supremo Tribunal Federal (STF), trata da cessação automática dos efeitos da coisa julgada em matéria tributária. A medida estabelece limites para a eficácia de decisões judiciais tributárias anteriores consideradas definitivas.",
+    "discussao": "As notícias discutem a modulação dos efeitos do julgamento, a análise de embargos de declaração e os expressivos impactos financeiros e jurídicos gerados tanto para os contribuintes quanto para a União."
+   }
   },
   "lei 15079": {
    "chave": "lei 15079",
@@ -75194,7 +75237,11 @@
     "8f61e7a25a",
     "850947c742",
     "bd7f744388"
-   ]
+   ],
+   "ia": {
+    "simples": "A Lei nº 15.079/2024 instituiu o adicional da Contribuição Social sobre o Lucro Líquido (CSLL) para alinhar o Brasil ao imposto mínimo global do Pilar 2 da Organização para a Cooperação e Desenvolvimento Econômico (OCDE). A norma tem como finalidade alcançar uma tributação mínima efetiva de 15% sobre os lucros de certos grupos multinacionais.",
+    "discussao": "As notícias debatem a compatibilidade da legislação com o Direito brasileiro, contestando a tributação sobre créditos presumidos de multinacionais e os impactos nos incentivos da Sudam e da Sudene. Além disso, abordam a publicação de esclarecimentos pela Receita Federal e o dever do Executivo de submeter matéria ao Congresso Nacional conforme o artigo 40."
+   }
   },
   "lei 11196": {
    "chave": "lei 11196",
