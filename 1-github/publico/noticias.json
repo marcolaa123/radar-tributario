@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-21T19:58:20.090495+00:00",
+ "gerado_em": "2026-12-21T20:57:23.434702+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,33 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "bde5595bfc",
+   "tipo": "video",
+   "titulo": "Imposto no Pix e no salário? É boato",
+   "resumo": "CBS no Pix e no salário? Boato. A CBS incide sobre operações com bens e serviços (LC 214/2025, art. 4º) e não sobre salário de empregado (art. 6º, I, \"a\"). Cashback do Cadastro Único é automático (art. 113, §1º): pedido de cadastro por link é golpe. Fonte: Cartilha da Receita Federal/Fazenda, 18/12/2026. #shorts #reformatributaria #cbs #pix #cashback",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [
+    "LC 214/2025"
+   ],
+   "chaves": [
+    "lc 214"
+   ],
+   "data": "2026-12-21T20:00:04+00:00",
+   "atualizada": "2026-12-21T20:00:04+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Auditor Jefferson Valentin",
+     "categoria": "video",
+     "titulo": "Imposto no Pix e no salário? É boato",
+     "url": "https://www.youtube.com/shorts/nsqeHf8vJ2M",
+     "data": "2026-12-21T20:00:04+00:00"
+    }
+   ]
+  },
   {
    "id": "e2d9e98d1d",
    "tipo": "video",
@@ -39,22 +66,29 @@
    ]
   },
   {
-   "id": "ca24edce57",
+   "id": "a1d5e62ff2",
    "tipo": "noticia",
-   "titulo": "Toffoli homologa acordo e adia reforma tributária para março de 2027",
-   "resumo": "Ministro homologou acordo entre União, Comitê Gestor e entidades empresariais; decisão tem efeito imediato e será submetida ao plenário.",
+   "titulo": "Toffoli homologa acordo que adia implementação da reforma tributária para março",
+   "resumo": "Ministro manteve o atual regime de tributação até fevereiro de 2027; Plenário deve referendar adiamento em sessão que começa nesta segunda",
    "editoria": "Normas e Fisco",
    "reforma": true,
    "citacoes": [],
    "chaves": [],
-   "data": "2026-12-21T14:39:18-03:00",
+   "data": "2026-12-21T12:00:00+00:00",
    "atualizada": "2026-12-21T18:13:32+00:00",
-   "n_fontes": 2,
+   "n_fontes": 3,
    "imagem": {
-    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__MIGA__SL__imagens__SL__2025__SL__02__SL__19__SL__cropped_nwjtqdcl.i1o.jpg._PROC_CP75CCH31622400.jpg?v=20261221152854",
-    "fonte": "Migalhas"
+    "src": "https://conjur.com.br/wp-content/uploads/2025/09/54322484262_393a6ae833_c-300x200-1.jpg",
+    "fonte": "Conjur"
    },
    "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Toffoli homologa acordo que adia implementação da reforma tributária para março",
+     "url": "https://conjur.com.br/2026-dez-21/toffoli-homologa-acordo-que-adia-implementacao-da-reforma-tributaria-para-marco/",
+     "data": "2026-12-21T12:00:00+00:00"
+    },
     {
      "fonte": "Migalhas",
      "categoria": "imprensa",
@@ -69,8 +103,7 @@
      "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/dias-toffoli-homologa-acordo-para-que-cbs-seja-cobrada-a-partir-de-1o-de-marco",
      "data": "2026-12-21T18:13:32+00:00"
     }
-   ],
-   "resumo_ia": "O ministro Dias Toffoli homologou um acordo com efeito imediato que adia alterações fiscais para março, o que na prática atrasa o início das novas regras de cobrança. Contudo, as notícias divergem, pois uma relata o adiamento da reforma tributária para março de 2027, enquanto a outra cita a cobrança da Contribuição sobre Bens e Serviços (CBS) a partir de 1º de março."
+   ]
   },
   {
    "id": "77bf44fc8f",
@@ -92,6 +125,32 @@
      "titulo": "REFOA ADIADA",
      "url": "https://www.youtube.com/shorts/s2bC4gMEx2E",
      "data": "2026-12-21T17:38:45+00:00"
+    }
+   ]
+  },
+  {
+   "id": "76aa10a3a2",
+   "tipo": "noticia",
+   "titulo": "STF julga acordo que adia cobrança de tributos da reforma tributária",
+   "resumo": "Fachin convocou sessão virtual extraordinária das 18h desta segunda-feira, 21, às 18h de terça-feira, 22, para analisar decisão de Toffoli.",
+   "editoria": "STF",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-21T17:30:40-03:00",
+   "atualizada": "2026-12-21T17:30:40-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__MIGA__SL__imagens__SL__2026__SL__12__SL__18__SL__cropped_wm4wf2cz.yyf.png._PROC_CP75CCH31622400.png?v=20261221152932",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "STF julga acordo que adia cobrança de tributos da reforma tributária",
+     "url": "https://www.migalhas.com.br/quentes/471038/stf-julga-acordo-que-adia-cobranca-de-tributos-da-reforma-tributaria",
+     "data": "2026-12-21T17:30:40-03:00"
     }
    ]
   },
@@ -286,7 +345,8 @@
      "url": "https://www.migalhas.com.br/quentes/471008/desembargador-afasta-ibs-e-cbs-da-base-de-calculo-do-iss-de-empresa",
      "data": "2026-12-21T13:09:42-03:00"
     }
-   ]
+   ],
+   "resumo_ia": "Um desembargador em São Paulo (SP) afastou a inclusão do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS) da base de cálculo do Imposto sobre Serviços (ISS) de uma empresa. Na prática, a decisão permite o recolhimento sem os novos tributos a partir de janeiro de 2027, enquanto houver incidência concomitante. Trata-se da primeira decisão conhecida em segunda instância no estado sobre o assunto."
   },
   {
    "id": "1913cc13fd",
@@ -927,36 +987,22 @@
    ]
   },
   {
-   "id": "55f862cec9",
+   "id": "118ea7ceee",
    "tipo": "noticia",
-   "titulo": "CNS pede ao STF adiamento da cobrança da CBS em respeito à noventena",
-   "resumo": "Entidade sustenta que contribuição somente poderá ser exigida após 90 dias da publicação do ato que definir a alíquota efetivamente aplicável.",
+   "titulo": "Toffoli nega adiamento da reforma tributária e pede sessão extraordinária",
+   "resumo": "Para o ministro, afastamento da noventena para início da nova tributação não viola núcleo essencial da garantia constitucional",
    "editoria": "STF",
    "reforma": true,
    "citacoes": [],
    "chaves": [],
-   "data": "2026-12-12T08:43:01-03:00",
+   "data": "2026-12-16T12:00:00+00:00",
    "atualizada": "2026-12-19T22:56:00+00:00",
-   "n_fontes": 4,
+   "n_fontes": 3,
    "imagem": {
-    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__MIGA__SL__imagens__SL__2026__SL__12__SL__07__SL__cropped_jmxmusve.qkz.png._PROC_CP75CCH31622400.png?v=20261212084348",
-    "fonte": "Migalhas"
+    "src": "https://conjur.com.br/wp-content/uploads/2024/11/taxa-cobranca-imposto-tributo-300x200-1.jpeg",
+    "fonte": "Conjur"
    },
    "itens": [
-    {
-     "fonte": "Migalhas",
-     "categoria": "imprensa",
-     "titulo": "CNS pede ao STF adiamento da cobrança da CBS em respeito à noventena",
-     "url": "https://www.migalhas.com.br/quentes/470423/cns-pede-ao-stf-adiamento-da-cobranca-da-cbs-em-respeito-a-noventena",
-     "data": "2026-12-12T08:43:01-03:00"
-    },
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Ação no STF cita noventena e pede adiamento da cobrança da CBS para março",
-     "url": "https://conjur.com.br/2026-dez-14/acao-no-stf-cita-noventena-e-pede-adiamento-da-cobranca-da-cbs-para-marco/",
-     "data": "2026-12-14T12:00:00+00:00"
-    },
     {
      "fonte": "Conjur",
      "categoria": "imprensa",
@@ -993,7 +1039,7 @@
      "data": "2026-12-19T22:56:00+00:00"
     }
    ],
-   "resumo_ia": "A Confederação Nacional de Serviços (CNS) pediu ao Supremo Tribunal Federal (STF) o adiamento da cobrança da Contribuição sobre Bens e Serviços (CBS). Na prática, a entidade busca evitar o pagamento imediato da contribuição antes do prazo legal de 90 dias após a definição da alíquota. As fontes divergem ligeiramente, pois uma aponta o adiamento para março e a outra não especifica o mês."
+   "resumo_ia": "O Supremo Tribunal Federal (STF) formou maioria para negar o adiamento da reforma tributária, validando a decisão do ministro Dias Toffoli. Na prática, a nova tributação não será adiada para o setor produtivo. As fontes divergem quanto às datas, pois uma relata que o início ocorre em 1º de janeiro, enquanto outra informa que o cronograma para 2027 foi mantido."
   },
   {
    "id": "00fbc17d45",
@@ -4858,6 +4904,40 @@
      "data": "2026-12-14T12:39:43-03:00"
     }
    ]
+  },
+  {
+   "id": "55f862cec9",
+   "tipo": "noticia",
+   "titulo": "CNS pede ao STF adiamento da cobrança da CBS em respeito à noventena",
+   "resumo": "Entidade sustenta que contribuição somente poderá ser exigida após 90 dias da publicação do ato que definir a alíquota efetivamente aplicável.",
+   "editoria": "STF",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-12T08:43:01-03:00",
+   "atualizada": "2026-12-14T12:00:00+00:00",
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__MIGA__SL__imagens__SL__2026__SL__12__SL__07__SL__cropped_jmxmusve.qkz.png._PROC_CP75CCH31622400.png?v=20261212084348",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "CNS pede ao STF adiamento da cobrança da CBS em respeito à noventena",
+     "url": "https://www.migalhas.com.br/quentes/470423/cns-pede-ao-stf-adiamento-da-cobranca-da-cbs-em-respeito-a-noventena",
+     "data": "2026-12-12T08:43:01-03:00"
+    },
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Ação no STF cita noventena e pede adiamento da cobrança da CBS para março",
+     "url": "https://conjur.com.br/2026-dez-14/acao-no-stf-cita-noventena-e-pede-adiamento-da-cobranca-da-cbs-para-marco/",
+     "data": "2026-12-14T12:00:00+00:00"
+    }
+   ],
+   "resumo_ia": "A Confederação Nacional de Serviços (CNS) pediu ao Supremo Tribunal Federal (STF) o adiamento da cobrança da Contribuição sobre Bens e Serviços (CBS). Na prática, a entidade busca evitar o pagamento imediato da contribuição antes do prazo legal de 90 dias após a definição da alíquota. As fontes divergem ligeiramente, pois uma aponta o adiamento para março e a outra não especifica o mês."
   },
   {
    "id": "3a89f281f0",
@@ -72413,6 +72493,7 @@
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
+    "bde5595bfc",
     "a6a9282aa3",
     "82097e428b",
     "3e4c0cfc33",
@@ -74774,7 +74855,11 @@
     "5c38d71439",
     "9231a9c37f",
     "c4cd714cc8"
-   ]
+   ],
+   "ia": {
+    "simples": "Diante da ausência de ementa oficial, as notícias informam que o Decreto nº 70.235/1972 regula o processo administrativo fiscal e o rito do contencioso tributário. A norma define procedimentos para o julgamento de disputas fiscais, regendo a tramitação de recursos e estabelecendo critérios para a solução de empates nas decisões.",
+    "discussao": "As notícias discutem a aplicação e as mudanças no voto de qualidade para desempates de julgamentos no Conselho Administrativo de Recursos Fiscais (CARF), além da exclusão de multas e alterações nos limites de alçada. Também estão em debate a uniformização de prazos processuais em dias úteis, a prescrição intercorrente e o afastamento de decretos no contencioso sob fundamento de ilegalidade."
+   }
   },
   "lei 14740": {
    "chave": "lei 14740",
@@ -74874,7 +74959,11 @@
     "467caec93b",
     "d48d4a1faa",
     "4dff465afe"
-   ]
+   ],
+   "ia": {
+    "simples": "O Tema 1.309 da repercussão geral do Supremo Tribunal Federal (STF) definiu que os rendimentos das aplicações financeiras das reservas técnicas de seguradoras e entidades abertas de previdência complementar não integram o faturamento para fins de incidência do Programa de Integração Social (PIS) e da Contribuição para o Financiamento da Seguridade Social (Cofins). Como efeito prático, a decisão afastou essa incidência tributária, gerando um impacto potencial estimado pela União em aproximadamente R$ 5,3 bilhões.",
+    "discussao": "As notícias debatem a permanência da controvérsia jurídica, a obrigatoriedade de seguimento do entendimento por todos os tribunais e o pedido de suspensão nacional de processos apresentado pela Procuradoria-Geral da Fazenda Nacional (PGFN). Também é discutida a relação entre os precedentes do Conselho Administrativo de Recursos Fiscais (Carf) e as decisões tomadas em repercussão geral."
+   }
   },
   "ec 18": {
    "chave": "ec 18",
@@ -74896,7 +74985,11 @@
     "29be22cbe1",
     "19b45c1396",
     "67e926c805"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que a Emenda Constitucional (EC) nº 18/1965 reorganizou a estrutura tributária brasileira e introduziu a não cumulatividade no país. Na prática, a norma adotou tributos sobre o valor agregado e criou o Imposto sobre a Circulação de Mercadorias (ICM).",
+    "discussao": "As notícias discutem a emenda como o marco de nascimento do Sistema Tributário Nacional (STN) e comparam seu modelo histórico com o contencioso judicial e as transformações trazidas pelas reformas tributárias atuais."
+   }
   },
   "tema 1184": {
    "chave": "tema 1184",
@@ -74918,7 +75011,11 @@
     "b24b45d8ee",
     "8d5a747f95",
     "4078a1735e"
-   ]
+   ],
+   "ia": {
+    "simples": "O Tema 1.184 do Supremo Tribunal Federal (STF) permite a extinção de execuções fiscais de baixo valor por falta de interesse de agir, com base na eficiência administrativa. O término do processo não é automático apenas por critério financeiro, exigindo a análise de requisitos legais e a prévia intimação do ente público credor.",
+    "discussao": "Os textos debatem a incidência do entendimento às execuções ajuizadas antes de 19 de dezembro de 2023, a indispensabilidade da intimação do município em respeito ao contraditório e o uso da cobrança extrajudicial de créditos. Discute-se também a indevida ampliação da decisão em relação à Resolução 547 do Conselho Nacional de Justiça (CNJ)."
+   }
   },
   "tema 1258": {
    "chave": "tema 1258",
@@ -74940,7 +75037,11 @@
     "a0681806c7",
     "cec9aca537",
     "b37ddbe951"
-   ]
+   ],
+   "ia": {
+    "simples": "Como não há ementa oficial disponível, as notícias informam que o Tema 1.258 da Repercussão Geral do Supremo Tribunal Federal (STF), objeto de Recurso Extraordinário (RE), trata do direito ao crédito do Imposto sobre Circulação de Mercadorias e Serviços (ICMS) em operações com combustíveis. Na prática, a garantia de manutenção desses créditos visa assegurar a não cumulatividade do tributo nas cadeias de petróleo e seus derivados.",
+    "discussao": "Os textos discutem se é constitucional a manutenção dos créditos de ICMS sobre operações internas anteriores às saídas interestaduais de combustíveis. Também se debatem divergências entre ministros no julgamento e os reflexos de um eventual estorno de créditos no aumento dos preços e da inflação."
+   }
   },
   "lei 14784": {
    "chave": "lei 14784",
@@ -82654,6 +82755,21 @@
    "tipo_link": "direto",
    "pautas": [
     "04fe55d94c"
+   ]
+  },
+  "pl 999": {
+   "chave": "pl 999",
+   "rotulo": "PL 999/2015",
+   "sigla": "PL",
+   "tipo": "Projeto de Lei",
+   "nome": "Projeto de Lei nº 999/2015",
+   "data": "",
+   "ementa": "Acrescenta dispositivo à Lei 12.873, de 24 de outubro de 2013, para perfuração de poços comunitários em comunidades rurais de baixa renda.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/1197794",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "direto",
+   "pautas": [
+    "e73017c440"
    ]
   },
   "tema 1283": {
