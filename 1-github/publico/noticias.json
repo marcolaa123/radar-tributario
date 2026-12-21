@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-21T10:59:47.195470+00:00",
+ "gerado_em": "2026-12-21T12:52:31.415101+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,58 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "1913cc13fd",
+   "tipo": "noticia",
+   "titulo": "Remuneração variável de administrador pode ser deduzida do lucro real",
+   "resumo": "Para 2ª Turma do STJ, bônus e comissões pagos a administradores contratados podem ser abatidos se previstos em contrato e escriturados",
+   "editoria": "STJ",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-21T12:00:00+00:00",
+   "atualizada": "2026-12-21T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://conjur.com.br/wp-content/uploads/2026/11/55672752027_734ad67e55_k.jpg",
+    "fonte": "Conjur"
+   },
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Remuneração variável de administrador pode ser deduzida do lucro real",
+     "url": "https://conjur.com.br/2026-dez-21/remuneracao-variavel-de-administrador-pode-ser-deduzida-do-lucro-real/",
+     "data": "2026-12-21T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8d22f91927",
+   "tipo": "artigo",
+   "titulo": "A importância do diferimento para o agronegócio",
+   "resumo": "Tratar diferimento como se arrecadação fosse é grave erro conceitual cometido por quem deveria zelar pela boa interpretação de questões tributárias",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-21T11:54:27+00:00",
+   "atualizada": "2026-12-21T11:54:27+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://portal.jota.info/wp-content/uploads/2026/12/lavoura-propriedade-rural-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "A importância do diferimento para o agronegócio",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/a-importancia-do-diferimento-para-o-agronegocio",
+     "data": "2026-12-21T11:54:27+00:00"
+    }
+   ]
+  },
   {
    "id": "85d3b3b107",
    "tipo": "noticia",
@@ -190,6 +242,32 @@
      "titulo": "O Imposto Seletivo na Reforma Tributária: a importação (parte 6)",
      "url": "https://www.youtube.com/watch?v=nz0lQotJxTE",
      "data": "2026-12-21T10:00:37+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3e69253fc0",
+   "tipo": "artigo",
+   "titulo": "Compartilhamento de custos em grupos econômicos e a reforma tributária",
+   "resumo": "Por Bruna Kanning. A partir de 2027, cobrar de outra empresa do grupo pela estrutura centralizada tende a ser fornecimento tributado pelo IBS e pela CBS. O reembolso puro exige conta e ordem.",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-21T09:08:24-03:00",
+   "atualizada": "2026-12-21T09:08:24-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC470627AT1AP11.jpg?v=20261221090638",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Compartilhamento de custos em grupos econômicos e a reforma tributária",
+     "url": "https://www.migalhas.com.br/depeso/470627/compartilhamento-de-custos-em-grupos-economicos-e-a-reforma-tributaria",
+     "data": "2026-12-21T09:08:24-03:00"
     }
    ]
   },
@@ -77872,7 +77950,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+4486%2F2025",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "c8a706f6cc",
     "9a4f455515"
