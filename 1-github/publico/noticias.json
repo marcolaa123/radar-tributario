@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-21T14:52:06.661399+00:00",
+ "gerado_em": "2026-12-21T16:54:02.205095+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,39 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "85d3b3b107",
+   "tipo": "noticia",
+   "titulo": "Desembargador suspende inclusão de IBS e CBS na base de cálculo do ISS de SP",
+   "resumo": "Decisão concedendo tutela antecipada é a primeira sobre o assunto em segunda instância que se tem conhecimento em SP",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-21T10:21:08+00:00",
+   "atualizada": "2026-12-21T13:09:42-03:00",
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2026/12/homem-limpando-escada-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Desembargador suspende inclusão de IBS e CBS na base de cálculo do ISS de SP",
+     "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/desembargador-suspende-inclusao-de-ibs-e-cbs-na-base-de-calculo-do-iss-de-sp",
+     "data": "2026-12-21T10:21:08+00:00"
+    },
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Desembargador afasta IBS e CBS da base de cálculo do ISS de empresa",
+     "url": "https://www.migalhas.com.br/quentes/471008/desembargador-afasta-ibs-e-cbs-da-base-de-calculo-do-iss-de-empresa",
+     "data": "2026-12-21T13:09:42-03:00"
+    }
+   ]
+  },
   {
    "id": "1913cc13fd",
    "tipo": "noticia",
@@ -68,6 +101,36 @@
    ]
   },
   {
+   "id": "c6fae1e122",
+   "tipo": "noticia",
+   "titulo": "Sancionada lei que altera tributação de passagens aéreas e projetos culturais",
+   "resumo": "Os incentivos fiscais à cultura, ao audiovisual e ao esporte ficarão fora da redução de benefícios tributários prevista na Lei Complementar 224, de 2025 . A partir de 1º de janeiro de 2027, recursos destinados ao financiamento de projetos culturais também ficarão livres da cobrança do Imposto de Renda e da Contribuição Social sobre o Lucro Líquido (CSLL).",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "LC 224"
+   ],
+   "chaves": [
+    "lc 224"
+   ],
+   "data": "2026-12-21T12:00:00+00:00",
+   "atualizada": "2026-12-21T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://www12.senado.leg.br/noticias/materias/2026/12/21/sancionada-lei-que-altera-tributacao-de-passagens-aereas-e-projetos-culturais/aviao_26518524510_a1fe437682_o.jpg",
+    "fonte": "Agência Senado"
+   },
+   "itens": [
+    {
+     "fonte": "Agência Senado",
+     "categoria": "oficial",
+     "titulo": "Sancionada lei que altera tributação de passagens aéreas e projetos culturais",
+     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/21/sancionada-lei-que-altera-tributacao-de-passagens-aereas-e-projetos-culturais",
+     "data": "2026-12-21T12:00:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "8d22f91927",
    "tipo": "artigo",
    "titulo": "A importância do diferimento para o agronegócio",
@@ -90,32 +153,6 @@
      "titulo": "A importância do diferimento para o agronegócio",
      "url": "https://www.jota.info/opiniao-e-analise/artigos/a-importancia-do-diferimento-para-o-agronegocio",
      "data": "2026-12-21T11:54:27+00:00"
-    }
-   ]
-  },
-  {
-   "id": "85d3b3b107",
-   "tipo": "noticia",
-   "titulo": "Desembargador suspende inclusão de IBS e CBS na base de cálculo do ISS de SP",
-   "resumo": "Decisão concedendo tutela antecipada é a primeira sobre o assunto em segunda instância que se tem conhecimento em SP",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-21T10:21:08+00:00",
-   "atualizada": "2026-12-21T10:21:08+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2026/12/homem-limpando-escada-150x150.jpg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "Desembargador suspende inclusão de IBS e CBS na base de cálculo do ISS de SP",
-     "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/desembargador-suspende-inclusao-de-ibs-e-cbs-na-base-de-calculo-do-iss-de-sp",
-     "data": "2026-12-21T10:21:08+00:00"
     }
    ]
   },
@@ -67189,7 +67226,8 @@
     "916ee3c248",
     "ddc910b2c1",
     "9cce0af4df",
-    "4fad824094"
+    "4fad824094",
+    "c6fae1e122"
    ],
    "n_artigos": 2,
    "ficha": {
@@ -72507,6 +72545,7 @@
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
+    "c6fae1e122",
     "4fad824094",
     "9cce0af4df",
     "ddc910b2c1",
@@ -74619,7 +74658,8 @@
     "c0e377bb52",
     "3a74019bb9",
     "c790ef518e"
-   ]
+   ],
+   "ia": {}
   },
   "tema 1309": {
    "chave": "tema 1309",
