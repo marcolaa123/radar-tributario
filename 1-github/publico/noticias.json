@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-21T16:54:02.205095+00:00",
+ "gerado_em": "2026-12-21T18:54:01.284642+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,222 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "ca24edce57",
+   "tipo": "noticia",
+   "titulo": "Toffoli homologa acordo e adia reforma tributária para março de 2027",
+   "resumo": "Ministro homologou acordo entre União, Comitê Gestor e entidades empresariais; decisão tem efeito imediato e será submetida ao plenário.",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-21T14:39:18-03:00",
+   "atualizada": "2026-12-21T18:13:32+00:00",
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__MIGA__SL__imagens__SL__2025__SL__02__SL__19__SL__cropped_nwjtqdcl.i1o.jpg._PROC_CP75CCH31622400.jpg?v=20261221152854",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Toffoli homologa acordo e adia reforma tributária para março de 2027",
+     "url": "https://www.migalhas.com.br/quentes/471035/toffoli-homologa-acordo-e-adia-reforma-tributaria-para-marco-de-2027",
+     "data": "2026-12-21T14:39:18-03:00"
+    },
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Dias Toffoli homologa acordo para que CBS seja cobrada a partir de 1º de março",
+     "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/dias-toffoli-homologa-acordo-para-que-cbs-seja-cobrada-a-partir-de-1o-de-marco",
+     "data": "2026-12-21T18:13:32+00:00"
+    }
+   ]
+  },
+  {
+   "id": "77bf44fc8f",
+   "tipo": "video",
+   "titulo": "REFOA ADIADA",
+   "resumo": "",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-21T17:38:45+00:00",
+   "atualizada": "2026-12-21T17:38:45+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Flávia Holanda Gaeta",
+     "categoria": "video",
+     "titulo": "REFOA ADIADA",
+     "url": "https://www.youtube.com/shorts/s2bC4gMEx2E",
+     "data": "2026-12-21T17:38:45+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e2ae79ef2c",
+   "tipo": "artigo",
+   "titulo": "Auxílio-alimentação em tíquete após a reforma trabalhista: O que falta decidir no STJ",
+   "resumo": "Quase nove anos após a reforma trabalhista, ainda não há precedente vinculante do STJ sobre a incidência de contribuições previdenciárias no auxílio-alimentação pago por tíquete, vale ou cartão pré-pago. A controvérsia persiste apesar de orientações favoráveis aos contribuintes da Receita Federal e da AGU.",
+   "editoria": "STJ",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-21T14:50:00-03:00",
+   "atualizada": "2026-12-21T14:50:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC471014AT1AP11.jpg?v=20261221143153",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Auxílio-alimentação em tíquete após a reforma trabalhista: O que falta decidir no STJ",
+     "url": "https://www.migalhas.com.br/depeso/471014/auxilio-alimentacao-apos-reforma-trabalhista-pendencias-no-stj",
+     "data": "2026-12-21T14:50:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "3423a0d7d2",
+   "tipo": "artigo",
+   "titulo": "Vendeu a safra antecipada? Uma palavra no contrato pode valer R$ 4 por saca em 2027",
+   "resumo": "Por Leonardo Amaral. Contratos sem a cláusula \"mais o imposto\" podem reduzir o preço efetivamente recebido pelo produtor com a chegada da CBS.",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-21T14:40:00-03:00",
+   "atualizada": "2026-12-21T14:40:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC471006AT1AP11.jpg?v=20261221143012",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Vendeu a safra antecipada? Uma palavra no contrato pode valer R$ 4 por saca em 2027",
+     "url": "https://www.migalhas.com.br/depeso/471006/venda-antecipada-uma-palavra-no-contrato-pode-valer-r-4-por-saca",
+     "data": "2026-12-21T14:40:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "8ad081506f",
+   "tipo": "noticia",
+   "titulo": "Receita Federal retém ônibus de “turismo” com cerca de R$ 1 milhão em mercadorias irregulares",
+   "resumo": "Fiscalização de rotina identificou eletrônicos, perfumes, medicamentos e outros produtos estrangeiros sem comprovação de importação em veículo com destino a São Paulo.",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-21T14:25:49-03:00",
+   "atualizada": "2026-12-21T14:25:49-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-retem-onibus-de-201cturismo201d-com-cerca-de-r-1-milhao-em-mercadorias-irregulares/apreensao-foz-do-iguacu-pr.jpg/@@images/36d0a96c-465c-49c8-bc6f-a27f4c53fad5.jpeg",
+    "fonte": "Receita Federal"
+   },
+   "itens": [
+    {
+     "fonte": "Receita Federal",
+     "categoria": "oficial",
+     "titulo": "Receita Federal retém ônibus de “turismo” com cerca de R$ 1 milhão em mercadorias irregulares",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-retem-onibus-de-201cturismo201d-com-cerca-de-r-1-milhao-em-mercadorias-irregulares",
+     "data": "2026-12-21T14:25:49-03:00"
+    }
+   ]
+  },
+  {
+   "id": "e691b2324d",
+   "tipo": "artigo",
+   "titulo": "Logística em 2026: O compliance passa a integrar a operação",
+   "resumo": "Por Ronaldo Paschoaloni. CIOT ampliado, seguros fiscalizados eletronicamente e novos documentos fiscais transformam o compliance em requisito operacional da logística.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-21T14:16:56-03:00",
+   "atualizada": "2026-12-21T14:16:56-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC460611AT1AP11.jpg?v=20261218172653",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Logística em 2026: O compliance passa a integrar a operação",
+     "url": "https://www.migalhas.com.br/depeso/460611/logistica-em-2026-o-compliance-passa-a-integrar-a-operacao",
+     "data": "2026-12-21T14:16:56-03:00"
+    }
+   ]
+  },
+  {
+   "id": "ab31ea6fee",
+   "tipo": "noticia",
+   "titulo": "Receita Federal divulga resultado do Exame de Qualificação Técnica para Despachante Aduaneiro",
+   "resumo": "Exame realizado em novembro de 2026 registrou 229 aprovados e reforça a importância da qualificação profissional para o comércio exterior brasileiro.",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-21T14:08:14-03:00",
+   "atualizada": "2026-12-21T14:08:14-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-resultado-do-exame-de-qualificacao-tecnica-para-despachante-aduaneiro/aduana-site.png/@@images/e4f7deca-ff7c-4f0a-82c1-cd551f7bcc87.png",
+    "fonte": "Receita Federal"
+   },
+   "itens": [
+    {
+     "fonte": "Receita Federal",
+     "categoria": "oficial",
+     "titulo": "Receita Federal divulga resultado do Exame de Qualificação Técnica para Despachante Aduaneiro",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-resultado-do-exame-de-qualificacao-tecnica-para-despachante-aduaneiro",
+     "data": "2026-12-21T14:08:14-03:00"
+    }
+   ]
+  },
+  {
+   "id": "ce1a4ab469",
+   "tipo": "artigo",
+   "titulo": "Sobre o acordo da Reforma Tributária no STF",
+   "resumo": "Por Saul Tourinho Leal, Ricardo Godoi. A possibilidade de homologação de acordo pelo STF na ADIn 8.071 busca garantir segurança jurídica na transição para o novo regime tributário.",
+   "editoria": "STF",
+   "reforma": true,
+   "citacoes": [
+    "ADI 8.071"
+   ],
+   "chaves": [
+    "adi 8071"
+   ],
+   "data": "2026-12-21T13:46:48-03:00",
+   "atualizada": "2026-12-21T13:46:48-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC471009AT1AP11.jpg?v=20261221113913",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Sobre o acordo da Reforma Tributária no STF",
+     "url": "https://www.migalhas.com.br/depeso/471009/sobre-o-acordo-da-reforma-tributaria-no-stf",
+     "data": "2026-12-21T13:46:48-03:00"
+    }
+   ]
+  },
   {
    "id": "85d3b3b107",
    "tipo": "noticia",
@@ -687,22 +903,36 @@
    ]
   },
   {
-   "id": "118ea7ceee",
+   "id": "55f862cec9",
    "tipo": "noticia",
-   "titulo": "Toffoli nega adiamento da reforma tributária e pede sessão extraordinária",
-   "resumo": "Para o ministro, afastamento da noventena para início da nova tributação não viola núcleo essencial da garantia constitucional",
+   "titulo": "CNS pede ao STF adiamento da cobrança da CBS em respeito à noventena",
+   "resumo": "Entidade sustenta que contribuição somente poderá ser exigida após 90 dias da publicação do ato que definir a alíquota efetivamente aplicável.",
    "editoria": "STF",
    "reforma": true,
    "citacoes": [],
    "chaves": [],
-   "data": "2026-12-16T12:00:00+00:00",
+   "data": "2026-12-12T08:43:01-03:00",
    "atualizada": "2026-12-19T22:56:00+00:00",
-   "n_fontes": 3,
+   "n_fontes": 4,
    "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2024/11/taxa-cobranca-imposto-tributo-300x200-1.jpeg",
-    "fonte": "Conjur"
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__MIGA__SL__imagens__SL__2026__SL__12__SL__07__SL__cropped_jmxmusve.qkz.png._PROC_CP75CCH31622400.png?v=20261212084348",
+    "fonte": "Migalhas"
    },
    "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "CNS pede ao STF adiamento da cobrança da CBS em respeito à noventena",
+     "url": "https://www.migalhas.com.br/quentes/470423/cns-pede-ao-stf-adiamento-da-cobranca-da-cbs-em-respeito-a-noventena",
+     "data": "2026-12-12T08:43:01-03:00"
+    },
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Ação no STF cita noventena e pede adiamento da cobrança da CBS para março",
+     "url": "https://conjur.com.br/2026-dez-14/acao-no-stf-cita-noventena-e-pede-adiamento-da-cobranca-da-cbs-para-marco/",
+     "data": "2026-12-14T12:00:00+00:00"
+    },
     {
      "fonte": "Conjur",
      "categoria": "imprensa",
@@ -739,7 +969,7 @@
      "data": "2026-12-19T22:56:00+00:00"
     }
    ],
-   "resumo_ia": "O Supremo Tribunal Federal (STF) formou maioria para negar o adiamento da reforma tributária, validando a decisão do ministro Dias Toffoli. Na prática, a nova tributação não será adiada para o setor produtivo. As fontes divergem quanto às datas, pois uma relata que o início ocorre em 1º de janeiro, enquanto outra informa que o cronograma para 2027 foi mantido."
+   "resumo_ia": "A Confederação Nacional de Serviços (CNS) pediu ao Supremo Tribunal Federal (STF) o adiamento da cobrança da Contribuição sobre Bens e Serviços (CBS). Na prática, a entidade busca evitar o pagamento imediato da contribuição antes do prazo legal de 90 dias após a definição da alíquota. As fontes divergem ligeiramente, pois uma aponta o adiamento para março e a outra não especifica o mês."
   },
   {
    "id": "00fbc17d45",
@@ -4604,40 +4834,6 @@
      "data": "2026-12-14T12:39:43-03:00"
     }
    ]
-  },
-  {
-   "id": "55f862cec9",
-   "tipo": "noticia",
-   "titulo": "CNS pede ao STF adiamento da cobrança da CBS em respeito à noventena",
-   "resumo": "Entidade sustenta que contribuição somente poderá ser exigida após 90 dias da publicação do ato que definir a alíquota efetivamente aplicável.",
-   "editoria": "STF",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-12T08:43:01-03:00",
-   "atualizada": "2026-12-14T12:00:00+00:00",
-   "n_fontes": 2,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__MIGA__SL__imagens__SL__2026__SL__12__SL__07__SL__cropped_jmxmusve.qkz.png._PROC_CP75CCH31622400.png?v=20261212084348",
-    "fonte": "Migalhas"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas",
-     "categoria": "imprensa",
-     "titulo": "CNS pede ao STF adiamento da cobrança da CBS em respeito à noventena",
-     "url": "https://www.migalhas.com.br/quentes/470423/cns-pede-ao-stf-adiamento-da-cobranca-da-cbs-em-respeito-a-noventena",
-     "data": "2026-12-12T08:43:01-03:00"
-    },
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Ação no STF cita noventena e pede adiamento da cobrança da CBS para março",
-     "url": "https://conjur.com.br/2026-dez-14/acao-no-stf-cita-noventena-e-pede-adiamento-da-cobranca-da-cbs-para-marco/",
-     "data": "2026-12-14T12:00:00+00:00"
-    }
-   ],
-   "resumo_ia": "A Confederação Nacional de Serviços (CNS) pediu ao Supremo Tribunal Federal (STF) o adiamento da cobrança da Contribuição sobre Bens e Serviços (CBS). Na prática, a entidade busca evitar o pagamento imediato da contribuição antes do prazo legal de 90 dias após a definição da alíquota. As fontes divergem ligeiramente, pois uma aponta o adiamento para março e a outra não especifica o mês."
   },
   {
    "id": "3a89f281f0",
@@ -14569,33 +14765,6 @@
      "titulo": "O REIDI sobreviveu à reforma tributária, e a matriz de risco define quem captura o ganho",
      "url": "https://www.jota.info/opiniao-e-analise/artigos/o-reidi-sobreviveu-a-reforma-tributaria-e-a-matriz-de-risco-define-quem-captura-o-ganho",
      "data": "2026-11-22T01:57:41-03:00"
-    }
-   ]
-  },
-  {
-   "id": "2a2d1a3051",
-   "tipo": "noticia",
-   "titulo": "A tributação da locação de imóveis por pessoas físicas na reforma tributária e o impacto no mercado imobiliário",
-   "resumo": "A Lei Complementar nº 214, de 16 de janeiro de 2025, estendeu a tributação sobre o consumo à locação de imóveis realizada por pessoas físicas, operação que, como regra, não se sujeitava a tributos dessa natureza.",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [
-    "LC 214"
-   ],
-   "chaves": [
-    "lc 214"
-   ],
-   "data": "2026-11-21T18:18:31+00:00",
-   "atualizada": "2026-11-21T18:18:31+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "A tributação da locação de imóveis por pessoas físicas na reforma tributária e o impacto no mercado imobiliário",
-     "url": "https://conjur.com.br/2026-nov-21/a-tributacao-da-locacao-de-imoveis-por-pessoas-fisicas-na-reforma-tributaria-e-o-impacto-no-mercado-imobiliario/",
-     "data": "2026-11-21T18:18:31+00:00"
     }
    ]
   }
@@ -79338,6 +79507,21 @@
    "pautas": [
     "ed0e09bf33",
     "63e38eeaea"
+   ]
+  },
+  "adi 8071": {
+   "chave": "adi 8071",
+   "rotulo": "ADI 8.071",
+   "sigla": "ADI",
+   "tipo": "Ação Direta de Inconstitucionalidade",
+   "nome": "Ação Direta de Inconstitucionalidade nº 8.071",
+   "data": "",
+   "ementa": "",
+   "link": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADI&numeroProcesso=8071",
+   "fonte_link": "STF",
+   "tipo_link": "direto",
+   "pautas": [
+    "ce1a4ab469"
    ]
   },
   "lei 15588": {
