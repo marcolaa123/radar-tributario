@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-21T18:54:01.284642+00:00",
+ "gerado_em": "2026-12-21T19:58:20.090495+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,29 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "e2d9e98d1d",
+   "tipo": "video",
+   "titulo": "Reforma Tributária prorrogada!",
+   "resumo": "",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-21T19:02:31+00:00",
+   "atualizada": "2026-12-21T19:02:31+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Prof. Gabriel Quintanilha",
+     "categoria": "video",
+     "titulo": "Reforma Tributária prorrogada!",
+     "url": "https://www.youtube.com/watch?v=z6om0DFOxYc",
+     "data": "2026-12-21T19:02:31+00:00"
+    }
+   ]
+  },
   {
    "id": "ca24edce57",
    "tipo": "noticia",
@@ -46,7 +69,8 @@
      "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/dias-toffoli-homologa-acordo-para-que-cbs-seja-cobrada-a-partir-de-1o-de-marco",
      "data": "2026-12-21T18:13:32+00:00"
     }
-   ]
+   ],
+   "resumo_ia": "O ministro Dias Toffoli homologou um acordo com efeito imediato que adia alterações fiscais para março, o que na prática atrasa o início das novas regras de cobrança. Contudo, as notícias divergem, pois uma relata o adiamento da reforma tributária para março de 2027, enquanto a outra cita a cobrança da Contribuição sobre Bens e Serviços (CBS) a partir de 1º de março."
   },
   {
    "id": "77bf44fc8f",
