@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-21T12:52:31.415101+00:00",
+ "gerado_em": "2026-12-21T14:52:06.661399+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -37,6 +37,32 @@
      "categoria": "imprensa",
      "titulo": "Remuneração variável de administrador pode ser deduzida do lucro real",
      "url": "https://conjur.com.br/2026-dez-21/remuneracao-variavel-de-administrador-pode-ser-deduzida-do-lucro-real/",
+     "data": "2026-12-21T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bf3c442678",
+   "tipo": "noticia",
+   "titulo": "Fórum discute reforma tributária e competitividade no comércio internacional",
+   "resumo": "Evento no Dalla Pria Advogados, em Sorocaa (SP), reuniu representantes do Judiciário e do comércio exterior",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-21T12:00:00+00:00",
+   "atualizada": "2026-12-21T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://conjur.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-14.00.53-e1797832648369.jpeg",
+    "fonte": "Conjur"
+   },
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Fórum discute reforma tributária e competitividade no comércio internacional",
+     "url": "https://conjur.com.br/2026-dez-21/forum-com-representantes-do-judiciario-e-comercio-exterior-discute-reforma-tributaria-e-competitividade/",
      "data": "2026-12-21T12:00:00+00:00"
     }
    ]
@@ -14533,32 +14559,6 @@
      "titulo": "A tributação da locação de imóveis por pessoas físicas na reforma tributária e o impacto no mercado imobiliário",
      "url": "https://conjur.com.br/2026-nov-21/a-tributacao-da-locacao-de-imoveis-por-pessoas-fisicas-na-reforma-tributaria-e-o-impacto-no-mercado-imobiliario/",
      "data": "2026-11-21T18:18:31+00:00"
-    }
-   ]
-  },
-  {
-   "id": "083bb02424",
-   "tipo": "noticia",
-   "titulo": "TRF-5 determina remessa de débitos à PGFN após prazo de 90 dias",
-   "resumo": "Colegiado reconheceu mora administrativa e concedeu liminar de remessa de créditos tributários que preencham os requisitos legais.",
-   "editoria": "Normas e Fisco",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-21T13:02:50-03:00",
-   "atualizada": "2026-11-21T13:02:50-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__11__SL__12__SL__cropped_oszbhpbd.kpb.jpg._PROC_CP75CCH31622400.jpg?v=20261121152633",
-    "fonte": "Migalhas"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas",
-     "categoria": "imprensa",
-     "titulo": "TRF-5 determina remessa de débitos à PGFN após prazo de 90 dias",
-     "url": "https://www.migalhas.com.br/quentes/468302/trf-5-determina-remessa-de-debitos-a-pgfn-apos-prazo-de-90-dias",
-     "data": "2026-11-21T13:02:50-03:00"
     }
    ]
   }
