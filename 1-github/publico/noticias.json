@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-21T23:07:09.460535+00:00",
+ "gerado_em": "2026-12-22T00:57:04.927132+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,32 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "6d7cf8bc43",
+   "tipo": "noticia",
+   "titulo": "Supremo decide modular tese sobre ICMS em subsídio na conta de luz",
+   "resumo": "Relator, Zanin justificou a modulação pela necessidade de proteger a segurança jurídica e financeira dos estados",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-21T23:02:30+00:00",
+   "atualizada": "2026-12-21T23:02:30+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2024/04/fre-sonneveld-q6n8nirdqhe-unsplash-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Supremo decide modular tese sobre ICMS em subsídio na conta de luz",
+     "url": "https://www.jota.info/tributos/supremo-decide-modular-tese-sobre-icms-em-subsidio-na-conta-de-luz",
+     "data": "2026-12-21T23:02:30+00:00"
+    }
+   ]
+  },
   {
    "id": "7f517ee88c",
    "tipo": "video",
@@ -126,7 +152,8 @@
      "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/dias-toffoli-homologa-acordo-para-que-cbs-seja-cobrada-a-partir-de-1o-de-marco",
      "data": "2026-12-21T18:13:32+00:00"
     }
-   ]
+   ],
+   "resumo_ia": "O ministro Dias Toffoli homologou um acordo que adia a implementação da reforma tributária para março de 2027. Na prática, o regime atual de tributação continua valendo até fevereiro, o que atrasa as mudanças antes da decisão final do plenário. Há divergência entre as fontes, pois duas citam a reforma de forma geral, enquanto outra especifica a cobrança da Contribuição sobre Bens e Serviços (CBS)."
   },
   {
    "id": "77bf44fc8f",
@@ -449,6 +476,55 @@
      "categoria": "oficial",
      "titulo": "Sancionada lei que altera tributação de passagens aéreas e projetos culturais",
      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/21/sancionada-lei-que-altera-tributacao-de-passagens-aereas-e-projetos-culturais",
+     "data": "2026-12-21T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6594fa0e24",
+   "tipo": "noticia",
+   "titulo": "2026 no Tributário: o direito reconhecido e o desafio de fazê-lo valer",
+   "resumo": "Substituição dos tributos sobre consumo, por mais importante, não resolverá, por si só, dificuldades que tantos julgamentos expuseram",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-21T12:00:00+00:00",
+   "atualizada": "2026-12-21T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "2026 no Tributário: o direito reconhecido e o desafio de fazê-lo valer",
+     "url": "https://conjur.com.br/2026-dez-21/2026-no-judiciario-tributario-o-direito-reconhecido-e-o-desafio-de-faze-lo-valer/",
+     "data": "2026-12-21T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2619db8acb",
+   "tipo": "noticia",
+   "titulo": "Tributação antecipada de créditos pode gerar ‘indébito sobre indébito’",
+   "resumo": "Precedente do STJ sobre incidência de IRPJ e CSLL antes da validação dos créditos pela Receita Federal pode gerar novos litígios.",
+   "editoria": "STJ",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-21T12:00:00+00:00",
+   "atualizada": "2026-12-21T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://conjur.com.br/wp-content/uploads/2026/12/15228144007_8e41701f69_k.jpg",
+    "fonte": "Conjur"
+   },
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Tributação antecipada de créditos pode gerar ‘indébito sobre indébito’",
+     "url": "https://conjur.com.br/2026-dez-21/tributacao-antecipada-de-creditos-pode-gerar-indebito-sobre-indebito/",
      "data": "2026-12-21T12:00:00+00:00"
     }
    ]
@@ -5548,10 +5624,7 @@
    "data": "2026-12-12T12:00:00+00:00",
    "atualizada": "2026-12-12T12:00:00+00:00",
    "n_fontes": 1,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2026/11/retrospectiva-2026-scaled.jpg",
-    "fonte": "Conjur"
-   },
+   "imagem": null,
    "itens": [
     {
      "fonte": "Conjur",
@@ -6576,10 +6649,7 @@
    "data": "2026-12-10T14:18:11+00:00",
    "atualizada": "2026-12-10T14:18:11+00:00",
    "n_fontes": 1,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2026/11/retrospectiva-2026-scaled.jpg",
-    "fonte": "Conjur"
-   },
+   "imagem": null,
    "itens": [
     {
      "fonte": "Conjur",
@@ -28495,7 +28565,7 @@
    ]
   },
   {
-   "id": "c01a25769c",
+   "id": "19515831de",
    "tipo": "noticia",
    "titulo": "Advogado destaca impacto do PLP 14 sobre setor químico e tributos",
    "resumo": "O projeto de LC 14/26, aprovado pela Câmara dos Deputados na última terça-feira, 10/2, e que trata da redução temporária das alíquotas de PIS e Cofins para empresas do REIQ - Regime Especial da Indústria Química, deve provocar discussões por conta do possível conflito com a LC 224/25 , aprovada em dezembro, e que…",
@@ -28511,14 +28581,35 @@
     "lc 224",
     "plp 14"
    ],
-   "data": "2026-02-13T12:03:59-03:00",
+   "data": "2026-02-10T11:25:00-03:00",
    "atualizada": "2026-02-13T12:03:59-03:00",
-   "n_fontes": 1,
+   "n_fontes": 2,
    "imagem": {
     "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__02__SL__13__SL__cropped_myozuddo.zrv.png._PROC_CP75CCH31622400.png?v=20260213144338",
     "fonte": "Migalhas"
    },
    "itens": [
+    {
+     "fonte": "Agência Câmara",
+     "categoria": "oficial",
+     "titulo": "Projeto reduz alíquotas de PIS e Cofins antes da mudança no regime tributário para a indústria química",
+     "url": "https://www.camara.leg.br/noticias/1244095-projeto-reduz-aliquotas-de-pis-e-cofins-antes-da-mudanca-no-regime-tributario-para-a-industria-quimica",
+     "data": "2026-02-10T11:25:00-03:00"
+    },
+    {
+     "fonte": "Agência Câmara",
+     "categoria": "oficial",
+     "titulo": "Câmara analisa redução de alíquotas tributárias para indústria química; acompanhe",
+     "url": "https://www.camara.leg.br/noticias/1244522-camara-analisa-reducao-de-aliquotas-tributarias-para-industria-quimica-acompanhe",
+     "data": "2026-02-10T20:50:00-03:00"
+    },
+    {
+     "fonte": "Agência Câmara",
+     "categoria": "oficial",
+     "titulo": "Câmara aprova redução de alíquotas tributárias para indústria química",
+     "url": "https://www.camara.leg.br/noticias/1244529-camara-aprova-reducao-de-aliquotas-tributarias-para-industria-quimica",
+     "data": "2026-02-10T21:37:00-03:00"
+    },
     {
      "fonte": "Migalhas",
      "categoria": "imprensa",
@@ -67466,8 +67557,8 @@
     "88524998eb",
     "dcd5bfacde",
     "ff279e91fc",
+    "19515831de",
     "8a2443e6c6",
-    "c01a25769c",
     "c9400d968b",
     "db9e0299ad",
     "7958ebd226",
@@ -72898,7 +72989,7 @@
     "7958ebd226",
     "db9e0299ad",
     "c9400d968b",
-    "c01a25769c",
+    "19515831de",
     "8a2443e6c6",
     "ff279e91fc",
     "dcd5bfacde",
@@ -81661,7 +81752,7 @@
    "fonte_link": "Câmara dos Deputados",
    "tipo_link": "direto",
    "pautas": [
-    "c01a25769c"
+    "19515831de"
    ]
   },
   "lc 14": {
@@ -81676,7 +81767,7 @@
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
-    "c01a25769c"
+    "19515831de"
    ]
   },
   "tema 1390": {
