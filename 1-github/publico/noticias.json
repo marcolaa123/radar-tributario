@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-22T10:55:37.754198+00:00",
+ "gerado_em": "2026-12-22T12:55:06.970583+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,32 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "d328872019",
+   "tipo": "noticia",
+   "titulo": "O falso dilema da responsabilidade fiscal",
+   "resumo": "O desafio é construir um modelo em que a estabilidade econômica só será duradoura se também fizer sentido para a vida da população",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-22T12:00:00+00:00",
+   "atualizada": "2026-12-22T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://conjur.com.br/wp-content/uploads/2024/08/cropped-hand-person-holding-pills-scaled-1.jpg",
+    "fonte": "Conjur"
+   },
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "O falso dilema da responsabilidade fiscal",
+     "url": "https://conjur.com.br/2026-dez-22/o-falso-dilema-da-responsabilidade-fiscal/",
+     "data": "2026-12-22T12:00:00+00:00"
+    }
+   ]
+  },
   {
    "id": "8f3387dff0",
    "tipo": "noticia",
@@ -42,6 +68,32 @@
    ]
   },
   {
+   "id": "ad7c3fd58c",
+   "tipo": "artigo",
+   "titulo": "Reforma tributária e ESG: da obrigação à estratégia empresarial",
+   "resumo": "Por Diego Carvalho, Juan Bertunes Dias de Santana. A transição tributária já começou. Mais do que adaptar sistemas, as empresas precisam rever dados, processos, fornecedores e decisões de negócio.",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-22T09:38:38-03:00",
+   "atualizada": "2026-12-22T09:38:38-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC470796AT1AP11.jpg?v=20261222093523",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Reforma tributária e ESG: da obrigação à estratégia empresarial",
+     "url": "https://www.migalhas.com.br/depeso/470796/reforma-tributaria-e-esg-da-obrigacao-a-estrategia-empresarial",
+     "data": "2026-12-22T09:38:38-03:00"
+    }
+   ]
+  },
+  {
    "id": "00b13c910e",
    "tipo": "video",
    "titulo": "Adiamento da CBS fecha o buraco dos combustíveis: o que muda com o STF",
@@ -61,6 +113,66 @@
      "titulo": "Adiamento da CBS fecha o buraco dos combustíveis: o que muda com o STF",
      "url": "https://www.youtube.com/shorts/tTrvkAekEHA",
      "data": "2026-12-22T09:00:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2e271d0388",
+   "tipo": "artigo",
+   "titulo": "Precatórios federais na EC 143/26: pagar menos ou pagar depois?",
+   "resumo": "Originada da PEC do ajuste fiscal, a EC 143/26 cria filtro no CNJ e deságio mínimo para precatórios federais. Nos créditos de elevado valor, quem recusar o acordo espera mais um ano.",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [
+    "EC 143/2026"
+   ],
+   "chaves": [
+    "ec 143"
+   ],
+   "data": "2026-12-22T08:50:00-03:00",
+   "atualizada": "2026-12-22T08:50:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC470883AT1AP11.jpg?v=20261218135441",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Precatórios federais na EC 143/26: pagar menos ou pagar depois?",
+     "url": "https://www.migalhas.com.br/depeso/470883/precatorios-federais-na-ec-143-26-pagar-menos-ou-pagar-depois",
+     "data": "2026-12-22T08:50:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "517e79e0c3",
+   "tipo": "artigo",
+   "titulo": "Quem paga a conta? A EC 143/26 e o ajuste fiscal no crédito alimentar do segurado",
+   "resumo": "Por Lucas Paiva Barbosa. A EC 143/26 altera regras sobre precatórios e benefícios previdenciários. O artigo questiona os impactos das mudanças sobre segurados e a segurança jurídica.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "EC 143/2026"
+   ],
+   "chaves": [
+    "ec 143"
+   ],
+   "data": "2026-12-22T08:05:36-03:00",
+   "atualizada": "2026-12-22T08:05:36-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC471023AT1AP11.jpg?v=20261221143344",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Quem paga a conta? A EC 143/26 e o ajuste fiscal no crédito alimentar do segurado",
+     "url": "https://www.migalhas.com.br/depeso/471023/quem-paga-a-conta-ec-143-26-e-ajuste-fiscal-no-credito-alimentar",
+     "data": "2026-12-22T08:05:36-03:00"
     }
    ]
   },
@@ -14931,29 +15043,6 @@
      "titulo": "Fundamentos Jurídicos da Incidência - Paulo de Barros Carvalho",
      "url": "https://www.youtube.com/watch?v=EgBVM91W9Es",
      "data": "2026-11-22T22:58:10+00:00"
-    }
-   ]
-  },
-  {
-   "id": "89eaee4be0",
-   "tipo": "video",
-   "titulo": "Tributologia # 332 - FUTEBOL E TRIBUTAÇÃO: TJSP afasta ISS sobre intermediação de atletas",
-   "resumo": "O jogador vai para um clube estrangeiro. E a intermediação dessa contratação deve pagar ISS no Brasil? A 18ª Câmara de Direito Público do TJSP afastou a cobrança sobre serviços prestados por uma agência esportiva, considerando que o resultado da intermediação foi aproveitado no exterior. O ponto central é identificar onde o contratante recebe o resultado útil do serviço. No caso analisado, o tribunal reconheceu que esse aproveitamento ocorreu fora do Brasil. A discussão interessa também a empresas que prestam serviços para clientes estrangeiros. Mas atenção: a decisão não representa uma dispen",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-22T12:15:07+00:00",
-   "atualizada": "2026-11-22T12:15:07+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Prof. Gabriel Quintanilha",
-     "categoria": "video",
-     "titulo": "Tributologia # 332 - FUTEBOL E TRIBUTAÇÃO: TJSP afasta ISS sobre intermediação de atletas",
-     "url": "https://www.youtube.com/watch?v=8AqVzYwYdx4",
-     "data": "2026-11-22T12:15:07+00:00"
     }
    ]
   }
@@ -69869,6 +69958,23 @@
    }
   },
   {
+   "chave": "ec 143",
+   "rotulo": "EC 143/2026",
+   "pautas": [
+    "e9cb9daecc",
+    "ca49a16821",
+    "cbc9463add",
+    "517e79e0c3",
+    "2e271d0388"
+   ],
+   "n_artigos": 0,
+   "ficha": {
+    "nome": "Ajuste fiscal da reforma do consumo",
+    "o_que_e": "A Emenda Constitucional (EC) nº 143/2026 promove uma ampla reforma fiscal e constitucionaliza o mecanismo pay as you go. A norma condiciona a compensação de tributos, adia o Imposto Seletivo e institui a contribuição de intervenção sobre serviços digitais (Cide-Digital). O efeito prático atinge quem depende de compensações tributárias e empresas que atuam com serviços digitais.",
+    "discussao": "O debate questiona se a Cide-Digital funciona como um imposto com outro nome. Além disso, discute-se o fato de princípios da Emenda Constitucional (EC) nº 132 terem fic"
+   }
+  },
+  {
    "chave": "tema 885",
    "rotulo": "Tema 885",
    "pautas": [
@@ -70786,21 +70892,6 @@
     "o_que_e": "A Medida Provisória (MP) nº 1.399/2026 regulamenta as alíquotas do Imposto Seletivo (IS), apelidado de imposto do pecado. Na prática, a regra define a cobrança que incidirá sobre itens como bebidas, cigarros e veículos.",
     "discussao": "A disputa gira em torno da inconstitucionalidade de conceder competência ao Poder Executivo para reduzir alíquotas. Também se questiona a opção de usar a tributação de produtos industrializados como referência para preservar a carga fiscal.",
     "recente": "O Congresso analisará a medida provisória que complementa"
-   }
-  },
-  {
-   "chave": "ec 143",
-   "rotulo": "EC 143/2026",
-   "pautas": [
-    "e9cb9daecc",
-    "ca49a16821",
-    "cbc9463add"
-   ],
-   "n_artigos": 0,
-   "ficha": {
-    "nome": "Ajuste fiscal da reforma do consumo",
-    "o_que_e": "A Emenda Constitucional (EC) nº 143/2026 promove uma ampla reforma fiscal e constitucionaliza o mecanismo pay as you go. A norma condiciona a compensação de tributos, adia o Imposto Seletivo e institui a contribuição de intervenção sobre serviços digitais (Cide-Digital). O efeito prático atinge quem depende de compensações tributárias e empresas que atuam com serviços digitais.",
-    "discussao": "O debate questiona se a Cide-Digital funciona como um imposto com outro nome. Além disso, discute-se o fato de princípios da Emenda Constitucional (EC) nº 132 terem fic"
    }
   },
   {
@@ -75677,6 +75768,25 @@
     "ddda82c811"
    ]
   },
+  "ec 143": {
+   "chave": "ec 143",
+   "rotulo": "EC 143/2026",
+   "sigla": "EC",
+   "tipo": "Emenda Constitucional",
+   "nome": "Emenda Constitucional nº 143/2026",
+   "data": "",
+   "ementa": "Constituição Federal para dispor sobre a transparência remuneratória, o",
+   "link": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "2e271d0388",
+    "517e79e0c3",
+    "cbc9463add",
+    "ca49a16821",
+    "e9cb9daecc"
+   ]
+  },
   "plp 16": {
    "chave": "plp 16",
    "rotulo": "PLP 16/2025",
@@ -76503,23 +76613,6 @@
     "a6a9282aa3",
     "3eb5fb02ef",
     "695f9269b8"
-   ]
-  },
-  "ec 143": {
-   "chave": "ec 143",
-   "rotulo": "EC 143/2026",
-   "sigla": "EC",
-   "tipo": "Emenda Constitucional",
-   "nome": "Emenda Constitucional nº 143/2026",
-   "data": "",
-   "ementa": "Constituição Federal para dispor sobre a transparência remuneratória, o",
-   "link": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "cbc9463add",
-    "ca49a16821",
-    "e9cb9daecc"
    ]
   },
   "lc 105": {
