@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-22T16:54:22.096546+00:00",
+ "gerado_em": "2026-12-22T17:42:44.708491+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -161,6 +161,29 @@
      "categoria": "imprensa",
      "titulo": "Com pedido de destaque, Dino interrompe julgamento sobre adiamento da reforma",
      "url": "https://conjur.com.br/2026-dez-22/dino-pede-destaque-e-interrompe-julgamento-sobre-adiamento-da-reforma-tributaria/",
+     "data": "2026-12-22T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "892c124f71",
+   "tipo": "noticia",
+   "titulo": "Reforma tributária: como preparar contratos e gestão das locações",
+   "resumo": "Preparação das locações deve partir da análise individualizada do enquadramento tributário dos proprietários",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-22T12:00:00+00:00",
+   "atualizada": "2026-12-22T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Reforma tributária: como preparar contratos e gestão das locações",
+     "url": "https://conjur.com.br/2026-dez-22/reforma-tributaria-como-preparar-os-contratos-e-a-gestao-das-locacoes-para-2027/",
      "data": "2026-12-22T12:00:00+00:00"
     }
    ]
