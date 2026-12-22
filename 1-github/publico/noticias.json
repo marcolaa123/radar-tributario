@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-22T20:56:17.802927+00:00",
+ "gerado_em": "2026-12-22T22:54:57.810211+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,70 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "0b5517cc78",
+   "tipo": "noticia",
+   "titulo": "Com pedido de destaque, Dino interrompe julgamento sobre adiamento da reforma",
+   "resumo": "Ministro apontou insegurança jurídica e questionou ausência do Congresso na celebração do acordo homologado por Toffoli",
+   "editoria": "STF",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-22T12:00:00+00:00",
+   "atualizada": "2026-12-22T21:39:54+00:00",
+   "n_fontes": 3,
+   "imagem": {
+    "src": "https://conjur.com.br/wp-content/uploads/2026/09/55504523943_9f9402002c_o-scaled.jpg",
+    "fonte": "Conjur"
+   },
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Com pedido de destaque, Dino interrompe julgamento sobre adiamento da reforma",
+     "url": "https://conjur.com.br/2026-dez-22/dino-pede-destaque-e-interrompe-julgamento-sobre-adiamento-da-reforma-tributaria/",
+     "data": "2026-12-22T12:00:00+00:00"
+    },
+    {
+     "fonte": "Flávia Holanda Gaeta",
+     "categoria": "video",
+     "titulo": "DINO INTERROMPE O JULGAMENTO: reforma adiada?",
+     "url": "https://www.youtube.com/shorts/LcNyFLI_q4I",
+     "data": "2026-12-22T21:13:23+00:00"
+    },
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Reforma tributária: as razões de Flávio Dino para interromper o referendo do acordo de adiamento",
+     "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/reforma-tributaria-as-razoes-de-flavio-dino-para-interromper-o-referendo-do-acordo-de-adiamento",
+     "data": "2026-12-22T21:39:54+00:00"
+    }
+   ],
+   "resumo_ia": "O ministro Flávio Dino interrompeu o julgamento no Supremo Tribunal Federal (STF) sobre o acordo de adiamento da reforma tributária. Ele apontou insegurança jurídica, questionou a ausência do Congresso e lembrou que a corte rejeitou adiar o início três dias antes. Na prática, a definição sobre adiar ou manter o prazo das novas regras fica temporariamente paralisada."
+  },
+  {
+   "id": "75e5869372",
+   "tipo": "video",
+   "titulo": "MEI: PERDÃO TRIBUTÁRIO 01/01/2027",
+   "resumo": "",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-22T21:15:11+00:00",
+   "atualizada": "2026-12-22T21:15:11+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Flávia Holanda Gaeta",
+     "categoria": "video",
+     "titulo": "MEI: PERDÃO TRIBUTÁRIO 01/01/2027",
+     "url": "https://www.youtube.com/shorts/7xuQgtOPizc",
+     "data": "2026-12-22T21:15:11+00:00"
+    }
+   ]
+  },
   {
    "id": "a6a9282aa3",
    "tipo": "artigo",
@@ -424,7 +488,7 @@
      "data": "2026-12-22T12:00:00+00:00"
     }
    ],
-   "resumo_ia": "A Receita Federal disponibilizou uma página para orientar pessoas físicas sobre o Cadastro Nacional da Pessoa Jurídica (CNPJ) técnico. Na prática, o espaço ajuda o cidadão a identificar se está sujeito à obrigatoriedade por meio de um guia interativo e de uma seção de perguntas e respostas."
+   "resumo_ia": "A Receita Federal disponibilizou uma página com guia interativo para orientar pessoas físicas sobre a obrigatoriedade do Cadastro Nacional da Pessoa Jurídica (CNPJ) técnico. Na prática, essa exigência pode alterar os custos operacionais, as relações comerciais e o lucro de pequenas e médias empresas a partir de 2027."
   },
   {
    "id": "d328872019",
@@ -474,32 +538,6 @@
      "categoria": "imprensa",
      "titulo": "Cobrança da CBS deve respeitar anterioridade nonagesimal, decide juíza",
      "url": "https://conjur.com.br/2026-dez-22/cobranca-da-cbs-deve-respeitar-anterioridade-nonagesimal-decide-juiza/",
-     "data": "2026-12-22T12:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "0b5517cc78",
-   "tipo": "noticia",
-   "titulo": "Com pedido de destaque, Dino interrompe julgamento sobre adiamento da reforma",
-   "resumo": "Ministro apontou insegurança jurídica e questionou ausência do Congresso na celebração do acordo homologado por Toffoli",
-   "editoria": "Legislativo",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-22T12:00:00+00:00",
-   "atualizada": "2026-12-22T12:00:00+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2026/09/55504523943_9f9402002c_o-scaled.jpg",
-    "fonte": "Conjur"
-   },
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Com pedido de destaque, Dino interrompe julgamento sobre adiamento da reforma",
-     "url": "https://conjur.com.br/2026-dez-22/dino-pede-destaque-e-interrompe-julgamento-sobre-adiamento-da-reforma-tributaria/",
      "data": "2026-12-22T12:00:00+00:00"
     }
    ]
@@ -1748,29 +1786,22 @@
    ]
   },
   {
-   "id": "118ea7ceee",
+   "id": "7d9f29282e",
    "tipo": "noticia",
-   "titulo": "Toffoli nega adiamento da reforma tributária e pede sessão extraordinária",
-   "resumo": "Para o ministro, afastamento da noventena para início da nova tributação não viola núcleo essencial da garantia constitucional",
+   "titulo": "STF julga decisão que negou adiamento da reforma tributária",
+   "resumo": "Ministros decidem se mantêm decisão de Dias Toffoli que negou pedidos de quatro entidades setoriais. Cronograma para 2027 fica mantido",
    "editoria": "STF",
    "reforma": true,
    "citacoes": [],
    "chaves": [],
-   "data": "2026-12-16T12:00:00+00:00",
+   "data": "2026-12-17T08:10:15+00:00",
    "atualizada": "2026-12-19T22:56:00+00:00",
    "n_fontes": 3,
    "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2024/11/taxa-cobranca-imposto-tributo-300x200-1.jpeg",
+    "src": "https://conjur.com.br/wp-content/uploads/2025/08/mg_9368-scaled-1.jpg",
     "fonte": "Conjur"
    },
    "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Toffoli nega adiamento da reforma tributária e pede sessão extraordinária",
-     "url": "https://conjur.com.br/2026-dez-16/toffoli-nega-adiamento-da-reforma-tributaria-e-pede-sessao-extraordinaria/",
-     "data": "2026-12-16T12:00:00+00:00"
-    },
     {
      "fonte": "JOTA",
      "categoria": "analise",
@@ -1799,8 +1830,7 @@
      "url": "https://www.youtube.com/watch?v=eFvkkcjVnmI",
      "data": "2026-12-19T22:56:00+00:00"
     }
-   ],
-   "resumo_ia": "O Supremo Tribunal Federal (STF) formou maioria para negar o adiamento da reforma tributária, validando a decisão do ministro Dias Toffoli. Na prática, a nova tributação não será adiada para o setor produtivo. As fontes divergem quanto às datas, pois uma relata que o início ocorre em 1º de janeiro, enquanto outra informa que o cronograma para 2027 foi mantido."
+   ]
   },
   {
    "id": "00fbc17d45",
@@ -4265,6 +4295,32 @@
      "categoria": "imprensa",
      "titulo": "Empresas do Simples têm direito a crédito presumido de CBS sobre estoques",
      "url": "https://conjur.com.br/2026-dez-16/empresas-do-simples-tem-direito-a-credito-presumido-de-cbs-diz-receita/",
+     "data": "2026-12-16T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "118ea7ceee",
+   "tipo": "noticia",
+   "titulo": "Toffoli nega adiamento da reforma tributária e pede sessão extraordinária",
+   "resumo": "Para o ministro, afastamento da noventena para início da nova tributação não viola núcleo essencial da garantia constitucional",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-16T12:00:00+00:00",
+   "atualizada": "2026-12-16T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://conjur.com.br/wp-content/uploads/2024/11/taxa-cobranca-imposto-tributo-300x200-1.jpeg",
+    "fonte": "Conjur"
+   },
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Toffoli nega adiamento da reforma tributária e pede sessão extraordinária",
+     "url": "https://conjur.com.br/2026-dez-16/toffoli-nega-adiamento-da-reforma-tributaria-e-pede-sessao-extraordinaria/",
      "data": "2026-12-16T12:00:00+00:00"
     }
    ]
@@ -68415,7 +68471,7 @@
     "9176e9448e",
     "f38ece3ab3"
    ],
-   "n_artigos": 6,
+   "n_artigos": 8,
    "ficha": {
     "nome": "Regulamentação da reforma tributária",
     "o_que_e": "A Lei Complementar (LC) nº 227/2026 regulamenta medidas da reforma tributária e altera regras de tributos municipais e estaduais. Na prática, a norma estabelece procedimentos para a cobrança do Imposto sobre Bens e Serviços (IBS) e modifica o cálculo de impostos sobre imóveis e doações.",
@@ -68544,7 +68600,7 @@
     "c2be5f367d",
     "a5c9eb463c"
    ],
-   "n_artigos": 1,
+   "n_artigos": 2,
    "ficha": {
     "nome": "Regras sobre o devedor contumaz",
     "o_que_e": "A Lei Complementar (LC) nº 225/2026 instituiu o Código de Defesa do Contribuinte e disciplinou o devedor contumaz. Na prática, a lei garante orientação prévia ao contribuinte, mas proíbe a empresa devedora de solicitar ou continuar em recuperação judicial. Além disso, a Fazenda Pública pode pedir a conversão desse processo em falência.",
@@ -68606,7 +68662,7 @@
     "5b7f07a457",
     "cc309319ef"
    ],
-   "n_artigos": 3,
+   "n_artigos": 4,
    "ficha": {
     "nome": "Tributação de altas rendas e dividendos",
     "o_que_e": "A norma isenta do Imposto de Renda da Pessoa Física (IRPF) quem ganha até R$ 5 mil por mês e reduz o tributo para ganhos de até R$ 7.350. Em contrapartida, institui um imposto mínimo para rendas anuais superiores a R$ 600 mil e a retenção de 10% sobre lucros e dividendos acima de R$ 50 mil no mês. Na prática, trabalhadores de menor renda pagam menos imposto, enquanto sócios com lucros maiores têm imposto descontado diretamente na fonte.",
@@ -70597,7 +70653,7 @@
     "9f47cade74",
     "b78a32f29d"
    ],
-   "n_artigos": 1
+   "n_artigos": 2
   },
   {
    "chave": "tema 677",
