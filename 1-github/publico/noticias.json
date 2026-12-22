@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-22T22:54:57.810211+00:00",
+ "gerado_em": "2026-12-22T23:25:24.091043+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -561,6 +561,29 @@
      "categoria": "imprensa",
      "titulo": "Reforma tributária: como preparar contratos e gestão das locações",
      "url": "https://conjur.com.br/2026-dez-22/reforma-tributaria-como-preparar-os-contratos-e-a-gestao-das-locacoes-para-2027/",
+     "data": "2026-12-22T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5452e7e866",
+   "tipo": "noticia",
+   "titulo": "Orientações do TCU diante da substituição do PIS/Cofins pela CBS",
+   "resumo": "Nessa primeira etapa, o PIS e a Cofins deixam de existir e dão lugar à Contribuição sobre Bens e Serviços (CBS)",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-22T12:00:00+00:00",
+   "atualizada": "2026-12-22T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Orientações do TCU diante da substituição do PIS/Cofins pela CBS",
+     "url": "https://conjur.com.br/2026-dez-22/orientacoes-do-tcu-diante-da-substituicao-do-pis-cofins-pela-cbs/",
      "data": "2026-12-22T12:00:00+00:00"
     }
    ]
@@ -1830,7 +1853,8 @@
      "url": "https://www.youtube.com/watch?v=eFvkkcjVnmI",
      "data": "2026-12-19T22:56:00+00:00"
     }
-   ]
+   ],
+   "resumo_ia": "O Supremo Tribunal Federal (STF) formou maioria para rejeitar o adiamento da reforma tributária pedido por entidades do setor produtivo. Com isso, na prática, as novas regras começarão a ser aplicadas sem prazo extra para adaptação. As fontes divergem sobre as datas, pois uma relata a manutenção do cronograma para 2027, enquanto outra afirma que o início ocorre em 1º de janeiro."
   },
   {
    "id": "00fbc17d45",
@@ -15468,29 +15492,6 @@
      "titulo": "O IBS, a CBS e os salvados de sinistro",
      "url": "https://www.jota.info/opiniao-e-analise/colunas/coluna-da-abdf/o-ibs-a-cbs-e-os-salvados-de-sinistro",
      "data": "2026-11-23T01:20:59-03:00"
-    }
-   ]
-  },
-  {
-   "id": "fc608b0578",
-   "tipo": "video",
-   "titulo": "Fundamentos Jurídicos da Incidência - Paulo de Barros Carvalho",
-   "resumo": "Ano 42 - Edição 09 Autor: Paulo de Barros Carvalho Livro: Fundamentos Jurídicos da Incidência Edição: 11ª Ano da edição: 2021 Capítulo 1 - Item Item 14: A prescritividade constitutiva do direito”, pág. 61. Data: 17/11/2026 Participação: Professor Lucas Galvão de Britto, Professor Tárek Moyses Moussallem e Professora Priscila de Souza.",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-22T22:58:10+00:00",
-   "atualizada": "2026-11-22T22:58:10+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "IBET",
-     "categoria": "video",
-     "titulo": "Fundamentos Jurídicos da Incidência - Paulo de Barros Carvalho",
-     "url": "https://www.youtube.com/watch?v=EgBVM91W9Es",
-     "data": "2026-11-22T22:58:10+00:00"
     }
    ]
   }
@@ -75973,7 +75974,11 @@
     "462f8d76e1",
     "f2b865881c",
     "f22f7ac1e0"
-   ]
+   ],
+   "ia": {
+    "simples": "Editada pelo Poder Executivo em outubro de 2024, a Medida Provisória (MP) 1.262/2024 institui a cobrança de um adicional tributário para compensar ou retificar a alíquota efetiva sobre a renda e alinhar o país ao imposto mínimo global. O texto estabelece regras para uma tributação mínima de 15%, gerando impactos diretos para as empresas. Na prática, a medida afeta o uso de deduções legais e de instrumentos que reduzem as bases tributárias corporativas.",
+    "discussao": "As publicações debatem que a medida tem pouca margem de flexibilização no Congresso Nacional, além de ameaçar benefícios fiscais, a competitividade brasileira e a confiança no sistema tributário. Discute-se ainda que o alinhamento internacional pode mascarar uma elevação da carga tributária interna pela eliminação de deduções, gerando preocupação em empresas que utilizam instrumentos redutores e se aproximam do piso de 15%."
+   }
   },
   "lei 8212": {
    "chave": "lei 8212",
@@ -76358,7 +76363,11 @@
     "433e05cc71",
     "73823ebf98",
     "ddda82c811"
-   ]
+   ],
+   "ia": {
+    "simples": "A Medida Provisória (MP) nº 1.152/2022 altera a legislação do Imposto de Renda das Pessoas Jurídicas (IRPJ) e da Contribuição Social sobre o Lucro Líquido (CSLL) para introduzir um novo regime de preços de transferência no país. O texto revoga normas anteriores da Lei nº 9.430/1996 e modifica substancialmente a metodologia aplicada a essa apuração fiscal. Posteriormente, a medida teve seu processo legislativo concluído com a conversão na Lei nº 14.596/2023.",
+    "discussao": "Os textos debatem a atuação da Receita Federal do Brasil (RFB) na implantação do novo sistema, tratando também de reflexos sobre a valoração aduaneira e sobre o limite à dedutibilidade de royalties. Também é discutida a receptividade positiva de setores econômicos ao alinhamento internacional das regras, visto como uma resposta a demandas históricas na legislação tributária."
+   }
   },
   "ec 143": {
    "chave": "ec 143",
@@ -76377,7 +76386,11 @@
     "cbc9463add",
     "ca49a16821",
     "e9cb9daecc"
-   ]
+   ],
+   "ia": {
+    "simples": "A Emenda Constitucional (EC) nº 143/2026 altera a Constituição Federal para dispor sobre transparência remuneratória e promover ampla reforma fiscal. A norma modifica regras de precatórios e benefícios previdenciários, condiciona a compensação, adia o Imposto Seletivo e prevê uma contribuição de intervenção sobre serviços digitais. Na prática, impõe deságio mínimo para precatórios federais e faz com que credores de elevado valor que recusarem o acordo esperem mais um ano.",
+    "discussao": "As notícias questionam os impactos do ajuste fiscal sobre a segurança jurídica e os créditos alimentares dos segurados, debatendo se a regra fará pagar menos ou pagar depois. Também se discutem a"
+   }
   },
   "plp 16": {
    "chave": "plp 16",
@@ -76434,7 +76447,11 @@
     "626d95087a",
     "e63d1579d3",
     "7bf7021efa"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa não está disponível, as notícias informam que o Supremo Tribunal Federal (STF) declarou inconstitucional a incidência do Imposto sobre Transmissão Causa Mortis e Doação (ITCMD) sobre os valores repassados a beneficiários de planos de previdência privada, como o Vida Gerador de Benefício Livre (VGBL) e o PGBL. O efeito prático é impedir a cobrança desse tributo no repasse dos saldos e garantir que tais recursos não integrem a herança.",
+    "discussao": "Os textos abordam o direito de recuperar valores de ITCMD pagos indevidamente em inventários, a prática persistente de instituições financeiras em reter o tributo, a tentativa de estados de cobrarem a alíquota e as exceções admitidas pela Corte."
+   }
   },
   "tema 843": {
    "chave": "tema 843",
@@ -76453,7 +76470,10 @@
     "c96709a2ca",
     "b30882b9dd",
     "9b207f5f91"
-   ]
+   ],
+   "ia": {
+    "simples": "Sem ementa oficial disponível, as notícias indicam que o Tema 843 do Supremo Tribunal Federal (STF), julgado no Recurso Extraordinário (RE) 835.818, trata da exclusão dos créditos presumidos de Imposto sobre Circulação de Mercadorias e Serviços (ICMS) da base de cálculo do Programa de Integração Social (PIS) e da Contribuição para o Financiamento da Seguridade Social (Cofins). O Plenário do tribunal decidiu, por maioria, negar provimento ao recurso da União e excluir tais valores da tributação. Na prática, a decisão impede que esses créditos integrem a base de incidência do PIS e da Cofins, encerrando"
+   }
   },
   "resolução cgibs 6": {
    "chave": "resolução cgibs 6",
@@ -76472,7 +76492,11 @@
     "d15b207e10",
     "fb6b00fb90",
     "9d493adc18"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa não está disponível, as notícias informam que a resolução regulamenta o Imposto sobre Bens e Serviços (IBS) dentro do modelo de Imposto sobre Valor Agregado (IVA) dual. Na prática, o texto disciplina matérias como perdas técnicas, arrematação judicial de imóveis, valor de mercado entre partes relacionadas e o mecanismo de split payment.",
+    "discussao": "As publicações debatem a tributação em ambientes descentralizados, a exclusão do tributo da base do lucro presumido e a aplicação de regras na arrematação de imóveis. Destaca-se também a controvérsia sobre a criação de uma trava ao ressarcimento de créditos acumulados de IBS na existência de lançamento de ofício."
+   }
   },
   "mp 1340": {
    "chave": "mp 1340",
@@ -76491,7 +76515,11 @@
     "1911d4a9b9",
     "643ef0576c",
     "fc23ca6c5d"
-   ]
+   ],
+   "ia": {
+    "simples": "A Medida Provisória (MP) nº 1.340/2026 institui a cobrança do Imposto de Exportação (IE) com alíquotas de 12% sobre o petróleo bruto e de 50% sobre o óleo diesel. Na prática, a norma restabelece a tributação sobre a venda desses combustíveis para o exterior.",
+    "discussao": "As notícias tratam de decisões judiciais da Justiça Federal e do Tribunal Regional Federal da 2ª Região (TRF-2) que alternam a suspensão e a manutenção da cobrança do imposto. Também são debatidos o princípio da anterioridade, a natureza arrecadatória ou de contribuição disfarçada e o aumento da incerteza regulatória apontado pela Ordem dos Advogados do Brasil (OAB-RJ)."
+   }
   },
   "lei 9868": {
    "chave": "lei 9868",
@@ -76529,7 +76557,11 @@
     "7be3abdf0d",
     "7c2749ff15",
     "905f50a6d6"
-   ]
+   ],
+   "ia": {
+    "simples": "Sem ementa oficial disponível, as notícias informam que o Tema 825 da Repercussão Geral do Supremo Tribunal Federal (STF) declarou inconstitucionais normas estaduais que instituíam o Imposto sobre Transmissão Causa Mortis e Doação (ITCMD) sobre heranças e doações relativas a pessoas ou bens no exterior. Na prática, a tese limitou a cobrança desse tributo pelos estados e é utilizada pelo Conselho Administrativo de Recursos Fiscais (CARF) para cancelar multas fiscais.",
+    "discussao": "As matérias debatem se a controvérsia sobre tributação no exterior está superada, o alcance da modulação de efeitos no Tribunal de Impostos e Taxas (TIT) e os impactos da Lei Complementar (LC) 227/2026 sobre a realização de doações. Também se discute o uso do entendimento para afastar multas na cobrança da Contribuição Social sobre o Lucro Líquido (CSLL) de empresas com decisão judicial favorável."
+   }
   },
   "lei 14790": {
    "chave": "lei 14790",
