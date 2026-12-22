@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-22T06:58:12.732674+00:00",
+ "gerado_em": "2026-12-22T09:01:51.169799+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -14891,32 +14891,6 @@
      "titulo": "Qual o espaço do Senado para mexer na alíquota de referência da CBS?",
      "url": "https://conjur.com.br/2026-nov-22/qual-o-espaco-do-senado-para-mexer-na-aliquota-de-referencia-da-cbs/",
      "data": "2026-11-22T09:30:58+00:00"
-    }
-   ]
-  },
-  {
-   "id": "4a142a9800",
-   "tipo": "noticia",
-   "titulo": "STJ julgará crédito de ICMS sobre combustível para transporte de carga",
-   "resumo": "1ª seção definirá se empresas que distribuem mercadorias com frota própria podem aproveitar o crédito quando o transporte é uma atividade secundária.",
-   "editoria": "STJ",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-22T07:01:00-03:00",
-   "atualizada": "2026-11-22T07:01:00-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__11__SL__18__SL__cropped_z3zta3rm.mks.jpg._PROC_CP75CCH31622400.jpg?v=20261118161151",
-    "fonte": "Migalhas"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas",
-     "categoria": "imprensa",
-     "titulo": "STJ julgará crédito de ICMS sobre combustível para transporte de carga",
-     "url": "https://www.migalhas.com.br/quentes/468632/stj-julgara-credito-de-icms-sobre-combustivel-para-transporte-de-carga",
-     "data": "2026-11-22T07:01:00-03:00"
     }
    ]
   }
@@ -75312,7 +75286,11 @@
     "462f8d76e1",
     "f2b865881c",
     "f22f7ac1e0"
-   ]
+   ],
+   "ia": {
+    "simples": "A Medida Provisória (MP) nº 1.262/2024 institui o adicional da Contribuição Social sobre o Lucro Líquido (CSLL) com a finalidade de alinhar o Brasil à tributação mínima global de 15%. Na prática, a norma introduz uma cobrança adicional destinada a compensar ou retificar a alíquota efetiva da tributação sobre a renda das empresas.",
+    "discussao": "Noticia-se a preocupação de que a medida ameace benefícios fiscais, afete a competitividade e eleve a carga tributária interna por meio do corte de deduções legais. Além disso, discute-se a inadequação do uso da CSLL frente à equidade federativa e a pouca margem para flexibilização do texto no Congresso Nacional."
+   }
   },
   "lei 8212": {
    "chave": "lei 8212",
@@ -75333,7 +75311,11 @@
     "d4d5246636",
     "552324c7d2",
     "3b10eb880e"
-   ]
+   ],
+   "ia": {
+    "simples": "Segundo as publicações, a lei dispôs sobre a organização da Seguridade Social e instituiu o plano de custeio previdenciário no Brasil. A norma estabelece a aplicação de contribuições previdenciárias sobre a folha e sobre a receita de produtores rurais e agroindústrias. Seu efeito prático envolve determinar a cobrança tributária devida e balizar isenções concedidas sobre determinados pagamentos.",
+    "discussao": "Os artigos debatem a incidência de contribuição previdenciária sobre benefícios como assistência médica e a Participação nos Lucros e Resultados (PLR). Também estão em pauta as regras da contribuição rural e os efeitos decorrentes de alterações legais e de decisões sobre retenções fiscais."
+   }
   },
   "lc 160": {
    "chave": "lc 160",
