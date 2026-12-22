@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-22T00:57:04.927132+00:00",
+ "gerado_em": "2026-12-22T02:16:37.986110+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,32 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "2021789268",
+   "tipo": "noticia",
+   "titulo": "Dino paralisa julgamento sobre adiamento da reforma tributária, mas data de 1º de março permanece",
+   "resumo": "Segundo o acordo, de 1º de janeiro a 28 de fevereiro de 2027 ainda serão cobrados PIS/Pasep, Cofins, IPI, IOF-Seguros, ICMS e ISS, como vigentes em 2026",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-22T01:06:41+00:00",
+   "atualizada": "2026-12-22T01:06:41+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://portal.jota.info/wp-content/uploads/2026/12/flavio-dino-stf-reforma-tributaria-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Dino paralisa julgamento sobre adiamento da reforma tributária, mas data de 1º de março permanece",
+     "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/dino-paralisa-julgamento-sobre-adiamento-da-reforma-tributaria-mas-data-de-1o-de-marco-permanece",
+     "data": "2026-12-22T01:06:41+00:00"
+    }
+   ]
+  },
   {
    "id": "6d7cf8bc43",
    "tipo": "noticia",
@@ -14936,32 +14962,6 @@
      "titulo": "Observância do art. 166 do CTN na repetição do indébito da CBS/IBS",
      "url": "https://www.jota.info/opiniao-e-analise/colunas/pauta-fiscal/observancia-do-art-166-do-ctn-na-repeticao-do-indebito-da-cbs-ibs",
      "data": "2026-11-22T03:39:09-03:00"
-    }
-   ]
-  },
-  {
-   "id": "eba60a7942",
-   "tipo": "artigo",
-   "titulo": "O REIDI sobreviveu à reforma tributária, e a matriz de risco define quem captura o ganho",
-   "resumo": "Na reforma tributária, o REIDI deixou de ser apenas um benefício fiscal. Virou uma variável do equilíbrio do contrato. E quem não a calcular pode descobrir que o ganho estava do outro lado da mesa.",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-22T01:57:41-03:00",
-   "atualizada": "2026-11-22T01:57:41-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2026/11/calculadora-magnific-7.jpg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "analise",
-     "titulo": "O REIDI sobreviveu à reforma tributária, e a matriz de risco define quem captura o ganho",
-     "url": "https://www.jota.info/opiniao-e-analise/artigos/o-reidi-sobreviveu-a-reforma-tributaria-e-a-matriz-de-risco-define-quem-captura-o-ganho",
-     "data": "2026-11-22T01:57:41-03:00"
     }
    ]
   }
@@ -32521,13 +32521,6 @@
      "titulo": "Câmara aprova texto-base do PLP 108, que regulamenta a reforma tributária",
      "url": "https://www.jota.info/tributos/camara-aprova-texto-base-do-plp-108-que-regulamenta-a-reforma-tributaria",
      "data": "2025-12-16T14:53:28-03:00"
-    },
-    {
-     "fonte": "Migalhas",
-     "categoria": "imprensa",
-     "titulo": "Câmara aprova projeto da reforma tributária; texto vai à sanção",
-     "url": "https://www.migalhas.com.br/quentes/446577/camara-aprova-projeto-da-reforma-tributaria-texto-vai-a-sancao",
-     "data": "2025-12-17T07:22:00-03:00"
     },
     {
      "fonte": "JOTA",
@@ -75177,7 +75170,11 @@
     "b138ab1453",
     "863d92e600",
     "1a9d7c4eda"
-   ]
+   ],
+   "ia": {
+    "simples": "Conforme as notícias, a Lei nº 14.784/2023 prorrogou a desoneração da folha de pagamento para 17 setores da economia e reduziu a alíquota da contribuição incidente sobre a folha dos municípios. Na prática, a norma estendeu até o final de 2027 o benefício fiscal que possibilita a substituição da incidência previdenciária sobre os salários por alíquotas sobre a receita bruta.",
+    "discussao": "Os textos debatem a Ação Direta de Inconstitucionalidade (ADI) 7.633 no Supremo Tribunal Federal (STF), que avalia a validade de artigos da lei frente às regras de sustentabilidade fiscal e gerou medidas cautelares de suspensão. Também se discute a manutenção de relações jurídicas que vigoraram durante os anos de 2023 e 2024, além de pedidos de suspensão do processo apresentados pela Advocacia-Geral da União (AGU)."
+   }
   },
   "lei 8137": {
    "chave": "lei 8137",
