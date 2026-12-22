@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-22T02:16:37.986110+00:00",
+ "gerado_em": "2026-12-22T02:56:07.678382+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -226,6 +226,13 @@
      "categoria": "imprensa",
      "titulo": "STF julga acordo que adia cobrança de tributos da reforma tributária",
      "url": "https://www.migalhas.com.br/quentes/471038/stf-julga-acordo-que-adia-cobranca-de-tributos-da-reforma-tributaria",
+     "data": "2026-12-21T17:30:40-03:00"
+    },
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Após Fachin convocar sessão extraordinária, Dino pede destaque em julgamento sobre reforma tributária",
+     "url": "https://www.migalhas.com.br/quentes/471038/dino-pede-destaque-em-julgamento-sobre-reforma-tributaria",
      "data": "2026-12-21T17:30:40-03:00"
     }
    ]
@@ -45563,10 +45570,10 @@
    ]
   },
   {
-   "id": "0517fc59cf",
+   "id": "3253788fdf",
    "tipo": "noticia",
-   "titulo": "STF analisa cobrança de 25% sobre aposentadoria de quem mora no exterior",
-   "resumo": "O Supremo Tribunal Federal começou a analisar nesta sexta-feira (11/10) se é constitucional a incidência da alíquota de 25% do Imposto de Renda sobre pensões e aposentadorias pagas a brasileiros que moram no exterior. O caso está sob a relatoria do ministro Dias Toffoli.",
+   "titulo": "STF: Maioria invalida alíquota de 25% no IR de aposentados no exterior",
+   "resumo": "A maioria dos ministros do STF considerou inconstitucional a incidência do imposto de renda na fonte, à alíquota de 25%, sobre os rendimentos de aposentadoria e pensão pagos, creditados, entregues, empregados ou remetidos a residentes ou domiciliados no exterior, conforme o art.",
    "editoria": "STF",
    "reforma": false,
    "citacoes": [
@@ -45577,28 +45584,14 @@
     "lei 13315",
     "lei 9779"
    ],
-   "data": "2024-10-13T13:20:58+00:00",
+   "data": "2024-10-18T10:52:28-03:00",
    "atualizada": "2024-10-18T10:52:28-03:00",
-   "n_fontes": 2,
+   "n_fontes": 1,
    "imagem": {
-    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2024__SL__05__SL__06__SL__cropped_bgs1mypz.qob.jpg._PROC_CP75CCH31622400.jpg?v=20241014172401",
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2024__SL__10__SL__18__SL__cropped_ks0qfdy3.erg.jpg._PROC_CP75CCH31622400.jpg?v=20241018112816",
     "fonte": "Migalhas"
    },
    "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "STF analisa cobrança de 25% sobre aposentadoria de quem mora no exterior",
-     "url": "https://conjur.com.br/2024-out-13/stf-analisa-cobranca-de-25-sobre-aposentadoria-de-quem-mora-no-exterior/",
-     "data": "2024-10-13T13:20:58+00:00"
-    },
-    {
-     "fonte": "Migalhas",
-     "categoria": "imprensa",
-     "titulo": "STF julga alíquota de 25% sobre IR para aposentados no exterior",
-     "url": "https://www.migalhas.com.br/quentes/417465/stf-julga-aliquota-de-25-sobre-ir-para-aposentados-no-exterior",
-     "data": "2024-10-14T16:26:01-03:00"
-    },
     {
      "fonte": "Migalhas",
      "categoria": "imprensa",
@@ -69662,7 +69655,7 @@
    "rotulo": "Lei 9.779/1999",
    "pautas": [
     "3bf64f4085",
-    "0517fc59cf",
+    "3253788fdf",
     "42dddf51a8",
     "e2245a6cdf",
     "74bb779e23"
@@ -75998,7 +75991,7 @@
     "74bb779e23",
     "e2245a6cdf",
     "42dddf51a8",
-    "0517fc59cf",
+    "3253788fdf",
     "3bf64f4085"
    ]
   },
@@ -84230,7 +84223,7 @@
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
-    "0517fc59cf"
+    "3253788fdf"
    ]
   },
   "tema 1134": {
