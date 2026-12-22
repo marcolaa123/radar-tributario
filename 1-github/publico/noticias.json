@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-22T09:09:12.613928+00:00",
+ "gerado_em": "2026-12-22T10:55:37.754198+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,147 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "8f3387dff0",
+   "tipo": "noticia",
+   "titulo": "Fazenda vê noventena na CBS contrariar STF e deve recorrer de decisão",
+   "resumo": "Pasta afirma que julgamento em 1ª instância não deve prevalecer",
+   "editoria": "STF",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-22T09:48:40+00:00",
+   "atualizada": "2026-12-22T09:48:40+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2026/12/ibs-cbs-base-do-ipi-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Fazenda vê noventena na CBS contrariar STF e deve recorrer de decisão",
+     "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/fazenda-ve-noventena-na-cbs-contrariar-stf-e-deve-recorrer-de-decisao",
+     "data": "2026-12-22T09:48:40+00:00"
+    }
+   ]
+  },
+  {
+   "id": "00b13c910e",
+   "tipo": "video",
+   "titulo": "Adiamento da CBS fecha o buraco dos combustíveis: o que muda com o STF",
+   "resumo": "O ministro Toffoli homologou, em 21/12, o acordo que leva CBS, novo IBS e Imposto Seletivo para 1º/03/2027. Entenda a noventena, o buraco de 1º a 7/01 na CBS dos combustíveis (Portaria MF 3.074) e a nova tabela da Portaria MF 3.543, com efeitos a partir de 1º/03. A decisão já vale, mas depende do referendo do Plenário: o ministro Flávio Dino pediu destaque e o caso vai ao plenário presencial, sem data. Conteúdo informativo. #shorts #reformatributaria #cbs #combustiveis #stf",
+   "editoria": "STF",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-22T09:00:11+00:00",
+   "atualizada": "2026-12-22T09:00:11+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Auditor Jefferson Valentin",
+     "categoria": "video",
+     "titulo": "Adiamento da CBS fecha o buraco dos combustíveis: o que muda com o STF",
+     "url": "https://www.youtube.com/shorts/tTrvkAekEHA",
+     "data": "2026-12-22T09:00:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6fd8c0d6a5",
+   "tipo": "artigo",
+   "titulo": "Nota fiscal e apuração assistida: Quando se constitui o crédito do IBS e da CBS",
+   "resumo": "O § 1º do art. 60 da LC 214, de 16/1/25 (LC 214), prescreve que as informações prestadas pelo sujeito passivo nos documentos fiscais eletrônicos, para fins de IBS e de CBS, \"possuem caráter declaratório e constituem confissão do valor devido\". O dispositivo coloca a nota fiscal no centro da nova tributação do consumo: é dela que o CGIBS - Comitê Gestor do IBS e a Receita Federal do Brasil extrairão os dados para elaborar a apuração assistida prevista no art. 46 da LC 214.",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [
+    "LC 214"
+   ],
+   "chaves": [
+    "lc 214"
+   ],
+   "data": "2026-12-22T07:25:00-03:00",
+   "atualizada": "2026-12-22T07:25:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC471026AT1AP11.jpg?v=20261221142650",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Nota fiscal e apuração assistida: Quando se constitui o crédito do IBS e da CBS",
+     "url": "https://www.migalhas.com.br/depeso/471026/nota-fiscal-e-apuracao-assistida-credito-do-ibs-e-da-cbs",
+     "data": "2026-12-22T07:25:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "118ea7ceee",
+   "tipo": "noticia",
+   "titulo": "Toffoli nega adiamento da reforma tributária e pede sessão extraordinária",
+   "resumo": "Para o ministro, afastamento da noventena para início da nova tributação não viola núcleo essencial da garantia constitucional",
+   "editoria": "STF",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-16T12:00:00+00:00",
+   "atualizada": "2026-12-22T06:33:37-03:00",
+   "n_fontes": 4,
+   "imagem": {
+    "src": "https://conjur.com.br/wp-content/uploads/2024/11/taxa-cobranca-imposto-tributo-300x200-1.jpeg",
+    "fonte": "Conjur"
+   },
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Toffoli nega adiamento da reforma tributária e pede sessão extraordinária",
+     "url": "https://conjur.com.br/2026-dez-16/toffoli-nega-adiamento-da-reforma-tributaria-e-pede-sessao-extraordinaria/",
+     "data": "2026-12-16T12:00:00+00:00"
+    },
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "O custo social do adiamento da reforma tributária",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/o-custo-social-do-adiamento-da-reforma-tributaria",
+     "data": "2026-12-17T08:10:15+00:00"
+    },
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "STF julga decisão que negou adiamento da reforma tributária",
+     "url": "https://conjur.com.br/2026-dez-17/embargado-ate-11h-stf-comeca-a-analisar-decisao-que-negou-adiamento-da-reforma-tributaria/",
+     "data": "2026-12-17T12:00:00+00:00"
+    },
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Reforma tributária: STF forma maioria para negar adiamento da aplicação da CBS e IBS",
+     "url": "https://www.jota.info/tributos/reforma-tributaria-stf-forma-maioria-para-negar-adiamento-da-aplicacao-da-cbs-e-ibs",
+     "data": "2026-12-17T23:48:41+00:00"
+    },
+    {
+     "fonte": "Prof. Gabriel Quintanilha",
+     "categoria": "video",
+     "titulo": "Adiamento da Reforma Tributária?",
+     "url": "https://www.youtube.com/watch?v=eFvkkcjVnmI",
+     "data": "2026-12-19T22:56:00+00:00"
+    },
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Adiamento da reforma tributária por acordo judicial suscita dúvidas sobre segurança jurídica",
+     "url": "https://www.migalhas.com.br/quentes/471047/adiamento-da-reforma-tributaria-por-acordo-gera-inseguranca-juridica",
+     "data": "2026-12-22T06:33:37-03:00"
+    }
+   ],
+   "resumo_ia": "O Supremo Tribunal Federal (STF) formou maioria para negar o adiamento da reforma tributária, validando a decisão do ministro Dias Toffoli. Na prática, a nova tributação não será adiada para o setor produtivo. As fontes divergem quanto às datas, pois uma relata que o início ocorre em 1º de janeiro, enquanto outra informa que o cronograma para 2027 foi mantido."
+  },
   {
    "id": "2021789268",
    "tipo": "noticia",
@@ -1117,61 +1258,6 @@
      "data": "2026-12-20T01:14:17+00:00"
     }
    ]
-  },
-  {
-   "id": "118ea7ceee",
-   "tipo": "noticia",
-   "titulo": "Toffoli nega adiamento da reforma tributária e pede sessão extraordinária",
-   "resumo": "Para o ministro, afastamento da noventena para início da nova tributação não viola núcleo essencial da garantia constitucional",
-   "editoria": "STF",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-16T12:00:00+00:00",
-   "atualizada": "2026-12-19T22:56:00+00:00",
-   "n_fontes": 3,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2024/11/taxa-cobranca-imposto-tributo-300x200-1.jpeg",
-    "fonte": "Conjur"
-   },
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Toffoli nega adiamento da reforma tributária e pede sessão extraordinária",
-     "url": "https://conjur.com.br/2026-dez-16/toffoli-nega-adiamento-da-reforma-tributaria-e-pede-sessao-extraordinaria/",
-     "data": "2026-12-16T12:00:00+00:00"
-    },
-    {
-     "fonte": "JOTA",
-     "categoria": "analise",
-     "titulo": "O custo social do adiamento da reforma tributária",
-     "url": "https://www.jota.info/opiniao-e-analise/artigos/o-custo-social-do-adiamento-da-reforma-tributaria",
-     "data": "2026-12-17T08:10:15+00:00"
-    },
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "STF julga decisão que negou adiamento da reforma tributária",
-     "url": "https://conjur.com.br/2026-dez-17/embargado-ate-11h-stf-comeca-a-analisar-decisao-que-negou-adiamento-da-reforma-tributaria/",
-     "data": "2026-12-17T12:00:00+00:00"
-    },
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "Reforma tributária: STF forma maioria para negar adiamento da aplicação da CBS e IBS",
-     "url": "https://www.jota.info/tributos/reforma-tributaria-stf-forma-maioria-para-negar-adiamento-da-aplicacao-da-cbs-e-ibs",
-     "data": "2026-12-17T23:48:41+00:00"
-    },
-    {
-     "fonte": "Prof. Gabriel Quintanilha",
-     "categoria": "video",
-     "titulo": "Adiamento da Reforma Tributária?",
-     "url": "https://www.youtube.com/watch?v=eFvkkcjVnmI",
-     "data": "2026-12-19T22:56:00+00:00"
-    }
-   ],
-   "resumo_ia": "O Supremo Tribunal Federal (STF) formou maioria para negar o adiamento da reforma tributária, validando a decisão do ministro Dias Toffoli. Na prática, a nova tributação não será adiada para o setor produtivo. As fontes divergem quanto às datas, pois uma relata que o início ocorre em 1º de janeiro, enquanto outra informa que o cronograma para 2027 foi mantido."
   },
   {
    "id": "00fbc17d45",
@@ -14868,29 +14954,6 @@
      "titulo": "Tributologia # 332 - FUTEBOL E TRIBUTAÇÃO: TJSP afasta ISS sobre intermediação de atletas",
      "url": "https://www.youtube.com/watch?v=8AqVzYwYdx4",
      "data": "2026-11-22T12:15:07+00:00"
-    }
-   ]
-  },
-  {
-   "id": "ba1aa8cae5",
-   "tipo": "noticia",
-   "titulo": "Qual o espaço do Senado para mexer na alíquota de referência da CBS?",
-   "resumo": "Em 28 de outubro, o Tribunal de Contas da União aprovou o cálculo da alíquota de referência da CBS para 2027 em 11,3468%, que, arredondada, resulta em 11,3% (TC 006.529/2026-7). O percentual ficou acima das estimativas que circulavam, em torno de 9%, e a discussão se deslocou para o Senado, a quem cabe fixar a alíquota por resolução até 15 de dezembro.",
-   "editoria": "Legislativo",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-22T09:30:58+00:00",
-   "atualizada": "2026-11-22T09:30:58+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Qual o espaço do Senado para mexer na alíquota de referência da CBS?",
-     "url": "https://conjur.com.br/2026-nov-22/qual-o-espaco-do-senado-para-mexer-na-aliquota-de-referencia-da-cbs/",
-     "data": "2026-11-22T09:30:58+00:00"
     }
    ]
   }
@@ -72515,6 +72578,7 @@
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
+    "6fd8c0d6a5",
     "bde5595bfc",
     "a6a9282aa3",
     "82097e428b",
@@ -75286,11 +75350,7 @@
     "462f8d76e1",
     "f2b865881c",
     "f22f7ac1e0"
-   ],
-   "ia": {
-    "simples": "A Medida Provisória (MP) nº 1.262/2024 institui o adicional da Contribuição Social sobre o Lucro Líquido (CSLL) com a finalidade de alinhar o Brasil à tributação mínima global de 15%. Na prática, a norma introduz uma cobrança adicional destinada a compensar ou retificar a alíquota efetiva da tributação sobre a renda das empresas.",
-    "discussao": "Noticia-se a preocupação de que a medida ameace benefícios fiscais, afete a competitividade e eleve a carga tributária interna por meio do corte de deduções legais. Além disso, discute-se a inadequação do uso da CSLL frente à equidade federativa e a pouca margem para flexibilização do texto no Congresso Nacional."
-   }
+   ]
   },
   "lei 8212": {
    "chave": "lei 8212",
@@ -75311,11 +75371,7 @@
     "d4d5246636",
     "552324c7d2",
     "3b10eb880e"
-   ],
-   "ia": {
-    "simples": "Segundo as publicações, a lei dispôs sobre a organização da Seguridade Social e instituiu o plano de custeio previdenciário no Brasil. A norma estabelece a aplicação de contribuições previdenciárias sobre a folha e sobre a receita de produtores rurais e agroindústrias. Seu efeito prático envolve determinar a cobrança tributária devida e balizar isenções concedidas sobre determinados pagamentos.",
-    "discussao": "Os artigos debatem a incidência de contribuição previdenciária sobre benefícios como assistência médica e a Participação nos Lucros e Resultados (PLR). Também estão em pauta as regras da contribuição rural e os efeitos decorrentes de alterações legais e de decisões sobre retenções fiscais."
-   }
+   ]
   },
   "lc 160": {
    "chave": "lc 160",
