@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-22T14:54:11.992596+00:00",
+ "gerado_em": "2026-12-22T16:54:22.096546+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,32 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "7577ce4098",
+   "tipo": "artigo",
+   "titulo": "Acordo para adiar a Reforma Tributária: uma virtude e muitas inconstitucionalidades",
+   "resumo": "A Constituição não confere à vontade das partes competência para negociar a sua própria observância",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-22T15:29:24+00:00",
+   "atualizada": "2026-12-22T15:29:24+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2026/12/reforma-tributaria-magnific-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Acordo para adiar a Reforma Tributária: uma virtude e muitas inconstitucionalidades",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/acordo-para-adiar-a-reforma-tributaria-uma-virtude-e-muitas-inconstitucionalidades",
+     "data": "2026-12-22T15:29:24+00:00"
+    }
+   ]
+  },
   {
    "id": "cde1e59445",
    "tipo": "video",
@@ -109,6 +135,32 @@
      "categoria": "imprensa",
      "titulo": "Cobrança da CBS deve respeitar anterioridade nonagesimal, decide juíza",
      "url": "https://conjur.com.br/2026-dez-22/cobranca-da-cbs-deve-respeitar-anterioridade-nonagesimal-decide-juiza/",
+     "data": "2026-12-22T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0b5517cc78",
+   "tipo": "noticia",
+   "titulo": "Com pedido de destaque, Dino interrompe julgamento sobre adiamento da reforma",
+   "resumo": "Ministro apontou insegurança jurídica e questionou ausência do Congresso na celebração do acordo homologado por Toffoli",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-22T12:00:00+00:00",
+   "atualizada": "2026-12-22T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://conjur.com.br/wp-content/uploads/2026/09/55504523943_9f9402002c_o-scaled.jpg",
+    "fonte": "Conjur"
+   },
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Com pedido de destaque, Dino interrompe julgamento sobre adiamento da reforma",
+     "url": "https://conjur.com.br/2026-dez-22/dino-pede-destaque-e-interrompe-julgamento-sobre-adiamento-da-reforma-tributaria/",
      "data": "2026-12-22T12:00:00+00:00"
     }
    ]
@@ -519,57 +571,22 @@
    ]
   },
   {
-   "id": "118ea7ceee",
+   "id": "b8a83a7934",
    "tipo": "noticia",
-   "titulo": "Toffoli nega adiamento da reforma tributária e pede sessão extraordinária",
-   "resumo": "Para o ministro, afastamento da noventena para início da nova tributação não viola núcleo essencial da garantia constitucional",
-   "editoria": "STF",
+   "titulo": "Adiamento da reforma tributária por acordo judicial suscita dúvidas sobre segurança jurídica",
+   "resumo": "Para especialista do Demarest Advogados, prazo adicional deve ser aproveitado pelas empresas para concluir adaptações ao novo sistema tributário. Escritório promove webinar sobre o tema.",
+   "editoria": "Mercado e setores",
    "reforma": true,
    "citacoes": [],
    "chaves": [],
-   "data": "2026-12-16T12:00:00+00:00",
+   "data": "2026-12-22T06:33:37-03:00",
    "atualizada": "2026-12-22T06:33:37-03:00",
-   "n_fontes": 4,
+   "n_fontes": 1,
    "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2024/11/taxa-cobranca-imposto-tributo-300x200-1.jpeg",
-    "fonte": "Conjur"
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__12__SL__22__SL__cropped_05qsk441.0ae.jpg._PROC_CP75CCH31622400.jpg?v=20261222071332",
+    "fonte": "Migalhas"
    },
    "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Toffoli nega adiamento da reforma tributária e pede sessão extraordinária",
-     "url": "https://conjur.com.br/2026-dez-16/toffoli-nega-adiamento-da-reforma-tributaria-e-pede-sessao-extraordinaria/",
-     "data": "2026-12-16T12:00:00+00:00"
-    },
-    {
-     "fonte": "JOTA",
-     "categoria": "analise",
-     "titulo": "O custo social do adiamento da reforma tributária",
-     "url": "https://www.jota.info/opiniao-e-analise/artigos/o-custo-social-do-adiamento-da-reforma-tributaria",
-     "data": "2026-12-17T08:10:15+00:00"
-    },
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "STF julga decisão que negou adiamento da reforma tributária",
-     "url": "https://conjur.com.br/2026-dez-17/embargado-ate-11h-stf-comeca-a-analisar-decisao-que-negou-adiamento-da-reforma-tributaria/",
-     "data": "2026-12-17T12:00:00+00:00"
-    },
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "Reforma tributária: STF forma maioria para negar adiamento da aplicação da CBS e IBS",
-     "url": "https://www.jota.info/tributos/reforma-tributaria-stf-forma-maioria-para-negar-adiamento-da-aplicacao-da-cbs-e-ibs",
-     "data": "2026-12-17T23:48:41+00:00"
-    },
-    {
-     "fonte": "Prof. Gabriel Quintanilha",
-     "categoria": "video",
-     "titulo": "Adiamento da Reforma Tributária?",
-     "url": "https://www.youtube.com/watch?v=eFvkkcjVnmI",
-     "data": "2026-12-19T22:56:00+00:00"
-    },
     {
      "fonte": "Migalhas",
      "categoria": "imprensa",
@@ -577,8 +594,7 @@
      "url": "https://www.migalhas.com.br/quentes/471047/adiamento-da-reforma-tributaria-por-acordo-gera-inseguranca-juridica",
      "data": "2026-12-22T06:33:37-03:00"
     }
-   ],
-   "resumo_ia": "O Supremo Tribunal Federal (STF) formou maioria para negar o adiamento da reforma tributária, validando a decisão do ministro Dias Toffoli. Na prática, a nova tributação não será adiada para o setor produtivo. As fontes divergem quanto às datas, pois uma relata que o início ocorre em 1º de janeiro, enquanto outra informa que o cronograma para 2027 foi mantido."
+   ]
   },
   {
    "id": "2021789268",
@@ -1530,6 +1546,61 @@
      "data": "2026-12-20T01:14:17+00:00"
     }
    ]
+  },
+  {
+   "id": "118ea7ceee",
+   "tipo": "noticia",
+   "titulo": "Toffoli nega adiamento da reforma tributária e pede sessão extraordinária",
+   "resumo": "Para o ministro, afastamento da noventena para início da nova tributação não viola núcleo essencial da garantia constitucional",
+   "editoria": "STF",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-16T12:00:00+00:00",
+   "atualizada": "2026-12-19T22:56:00+00:00",
+   "n_fontes": 3,
+   "imagem": {
+    "src": "https://conjur.com.br/wp-content/uploads/2024/11/taxa-cobranca-imposto-tributo-300x200-1.jpeg",
+    "fonte": "Conjur"
+   },
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Toffoli nega adiamento da reforma tributária e pede sessão extraordinária",
+     "url": "https://conjur.com.br/2026-dez-16/toffoli-nega-adiamento-da-reforma-tributaria-e-pede-sessao-extraordinaria/",
+     "data": "2026-12-16T12:00:00+00:00"
+    },
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "O custo social do adiamento da reforma tributária",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/o-custo-social-do-adiamento-da-reforma-tributaria",
+     "data": "2026-12-17T08:10:15+00:00"
+    },
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "STF julga decisão que negou adiamento da reforma tributária",
+     "url": "https://conjur.com.br/2026-dez-17/embargado-ate-11h-stf-comeca-a-analisar-decisao-que-negou-adiamento-da-reforma-tributaria/",
+     "data": "2026-12-17T12:00:00+00:00"
+    },
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Reforma tributária: STF forma maioria para negar adiamento da aplicação da CBS e IBS",
+     "url": "https://www.jota.info/tributos/reforma-tributaria-stf-forma-maioria-para-negar-adiamento-da-aplicacao-da-cbs-e-ibs",
+     "data": "2026-12-17T23:48:41+00:00"
+    },
+    {
+     "fonte": "Prof. Gabriel Quintanilha",
+     "categoria": "video",
+     "titulo": "Adiamento da Reforma Tributária?",
+     "url": "https://www.youtube.com/watch?v=eFvkkcjVnmI",
+     "data": "2026-12-19T22:56:00+00:00"
+    }
+   ],
+   "resumo_ia": "O Supremo Tribunal Federal (STF) formou maioria para negar o adiamento da reforma tributária, validando a decisão do ministro Dias Toffoli. Na prática, a nova tributação não será adiada para o setor produtivo. As fontes divergem quanto às datas, pois uma relata que o início ocorre em 1º de janeiro, enquanto outra informa que o cronograma para 2027 foi mantido."
   },
   {
    "id": "00fbc17d45",
@@ -32637,26 +32708,61 @@
    ]
   },
   {
-   "id": "ee10eeb917",
+   "id": "4f778a7280",
    "tipo": "noticia",
    "titulo": "Câmara aprova PLP 128, que reduz benefícios fiscais e taxa fintechs, bets e JCP",
    "resumo": "Texto segue para o Senado e precisa ser aprovado ainda nesta semana para viabilizar a análise do Orçamento da União de 2026",
    "editoria": "Legislativo",
-   "reforma": false,
+   "reforma": true,
    "citacoes": [
     "PLP 128"
    ],
    "chaves": [
     "plp 128"
    ],
-   "data": "2025-12-17T14:43:56-03:00",
+   "data": "2025-12-15T23:32:00-03:00",
    "atualizada": "2025-12-18T11:46:28-03:00",
-   "n_fontes": 3,
+   "n_fontes": 4,
    "imagem": {
     "src": "https://images.jota.info/wp-content/uploads/2025/12/img20251217014710641med.jpg",
     "fonte": "JOTA"
    },
    "itens": [
+    {
+     "fonte": "Agência Câmara",
+     "categoria": "oficial",
+     "titulo": "Deputados analisam regras para o Imposto sobre Bens e Serviços previsto na reforma tributária; acompanhe",
+     "url": "https://www.camara.leg.br/noticias/1233321-deputados-analisam-regras-para-o-imposto-sobre-bens-e-servicos-previsto-na-reforma-tributaria-acompanhe",
+     "data": "2025-12-15T23:32:00-03:00"
+    },
+    {
+     "fonte": "Agência Câmara",
+     "categoria": "oficial",
+     "titulo": "Câmara pode votar projeto que reduz benefícios fiscais federais",
+     "url": "https://www.camara.leg.br/noticias/1233409-camara-pode-votar-projeto-que-reduz-beneficios-fiscais-federais",
+     "data": "2025-12-16T09:27:00-03:00"
+    },
+    {
+     "fonte": "Agência Câmara",
+     "categoria": "oficial",
+     "titulo": "Deputados retomam análise de projeto que regulamenta a reforma tributária; acompanhe",
+     "url": "https://www.camara.leg.br/noticias/1233706-deputados-retomam-analise-de-projeto-que-regulamenta-a-reforma-tributaria-acompanhe",
+     "data": "2025-12-16T18:34:00-03:00"
+    },
+    {
+     "fonte": "Agência Câmara",
+     "categoria": "oficial",
+     "titulo": "Câmara analisa projeto que reduz benefícios fiscais federais; acompanhe",
+     "url": "https://www.camara.leg.br/noticias/1233852-camara-analisa-projeto-que-reduz-beneficios-fiscais-federais-acompanhe",
+     "data": "2025-12-16T22:45:00-03:00"
+    },
+    {
+     "fonte": "Agência Câmara",
+     "categoria": "oficial",
+     "titulo": "Câmara aprova projeto que reduz benefícios fiscais federais e aumenta tributação de bets e fintechs",
+     "url": "https://www.camara.leg.br/noticias/1233924-camara-aprova-projeto-que-reduz-beneficios-fiscais-federais-e-aumenta-tributacao-de-bets-e-fintechs",
+     "data": "2025-12-17T01:35:00-03:00"
+    },
     {
      "fonte": "JOTA",
      "categoria": "imprensa",
@@ -32759,7 +32865,7 @@
    ],
    "data": "2025-12-15T19:35:15-03:00",
    "atualizada": "2025-12-17T14:49:27-03:00",
-   "n_fontes": 2,
+   "n_fontes": 4,
    "imagem": {
     "src": "https://images.jota.info/wp-content/uploads/2025/12/img20251210145307543-scaled.jpg",
     "fonte": "JOTA"
@@ -32771,6 +32877,20 @@
      "titulo": "PLP 108: Relatório reverte Câmara de Contencioso e limita nota fiscal consolidada",
      "url": "https://www.jota.info/tributos/plp-108-relatorio-reverte-camara-de-contencioso-e-limita-nota-fiscal-consolidada",
      "data": "2025-12-15T19:35:15-03:00"
+    },
+    {
+     "fonte": "Agência Câmara",
+     "categoria": "oficial",
+     "titulo": "Câmara aprova texto-base com regras para o IBS previsto na reforma tributária",
+     "url": "https://www.camara.leg.br/noticias/1233334-camara-aprova-texto-base-com-regras-para-o-ibs-previsto-na-reforma-tributaria",
+     "data": "2025-12-16T00:25:00-03:00"
+    },
+    {
+     "fonte": "Agência Câmara",
+     "categoria": "oficial",
+     "titulo": "Aprovação de projeto que regulamenta a reforma tributária vai reduzir custos para o cidadão, diz Motta",
+     "url": "https://www.camara.leg.br/noticias/1233348-aprovacao-de-projeto-que-regulamenta-a-reforma-tributaria-vai-reduzir-custos-para-o-cidadao-diz-motta",
+     "data": "2025-12-16T00:41:00-03:00"
     },
     {
      "fonte": "Migalhas",
@@ -32785,6 +32905,34 @@
      "titulo": "Câmara aprova texto-base do PLP 108, que regulamenta a reforma tributária",
      "url": "https://www.jota.info/tributos/camara-aprova-texto-base-do-plp-108-que-regulamenta-a-reforma-tributaria",
      "data": "2025-12-16T14:53:28-03:00"
+    },
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Câmara aprova texto-base com regras sobre gestão e fiscalização de IBS e CBS",
+     "url": "https://conjur.com.br/2025-dez-16/camara-aprova-texto-base-com-regras-sobre-gestao-e-fiscalizacao-de-ibs-e-cbs/",
+     "data": "2025-12-16T18:51:58+00:00"
+    },
+    {
+     "fonte": "Agência Câmara",
+     "categoria": "oficial",
+     "titulo": "Câmara conclui votação de projeto que regulamenta a reforma tributária; texto segue para sanção",
+     "url": "https://www.camara.leg.br/noticias/1233759-camara-conclui-votacao-de-projeto-que-regulamenta-a-reforma-tributaria-texto-segue-para-sancao",
+     "data": "2025-12-16T20:34:00-03:00"
+    },
+    {
+     "fonte": "Agência Câmara",
+     "categoria": "oficial",
+     "titulo": "Motta diz que regulamentação da reforma tributária vai reduzir burocracia no Brasil",
+     "url": "https://www.camara.leg.br/noticias/1233840-motta-diz-que-regulamentacao-da-reforma-tributaria-vai-reduzir-burocracia-no-brasil",
+     "data": "2025-12-16T20:55:00-03:00"
+    },
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Câmara aprova projeto da reforma tributária; texto vai à sanção",
+     "url": "https://www.migalhas.com.br/quentes/446577/camara-aprova-projeto-da-reforma-tributaria-texto-vai-a-sancao",
+     "data": "2025-12-17T07:22:00-03:00"
     },
     {
      "fonte": "JOTA",
@@ -70091,7 +70239,7 @@
    "chave": "plp 128",
    "rotulo": "PLP 128/2025",
    "pautas": [
-    "ee10eeb917",
+    "4f778a7280",
     "159bb69bfc",
     "1d86de92b5",
     "bd0d8ca9d8",
@@ -72895,9 +73043,8 @@
     "b52288dc65",
     "383b83b3f8",
     "f62a88b704",
-    "78d2932200",
-    "7849dc8377",
     "38c9413b4f",
+    "7849dc8377",
     "2ae8531245",
     "8b7ca45f00",
     "a1e24fb76e",
@@ -76234,7 +76381,7 @@
     "bd0d8ca9d8",
     "1d86de92b5",
     "159bb69bfc",
-    "ee10eeb917"
+    "4f778a7280"
    ]
   },
   "tema 1293": {
