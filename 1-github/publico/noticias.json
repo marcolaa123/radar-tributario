@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-22T12:55:06.970583+00:00",
+ "gerado_em": "2026-12-22T14:54:11.992596+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,52 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "cde1e59445",
+   "tipo": "video",
+   "titulo": "10º ENCONTRO ORDINÁRIO DO NÚCLEO DE TRANSAÇÃO, MEDIAÇÃO E ARBITRAGEM TRIBUTÁRIA",
+   "resumo": "📚⚖️ 10º ENCONTRO ORDINÁRIO DO NÚCLEO DE TRANSAÇÃO, MEDIAÇÃO E ARBITRAGEM DA AGET! 🎯 Tema: “Transações de Empresas em Recuperação Judicial e as Maiores Transações Já Realizadas no Brasil” Nesta edição, teremos a participação de dois renomados especialistas: 🎙️ Daniel Zugman – Doutor e Mestre pela FGV Direito SP, professor e pesquisador do Insper e advogado com atuação na área tributária. 🎙️ Larissa Luzia Longo – Mestra em Políticas Públicas pelo Insper, pesquisadora e consultora em política pública na área tributária.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-22T14:22:20+00:00",
+   "atualizada": "2026-12-22T14:22:20+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "AGET Goiás",
+     "categoria": "video",
+     "titulo": "10º ENCONTRO ORDINÁRIO DO NÚCLEO DE TRANSAÇÃO, MEDIAÇÃO E ARBITRAGEM TRIBUTÁRIA",
+     "url": "https://www.youtube.com/watch?v=o7vJ9-QlUm4",
+     "data": "2026-12-22T14:22:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b8b22fc907",
+   "tipo": "video",
+   "titulo": "📚 8º ENCONTRO ORDINÁRIO DO NÚCLEO DE PLANEJAMENTO PATRIMONIAL E SUCESSÓRIO",
+   "resumo": "📚 8º Encontro Ordinário do Núcleo de Planejamento Patrimonial e Sucessório da AGET A Reforma Tributária traz novos desafios e exige atenção redobrada às estratégias de organização, proteção e sucessão patrimonial. No próximo encontro do Núcleo de Planejamento Patrimonial e Sucessório, receberemos Rodrigo Schwartz, advogado, contador, Mestre em Direito Tributário pela PUC/SP, professor conferencista do IBET e da Escola da Magistratura Federal, para abordar o tema: 🎯 “Tendências de Planejamento na Reforma Tributária” 📅 30 de setembro de 2026 – quarta-feira ⏰ 9h 💻 100% online | Zoom Meeting O…",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-22T14:21:41+00:00",
+   "atualizada": "2026-12-22T14:21:41+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "AGET Goiás",
+     "categoria": "video",
+     "titulo": "📚 8º ENCONTRO ORDINÁRIO DO NÚCLEO DE PLANEJAMENTO PATRIMONIAL E SUCESSÓRIO",
+     "url": "https://www.youtube.com/watch?v=9hyrNwPetJY",
+     "data": "2026-12-22T14:21:41+00:00"
+    }
+   ]
+  },
   {
    "id": "d328872019",
    "tipo": "noticia",
@@ -38,6 +84,272 @@
      "titulo": "O falso dilema da responsabilidade fiscal",
      "url": "https://conjur.com.br/2026-dez-22/o-falso-dilema-da-responsabilidade-fiscal/",
      "data": "2026-12-22T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1fa92e0d0c",
+   "tipo": "noticia",
+   "titulo": "Cobrança da CBS deve respeitar anterioridade nonagesimal, decide juíza",
+   "resumo": "Justiça Federal de São Paulo suspendeu cobrança da CBS pelo prazo de 90 dias a contar da publicação da alíquota de referência.",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-22T12:00:00+00:00",
+   "atualizada": "2026-12-22T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://conjur.com.br/wp-content/uploads/2025/11/close-up-finance-concept-2-scaled-1.jpg",
+    "fonte": "Conjur"
+   },
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Cobrança da CBS deve respeitar anterioridade nonagesimal, decide juíza",
+     "url": "https://conjur.com.br/2026-dez-22/cobranca-da-cbs-deve-respeitar-anterioridade-nonagesimal-decide-juiza/",
+     "data": "2026-12-22T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7370d6ec66",
+   "tipo": "artigo",
+   "titulo": "Reforma Tributária e Saúde - Parte 2",
+   "resumo": "Reforma Tributária e Saúde - Parte II: os impactos sobre a estrutura e a sustentabilidade financeira das clínicas médicas",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-22T11:18:39-03:00",
+   "atualizada": "2026-12-22T11:18:39-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC470885AT1AP11.jpg?v=20261222111604",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Reforma Tributária e Saúde - Parte 2",
+     "url": "https://www.migalhas.com.br/depeso/470885/reforma-tributaria-e-saude--parte-2",
+     "data": "2026-12-22T11:18:39-03:00"
+    }
+   ]
+  },
+  {
+   "id": "a6a9282aa3",
+   "tipo": "artigo",
+   "titulo": "Imposto Seletivo e MP 1.399/26: limites da reserva legal",
+   "resumo": "A medida provisória 1.399, de 4 de novembro de 2026, estabeleceu as alíquotas e normas complementares aplicáveis ao Imposto Seletivo para 2027, sob o denominado Regime de Implementação Gradual. A disciplina procura compatibilizar a entrada em funcionamento do novo tributo com as alterações estruturais da reforma da tributação sobre o consumo.",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [
+    "EC 132/2023",
+    "LC 214/2025",
+    "LC 227/2026",
+    "MP 1.399/2026"
+   ],
+   "chaves": [
+    "ec 132",
+    "lc 214",
+    "lc 227",
+    "mp 1399"
+   ],
+   "data": "2026-11-30T10:00:17+00:00",
+   "atualizada": "2026-12-22T10:25:37-03:00",
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC470212AT1AP11.jpg?v=20261222102318",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "O Imposto Seletivo na Reforma Tributária: incidência e fato gerador (parte 3)",
+     "url": "https://www.youtube.com/watch?v=iC_w6HHAbAc",
+     "data": "2026-11-30T10:00:17+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: só incide sobre o que a Lei Complementar 214/2025 lista",
+     "url": "https://www.youtube.com/shorts/g6wOmla091U",
+     "data": "2026-12-01T20:00:02+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: sobre quais bens e serviços ele incide, segundo a Lei Complementar 214",
+     "url": "https://www.youtube.com/shorts/fK69j4yK-aE",
+     "data": "2026-12-03T20:00:33+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: onde ele não incide (energia, telecomunicações e redução de 60%)",
+     "url": "https://www.youtube.com/shorts/i0x27L6505M",
+     "data": "2026-12-04T20:00:32+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo e os bens com redução de 100%: uma questão em aberto",
+     "url": "https://www.youtube.com/shorts/2RDMYuwYUhM",
+     "data": "2026-12-05T20:00:04+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo e a exportação: venda à comercial exportadora e o limite de 1% na extração",
+     "url": "https://www.youtube.com/shorts/xderIG_gkIA",
+     "data": "2026-12-06T20:00:31+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "O Imposto Seletivo na Reforma Tributária: base de cálculo e alíquotas (parte 4)",
+     "url": "https://www.youtube.com/watch?v=fwTKPtg50h0",
+     "data": "2026-12-07T10:00:25+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: qual é a base de cálculo, segundo a Lei Complementar 214",
+     "url": "https://www.youtube.com/shorts/hg0aZBuuDOY",
+     "data": "2026-12-08T20:00:38+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: o que não entra na base de cálculo (CBS, IBS, descontos, ICMS e ISS)",
+     "url": "https://www.youtube.com/shorts/YQpszEydlqA",
+     "data": "2026-12-10T20:00:32+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: as alíquotas por produto e pela NCM, na Medida Provisória 1.399/2026",
+     "url": "https://www.youtube.com/shorts/GS2DXEZFqBw",
+     "data": "2026-12-11T20:00:12+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: alíquotas de zero a 66,7%, dos refrigerantes aos cigarros",
+     "url": "https://www.youtube.com/shorts/wOT_ksecjEs",
+     "data": "2026-12-12T20:00:08+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: a base de cálculo na LC 214/2025 e as alíquotas na MP 1.399/2026",
+     "url": "https://www.youtube.com/shorts/QyQQ5ztZzpk",
+     "data": "2026-12-13T20:00:13+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "O Imposto Seletivo na Reforma Tributária: contribuintes, responsáveis e apuração (parte 5)",
+     "url": "https://www.youtube.com/watch?v=RmPIQ8zs6FY",
+     "data": "2026-12-14T10:00:39+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: quando o fabricante é contribuinte, segundo a Lei Complementar 214",
+     "url": "https://www.youtube.com/shorts/z1UsWN-Aotc",
+     "data": "2026-12-15T20:00:07+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: transportador e possuidor sem documento fiscal respondem pelo imposto",
+     "url": "https://www.youtube.com/shorts/K7Kn1Viqhxc",
+     "data": "2026-12-18T20:00:16+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: o produto que saiu imune para exportação e ficou no país",
+     "url": "https://www.youtube.com/shorts/ef6dEhogxtM",
+     "data": "2026-12-19T20:00:26+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: quando o fabricante responde solidariamente pelo imposto",
+     "url": "https://www.youtube.com/shorts/fu84XAEnN8M",
+     "data": "2026-12-20T20:00:21+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "O Imposto Seletivo na Reforma Tributária: a importação (parte 6)",
+     "url": "https://www.youtube.com/watch?v=nz0lQotJxTE",
+     "data": "2026-12-21T10:00:37+00:00"
+    },
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Imposto Seletivo e MP 1.399/26: limites da reserva legal",
+     "url": "https://www.migalhas.com.br/depeso/470212/imposto-seletivo-e-mp-1-399-26-limites-da-reserva-legal",
+     "data": "2026-12-22T10:25:37-03:00"
+    }
+   ]
+  },
+  {
+   "id": "6a602b09af",
+   "tipo": "artigo",
+   "titulo": "Os Limites da Natureza Restituível do Crédito Tributário na Falência",
+   "resumo": "Por Mateus Portal. A pretensão da União de receber à frente dos demais credores tem drenado os ativos já escassos nos processos falimentares.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-22T10:19:20-03:00",
+   "atualizada": "2026-12-22T10:19:20-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC469919AT1AP11.jpg?v=20261222101024",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Os Limites da Natureza Restituível do Crédito Tributário na Falência",
+     "url": "https://www.migalhas.com.br/depeso/469919/os-limites-da-natureza-restituivel-do-credito-tributario-na-falencia",
+     "data": "2026-12-22T10:19:20-03:00"
+    }
+   ]
+  },
+  {
+   "id": "d3a0882ac7",
+   "tipo": "artigo",
+   "titulo": "IBS e CBS na base do ICMS: a transição recria o tributo sobre tributo",
+   "resumo": "A reforma tributária do consumo foi aprovada sob duas promessas. Simplificar o sistema e acabar com a tributação em cascata. Antes da implementação plena, uma interpretação administrativa já coloca as duas promessas em teste. A questão é se o IBS e a CBS integram a base de cálculo do ICMS durante a transição.",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-22T09:50:09-03:00",
+   "atualizada": "2026-12-22T09:50:09-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC470315AT1AP11.jpg?v=20261222094825",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "IBS e CBS na base do ICMS: a transição recria o tributo sobre tributo",
+     "url": "https://www.migalhas.com.br/depeso/470315/ibs-e-cbs-na-base-do-icms-a-transicao-recria-o-tributo-sobre-tributo",
+     "data": "2026-12-22T09:50:09-03:00"
     }
    ]
   },
@@ -838,158 +1150,6 @@
      "titulo": "A importância do diferimento para o agronegócio",
      "url": "https://www.jota.info/opiniao-e-analise/artigos/a-importancia-do-diferimento-para-o-agronegocio",
      "data": "2026-12-21T11:54:27+00:00"
-    }
-   ]
-  },
-  {
-   "id": "a6a9282aa3",
-   "tipo": "video",
-   "titulo": "O Imposto Seletivo na Reforma Tributária: incidência e fato gerador (parte 3)",
-   "resumo": "Dentre as mudanças tributárias promovidas pela Emenda Constitucional n.º 132/2023, regulamentada pela Lei Complementar n.º 214/2025 e complementada pela Medida Provisória n.º 1.399/2026, está o Imposto Seletivo, que se configura como um novo tributo na realidade brasileira. Link do artigo: https://agorafiscal.com.br/o-imposto-seletivo-parte-3/ Diagnóstico preliminar da Reforma Tributária para a sua empresa: https://agorafiscal.com.br/diagnostico/?utm_source=youtube&utm_medium=descricao&utm_campaign=diagnostico Biblioteca da Ágora Fiscal: https://chk.eduzz.com/n3sdcix5?utm_source=youtub",
-   "editoria": "Normas e Fisco",
-   "reforma": true,
-   "citacoes": [
-    "EC 132/2023",
-    "LC 214/2025",
-    "LC 227/2026",
-    "MP 1.399/2026"
-   ],
-   "chaves": [
-    "ec 132",
-    "lc 214",
-    "lc 227",
-    "mp 1399"
-   ],
-   "data": "2026-11-30T10:00:17+00:00",
-   "atualizada": "2026-12-21T10:00:37+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "O Imposto Seletivo na Reforma Tributária: incidência e fato gerador (parte 3)",
-     "url": "https://www.youtube.com/watch?v=iC_w6HHAbAc",
-     "data": "2026-11-30T10:00:17+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: só incide sobre o que a Lei Complementar 214/2025 lista",
-     "url": "https://www.youtube.com/shorts/g6wOmla091U",
-     "data": "2026-12-01T20:00:02+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: sobre quais bens e serviços ele incide, segundo a Lei Complementar 214",
-     "url": "https://www.youtube.com/shorts/fK69j4yK-aE",
-     "data": "2026-12-03T20:00:33+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: onde ele não incide (energia, telecomunicações e redução de 60%)",
-     "url": "https://www.youtube.com/shorts/i0x27L6505M",
-     "data": "2026-12-04T20:00:32+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo e os bens com redução de 100%: uma questão em aberto",
-     "url": "https://www.youtube.com/shorts/2RDMYuwYUhM",
-     "data": "2026-12-05T20:00:04+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo e a exportação: venda à comercial exportadora e o limite de 1% na extração",
-     "url": "https://www.youtube.com/shorts/xderIG_gkIA",
-     "data": "2026-12-06T20:00:31+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "O Imposto Seletivo na Reforma Tributária: base de cálculo e alíquotas (parte 4)",
-     "url": "https://www.youtube.com/watch?v=fwTKPtg50h0",
-     "data": "2026-12-07T10:00:25+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: qual é a base de cálculo, segundo a Lei Complementar 214",
-     "url": "https://www.youtube.com/shorts/hg0aZBuuDOY",
-     "data": "2026-12-08T20:00:38+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: o que não entra na base de cálculo (CBS, IBS, descontos, ICMS e ISS)",
-     "url": "https://www.youtube.com/shorts/YQpszEydlqA",
-     "data": "2026-12-10T20:00:32+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: as alíquotas por produto e pela NCM, na Medida Provisória 1.399/2026",
-     "url": "https://www.youtube.com/shorts/GS2DXEZFqBw",
-     "data": "2026-12-11T20:00:12+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: alíquotas de zero a 66,7%, dos refrigerantes aos cigarros",
-     "url": "https://www.youtube.com/shorts/wOT_ksecjEs",
-     "data": "2026-12-12T20:00:08+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: a base de cálculo na LC 214/2025 e as alíquotas na MP 1.399/2026",
-     "url": "https://www.youtube.com/shorts/QyQQ5ztZzpk",
-     "data": "2026-12-13T20:00:13+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "O Imposto Seletivo na Reforma Tributária: contribuintes, responsáveis e apuração (parte 5)",
-     "url": "https://www.youtube.com/watch?v=RmPIQ8zs6FY",
-     "data": "2026-12-14T10:00:39+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: quando o fabricante é contribuinte, segundo a Lei Complementar 214",
-     "url": "https://www.youtube.com/shorts/z1UsWN-Aotc",
-     "data": "2026-12-15T20:00:07+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: transportador e possuidor sem documento fiscal respondem pelo imposto",
-     "url": "https://www.youtube.com/shorts/K7Kn1Viqhxc",
-     "data": "2026-12-18T20:00:16+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: o produto que saiu imune para exportação e ficou no país",
-     "url": "https://www.youtube.com/shorts/ef6dEhogxtM",
-     "data": "2026-12-19T20:00:26+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: quando o fabricante responde solidariamente pelo imposto",
-     "url": "https://www.youtube.com/shorts/fu84XAEnN8M",
-     "data": "2026-12-20T20:00:21+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "O Imposto Seletivo na Reforma Tributária: a importação (parte 6)",
-     "url": "https://www.youtube.com/watch?v=nz0lQotJxTE",
-     "data": "2026-12-21T10:00:37+00:00"
     }
    ]
   },
@@ -13864,6 +14024,29 @@
      "titulo": "Procedimento judicial não tem início com o pagamento das custas, decide Carf",
      "url": "https://www.jota.info/tributos/procedimento-judicial-nao-tem-inicio-com-o-pagamento-das-custas-decide-carf",
      "data": "2026-11-25T06:30:54-03:00"
+    }
+   ]
+  },
+  {
+   "id": "f12b0caee2",
+   "tipo": "video",
+   "titulo": "📚⚖️ 14º ENCONTRO ORDINÁRIO DO OBSERVATÓRIO DE JURISPRUDÊNCIA TRIBUTÁRIA",
+   "resumo": "📚⚖️ 14º ENCONTRO ORDINÁRIO DO OBSERVATÓRIO DE JURISPRUDÊNCIA TRIBUTÁRIA DA AGET! A Academia Goiana de Estudos Tributários (AGET) convida toda a comunidade jurídica e acadêmica para mais um encontro dedicado ao estudo, à reflexão e ao aprofundamento dos debates sobre a jurisprudência tributária. 🎯 Tema: “A Teoria dos Jogos nos Julgamentos do CARF” Nesta edição, teremos a honra de receber Elisa Sarto, Mestra e Doutora em Direito pela UFMG, graduada em Economia pela PUC Minas, advogada, professora universitária e ex-conselheira do CARF.",
+   "editoria": "Contencioso administrativo",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-11-25T02:16:59+00:00",
+   "atualizada": "2026-11-25T02:16:59+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "AGET Goiás",
+     "categoria": "video",
+     "titulo": "📚⚖️ 14º ENCONTRO ORDINÁRIO DO OBSERVATÓRIO DE JURISPRUDÊNCIA TRIBUTÁRIA",
+     "url": "https://www.youtube.com/watch?v=QoVwKYn4SrY",
+     "data": "2026-11-25T02:16:59+00:00"
     }
    ]
   },
@@ -72669,9 +72852,9 @@
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
+    "a6a9282aa3",
     "6fd8c0d6a5",
     "bde5595bfc",
-    "a6a9282aa3",
     "82097e428b",
     "3e4c0cfc33",
     "c86c690b23",
@@ -72712,8 +72895,9 @@
     "b52288dc65",
     "383b83b3f8",
     "f62a88b704",
-    "38c9413b4f",
+    "78d2932200",
     "7849dc8377",
+    "38c9413b4f",
     "2ae8531245",
     "8b7ca45f00",
     "a1e24fb76e",
