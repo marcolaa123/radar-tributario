@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-22T19:08:44.438058+00:00",
+ "gerado_em": "2026-12-22T20:56:17.802927+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,283 +15,6 @@
   "TJMG"
  ],
  "pautas": [
-  {
-   "id": "0cb3d414df",
-   "tipo": "video",
-   "titulo": "O STF adiou a reforma tributária para março. E agora? A palavra é calma",
-   "resumo": "Três perguntas seguem em aberto depois da homologação do acordo: a data do redutor de ajuste (LC 214, art. 258), a data do estoque para o crédito presumido do art. 381 (empresa do Simples que optou pelo regime regular de IBS e CBS) e as datas de opção do Simples e do regime regular (LC 123, arts. 13 e 16). O que fazer: mapear o impacto no ERP e nos processos e acompanhar os atos do Comitê Gestor e da Receita Federal. A homologação já vale, mas depende do referendo do Plenário: o ministro Flávio Dino pediu destaque e o caso vai ao plenário presencial, sem data. Conteúdo informativo.",
-   "editoria": "STF",
-   "reforma": true,
-   "citacoes": [
-    "LC 123",
-    "LC 214"
-   ],
-   "chaves": [
-    "lc 123",
-    "lc 214"
-   ],
-   "data": "2026-12-22T18:00:12+00:00",
-   "atualizada": "2026-12-22T18:00:12+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Auditor Jefferson Valentin",
-     "categoria": "video",
-     "titulo": "O STF adiou a reforma tributária para março. E agora? A palavra é calma",
-     "url": "https://www.youtube.com/shorts/f13E4OGBPMQ",
-     "data": "2026-12-22T18:00:12+00:00"
-    }
-   ]
-  },
-  {
-   "id": "7577ce4098",
-   "tipo": "artigo",
-   "titulo": "Acordo para adiar a Reforma Tributária: uma virtude e muitas inconstitucionalidades",
-   "resumo": "A Constituição não confere à vontade das partes competência para negociar a sua própria observância",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-22T15:29:24+00:00",
-   "atualizada": "2026-12-22T15:29:24+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2026/12/reforma-tributaria-magnific-150x150.jpg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "analise",
-     "titulo": "Acordo para adiar a Reforma Tributária: uma virtude e muitas inconstitucionalidades",
-     "url": "https://www.jota.info/opiniao-e-analise/artigos/acordo-para-adiar-a-reforma-tributaria-uma-virtude-e-muitas-inconstitucionalidades",
-     "data": "2026-12-22T15:29:24+00:00"
-    }
-   ]
-  },
-  {
-   "id": "cf58e2d4c2",
-   "tipo": "noticia",
-   "titulo": "PGFN suspende prazos de manifestação administrativa relacionados à dívida ativa da União e do FGTS",
-   "resumo": "Suspensão ocorre entre 20 de dezembro e 20 de janeiro e não interrompe o atendimento nem os serviços da Procuradoria",
-   "editoria": "Normas e Fisco",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-22T14:56:00-03:00",
-   "atualizada": "2026-12-22T14:56:00-03:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Ministério da Fazenda",
-     "categoria": "oficial",
-     "titulo": "PGFN suspende prazos de manifestação administrativa relacionados à dívida ativa da União e do FGTS",
-     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/pgfn-suspende-prazos-de-manifestacao-administrativa-relacionados-a-divida-ativa-da-uniao-e-do-fgts",
-     "data": "2026-12-22T14:56:00-03:00"
-    }
-   ]
-  },
-  {
-   "id": "2cbba1c5c4",
-   "tipo": "noticia",
-   "titulo": "BMA Advogados anuncia novos sócios e fortalece áreas estratégicas",
-   "resumo": "Profissionais atuam nas áreas de Tributário, Mineração e Solução de Conflitos, com sedes em São Paulo e Belo Horizonte.",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-22T14:40:59-03:00",
-   "atualizada": "2026-12-22T14:40:59-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__12__SL__22__SL__cropped_ceaw5ooh.dvz.png._PROC_CP75CCH31622400.png?v=20261222152028",
-    "fonte": "Migalhas"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas",
-     "categoria": "imprensa",
-     "titulo": "BMA Advogados anuncia novos sócios e fortalece áreas estratégicas",
-     "url": "https://www.migalhas.com.br/quentes/471114/bma-advogados-anuncia-novos-socios-e-fortalece-areas-estrategicas",
-     "data": "2026-12-22T14:40:59-03:00"
-    }
-   ]
-  },
-  {
-   "id": "cde1e59445",
-   "tipo": "video",
-   "titulo": "10º ENCONTRO ORDINÁRIO DO NÚCLEO DE TRANSAÇÃO, MEDIAÇÃO E ARBITRAGEM TRIBUTÁRIA",
-   "resumo": "📚⚖️ 10º ENCONTRO ORDINÁRIO DO NÚCLEO DE TRANSAÇÃO, MEDIAÇÃO E ARBITRAGEM DA AGET! 🎯 Tema: “Transações de Empresas em Recuperação Judicial e as Maiores Transações Já Realizadas no Brasil” Nesta edição, teremos a participação de dois renomados especialistas: 🎙️ Daniel Zugman – Doutor e Mestre pela FGV Direito SP, professor e pesquisador do Insper e advogado com atuação na área tributária. 🎙️ Larissa Luzia Longo – Mestra em Políticas Públicas pelo Insper, pesquisadora e consultora em política pública na área tributária.",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-22T14:22:20+00:00",
-   "atualizada": "2026-12-22T14:22:20+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "AGET Goiás",
-     "categoria": "video",
-     "titulo": "10º ENCONTRO ORDINÁRIO DO NÚCLEO DE TRANSAÇÃO, MEDIAÇÃO E ARBITRAGEM TRIBUTÁRIA",
-     "url": "https://www.youtube.com/watch?v=o7vJ9-QlUm4",
-     "data": "2026-12-22T14:22:20+00:00"
-    }
-   ]
-  },
-  {
-   "id": "b8b22fc907",
-   "tipo": "video",
-   "titulo": "📚 8º ENCONTRO ORDINÁRIO DO NÚCLEO DE PLANEJAMENTO PATRIMONIAL E SUCESSÓRIO",
-   "resumo": "📚 8º Encontro Ordinário do Núcleo de Planejamento Patrimonial e Sucessório da AGET A Reforma Tributária traz novos desafios e exige atenção redobrada às estratégias de organização, proteção e sucessão patrimonial. No próximo encontro do Núcleo de Planejamento Patrimonial e Sucessório, receberemos Rodrigo Schwartz, advogado, contador, Mestre em Direito Tributário pela PUC/SP, professor conferencista do IBET e da Escola da Magistratura Federal, para abordar o tema: 🎯 “Tendências de Planejamento na Reforma Tributária” 📅 30 de setembro de 2026 – quarta-feira ⏰ 9h 💻 100% online | Zoom Meeting O…",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-22T14:21:41+00:00",
-   "atualizada": "2026-12-22T14:21:41+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "AGET Goiás",
-     "categoria": "video",
-     "titulo": "📚 8º ENCONTRO ORDINÁRIO DO NÚCLEO DE PLANEJAMENTO PATRIMONIAL E SUCESSÓRIO",
-     "url": "https://www.youtube.com/watch?v=9hyrNwPetJY",
-     "data": "2026-12-22T14:21:41+00:00"
-    }
-   ]
-  },
-  {
-   "id": "d328872019",
-   "tipo": "noticia",
-   "titulo": "O falso dilema da responsabilidade fiscal",
-   "resumo": "O desafio é construir um modelo em que a estabilidade econômica só será duradoura se também fizer sentido para a vida da população",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-22T12:00:00+00:00",
-   "atualizada": "2026-12-22T12:00:00+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2024/08/cropped-hand-person-holding-pills-scaled-1.jpg",
-    "fonte": "Conjur"
-   },
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "O falso dilema da responsabilidade fiscal",
-     "url": "https://conjur.com.br/2026-dez-22/o-falso-dilema-da-responsabilidade-fiscal/",
-     "data": "2026-12-22T12:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "1fa92e0d0c",
-   "tipo": "noticia",
-   "titulo": "Cobrança da CBS deve respeitar anterioridade nonagesimal, decide juíza",
-   "resumo": "Justiça Federal de São Paulo suspendeu cobrança da CBS pelo prazo de 90 dias a contar da publicação da alíquota de referência.",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-22T12:00:00+00:00",
-   "atualizada": "2026-12-22T12:00:00+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2025/11/close-up-finance-concept-2-scaled-1.jpg",
-    "fonte": "Conjur"
-   },
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Cobrança da CBS deve respeitar anterioridade nonagesimal, decide juíza",
-     "url": "https://conjur.com.br/2026-dez-22/cobranca-da-cbs-deve-respeitar-anterioridade-nonagesimal-decide-juiza/",
-     "data": "2026-12-22T12:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "0b5517cc78",
-   "tipo": "noticia",
-   "titulo": "Com pedido de destaque, Dino interrompe julgamento sobre adiamento da reforma",
-   "resumo": "Ministro apontou insegurança jurídica e questionou ausência do Congresso na celebração do acordo homologado por Toffoli",
-   "editoria": "Legislativo",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-22T12:00:00+00:00",
-   "atualizada": "2026-12-22T12:00:00+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2026/09/55504523943_9f9402002c_o-scaled.jpg",
-    "fonte": "Conjur"
-   },
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Com pedido de destaque, Dino interrompe julgamento sobre adiamento da reforma",
-     "url": "https://conjur.com.br/2026-dez-22/dino-pede-destaque-e-interrompe-julgamento-sobre-adiamento-da-reforma-tributaria/",
-     "data": "2026-12-22T12:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "892c124f71",
-   "tipo": "noticia",
-   "titulo": "Reforma tributária: como preparar contratos e gestão das locações",
-   "resumo": "Preparação das locações deve partir da análise individualizada do enquadramento tributário dos proprietários",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-22T12:00:00+00:00",
-   "atualizada": "2026-12-22T12:00:00+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Reforma tributária: como preparar contratos e gestão das locações",
-     "url": "https://conjur.com.br/2026-dez-22/reforma-tributaria-como-preparar-os-contratos-e-a-gestao-das-locacoes-para-2027/",
-     "data": "2026-12-22T12:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "7370d6ec66",
-   "tipo": "artigo",
-   "titulo": "Reforma Tributária e Saúde - Parte 2",
-   "resumo": "Reforma Tributária e Saúde - Parte II: os impactos sobre a estrutura e a sustentabilidade financeira das clínicas médicas",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-22T11:18:39-03:00",
-   "atualizada": "2026-12-22T11:18:39-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC470885AT1AP11.jpg?v=20261222111604",
-    "fonte": "Migalhas de Peso"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas de Peso",
-     "categoria": "analise",
-     "titulo": "Reforma Tributária e Saúde - Parte 2",
-     "url": "https://www.migalhas.com.br/depeso/470885/reforma-tributaria-e-saude--parte-2",
-     "data": "2026-12-22T11:18:39-03:00"
-    }
-   ]
-  },
   {
    "id": "a6a9282aa3",
    "tipo": "artigo",
@@ -312,7 +35,7 @@
     "mp 1399"
    ],
    "data": "2026-11-30T10:00:17+00:00",
-   "atualizada": "2026-12-22T10:25:37-03:00",
+   "atualizada": "2026-12-22T20:00:31+00:00",
    "n_fontes": 2,
    "imagem": {
     "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC470212AT1AP11.jpg?v=20261222102318",
@@ -451,6 +174,382 @@
      "titulo": "Imposto Seletivo e MP 1.399/26: limites da reserva legal",
      "url": "https://www.migalhas.com.br/depeso/470212/imposto-seletivo-e-mp-1-399-26-limites-da-reserva-legal",
      "data": "2026-12-22T10:25:37-03:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo na importação: o fato gerador é a entrada do bem no país",
+     "url": "https://www.youtube.com/shorts/yTZ_qPqtvCY",
+     "data": "2026-12-22T20:00:31+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0cb3d414df",
+   "tipo": "video",
+   "titulo": "O STF adiou a reforma tributária para março. E agora? A palavra é calma",
+   "resumo": "Três perguntas seguem em aberto depois da homologação do acordo: a data do redutor de ajuste (LC 214, art. 258), a data do estoque para o crédito presumido do art. 381 (empresa do Simples que optou pelo regime regular de IBS e CBS) e as datas de opção do Simples e do regime regular (LC 123, arts. 13 e 16). O que fazer: mapear o impacto no ERP e nos processos e acompanhar os atos do Comitê Gestor e da Receita Federal. A homologação já vale, mas depende do referendo do Plenário: o ministro Flávio Dino pediu destaque e o caso vai ao plenário presencial, sem data. Conteúdo informativo.",
+   "editoria": "STF",
+   "reforma": true,
+   "citacoes": [
+    "LC 123",
+    "LC 214"
+   ],
+   "chaves": [
+    "lc 123",
+    "lc 214"
+   ],
+   "data": "2026-12-22T18:00:12+00:00",
+   "atualizada": "2026-12-22T18:00:12+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Auditor Jefferson Valentin",
+     "categoria": "video",
+     "titulo": "O STF adiou a reforma tributária para março. E agora? A palavra é calma",
+     "url": "https://www.youtube.com/shorts/f13E4OGBPMQ",
+     "data": "2026-12-22T18:00:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "231058c84c",
+   "tipo": "noticia",
+   "titulo": "Perdão de dívidas do MEI pela PGFN será automático, sem solicitação e sem pagar qualquer taxa",
+   "resumo": "Microempreendedor Individual deve aguardar até o dia 10 de janeiro para conferir o extrato no Portal Regularize",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-22T16:46:00-03:00",
+   "atualizada": "2026-12-22T16:46:00-03:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Perdão de dívidas do MEI pela PGFN será automático, sem solicitação e sem pagar qualquer taxa",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico-sem-solicitacao-e-sem-pagar-qualquer-taxa",
+     "data": "2026-12-22T16:46:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "7577ce4098",
+   "tipo": "artigo",
+   "titulo": "Acordo para adiar a Reforma Tributária: uma virtude e muitas inconstitucionalidades",
+   "resumo": "A Constituição não confere à vontade das partes competência para negociar a sua própria observância",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-22T15:29:24+00:00",
+   "atualizada": "2026-12-22T15:29:24+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2026/12/reforma-tributaria-magnific-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Acordo para adiar a Reforma Tributária: uma virtude e muitas inconstitucionalidades",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/acordo-para-adiar-a-reforma-tributaria-uma-virtude-e-muitas-inconstitucionalidades",
+     "data": "2026-12-22T15:29:24+00:00"
+    }
+   ]
+  },
+  {
+   "id": "cf58e2d4c2",
+   "tipo": "noticia",
+   "titulo": "PGFN suspende prazos de manifestação administrativa relacionados à dívida ativa da União e do FGTS",
+   "resumo": "Suspensão ocorre entre 20 de dezembro e 20 de janeiro e não interrompe o atendimento nem os serviços da Procuradoria",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-22T14:56:00-03:00",
+   "atualizada": "2026-12-22T14:56:00-03:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "PGFN suspende prazos de manifestação administrativa relacionados à dívida ativa da União e do FGTS",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/pgfn-suspende-prazos-de-manifestacao-administrativa-relacionados-a-divida-ativa-da-uniao-e-do-fgts",
+     "data": "2026-12-22T14:56:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "2cbba1c5c4",
+   "tipo": "noticia",
+   "titulo": "BMA Advogados anuncia novos sócios e fortalece áreas estratégicas",
+   "resumo": "Profissionais atuam nas áreas de Tributário, Mineração e Solução de Conflitos, com sedes em São Paulo e Belo Horizonte.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-22T14:40:59-03:00",
+   "atualizada": "2026-12-22T14:40:59-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__12__SL__22__SL__cropped_ceaw5ooh.dvz.png._PROC_CP75CCH31622400.png?v=20261222152028",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "BMA Advogados anuncia novos sócios e fortalece áreas estratégicas",
+     "url": "https://www.migalhas.com.br/quentes/471114/bma-advogados-anuncia-novos-socios-e-fortalece-areas-estrategicas",
+     "data": "2026-12-22T14:40:59-03:00"
+    }
+   ]
+  },
+  {
+   "id": "cde1e59445",
+   "tipo": "video",
+   "titulo": "10º ENCONTRO ORDINÁRIO DO NÚCLEO DE TRANSAÇÃO, MEDIAÇÃO E ARBITRAGEM TRIBUTÁRIA",
+   "resumo": "📚⚖️ 10º ENCONTRO ORDINÁRIO DO NÚCLEO DE TRANSAÇÃO, MEDIAÇÃO E ARBITRAGEM DA AGET! 🎯 Tema: “Transações de Empresas em Recuperação Judicial e as Maiores Transações Já Realizadas no Brasil” Nesta edição, teremos a participação de dois renomados especialistas: 🎙️ Daniel Zugman – Doutor e Mestre pela FGV Direito SP, professor e pesquisador do Insper e advogado com atuação na área tributária. 🎙️ Larissa Luzia Longo – Mestra em Políticas Públicas pelo Insper, pesquisadora e consultora em política pública na área tributária.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-22T14:22:20+00:00",
+   "atualizada": "2026-12-22T14:22:20+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "AGET Goiás",
+     "categoria": "video",
+     "titulo": "10º ENCONTRO ORDINÁRIO DO NÚCLEO DE TRANSAÇÃO, MEDIAÇÃO E ARBITRAGEM TRIBUTÁRIA",
+     "url": "https://www.youtube.com/watch?v=o7vJ9-QlUm4",
+     "data": "2026-12-22T14:22:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b8b22fc907",
+   "tipo": "video",
+   "titulo": "📚 8º ENCONTRO ORDINÁRIO DO NÚCLEO DE PLANEJAMENTO PATRIMONIAL E SUCESSÓRIO",
+   "resumo": "📚 8º Encontro Ordinário do Núcleo de Planejamento Patrimonial e Sucessório da AGET A Reforma Tributária traz novos desafios e exige atenção redobrada às estratégias de organização, proteção e sucessão patrimonial. No próximo encontro do Núcleo de Planejamento Patrimonial e Sucessório, receberemos Rodrigo Schwartz, advogado, contador, Mestre em Direito Tributário pela PUC/SP, professor conferencista do IBET e da Escola da Magistratura Federal, para abordar o tema: 🎯 “Tendências de Planejamento na Reforma Tributária” 📅 30 de setembro de 2026 – quarta-feira ⏰ 9h 💻 100% online | Zoom Meeting O…",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-22T14:21:41+00:00",
+   "atualizada": "2026-12-22T14:21:41+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "AGET Goiás",
+     "categoria": "video",
+     "titulo": "📚 8º ENCONTRO ORDINÁRIO DO NÚCLEO DE PLANEJAMENTO PATRIMONIAL E SUCESSÓRIO",
+     "url": "https://www.youtube.com/watch?v=9hyrNwPetJY",
+     "data": "2026-12-22T14:21:41+00:00"
+    }
+   ]
+  },
+  {
+   "id": "85394981a7",
+   "tipo": "noticia",
+   "titulo": "CNPJ técnico pode alterar custos e competitividade das pequenas e médias empresas em 2027",
+   "resumo": "Empresas precisam avaliar mudança que poderá influenciar custos operacionais, relações comerciais e lucro: a obrigatoriedade do CNPJ técnico.",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-15T10:19:49+00:00",
+   "atualizada": "2026-12-22T12:00:00+00:00",
+   "n_fontes": 4,
+   "imagem": {
+    "src": "https://conjur.com.br/wp-content/uploads/2026/12/Bruno-Durao.png",
+    "fonte": "Conjur"
+   },
+   "itens": [
+    {
+     "fonte": "Flávia Holanda Gaeta",
+     "categoria": "video",
+     "titulo": "CNPJ TÉCNICO E INSCRIÇÃO MUNICIPAL",
+     "url": "https://www.youtube.com/shorts/sW7VEyEdowY",
+     "data": "2026-12-15T10:19:49+00:00"
+    },
+    {
+     "fonte": "Receita Federal",
+     "categoria": "oficial",
+     "titulo": "Receita Federal disponibiliza página para orientar pessoas físicas sobre o CNPJ técnico",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-disponibiliza-pagina-para-orientar-pessoas-fisicas-sobre-o-cnpj-tecnico",
+     "data": "2026-12-15T12:13:21-03:00"
+    },
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Receita Federal disponibiliza página para orientar pessoas físicas sobre o CNPJ técnico",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-disponibiliza-pagina-para-orientar-pessoas-fisicas-sobre-o-cnpj-tecnico-1",
+     "data": "2026-12-15T14:33:00-03:00"
+    },
+    {
+     "fonte": "Flávia Holanda Gaeta",
+     "categoria": "video",
+     "titulo": "CNPJ TÉCNICO OU MEI?",
+     "url": "https://www.youtube.com/shorts/Y2GQeFD2LIU",
+     "data": "2026-12-16T17:22:16+00:00"
+    },
+    {
+     "fonte": "Flávia Holanda Gaeta",
+     "categoria": "video",
+     "titulo": "CNPJ TÉCNICO para profissional liberal",
+     "url": "https://www.youtube.com/shorts/eekIfMZK2Fw",
+     "data": "2026-12-18T08:43:11+00:00"
+    },
+    {
+     "fonte": "Flávia Holanda Gaeta",
+     "categoria": "video",
+     "titulo": "CNPJ TÉCNICO PARA ADVOGADOS",
+     "url": "https://www.youtube.com/shorts/zUZ6-JVNgQU",
+     "data": "2026-12-19T01:32:59+00:00"
+    },
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "CNPJ técnico pode alterar custos e competitividade das pequenas e médias empresas em 2027",
+     "url": "https://conjur.com.br/2026-dez-22/cnpj-tecnico-pode-alterar-custos-e-competitividade-das-pequenas-e-medias-empresas-em-2027/",
+     "data": "2026-12-22T12:00:00+00:00"
+    }
+   ],
+   "resumo_ia": "A Receita Federal disponibilizou uma página para orientar pessoas físicas sobre o Cadastro Nacional da Pessoa Jurídica (CNPJ) técnico. Na prática, o espaço ajuda o cidadão a identificar se está sujeito à obrigatoriedade por meio de um guia interativo e de uma seção de perguntas e respostas."
+  },
+  {
+   "id": "d328872019",
+   "tipo": "noticia",
+   "titulo": "O falso dilema da responsabilidade fiscal",
+   "resumo": "O desafio é construir um modelo em que a estabilidade econômica só será duradoura se também fizer sentido para a vida da população",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-22T12:00:00+00:00",
+   "atualizada": "2026-12-22T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://conjur.com.br/wp-content/uploads/2024/08/cropped-hand-person-holding-pills-scaled-1.jpg",
+    "fonte": "Conjur"
+   },
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "O falso dilema da responsabilidade fiscal",
+     "url": "https://conjur.com.br/2026-dez-22/o-falso-dilema-da-responsabilidade-fiscal/",
+     "data": "2026-12-22T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1fa92e0d0c",
+   "tipo": "noticia",
+   "titulo": "Cobrança da CBS deve respeitar anterioridade nonagesimal, decide juíza",
+   "resumo": "Justiça Federal de São Paulo suspendeu cobrança da CBS pelo prazo de 90 dias a contar da publicação da alíquota de referência.",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-22T12:00:00+00:00",
+   "atualizada": "2026-12-22T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://conjur.com.br/wp-content/uploads/2025/11/close-up-finance-concept-2-scaled-1.jpg",
+    "fonte": "Conjur"
+   },
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Cobrança da CBS deve respeitar anterioridade nonagesimal, decide juíza",
+     "url": "https://conjur.com.br/2026-dez-22/cobranca-da-cbs-deve-respeitar-anterioridade-nonagesimal-decide-juiza/",
+     "data": "2026-12-22T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0b5517cc78",
+   "tipo": "noticia",
+   "titulo": "Com pedido de destaque, Dino interrompe julgamento sobre adiamento da reforma",
+   "resumo": "Ministro apontou insegurança jurídica e questionou ausência do Congresso na celebração do acordo homologado por Toffoli",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-22T12:00:00+00:00",
+   "atualizada": "2026-12-22T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://conjur.com.br/wp-content/uploads/2026/09/55504523943_9f9402002c_o-scaled.jpg",
+    "fonte": "Conjur"
+   },
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Com pedido de destaque, Dino interrompe julgamento sobre adiamento da reforma",
+     "url": "https://conjur.com.br/2026-dez-22/dino-pede-destaque-e-interrompe-julgamento-sobre-adiamento-da-reforma-tributaria/",
+     "data": "2026-12-22T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "892c124f71",
+   "tipo": "noticia",
+   "titulo": "Reforma tributária: como preparar contratos e gestão das locações",
+   "resumo": "Preparação das locações deve partir da análise individualizada do enquadramento tributário dos proprietários",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-22T12:00:00+00:00",
+   "atualizada": "2026-12-22T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Reforma tributária: como preparar contratos e gestão das locações",
+     "url": "https://conjur.com.br/2026-dez-22/reforma-tributaria-como-preparar-os-contratos-e-a-gestao-das-locacoes-para-2027/",
+     "data": "2026-12-22T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7370d6ec66",
+   "tipo": "artigo",
+   "titulo": "Reforma Tributária e Saúde - Parte 2",
+   "resumo": "Reforma Tributária e Saúde - Parte II: os impactos sobre a estrutura e a sustentabilidade financeira das clínicas médicas",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-22T11:18:39-03:00",
+   "atualizada": "2026-12-22T11:18:39-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC470885AT1AP11.jpg?v=20261222111604",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Reforma Tributária e Saúde - Parte 2",
+     "url": "https://www.migalhas.com.br/depeso/470885/reforma-tributaria-e-saude--parte-2",
+     "data": "2026-12-22T11:18:39-03:00"
     }
    ]
   },
@@ -2012,68 +2111,6 @@
      "data": "2026-12-19T08:20:45+00:00"
     }
    ]
-  },
-  {
-   "id": "85394981a7",
-   "tipo": "noticia",
-   "titulo": "Receita Federal disponibiliza página para orientar pessoas físicas sobre o CNPJ técnico",
-   "resumo": "Espaço oferece guia interativo para ajudar o cidadão a identificar se está sujeito à obrigatoriedade e uma seção de perguntas e respostas.",
-   "editoria": "Normas e Fisco",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-15T10:19:49+00:00",
-   "atualizada": "2026-12-19T01:32:59+00:00",
-   "n_fontes": 3,
-   "imagem": {
-    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-disponibiliza-pagina-para-orientar-pessoas-fisicas-sobre-o-cnpj-tecnico/cnpj-cadastro.png/@@images/f31c88dd-7df5-46d5-9b44-a632ee884750.png",
-    "fonte": "Receita Federal"
-   },
-   "itens": [
-    {
-     "fonte": "Flávia Holanda Gaeta",
-     "categoria": "video",
-     "titulo": "CNPJ TÉCNICO E INSCRIÇÃO MUNICIPAL",
-     "url": "https://www.youtube.com/shorts/sW7VEyEdowY",
-     "data": "2026-12-15T10:19:49+00:00"
-    },
-    {
-     "fonte": "Receita Federal",
-     "categoria": "oficial",
-     "titulo": "Receita Federal disponibiliza página para orientar pessoas físicas sobre o CNPJ técnico",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-disponibiliza-pagina-para-orientar-pessoas-fisicas-sobre-o-cnpj-tecnico",
-     "data": "2026-12-15T12:13:21-03:00"
-    },
-    {
-     "fonte": "Ministério da Fazenda",
-     "categoria": "oficial",
-     "titulo": "Receita Federal disponibiliza página para orientar pessoas físicas sobre o CNPJ técnico",
-     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-disponibiliza-pagina-para-orientar-pessoas-fisicas-sobre-o-cnpj-tecnico-1",
-     "data": "2026-12-15T14:33:00-03:00"
-    },
-    {
-     "fonte": "Flávia Holanda Gaeta",
-     "categoria": "video",
-     "titulo": "CNPJ TÉCNICO OU MEI?",
-     "url": "https://www.youtube.com/shorts/Y2GQeFD2LIU",
-     "data": "2026-12-16T17:22:16+00:00"
-    },
-    {
-     "fonte": "Flávia Holanda Gaeta",
-     "categoria": "video",
-     "titulo": "CNPJ TÉCNICO para profissional liberal",
-     "url": "https://www.youtube.com/shorts/eekIfMZK2Fw",
-     "data": "2026-12-18T08:43:11+00:00"
-    },
-    {
-     "fonte": "Flávia Holanda Gaeta",
-     "categoria": "video",
-     "titulo": "CNPJ TÉCNICO PARA ADVOGADOS",
-     "url": "https://www.youtube.com/shorts/zUZ6-JVNgQU",
-     "data": "2026-12-19T01:32:59+00:00"
-    }
-   ],
-   "resumo_ia": "A Receita Federal disponibilizou uma página para orientar pessoas físicas sobre o Cadastro Nacional da Pessoa Jurídica (CNPJ) técnico. Na prática, o espaço ajuda o cidadão a identificar se está sujeito à obrigatoriedade por meio de um guia interativo e de uma seção de perguntas e respostas."
   },
   {
    "id": "e8f9ccd4f9",
@@ -73102,8 +73139,8 @@
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
-    "0cb3d414df",
     "a6a9282aa3",
+    "0cb3d414df",
     "6fd8c0d6a5",
     "bde5595bfc",
     "82097e428b",
@@ -73146,8 +73183,9 @@
     "b52288dc65",
     "383b83b3f8",
     "f62a88b704",
-    "38c9413b4f",
+    "78d2932200",
     "7849dc8377",
+    "38c9413b4f",
     "2ae8531245",
     "8b7ca45f00",
     "a1e24fb76e",
@@ -76168,7 +76206,11 @@
     "0baf8e47d8",
     "fdb9a0cced",
     "d1fffa8727"
-   ]
+   ],
+   "ia": {
+    "simples": "As notícias informam que o Decreto-Lei 406/1968 estabelece um regime diferenciado para que sociedades uniprofissionais e de profissionais liberais recolham o Imposto Sobre Serviços (ISS) em alíquota fixa calculada pelo número de habilitados. Na prática, a norma exige que a prestação do serviço ocorra de modo pessoal por profissionais habilitados e não prevê a inclusão do próprio imposto em sua base de cálculo.",
+    "discussao": "Os textos discutem decisões judiciais que asseguram a tributação fixa a clínicas, sociedades de advogados e sociedades de responsabilidade limitada, afastando limitações impostas por leis municipais. Também é debatida a manutenção do benefício fiscal para empresas que possuem técnico como sócio e a ilegalidade da cobrança do imposto sobre sua própria base."
+   }
   },
   "lc 204": {
    "chave": "lc 204",
