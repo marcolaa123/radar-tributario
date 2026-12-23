@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-23T00:54:36.739962+00:00",
+ "gerado_em": "2026-12-23T02:54:39.299158+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15492,32 +15492,6 @@
      "titulo": "OAB/SP lança simulador gratuito para calcular imposto da reforma",
      "url": "https://www.migalhas.com.br/quentes/468875/oab-sp-lanca-simulador-gratuito-para-calcular-imposto-da-reforma",
      "data": "2026-11-23T06:31:00-03:00"
-    }
-   ]
-  },
-  {
-   "id": "f552c1a798",
-   "tipo": "artigo",
-   "titulo": "O IBS, a CBS e os salvados de sinistro",
-   "resumo": "Venda de salvados integra a operação de seguro e deve seguir o regime específico do IBS e da CBS",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-23T01:20:59-03:00",
-   "atualizada": "2026-11-23T01:20:59-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2026/11/usman-malik-xlxegeh1dy4-unsplash-scaled.jpg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "analise",
-     "titulo": "O IBS, a CBS e os salvados de sinistro",
-     "url": "https://www.jota.info/opiniao-e-analise/colunas/coluna-da-abdf/o-ibs-a-cbs-e-os-salvados-de-sinistro",
-     "data": "2026-11-23T01:20:59-03:00"
     }
    ]
   }
@@ -76458,7 +76432,11 @@
     "8eb8952382",
     "026eaff16d",
     "0626b5dfed"
-   ]
+   ],
+   "ia": {
+    "simples": "Diante da ausência da ementa oficial, as notícias informam que o Tema Repetitivo 1.412 do Superior Tribunal de Justiça (STJ) definiu que descontos e bonificações concedidos por fornecedores aos varejistas, vinculados às operações de compra e venda, não integram a base de cálculo do PIS e da Cofins devidos pelo adquirente. Na prática, a decisão afasta a incidência dessas contribuições sobre o valor do abatimento do preço obtido pelo comprador das mercadorias.",
+    "discussao": "As notícias debatem os critérios para distinguir a redução do custo de aquisição da caracterização de receita na apuração das contribuições. Além disso, discute-se se as verbas comerciais pagas por fornecedores a seus clientes estarão sujeitas à CBS e ao IBS a partir de 2027."
+   }
   },
   "tema 1214": {
    "chave": "tema 1214",
