@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-23T20:14:04.493217+00:00",
+ "gerado_em": "2026-12-23T20:55:07.065151+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -194,6 +194,32 @@
      "categoria": "imprensa",
      "titulo": "Distribuição de dividendos de ganhos de valor justo configura renda?",
      "url": "https://conjur.com.br/2026-dez-23/distribuicao-de-dividendos-de-ganhos-de-valor-justo-configura-renda/",
+     "data": "2026-12-23T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "02d41046c2",
+   "tipo": "noticia",
+   "titulo": "Pensão a filho com deficiência que trabalha pode ser deduzida do IR, decide juíza",
+   "resumo": "Juíza decidiu contra cobrança da Receita, que havia rejeitado abatimento de pensão alimentícia paga pelo contribuinte filho PCD de 33 anos",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-23T12:00:00+00:00",
+   "atualizada": "2026-12-23T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://conjur.com.br/wp-content/uploads/2025/07/ja_8380-1-scaled-1.jpg",
+    "fonte": "Conjur"
+   },
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Pensão a filho com deficiência que trabalha pode ser deduzida do IR, decide juíza",
+     "url": "https://conjur.com.br/2026-dez-23/e-dedutivel-do-ir-pensao-a-filho-pcd-maior-de-21-anos-capacitado-ao-trabalho/",
      "data": "2026-12-23T12:00:00+00:00"
     }
    ]
@@ -15437,7 +15463,9 @@
      "data": "2026-11-23T21:00:39+00:00"
     }
    ]
-  },
+  }
+ ],
+ "historico": [
   {
    "id": "916ee3c248",
    "tipo": "noticia",
@@ -15524,11 +15552,8 @@
      "url": "https://conjur.com.br/2026-nov-23/ajuste-fiscal-o-texto-aprovado-no-senado-e-o-que-esta-em-jogo/",
      "data": "2026-11-23T20:19:28+00:00"
     }
-   ],
-   "resumo_ia": "O Senado Federal aprovou o projeto de lei complementar do pacote de ajuste fiscal do governo, que estabelece restrições ao uso de créditos tributários e eleva custos para as empresas. Na prática, a medida dificulta que os contribuintes utilizem valores que têm a receber do governo para abater impostos, o que pode aumentar os gastos financeiros das companhias. As fontes divergem sobre a data exata da aprovação do texto-base, mencionando os dias 12 e 18 de novembro."
-  }
- ],
- "historico": [
+   ]
+  },
   {
    "id": "7126daf922",
    "tipo": "noticia",
@@ -76900,7 +76925,11 @@
     "42dddf51a8",
     "3253788fdf",
     "3bf64f4085"
-   ]
+   ],
+   "ia": {
+    "simples": "As notícias informam que a Lei nº 9.779/1999 reconheceu a possibilidade de compensação ou ressarcimento de créditos escriturais de Imposto sobre Produtos Industrializados (IPI) acumulados no trimestre, concedendo benefício fiscal na produção de bens isentos e com alíquota zero. A legislação também estabeleceu a incidência do Imposto de Renda (IR) na fonte à alíquota de 25% sobre valores de aposentadoria e pensão remetidos a residentes no exterior. Na prática, a regra busca normatizar o aproveitamento de créditos tributários industriais e definir a tributação de proventos pagos fora do país.",
+    "discussao": "Os textos abordam o julgamento do Supremo Tribunal Federal (STF) que declarou inconstitucional a alíquota de 25% do imposto sobre rendimentos de aposentados no exterior prevista na norma. Também é debatida a extensão do artigo 11 da lei, com o Superior Tribunal de Justiça (STJ) reafirmando que a fabricação de produtos não tributados também dá direito ao crédito de IPI, alinhando-se a discussões sobre a Súmula Carf 20 e o Tema 1247."
+   }
   },
   "lei 10637": {
    "chave": "lei 10637",
@@ -77001,7 +77030,11 @@
     "327fcd434d",
     "1f8730a355",
     "09680e3810"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que a Lei nº 9.250/1995 contém dispositivos que tratam do produtor rural e das regras de isenção do Imposto de Renda (IR). A norma estabelece artigos sobre a incidência tributária e circunstâncias sob as quais o encargo pode ser dispensado.",
+    "discussao": "As notícias discutem um projeto aprovado na Câmara que previa a revogação do inciso VIII do § 1º do art. 16-A da lei, dispositivo relativo ao produtor rural que acabou retirado do substitutivo. Também é debatida a possibilidade de o contribuinte obter a isenção do IR e o histórico de tributação sobre lucros frente a novas legislações."
+   }
   },
   "lei 12016": {
    "chave": "lei 12016",
@@ -77019,7 +77052,11 @@
     "caeb17c5f1",
     "837fc71087",
     "f584b9a36b"
-   ]
+   ],
+   "ia": {
+    "simples": "A Lei nº 12.016/2009 regula o Mandado de Segurança (MS), ação prevista na Constituição cabível para proteger direito líquido e certo sempre que uma autoridade agir ilegalmente ou houver justo receio de sofrer lesão. Na prática, a norma estabelece as hipóteses de cabimento desse instrumento, prevendo o prazo de 120 dias para a sua impetração.",
+    "discussao": "As notícias tratam da aplicação do prazo de 120 dias do artigo 23, destacando que seu término não extingue o direito material e que o Superior Tribunal de Justiça (STJ) o afasta em matéria tributária. Além disso, debatem o momento para a impetração preventiva e a falta de legitimidade de associações genéricas para impetrar a ação na modalidade coletiva."
+   }
   },
   "plp 299": {
    "chave": "plp 299",
@@ -85773,6 +85810,21 @@
    "tipo_link": "direto",
    "pautas": [
     "3bfe36077b"
+   ]
+  },
+  "pl 2238": {
+   "chave": "pl 2238",
+   "rotulo": "PL 2.238/2024",
+   "sigla": "PL",
+   "tipo": "Projeto de Lei",
+   "nome": "Projeto de Lei nº 2.238/2024",
+   "data": "",
+   "ementa": "Altera dispositivos da Lei n.º 14.344, de 24 de maio de 2022, para asseverar que configura violência doméstica e familiar contra a criança e o adolescente qualquer ação ou omissão, mesmo que praticada por empregado doméstico ou cuidador.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2438817",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "direto",
+   "pautas": [
+    "76e64bc25a"
    ]
   },
   "in 267": {
