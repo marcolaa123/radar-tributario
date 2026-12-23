@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-23T15:00:36.791027+00:00",
+ "gerado_em": "2026-12-23T16:53:43.509267+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,32 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "1904eb1082",
+   "tipo": "noticia",
+   "titulo": "Precatórios: OAB diz que nova regra favorece União e questiona deságio mínimo no STF",
+   "resumo": "Ação contesta pontos da emenda do ajuste fiscal do governo",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-23T15:12:50+00:00",
+   "atualizada": "2026-12-23T15:12:50+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://portal.jota.info/wp-content/uploads/2026/12/fachada-da-sede-do-conselho-federal-da-oab-em-brasilia-foto-raul-spinasse-cfoab-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Precatórios: OAB diz que nova regra favorece União e questiona deságio mínimo no STF",
+     "url": "https://www.jota.info/stf/do-supremo/precatorios-oab-diz-que-nova-regra-favorece-uniao-e-questiona-desagio-minimo-no-stf",
+     "data": "2026-12-23T15:12:50+00:00"
+    }
+   ]
+  },
   {
    "id": "95b58843de",
    "tipo": "noticia",
@@ -38,6 +64,36 @@
      "titulo": "O acordo da CBS evitou o caos, mas a insegurança jurídica tem dono: a União",
      "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/o-acordo-da-cbs-evitou-o-caos-mas-a-inseguranca-juridica-tem-dono-a-uniao",
      "data": "2026-12-23T14:23:48+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f2d3318109",
+   "tipo": "artigo",
+   "titulo": "Assessor de investimentos pode optar pelo Simples Nacional?",
+   "resumo": "O art. 3º, §4º, VIII, da LC 123/06 veda o Simples Nacional à pessoa jurídica que exerça atividade de banco comercial, de investimentos e de desenvolvimento, de caixa econômica, de sociedade de crédito, financiamento e investimento ou de crédito imobiliário, de corretora ou de distribuidora de títulos, valores mobiliários e câmbio, de arrendamento mercantil, de seguros privados e de capitalização ou de previdência complementar.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "LC 123/2006"
+   ],
+   "chaves": [
+    "lc 123"
+   ],
+   "data": "2026-12-23T13:42:10-03:00",
+   "atualizada": "2026-12-23T13:42:10-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC470056AT1AP11.jpg?v=20261223134014",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Assessor de investimentos pode optar pelo Simples Nacional?",
+     "url": "https://www.migalhas.com.br/depeso/470056/assessor-de-investimentos-pode-optar-pelo-simples-nacional",
+     "data": "2026-12-23T13:42:10-03:00"
     }
    ]
   },
@@ -94,6 +150,58 @@
    ]
   },
   {
+   "id": "2cb3d2f0ec",
+   "tipo": "noticia",
+   "titulo": "Adiamento da reforma tributária gera incerteza, avalia sócio do Serur",
+   "resumo": "Para Ricardo Alegransi, episódio mostra falta de consenso entre ministros e impacta imagem do país; orientação a empresas é seguir planejamento previsto.",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-23T11:41:29-03:00",
+   "atualizada": "2026-12-23T11:41:29-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__12__SL__23__SL__cropped_r4v2sx5a.tpl.png._PROC_CP75CCH31622400.png?v=20261223124047",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Adiamento da reforma tributária gera incerteza, avalia sócio do Serur",
+     "url": "https://www.migalhas.com.br/quentes/471166/adiamento-da-reforma-tributaria-gera-incerteza-avalia-socio-do-serur",
+     "data": "2026-12-23T11:41:29-03:00"
+    }
+   ]
+  },
+  {
+   "id": "6faa976f83",
+   "tipo": "noticia",
+   "titulo": "Salomão Advogados anuncia dois novos sócios",
+   "resumo": "Os profissionais reúnem experiência em Direito Tributário, arbitragem, contencioso estratégico e reestruturação de empresas, além de trajetória acadêmica.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-23T11:29:59-03:00",
+   "atualizada": "2026-12-23T11:29:59-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__12__SL__23__SL__cropped_f1arqdtk.a3d.png._PROC_CP75CCH31622400.png?v=20261223122944",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Salomão Advogados anuncia dois novos sócios",
+     "url": "https://www.migalhas.com.br/quentes/471165/salomao-advogados-anuncia-dois-novos-socios",
+     "data": "2026-12-23T11:29:59-03:00"
+    }
+   ]
+  },
+  {
    "id": "5932a8f3da",
    "tipo": "artigo",
    "titulo": "Rateio do parágrafo único do art. 291 da CBS: legalidade e riscos",
@@ -124,6 +232,58 @@
      "titulo": "Rateio do parágrafo único do art. 291 da CBS: legalidade e riscos",
      "url": "https://www.migalhas.com.br/depeso/469956/rateio-do-paragrafo-unico-do-art-291-da-cbs-legalidade-e-riscos",
      "data": "2026-12-23T11:15:20-03:00"
+    }
+   ]
+  },
+  {
+   "id": "43d5811a9c",
+   "tipo": "noticia",
+   "titulo": "Receita Federal disponibiliza formulário eletrônico para solicitações relacionadas ao Registro Especial de Controle de Papel Imune",
+   "resumo": "Novo serviço permite realizar solicitações de inscrição, renovação, atualização cadastral e cancelamento de forma digital, proporcionando mais agilidade e facilidade aos contribuintes.",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-23T11:01:51-03:00",
+   "atualizada": "2026-12-23T11:01:51-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-disponibiliza-formulario-eletronico-para-solicitacoes-relacionadas-ao-registro-especial-de-controle-de-papel-imune/formulario-eletronico.jpg/@@images/c3480089-27ee-44f1-8be0-862fd41a5df6.jpeg",
+    "fonte": "Receita Federal"
+   },
+   "itens": [
+    {
+     "fonte": "Receita Federal",
+     "categoria": "oficial",
+     "titulo": "Receita Federal disponibiliza formulário eletrônico para solicitações relacionadas ao Registro Especial de Controle de Papel Imune",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-disponibiliza-formulario-eletronico-para-solicitacoes-relacionadas-ao-registro-especial-de-controle-de-papel-imune",
+     "data": "2026-12-23T11:01:51-03:00"
+    }
+   ]
+  },
+  {
+   "id": "849abbbd7b",
+   "tipo": "noticia",
+   "titulo": "Retrospectiva 2026: Câmara aprovou tributação das big techs e novas regras de concorrência no mercado digital",
+   "resumo": "Na área de direito digital, também foi aprovado limites ao uso de tecnologias de reconhecimento facial para proteger os direitos individuais",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-23T11:00:00-03:00",
+   "atualizada": "2026-12-23T11:00:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://www.camara.leg.br/midias/image/2026/02/cade-768x509.jpg",
+    "fonte": "Agência Câmara"
+   },
+   "itens": [
+    {
+     "fonte": "Agência Câmara",
+     "categoria": "oficial",
+     "titulo": "Retrospectiva 2026: Câmara aprovou tributação das big techs e novas regras de concorrência no mercado digital",
+     "url": "https://www.camara.leg.br/noticias/1332208-retrospectiva-2026-camara-aprovou-tributacao-das-big-techs-e-novas-regras-de-concorrencia-no-mercado-digital",
+     "data": "2026-12-23T11:00:00-03:00"
     }
    ]
   },
@@ -233,6 +393,32 @@
     }
    ],
    "resumo_ia": "O Supremo Tribunal Federal (STF) formou maioria para rejeitar o adiamento da reforma tributária pedido por entidades do setor produtivo. Com isso, na prática, as novas regras começarão a ser aplicadas sem prazo extra para adaptação. As fontes divergem sobre as datas, pois uma relata a manutenção do cronograma para 2027, enquanto outra afirma que o início ocorre em 1º de janeiro."
+  },
+  {
+   "id": "e15f9ddfad",
+   "tipo": "noticia",
+   "titulo": "Receita Federal e Polícia Federal atuam na interceptação de fuzil enviado ao Grande Recife",
+   "resumo": "Receita Federal com apoio da Polícia Federal, intercepta encomenda contendo fuzil de fabricação americana, em transportadora no Grande Recife.",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-23T09:39:05-03:00",
+   "atualizada": "2026-12-23T09:39:05-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-policia-federal-atuam-na-interceptacao-de-fuzil-enviado-ao-grande-recife/apreensao-generico_prancheta-site.png/@@images/56fceb6b-46f6-4924-8a97-7acee5427c87.jpeg",
+    "fonte": "Receita Federal"
+   },
+   "itens": [
+    {
+     "fonte": "Receita Federal",
+     "categoria": "oficial",
+     "titulo": "Receita Federal e Polícia Federal atuam na interceptação de fuzil enviado ao Grande Recife",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-policia-federal-atuam-na-interceptacao-de-fuzil-enviado-ao-grande-recife",
+     "data": "2026-12-23T09:39:05-03:00"
+    }
+   ]
   },
   {
    "id": "1336f6d149",
@@ -15315,81 +15501,6 @@
      "titulo": "STF amplia imunidade do ITBI, mas questões relevantes seguem em aberto",
      "url": "https://conjur.com.br/2026-nov-23/stf-amplia-imunidade-do-itbi-mas-questoes-relevantes-seguem-em-aberto/",
      "data": "2026-11-23T19:14:07+00:00"
-    }
-   ]
-  },
-  {
-   "id": "95197e7752",
-   "tipo": "noticia",
-   "titulo": "Crédito da CBS: quem paga a conta quando o fornecedor não paga?",
-   "resumo": "Estimativa anunciada pela Receita alivia o caixa na estreia da CBS, mas não diz quem suporta o inadimplemento do fornecedor.",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-23T16:32:45-03:00",
-   "atualizada": "2026-11-23T16:32:45-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2026/11/receita-federal-cbs.jpg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "Crédito da CBS: quem paga a conta quando o fornecedor não paga?",
-     "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/credito-da-cbs-quem-paga-a-conta-quando-o-fornecedor-nao-paga",
-     "data": "2026-11-23T16:32:45-03:00"
-    }
-   ]
-  },
-  {
-   "id": "3929b6ec96",
-   "tipo": "noticia",
-   "titulo": "Unidade da PGFN em Maceió (AL) tem atendimento presencial suspenso por causa de incêndio",
-   "resumo": "Ocorrência foi no domingo e área precisou ser isolada",
-   "editoria": "Normas e Fisco",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-23T15:53:00-03:00",
-   "atualizada": "2026-11-23T15:53:00-03:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Ministério da Fazenda",
-     "categoria": "oficial",
-     "titulo": "Unidade da PGFN em Maceió (AL) tem atendimento presencial suspenso por causa de incêndio",
-     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/unidade-da-pgfn-em-maceio-al-tem-atendimento-presencial-suspenso-por-causa-de-incendio",
-     "data": "2026-11-23T15:53:00-03:00"
-    }
-   ]
-  },
-  {
-   "id": "5c47b02269",
-   "tipo": "noticia",
-   "titulo": "Comissão aprova desconto no Imposto de Renda para doações a entidades de assistência social",
-   "resumo": "Proposta segue em análise na Câmara dos Deputados",
-   "editoria": "Legislativo",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-23T15:44:00-03:00",
-   "atualizada": "2026-11-23T15:44:00-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://www.camara.leg.br/midias/image/2026/11/img20251014114742718-768x473.jpg",
-    "fonte": "Agência Câmara"
-   },
-   "itens": [
-    {
-     "fonte": "Agência Câmara",
-     "categoria": "oficial",
-     "titulo": "Comissão aprova desconto no Imposto de Renda para doações a entidades de assistência social",
-     "url": "https://www.camara.leg.br/noticias/1321945-comissao-aprova-desconto-no-imposto-de-renda-para-doacoes-a-entidades-de-assistencia-social",
-     "data": "2026-11-23T15:44:00-03:00"
     }
    ]
   }
@@ -46880,6 +46991,36 @@
    ]
   },
   {
+   "id": "4f8ef7f1dc",
+   "tipo": "noticia",
+   "titulo": "Sancionada lei que amplia incentivo fiscal ao esporte - Assembleia Legislativa de Minas Gerais",
+   "resumo": "Oriunda do PL 780/19, aprovado pela Assembleia, nova norma triplica limite percentual da receita de ICMS em benefício de projetos esportivos no Estado.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "PL 780/2019"
+   ],
+   "chaves": [
+    "pl 780"
+   ],
+   "data": "2024-09-20T15:45:00-03:00",
+   "atualizada": "2024-09-20T15:45:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://mediaserver.almg.gov.br/acervo/220/778/1220778.jpg",
+    "fonte": "ALMG"
+   },
+   "itens": [
+    {
+     "fonte": "ALMG",
+     "categoria": "oficial",
+     "titulo": "Sancionada lei que amplia incentivo fiscal ao esporte - Assembleia Legislativa de Minas Gerais",
+     "url": "https://www.almg.gov.br/comunicacao/noticias/arquivos/Sancionada-lei-que-amplia-incentivo-fiscal-ao-esporte/",
+     "data": "2024-09-20T15:45:00-03:00"
+    }
+   ]
+  },
+  {
    "id": "dbe23c849c",
    "tipo": "noticia",
    "titulo": "Interrupção da prescrição por protesto extrajudicial no Direito Tributário",
@@ -47339,6 +47480,36 @@
      "titulo": "STF e tributação das reservas das seguradoras",
      "url": "https://conjur.com.br/2024-set-04/stf-e-tributacao-das-reservas-das-seguradoras/",
      "data": "2024-09-04T21:29:49+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e8bdb90d05",
+   "tipo": "noticia",
+   "titulo": "Deputados aprovam ampliação do incentivo fiscal ao esporte - Assembleia Legislativa de Minas Gerais",
+   "resumo": "PL 780/19 triplica limite percentual da receita de ICMS em benefício de projetos esportivos.",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [
+    "PL 780/2019"
+   ],
+   "chaves": [
+    "pl 780"
+   ],
+   "data": "2024-09-04T12:08:00-03:00",
+   "atualizada": "2024-09-04T12:08:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://mediaserver.almg.gov.br/acervo/176/662/2176662.jpg",
+    "fonte": "ALMG"
+   },
+   "itens": [
+    {
+     "fonte": "ALMG",
+     "categoria": "oficial",
+     "titulo": "Deputados aprovam ampliação do incentivo fiscal ao esporte - Assembleia Legislativa de Minas Gerais",
+     "url": "https://www.almg.gov.br/comunicacao/noticias/arquivos/Deputados-aprovam-ampliacao-do-incentivo-fiscal-ao-esporte/",
+     "data": "2024-09-04T12:08:00-03:00"
     }
    ]
   },
@@ -69137,6 +69308,31 @@
    }
   },
   {
+   "chave": "lc 123",
+   "rotulo": "LC 123/2006",
+   "pautas": [
+    "57f03a4052",
+    "f661626eda",
+    "8562befae2",
+    "b23506630d",
+    "d50e344942",
+    "0130ab87aa",
+    "aef959db4a",
+    "0448b5b4be",
+    "b1a1bdceda",
+    "86bdd86647",
+    "332308523b",
+    "d342d95cec",
+    "63566301bc",
+    "48b16fd099",
+    "07b163a9af",
+    "0cb3d414df",
+    "f2d3318109"
+   ],
+   "n_artigos": 4,
+   "ficha": {}
+  },
+  {
    "chave": "lei 11101",
    "rotulo": "Lei 11.101/2005",
    "pautas": [
@@ -69181,30 +69377,6 @@
     "accf12ac2b"
    ],
    "n_artigos": 3
-  },
-  {
-   "chave": "lc 123",
-   "rotulo": "LC 123/2006",
-   "pautas": [
-    "57f03a4052",
-    "f661626eda",
-    "8562befae2",
-    "b23506630d",
-    "d50e344942",
-    "0130ab87aa",
-    "aef959db4a",
-    "0448b5b4be",
-    "b1a1bdceda",
-    "86bdd86647",
-    "332308523b",
-    "d342d95cec",
-    "63566301bc",
-    "48b16fd099",
-    "07b163a9af",
-    "0cb3d414df"
-   ],
-   "n_artigos": 4,
-   "ficha": {}
   },
   {
    "chave": "plp 125",
@@ -72087,6 +72259,15 @@
    "n_artigos": 1
   },
   {
+   "chave": "pl 780",
+   "rotulo": "PL 780/2019",
+   "pautas": [
+    "e8bdb90d05",
+    "4f8ef7f1dc"
+   ],
+   "n_artigos": 0
+  },
+  {
    "chave": "lei 9393",
    "rotulo": "Lei 9.393/2096",
    "pautas": [
@@ -74708,6 +74889,7 @@
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
+    "f2d3318109",
     "0cb3d414df",
     "07b163a9af",
     "48b16fd099",
@@ -79762,6 +79944,22 @@
    "pautas": [
     "08f64e5280",
     "b016efdddf"
+   ]
+  },
+  "pl 780": {
+   "chave": "pl 780",
+   "rotulo": "PL 780/2019",
+   "sigla": "PL",
+   "tipo": "Projeto de Lei",
+   "nome": "Projeto de Lei nº 780/2019",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+780%2F2019",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "busca",
+   "pautas": [
+    "4f8ef7f1dc",
+    "e8bdb90d05"
    ]
   },
   "pl 2483": {
