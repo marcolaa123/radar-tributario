@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-22T23:25:24.091043+00:00",
+ "gerado_em": "2026-12-23T00:54:36.739962+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -297,6 +297,32 @@
      "titulo": "Perdão de dívidas do MEI pela PGFN será automático, sem solicitação e sem pagar qualquer taxa",
      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico-sem-solicitacao-e-sem-pagar-qualquer-taxa",
      "data": "2026-12-22T16:46:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "8fd990c7dd",
+   "tipo": "noticia",
+   "titulo": "Projeto amplia incentivos fiscais para pesquisa e inovação em empresas",
+   "resumo": "Texto está em análise na Câmara dos Deputados",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-22T16:10:00-03:00",
+   "atualizada": "2026-12-22T16:10:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://www.camara.leg.br/midias/image/2026/10/img20260224184029446-768x473.jpg",
+    "fonte": "Agência Câmara"
+   },
+   "itens": [
+    {
+     "fonte": "Agência Câmara",
+     "categoria": "oficial",
+     "titulo": "Projeto amplia incentivos fiscais para pesquisa e inovação em empresas",
+     "url": "https://www.camara.leg.br/noticias/1311412-projeto-amplia-incentivos-fiscais-para-pesquisa-e-inovacao-em-empresas",
+     "data": "2026-12-22T16:10:00-03:00"
     }
    ]
   },
@@ -76409,7 +76435,11 @@
     "e604f349f7",
     "ab3b83f699",
     "22fe070f0c"
-   ]
+   ],
+   "ia": {
+    "simples": "O Projeto de Lei Complementar (PLP) nº 16/2025 altera a Lei Complementar (LC) nº 87, de 13 de setembro de 1996, e a LC nº 214, de 16 de janeiro de 2025, para cumprimento do artigo 149-B e aplicação do princípio da neutralidade da Constituição Federal (CF). A proposta busca evitar a cobrança de tributo sobre tributo e a tributação em cascata durante o período de transição da reforma tributária. Na prática, a medida visa garantir a neutralidade fiscal, a clareza e a segurança jurídica.",
+    "discussao": "As notícias debatem a exclusão do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS) da base de cálculo do Imposto sobre Circulação de Mercadorias e Serviços (ICMS), do Imposto sobre Serviços (ISS) e do Imposto sobre Produtos Industrializados (IPI). Aborda-se a posição de Pernambuco pela inclusão dos novos tributos na base do ICMS, o risco de judicialização se o projeto não avançar e os impactos no setor de brinquedos com a Emenda Constitucional (EC) 132/23."
+   }
   },
   "tema 1412": {
    "chave": "tema 1412",
