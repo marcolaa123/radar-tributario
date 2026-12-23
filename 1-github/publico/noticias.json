@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-23T12:59:28.320055+00:00",
+ "gerado_em": "2026-12-23T14:02:51.998326+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,58 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "387291a9f7",
+   "tipo": "noticia",
+   "titulo": "Caminhos e descaminhos da reforma: quem paga a conta de tantas surpresas?",
+   "resumo": "Quem vai ressarcir os custos incorridos em preparar as empresas para desafios voltados à reforma tributária, em 1° de janeiro de 2027",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-23T12:00:00+00:00",
+   "atualizada": "2026-12-23T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://conjur.com.br/wp-content/uploads/2021/06/elidie-palma-bifano-tarja1.jpeg",
+    "fonte": "Conjur"
+   },
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Caminhos e descaminhos da reforma: quem paga a conta de tantas surpresas?",
+     "url": "https://conjur.com.br/2026-dez-23/caminhos-e-descaminhos-da-reforma-quem-paga-a-conta-de-tantas-surpresas/",
+     "data": "2026-12-23T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "53be85abbc",
+   "tipo": "noticia",
+   "titulo": "Distribuição de dividendos de ganhos de valor justo configura renda?",
+   "resumo": "Acórdão adotou posicionamento correto ao reconhecer que a distribuição de dividendos não implica realização da renda",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-23T12:00:00+00:00",
+   "atualizada": "2026-12-23T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://conjur.com.br/wp-content/uploads/2025/05/ALEXANDRE-EVARISTO-PINTO.png",
+    "fonte": "Conjur"
+   },
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Distribuição de dividendos de ganhos de valor justo configura renda?",
+     "url": "https://conjur.com.br/2026-dez-23/distribuicao-de-dividendos-de-ganhos-de-valor-justo-configura-renda/",
+     "data": "2026-12-23T12:00:00+00:00"
+    }
+   ]
+  },
   {
    "id": "b7838e5339",
    "tipo": "noticia",
@@ -40,6 +92,87 @@
      "data": "2026-12-23T10:18:57+00:00"
     }
    ]
+  },
+  {
+   "id": "01d0d90739",
+   "tipo": "noticia",
+   "titulo": "Manter PIS e Cofins em 2027 exigiria EC, avalia tributarista",
+   "resumo": "Eduardo Zangerolami alerta que acordo homologado por Toffoli pode abrir precedente para a suspensão de normas constitucionais e gerar contencioso bilionário.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-23T09:58:44-03:00",
+   "atualizada": "2026-12-23T09:58:44-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__12__SL__23__SL__cropped_iot12wsg.gqu.png._PROC_CP75CCH31622400.png?v=20261223102808",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Manter PIS e Cofins em 2027 exigiria EC, avalia tributarista",
+     "url": "https://www.migalhas.com.br/quentes/471148/manter-pis-e-cofins-em-2027-exigiria-ec-avalia-tributarista",
+     "data": "2026-12-23T09:58:44-03:00"
+    }
+   ]
+  },
+  {
+   "id": "7d9f29282e",
+   "tipo": "noticia",
+   "titulo": "STF julga decisão que negou adiamento da reforma tributária",
+   "resumo": "Ministros decidem se mantêm decisão de Dias Toffoli que negou pedidos de quatro entidades setoriais. Cronograma para 2027 fica mantido",
+   "editoria": "STF",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-17T08:10:15+00:00",
+   "atualizada": "2026-12-23T09:52:50-03:00",
+   "n_fontes": 4,
+   "imagem": {
+    "src": "https://conjur.com.br/wp-content/uploads/2025/08/mg_9368-scaled-1.jpg",
+    "fonte": "Conjur"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "O custo social do adiamento da reforma tributária",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/o-custo-social-do-adiamento-da-reforma-tributaria",
+     "data": "2026-12-17T08:10:15+00:00"
+    },
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "STF julga decisão que negou adiamento da reforma tributária",
+     "url": "https://conjur.com.br/2026-dez-17/embargado-ate-11h-stf-comeca-a-analisar-decisao-que-negou-adiamento-da-reforma-tributaria/",
+     "data": "2026-12-17T12:00:00+00:00"
+    },
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Reforma tributária: STF forma maioria para negar adiamento da aplicação da CBS e IBS",
+     "url": "https://www.jota.info/tributos/reforma-tributaria-stf-forma-maioria-para-negar-adiamento-da-aplicacao-da-cbs-e-ibs",
+     "data": "2026-12-17T23:48:41+00:00"
+    },
+    {
+     "fonte": "Prof. Gabriel Quintanilha",
+     "categoria": "video",
+     "titulo": "Adiamento da Reforma Tributária?",
+     "url": "https://www.youtube.com/watch?v=eFvkkcjVnmI",
+     "data": "2026-12-19T22:56:00+00:00"
+    },
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Adiamento da reforma tributária pode prejudicar empresas, diz advogado",
+     "url": "https://www.migalhas.com.br/quentes/471147/adiamento-da-reforma-tributaria-pode-prejudicar-empresas-diz-advogado",
+     "data": "2026-12-23T09:52:50-03:00"
+    }
+   ],
+   "resumo_ia": "O Supremo Tribunal Federal (STF) formou maioria para rejeitar o adiamento da reforma tributária pedido por entidades do setor produtivo. Com isso, na prática, as novas regras começarão a ser aplicadas sem prazo extra para adaptação. As fontes divergem sobre as datas, pois uma relata a manutenção do cronograma para 2027, enquanto outra afirma que o início ocorre em 1º de janeiro."
   },
   {
    "id": "1336f6d149",
@@ -1968,54 +2101,6 @@
      "data": "2026-12-20T01:14:17+00:00"
     }
    ]
-  },
-  {
-   "id": "7d9f29282e",
-   "tipo": "noticia",
-   "titulo": "STF julga decisão que negou adiamento da reforma tributária",
-   "resumo": "Ministros decidem se mantêm decisão de Dias Toffoli que negou pedidos de quatro entidades setoriais. Cronograma para 2027 fica mantido",
-   "editoria": "STF",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-17T08:10:15+00:00",
-   "atualizada": "2026-12-19T22:56:00+00:00",
-   "n_fontes": 3,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2025/08/mg_9368-scaled-1.jpg",
-    "fonte": "Conjur"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "analise",
-     "titulo": "O custo social do adiamento da reforma tributária",
-     "url": "https://www.jota.info/opiniao-e-analise/artigos/o-custo-social-do-adiamento-da-reforma-tributaria",
-     "data": "2026-12-17T08:10:15+00:00"
-    },
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "STF julga decisão que negou adiamento da reforma tributária",
-     "url": "https://conjur.com.br/2026-dez-17/embargado-ate-11h-stf-comeca-a-analisar-decisao-que-negou-adiamento-da-reforma-tributaria/",
-     "data": "2026-12-17T12:00:00+00:00"
-    },
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "Reforma tributária: STF forma maioria para negar adiamento da aplicação da CBS e IBS",
-     "url": "https://www.jota.info/tributos/reforma-tributaria-stf-forma-maioria-para-negar-adiamento-da-aplicacao-da-cbs-e-ibs",
-     "data": "2026-12-17T23:48:41+00:00"
-    },
-    {
-     "fonte": "Prof. Gabriel Quintanilha",
-     "categoria": "video",
-     "titulo": "Adiamento da Reforma Tributária?",
-     "url": "https://www.youtube.com/watch?v=eFvkkcjVnmI",
-     "data": "2026-12-19T22:56:00+00:00"
-    }
-   ],
-   "resumo_ia": "O Supremo Tribunal Federal (STF) formou maioria para rejeitar o adiamento da reforma tributária pedido por entidades do setor produtivo. Com isso, na prática, as novas regras começarão a ser aplicadas sem prazo extra para adaptação. As fontes divergem sobre as datas, pois uma relata a manutenção do cronograma para 2027, enquanto outra afirma que o início ocorre em 1º de janeiro."
   },
   {
    "id": "00fbc17d45",
@@ -15307,58 +15392,6 @@
     }
    ],
    "resumo_ia": "A reforma tributária do consumo introduziu o split payment, um mecanismo tecnológico de pagamento fracionado ou segregado que serve para combater a inadimplência e a sonegação fiscal. Na prática, esse novo modelo exige a integração entre os sistemas fiscais e de pagamento, o que poderá afetar a disponibilidade de recursos e o fluxo de caixa das empresas."
-  },
-  {
-   "id": "fdaf3bab03",
-   "tipo": "noticia",
-   "titulo": "Receita Federal comenta nesta terça-feira (24/11) a arrecadação do mês de outubro",
-   "resumo": "Coletiva sobre a arrecadação de setembro será realizada nesta terça-feira, às 11h, com transmissão ao vivo pelo YouTube.",
-   "editoria": "Normas e Fisco",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-23T13:42:40-03:00",
-   "atualizada": "2026-11-23T13:42:40-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-comenta-nesta-terca-feira-24-11-a-arrecadacao-do-mes-de-outubro/arrecadacao-padrao.jpeg/@@images/9bcb970b-fc16-4c15-bf38-6054974b7ff4.jpeg",
-    "fonte": "Receita Federal"
-   },
-   "itens": [
-    {
-     "fonte": "Receita Federal",
-     "categoria": "oficial",
-     "titulo": "Receita Federal comenta nesta terça-feira (24/11) a arrecadação do mês de outubro",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-comenta-nesta-terca-feira-24-11-a-arrecadacao-do-mes-de-outubro",
-     "data": "2026-11-23T13:42:40-03:00"
-    }
-   ]
-  },
-  {
-   "id": "6c644c9e90",
-   "tipo": "noticia",
-   "titulo": "Depois do PIS/Cofins: o futuro do contencioso da CBS no Carf e na Justiça",
-   "resumo": "O litígio do consumo não acaba de uma vez: muda de objeto, de lugar e de linguagem",
-   "editoria": "Contencioso administrativo",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-23T13:28:52-03:00",
-   "atualizada": "2026-11-23T13:28:52-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2026/11/pulso-da-reforma-carf.jpg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "Depois do PIS/Cofins: o futuro do contencioso da CBS no Carf e na Justiça",
-     "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/depois-do-pis-cofins-o-futuro-do-contencioso-da-cbs-no-carf-e-na-justica",
-     "data": "2026-11-23T13:28:52-03:00"
-    }
-   ]
   }
  ],
  "historico": [
@@ -76448,7 +76481,11 @@
     "8239552db9",
     "e705283496",
     "eab9786712"
-   ]
+   ],
+   "ia": {
+    "simples": "Conforme as notícias, a Lei nº 9.868/1999 positivou o mecanismo da modulação de efeitos, permitindo o afastamento da regra da nulidade da norma inconstitucional. Na prática, essa aplicação é concebida como um expediente excepcional, condicionado a quórum de votação e fundamentado em razões de segurança jurídica ou excepcional interesse social.",
+    "discussao": "Os textos debatem os critérios de aplicação da modulação de efeitos em matéria tributária perante o Supremo Tribunal Federal (STF), alertando que o excepcional interesse social não deve ser confundido com o ordinário interesse estatal. Discute-se também a necessidade de encontrar alternativas a esse instrumento diante do contencioso da reforma tributária e as preocupações com a segurança jurídica."
+   }
   },
   "tema 825": {
    "chave": "tema 825",
@@ -76490,7 +76527,11 @@
     "df23ca900a",
     "2ac35c97f8",
     "8bb5a6a876"
-   ]
+   ],
+   "ia": {
+    "simples": "A Lei nº 14.790/2023 regulamenta as apostas de quota fixa, como eventos esportivos e jogos on-line, nas quais o apostador conhece antecipadamente a taxa de retorno. Essa medida institui um regime jurídico próprio para a atividade no Brasil e atualiza a legislação aplicável a essa modalidade lotérica.",
+    "discussao": "Os textos debatem os limites do modelo fiscal do setor, o caráter arrecadatório das taxas e o limite de isenção aplicável. Também é discutida a alegação de municípios de que a lei seria inconstitucional por não exigir a regularização fiscal das operadoras, afetando princípios como a igualdade tributária e a moralidade."
+   }
   },
   "lei 10865": {
    "chave": "lei 10865",
