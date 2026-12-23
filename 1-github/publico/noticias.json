@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-23T14:02:51.998326+00:00",
+ "gerado_em": "2026-12-23T15:00:36.791027+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,32 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "95b58843de",
+   "tipo": "noticia",
+   "titulo": "O acordo da CBS evitou o caos, mas a insegurança jurídica tem dono: a União",
+   "resumo": "A homologação de Toffoli vale por decisão monocrática precária; só uma emenda constitucional dá segurança à transição",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-23T14:23:48+00:00",
+   "atualizada": "2026-12-23T14:23:48+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2026/08/pulso-reforma-thumb-d-150x150.png",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "O acordo da CBS evitou o caos, mas a insegurança jurídica tem dono: a União",
+     "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/o-acordo-da-cbs-evitou-o-caos-mas-a-inseguranca-juridica-tem-dono-a-uniao",
+     "data": "2026-12-23T14:23:48+00:00"
+    }
+   ]
+  },
   {
    "id": "387291a9f7",
    "tipo": "noticia",
@@ -64,6 +90,40 @@
      "titulo": "Distribuição de dividendos de ganhos de valor justo configura renda?",
      "url": "https://conjur.com.br/2026-dez-23/distribuicao-de-dividendos-de-ganhos-de-valor-justo-configura-renda/",
      "data": "2026-12-23T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5932a8f3da",
+   "tipo": "artigo",
+   "titulo": "Rateio do parágrafo único do art. 291 da CBS: legalidade e riscos",
+   "resumo": "O decreto 13.194/26 deu nova redação ao art. 291 do Regulamento da CBS (decreto 12.955/26), e a Resolução CGIBS nº 23/2026 replicou a regra, em termos idênticos, para o IBS. O dispositivo disciplina o momento e a medida da apropriação dos créditos de que tratam os arts. 288 a 290, isto é, os créditos do tomador de operações de crédito e de antecipação de recebíveis que esteja no regime regular. A controvérsia está no parágrafo único, que cria um mecanismo de rateio quando a soma dos créditos dos adquirentes excede o débito registrado pela instituição financeira.",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [
+    "Decreto 12.955/2026",
+    "Decreto 13.194/2026",
+    "Resolução CGIBS 23/2026"
+   ],
+   "chaves": [
+    "decreto 12955",
+    "decreto 13194",
+    "resolução cgibs 23"
+   ],
+   "data": "2026-12-23T11:15:20-03:00",
+   "atualizada": "2026-12-23T11:15:20-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC469956AT1AP11.jpg?v=20261223111334",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Rateio do parágrafo único do art. 291 da CBS: legalidade e riscos",
+     "url": "https://www.migalhas.com.br/depeso/469956/rateio-do-paragrafo-unico-do-art-291-da-cbs-legalidade-e-riscos",
+     "data": "2026-12-23T11:15:20-03:00"
     }
    ]
   },
@@ -15332,66 +15392,6 @@
      "data": "2026-11-23T15:44:00-03:00"
     }
    ]
-  },
-  {
-   "id": "a498510b6c",
-   "tipo": "noticia",
-   "titulo": "Nova obra reúne estudos sobre tributação e desenvolvimento sustentável",
-   "resumo": "Promovida pelo Instituto Global ESG e pela AGU, coletânea reúne 51 autores em debates sobre reforma tributária, justiça fiscal e governança sustentável.",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-23T14:41:00-03:00",
-   "atualizada": "2026-11-23T14:41:00-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__11__SL__23__SL__cropped_0urjhb1v.pj3.jpg._PROC_CP75CCH31622400.jpg?v=20261123144634",
-    "fonte": "Migalhas"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas",
-     "categoria": "imprensa",
-     "titulo": "Nova obra reúne estudos sobre tributação e desenvolvimento sustentável",
-     "url": "https://www.migalhas.com.br/quentes/469055/nova-obra-reune-estudos-sobre-tributacao-e-desenvolvimento-sustentavel",
-     "data": "2026-11-23T14:41:00-03:00"
-    }
-   ]
-  },
-  {
-   "id": "9af3dfb5b3",
-   "tipo": "artigo",
-   "titulo": "Split payment e os impactos da reforma tributária no fluxo de caixa das empresas",
-   "resumo": "Novo modelo exigirá integração entre sistemas fiscais e de pagamento e poderá afetar a disponibilidade de recursos das empresas",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-23T01:59:41-03:00",
-   "atualizada": "2026-11-23T14:20:08-03:00",
-   "n_fontes": 2,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2026/11/2147919192.jpg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "analise",
-     "titulo": "Split payment e os impactos da reforma tributária no fluxo de caixa das empresas",
-     "url": "https://www.jota.info/opiniao-e-analise/artigos/split-payment-e-os-impactos-da-reforma-tributaria-no-fluxo-de-caixa-das-empresas",
-     "data": "2026-11-23T01:59:41-03:00"
-    },
-    {
-     "fonte": "Migalhas de Peso",
-     "categoria": "analise",
-     "titulo": "O split payment e os impactos no fluxo de caixa dos empreendedores",
-     "url": "https://www.migalhas.com.br/depeso/468993/o-split-payment-e-os-impactos-no-fluxo-de-caixa-dos-empreendedores",
-     "data": "2026-11-23T14:20:08-03:00"
-    }
-   ],
-   "resumo_ia": "A reforma tributária do consumo introduziu o split payment, um mecanismo tecnológico de pagamento fracionado ou segregado que serve para combater a inadimplência e a sonegação fiscal. Na prática, esse novo modelo exige a integração entre os sistemas fiscais e de pagamento, o que poderá afetar a disponibilidade de recursos e o fluxo de caixa das empresas."
   }
  ],
  "historico": [
@@ -69441,6 +69441,25 @@
    }
   },
   {
+   "chave": "decreto 12955",
+   "rotulo": "Decreto 12.955/2026",
+   "pautas": [
+    "d11fc34503",
+    "f73de18837",
+    "87f5347e69",
+    "fb6b00fb90",
+    "d15b207e10",
+    "3901cc717a",
+    "bb2fddd064",
+    "0d96b30b4e",
+    "a7c07709f0",
+    "3e4c0cfc33",
+    "5932a8f3da"
+   ],
+   "n_artigos": 0,
+   "ficha": {}
+  },
+  {
    "chave": "tema 1113",
    "rotulo": "Tema 1.113",
    "pautas": [
@@ -69626,24 +69645,6 @@
     "o_que_e": "A medida afeta a definição de cobrança tributária ao debater se o Imposto sobre Serviços (ISS) deve fazer parte do cálculo do Programa de Integração Social (PIS) e da Contribuição para o Financiamento da Seguridade Social (Cofins). Na prática, a retirada desse imposto municipal reduz a base de cobrança das contribuições federais e pode garantir a recuperação tributária de valores pagos pelas empresas.",
     "discussao": "O Supremo Tribunal Federal (STF) analisa se o tributo municipal pode compor a base das contribuições federais, em debate que envolve os contribuintes e a Fazenda Nacional. A controvérsia inclui também a modulação dos efeitos para"
    }
-  },
-  {
-   "chave": "decreto 12955",
-   "rotulo": "Decreto 12.955/2026",
-   "pautas": [
-    "d11fc34503",
-    "f73de18837",
-    "87f5347e69",
-    "fb6b00fb90",
-    "d15b207e10",
-    "3901cc717a",
-    "bb2fddd064",
-    "0d96b30b4e",
-    "a7c07709f0",
-    "3e4c0cfc33"
-   ],
-   "n_artigos": 0,
-   "ficha": {}
   },
   {
    "chave": "re 574706",
@@ -71347,6 +71348,16 @@
    }
   },
   {
+   "chave": "decreto 13194",
+   "rotulo": "Decreto 13.194/2026",
+   "pautas": [
+    "a7c07709f0",
+    "308f30c2cd",
+    "5932a8f3da"
+   ],
+   "n_artigos": 0
+  },
+  {
    "chave": "decreto 11322",
    "rotulo": "Decreto 11.322/2022",
    "pautas": [
@@ -72612,15 +72623,6 @@
    "pautas": [
     "332308523b",
     "40f7de3cf8"
-   ],
-   "n_artigos": 0
-  },
-  {
-   "chave": "decreto 13194",
-   "rotulo": "Decreto 13.194/2026",
-   "pautas": [
-    "a7c07709f0",
-    "308f30c2cd"
    ],
    "n_artigos": 0
   },
@@ -75084,6 +75086,35 @@
     "discussao": "Os textos tratam da decisão do Superior Tribunal de Justiça (STJ) de permitir a cobrança antes da norma com base na Lei Kandir e do entendimento do Supremo Tribunal Federal (STF) sobre a anterioridade nonagesimal. Discute-se também a necessidade de os estados e o Distrito Federal editarem leis locais após a promulgação da lei complementar para validar a exigência."
    }
   },
+  "decreto 12955": {
+   "chave": "decreto 12955",
+   "rotulo": "Decreto 12.955/2026",
+   "sigla": "Decreto",
+   "tipo": "Decreto",
+   "nome": "Decreto nº 12.955/2026",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "5932a8f3da",
+    "3e4c0cfc33",
+    "a7c07709f0",
+    "0d96b30b4e",
+    "bb2fddd064",
+    "3901cc717a",
+    "d15b207e10",
+    "fb6b00fb90",
+    "87f5347e69",
+    "f73de18837",
+    "d11fc34503"
+   ],
+   "ia": {
+    "simples": "As notícias informam que o Decreto nº 12.955/2026 funciona como o regulamento da Contribuição sobre Bens e Serviços (CBS). Na prática, a norma estabelece a estrutura operacional do tributo, disciplinando o pagamento fracionado (split payment), o valor de mercado entre partes relacionadas e regras específicas para setores como imóveis e combustíveis.",
+    "discussao": "Os artigos analisam os impactos da norma na arrematação judicial de imóveis, no tratamento tributário de perdas técnicas e na não inclusão da CBS e do Imposto sobre Bens e Serviços (IBS) na base de outros impostos no lucro presumido. Além disso, debatem-se a operacionalização da cessão de recebíveis e os critérios para aplicação do valor de mercado nas operações imobiliárias."
+   }
+  },
   "lei 7713": {
    "chave": "lei 7713",
    "rotulo": "Lei 7.713/1988",
@@ -75111,34 +75142,6 @@
    "ia": {
     "simples": "Segundo as notícias, a Lei nº 7.713/1988 prevê a isenção do Imposto de Renda (IR) sobre os proventos de aposentadoria para portadores de moléstia profissional e doenças graves. Na prática, a medida busca preservar a renda de pessoas na inatividade para que possam suportar os custos do próprio adoecimento.",
     "discussao": "As notícias debatem a interpretação restritiva da Fazenda Nacional de condicionar a isenção por moléstia profissional à aposentadoria por invalidez, exigência afastada pelo Tribunal Regional Federal da 1ª Região (TRF-1). Também são discutidos o enquadramento de diagnósticos como Alzheimer e cegueira monocular, além da reanálise no contencioso tributário de decisões já firmadas na esfera trabalhista."
-   }
-  },
-  "decreto 12955": {
-   "chave": "decreto 12955",
-   "rotulo": "Decreto 12.955/2026",
-   "sigla": "Decreto",
-   "tipo": "Decreto",
-   "nome": "Decreto nº 12.955/2026",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "3e4c0cfc33",
-    "a7c07709f0",
-    "0d96b30b4e",
-    "bb2fddd064",
-    "3901cc717a",
-    "d15b207e10",
-    "fb6b00fb90",
-    "87f5347e69",
-    "f73de18837",
-    "d11fc34503"
-   ],
-   "ia": {
-    "simples": "As notícias informam que o Decreto nº 12.955/2026 funciona como o regulamento da Contribuição sobre Bens e Serviços (CBS). Na prática, a norma estabelece a estrutura operacional do tributo, disciplinando o pagamento fracionado (split payment), o valor de mercado entre partes relacionadas e regras específicas para setores como imóveis e combustíveis.",
-    "discussao": "Os artigos analisam os impactos da norma na arrematação judicial de imóveis, no tratamento tributário de perdas técnicas e na não inclusão da CBS e do Imposto sobre Bens e Serviços (IBS) na base de outros impostos no lucro presumido. Além disso, debatem-se a operacionalização da cessão de recebíveis e os critérios para aplicação do valor de mercado nas operações imobiliárias."
    }
   },
   "tema 118": {
@@ -77173,6 +77176,23 @@
     "1fd1f50cf1"
    ]
   },
+  "decreto 13194": {
+   "chave": "decreto 13194",
+   "rotulo": "Decreto 13.194/2026",
+   "sigla": "Decreto",
+   "tipo": "Decreto",
+   "nome": "Decreto nº 13.194/2026",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "5932a8f3da",
+    "308f30c2cd",
+    "a7c07709f0"
+   ]
+  },
   "mp 1399": {
    "chave": "mp 1399",
    "rotulo": "MP 1.399/2026",
@@ -78187,22 +78207,6 @@
    "pautas": [
     "481a646aed",
     "aa4506a44c"
-   ]
-  },
-  "decreto 13194": {
-   "chave": "decreto 13194",
-   "rotulo": "Decreto 13.194/2026",
-   "sigla": "Decreto",
-   "tipo": "Decreto",
-   "nome": "Decreto nº 13.194/2026",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "308f30c2cd",
-    "a7c07709f0"
    ]
   },
   "pl 2338": {
@@ -80430,6 +80434,21 @@
    "pautas": [
     "ed0e09bf33",
     "63e38eeaea"
+   ]
+  },
+  "resolução cgibs 23": {
+   "chave": "resolução cgibs 23",
+   "rotulo": "Resolução CGIBS 23/2026",
+   "sigla": "Resolução CGIBS",
+   "tipo": "Resolução do Comitê Gestor do IBS",
+   "nome": "Resolução do Comitê Gestor do IBS nº 23/2026",
+   "data": "",
+   "ementa": "",
+   "link": null,
+   "fonte_link": "",
+   "tipo_link": "",
+   "pautas": [
+    "5932a8f3da"
    ]
   },
   "adi 8071": {
