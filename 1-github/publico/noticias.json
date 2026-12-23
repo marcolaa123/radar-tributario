@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-23T20:55:07.065151+00:00",
+ "gerado_em": "2026-12-23T22:56:30.694350+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,116 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "77bf44fc8f",
+   "tipo": "noticia",
+   "titulo": "Com pedido de destaque, Dino interrompe julgamento sobre adiamento da reforma",
+   "resumo": "Ministro apontou insegurança jurídica e questionou ausência do Congresso na celebração do acordo homologado por Toffoli",
+   "editoria": "STF",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-21T17:38:45+00:00",
+   "atualizada": "2026-12-23T21:40:07+00:00",
+   "n_fontes": 3,
+   "imagem": {
+    "src": "https://conjur.com.br/wp-content/uploads/2026/09/55504523943_9f9402002c_o-scaled.jpg",
+    "fonte": "Conjur"
+   },
+   "itens": [
+    {
+     "fonte": "Flávia Holanda Gaeta",
+     "categoria": "video",
+     "titulo": "REFOA ADIADA",
+     "url": "https://www.youtube.com/shorts/s2bC4gMEx2E",
+     "data": "2026-12-21T17:38:45+00:00"
+    },
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Com pedido de destaque, Dino interrompe julgamento sobre adiamento da reforma",
+     "url": "https://conjur.com.br/2026-dez-22/dino-pede-destaque-e-interrompe-julgamento-sobre-adiamento-da-reforma-tributaria/",
+     "data": "2026-12-22T12:00:00+00:00"
+    },
+    {
+     "fonte": "Flávia Holanda Gaeta",
+     "categoria": "video",
+     "titulo": "DINO INTERROMPE O JULGAMENTO: reforma adiada?",
+     "url": "https://www.youtube.com/shorts/LcNyFLI_q4I",
+     "data": "2026-12-22T21:13:23+00:00"
+    },
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Reforma tributária: as razões de Flávio Dino para interromper o referendo do acordo de adiamento",
+     "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/reforma-tributaria-as-razoes-de-flavio-dino-para-interromper-o-referendo-do-acordo-de-adiamento",
+     "data": "2026-12-22T21:39:54+00:00"
+    },
+    {
+     "fonte": "Flávia Holanda Gaeta",
+     "categoria": "video",
+     "titulo": "REFORMA ADIADA E OS PRAZOS ATÉ 31/12?",
+     "url": "https://www.youtube.com/shorts/isgE0RmNe0c",
+     "data": "2026-12-23T21:40:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4e0a0e3fde",
+   "tipo": "artigo",
+   "titulo": "Diálogos da reforma tributária: mais prazo, mais pontas soltas",
+   "resumo": "Adiamento da reforma tributária do consumo acrescentou novas dúvidas a uma lista que já era longa",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-23T21:39:00+00:00",
+   "atualizada": "2026-12-23T21:39:00+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2025/11/16906-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Diálogos da reforma tributária: mais prazo, mais pontas soltas",
+     "url": "https://www.jota.info/opiniao-e-analise/colunas/coluna-da-abdf/dialogos-da-reforma-tributaria-mais-prazo-mais-pontas-soltas",
+     "data": "2026-12-23T21:39:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "75e5869372",
+   "tipo": "video",
+   "titulo": "MEI: PERDÃO TRIBUTÁRIO 01/01/2027",
+   "resumo": "🚨PERDÃO DO MEI: AS DÚVIDAS QUE NÃO COUBERAM NO VÍDEO. DAS DE OUTUBRO, NOVEMBRO E DEZEMBRO DE 2026 Não são perdoados, pague essas parcelas. O perdão alcança só o que venceu até 13/10/2026. UMA GUIA ATRASADA EM 2027 DERRUBA O PERDÃO? A Portaria exige em dia as 6 contribuições de janeiro a junho de 2027 e não prevê tolerância. Descumprida a condição, o perdão é cancelado. ONDE CONFIRO A BAIXA? A baixa é feita de ofício pela Receita e pela PGFN. A extinção vale desde 1º/1/2027, mesmo que o sistema demore a mostrar. Acompanhe no Portal de Serviços da Receita [SIMEI] e no Regularize.",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-22T21:15:11+00:00",
+   "atualizada": "2026-12-23T21:36:08+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Flávia Holanda Gaeta",
+     "categoria": "video",
+     "titulo": "MEI: PERDÃO TRIBUTÁRIO 01/01/2027",
+     "url": "https://www.youtube.com/shorts/7xuQgtOPizc",
+     "data": "2026-12-22T21:15:11+00:00"
+    },
+    {
+     "fonte": "Flávia Holanda Gaeta",
+     "categoria": "video",
+     "titulo": "DÚVIDAS PERDÃO DO MEI",
+     "url": "https://www.youtube.com/shorts/fXsSeSMLTI0",
+     "data": "2026-12-23T21:36:08+00:00"
+    }
+   ]
+  },
   {
    "id": "0bbe164cfa",
    "tipo": "video",
@@ -35,6 +145,29 @@
      "titulo": "Acertos 2026 - Bárbara Mengardo relembra a cobertura do JOTA PRO Tributos sobre a reforma tributária",
      "url": "https://www.youtube.com/shorts/SLJnEvrwbAY",
      "data": "2026-12-23T20:01:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "13c0034929",
+   "tipo": "noticia",
+   "titulo": "Futuro ministro Luiz Carlos Trabuco anuncia nomes para a equipe do Ministério da Fazenda em 2027",
+   "resumo": "Composição reúne novos secretários para áreas estratégicas e mantém nomes da atual estrutura, incluindo titulares da Receita Federal e da Procuradoria-Geral da Fazenda Nacional",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-23T17:56:00-03:00",
+   "atualizada": "2026-12-23T17:56:00-03:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Futuro ministro Luiz Carlos Trabuco anuncia nomes para a equipe do Ministério da Fazenda em 2027",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/futuro-ministro-luiz-carlos-trabuco-anuncia-nomes-para-a-equipe-do-ministerio-da-fazenda-em-2027",
+     "data": "2026-12-23T17:56:00-03:00"
     }
    ]
   },
@@ -417,18 +550,18 @@
   {
    "id": "7d9f29282e",
    "tipo": "noticia",
-   "titulo": "STF julga decisão que negou adiamento da reforma tributária",
-   "resumo": "Ministros decidem se mantêm decisão de Dias Toffoli que negou pedidos de quatro entidades setoriais. Cronograma para 2027 fica mantido",
+   "titulo": "Reforma tributária: STF forma maioria para negar adiamento da aplicação da CBS e IBS",
+   "resumo": "Ministros validaram a liminar do ministro Dias Toffoli; com o resultado, CBS começa a valer em 1º de janeiro",
    "editoria": "STF",
    "reforma": true,
    "citacoes": [],
    "chaves": [],
    "data": "2026-12-17T08:10:15+00:00",
    "atualizada": "2026-12-23T09:52:50-03:00",
-   "n_fontes": 4,
+   "n_fontes": 3,
    "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2025/08/mg_9368-scaled-1.jpg",
-    "fonte": "Conjur"
+    "src": "https://images.jota.info/wp-content/uploads/2026/10/55536642029-e7f4188953-o-150x150.jpg",
+    "fonte": "JOTA"
    },
    "itens": [
     {
@@ -437,13 +570,6 @@
      "titulo": "O custo social do adiamento da reforma tributária",
      "url": "https://www.jota.info/opiniao-e-analise/artigos/o-custo-social-do-adiamento-da-reforma-tributaria",
      "data": "2026-12-17T08:10:15+00:00"
-    },
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "STF julga decisão que negou adiamento da reforma tributária",
-     "url": "https://conjur.com.br/2026-dez-17/embargado-ate-11h-stf-comeca-a-analisar-decisao-que-negou-adiamento-da-reforma-tributaria/",
-     "data": "2026-12-17T12:00:00+00:00"
     },
     {
      "fonte": "JOTA",
@@ -601,70 +727,6 @@
      "titulo": "Minuto Migalhas: Amigo da onça no STF e reforma tributária no forno",
      "url": "https://www.migalhas.com.br/quentes/471125/minuto-migalhas-amigo-da-onca-no-stf-e-reforma-tributaria-no-forno",
      "data": "2026-12-23T07:07:07-03:00"
-    }
-   ]
-  },
-  {
-   "id": "0b5517cc78",
-   "tipo": "noticia",
-   "titulo": "Com pedido de destaque, Dino interrompe julgamento sobre adiamento da reforma",
-   "resumo": "Ministro apontou insegurança jurídica e questionou ausência do Congresso na celebração do acordo homologado por Toffoli",
-   "editoria": "STF",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-22T12:00:00+00:00",
-   "atualizada": "2026-12-22T21:39:54+00:00",
-   "n_fontes": 3,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2026/09/55504523943_9f9402002c_o-scaled.jpg",
-    "fonte": "Conjur"
-   },
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Com pedido de destaque, Dino interrompe julgamento sobre adiamento da reforma",
-     "url": "https://conjur.com.br/2026-dez-22/dino-pede-destaque-e-interrompe-julgamento-sobre-adiamento-da-reforma-tributaria/",
-     "data": "2026-12-22T12:00:00+00:00"
-    },
-    {
-     "fonte": "Flávia Holanda Gaeta",
-     "categoria": "video",
-     "titulo": "DINO INTERROMPE O JULGAMENTO: reforma adiada?",
-     "url": "https://www.youtube.com/shorts/LcNyFLI_q4I",
-     "data": "2026-12-22T21:13:23+00:00"
-    },
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "Reforma tributária: as razões de Flávio Dino para interromper o referendo do acordo de adiamento",
-     "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/reforma-tributaria-as-razoes-de-flavio-dino-para-interromper-o-referendo-do-acordo-de-adiamento",
-     "data": "2026-12-22T21:39:54+00:00"
-    }
-   ],
-   "resumo_ia": "O ministro Flávio Dino interrompeu o julgamento no Supremo Tribunal Federal (STF) sobre o acordo de adiamento da reforma tributária. Ele apontou insegurança jurídica, questionou a ausência do Congresso e lembrou que a corte rejeitou adiar o início três dias antes. Na prática, a definição sobre adiar ou manter o prazo das novas regras fica temporariamente paralisada."
-  },
-  {
-   "id": "75e5869372",
-   "tipo": "video",
-   "titulo": "MEI: PERDÃO TRIBUTÁRIO 01/01/2027",
-   "resumo": "",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-22T21:15:11+00:00",
-   "atualizada": "2026-12-22T21:15:11+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Flávia Holanda Gaeta",
-     "categoria": "video",
-     "titulo": "MEI: PERDÃO TRIBUTÁRIO 01/01/2027",
-     "url": "https://www.youtube.com/shorts/7xuQgtOPizc",
-     "data": "2026-12-22T21:15:11+00:00"
     }
    ]
   },
@@ -1637,29 +1699,6 @@
     }
    ],
    "resumo_ia": "O ministro Dias Toffoli homologou um acordo que adia a implementação da reforma tributária para março de 2027. Na prática, o regime atual de tributação continua valendo até fevereiro, o que atrasa as mudanças antes da decisão final do plenário. Há divergência entre as fontes, pois duas citam a reforma de forma geral, enquanto outra especifica a cobrança da Contribuição sobre Bens e Serviços (CBS)."
-  },
-  {
-   "id": "77bf44fc8f",
-   "tipo": "video",
-   "titulo": "REFOA ADIADA",
-   "resumo": "",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-21T17:38:45+00:00",
-   "atualizada": "2026-12-21T17:38:45+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Flávia Holanda Gaeta",
-     "categoria": "video",
-     "titulo": "REFOA ADIADA",
-     "url": "https://www.youtube.com/shorts/s2bC4gMEx2E",
-     "data": "2026-12-21T17:38:45+00:00"
-    }
-   ]
   },
   {
    "id": "76aa10a3a2",
@@ -4104,6 +4143,32 @@
      "categoria": "oficial",
      "titulo": "Projeto permite que produtor rural adie IBS e CBS na venda de produtos in natura",
      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/projeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura",
+     "data": "2026-12-17T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "78d1b7bb0b",
+   "tipo": "noticia",
+   "titulo": "STF julga decisão que negou adiamento da reforma tributária",
+   "resumo": "Ministros decidem se mantêm decisão de Dias Toffoli que negou pedidos de quatro entidades setoriais. Cronograma para 2027 fica mantido",
+   "editoria": "STF",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-17T12:00:00+00:00",
+   "atualizada": "2026-12-17T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://conjur.com.br/wp-content/uploads/2025/08/mg_9368-scaled-1.jpg",
+    "fonte": "Conjur"
+   },
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "STF julga decisão que negou adiamento da reforma tributária",
+     "url": "https://conjur.com.br/2026-dez-17/embargado-ate-11h-stf-comeca-a-analisar-decisao-que-negou-adiamento-da-reforma-tributaria/",
      "data": "2026-12-17T12:00:00+00:00"
     }
    ]
@@ -15407,7 +15472,9 @@
      "data": "2026-11-23T23:18:28+00:00"
     }
    ]
-  },
+  }
+ ],
+ "historico": [
   {
    "id": "d896ae5ce5",
    "tipo": "noticia",
@@ -15438,34 +15505,6 @@
     }
    ]
   },
-  {
-   "id": "72598898d1",
-   "tipo": "noticia",
-   "titulo": "Eduardo Diamantino participa de simpósio tributário da Sociedade Rural Brasileira",
-   "resumo": "Eduardo Diamantino participa de simpósio tributário da Sociedade Rural Brasileira",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-23T21:00:39+00:00",
-   "atualizada": "2026-11-23T21:00:39+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2026/08/diamantino.com_.br-equipe-eduardo-diamantino-1-scaled-e1786715301638.jpg",
-    "fonte": "Conjur"
-   },
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Eduardo Diamantino participa de simpósio tributário da Sociedade Rural Brasileira",
-     "url": "https://conjur.com.br/2026-nov-23/eduardo-diamantino-participa-de-simposio-tributario-da-sociedade-rural-brasileira/",
-     "data": "2026-11-23T21:00:39+00:00"
-    }
-   ]
-  }
- ],
- "historico": [
   {
    "id": "916ee3c248",
    "tipo": "noticia",
@@ -79748,7 +79787,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PLP+267%2F2023",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "0c2d362b77",
     "10f67be925"
