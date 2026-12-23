@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-23T06:04:46.339617+00:00",
+ "gerado_em": "2026-12-23T06:53:39.615533+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15440,58 +15440,6 @@
      "titulo": "Consensualidade e transação tributária",
      "url": "https://www.migalhas.com.br/depeso/468971/consensualidade-e-transacao-tributaria",
      "data": "2026-11-23T07:40:38-03:00"
-    }
-   ]
-  },
-  {
-   "id": "24c1a77b5a",
-   "tipo": "noticia",
-   "titulo": "MG pede modulação de tese que manteve créditos de ICMS sobre combustíveis no STF",
-   "resumo": "Ainda não há data marcada para a análise do recurso",
-   "editoria": "STF",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-23T06:45:41-03:00",
-   "atualizada": "2026-11-23T06:45:41-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2025/10/adobe-express-file-14-scaled.jpg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "MG pede modulação de tese que manteve créditos de ICMS sobre combustíveis no STF",
-     "url": "https://www.jota.info/tributos/mg-pede-modulacao-de-tese-que-manteve-creditos-de-icms-sobre-combustiveis-no-stf",
-     "data": "2026-11-23T06:45:41-03:00"
-    }
-   ]
-  },
-  {
-   "id": "9dda420c27",
-   "tipo": "noticia",
-   "titulo": "OAB/SP lança simulador gratuito para calcular imposto da reforma",
-   "resumo": "Ferramenta da Comissão de Direito Tributário compara quatro regimes, calcula créditos de IBS e CBS e projeta a transição até 2033, sem enviar dados a terceiros.",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-23T06:31:00-03:00",
-   "atualizada": "2026-11-23T06:31:00-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__11__SL__18__SL__cropped_v1vnkgzu.0um.png._PROC_CP75CCH31622400.png?v=20261118135922",
-    "fonte": "Migalhas"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas",
-     "categoria": "imprensa",
-     "titulo": "OAB/SP lança simulador gratuito para calcular imposto da reforma",
-     "url": "https://www.migalhas.com.br/quentes/468875/oab-sp-lanca-simulador-gratuito-para-calcular-imposto-da-reforma",
-     "data": "2026-11-23T06:31:00-03:00"
     }
    ]
   }
