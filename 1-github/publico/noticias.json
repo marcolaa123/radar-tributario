@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-23T06:53:39.615533+00:00",
+ "gerado_em": "2026-12-23T08:57:05.944108+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,62 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "8c11fa5c00",
+   "tipo": "artigo",
+   "titulo": "Lucro presumido, crédito de CBS na transição tributária e a omissão da LC 214/25",
+   "resumo": "Regra de transição da CBS nega crédito de depreciação ao lucro presumido e repete distorção julgada pelo STF",
+   "editoria": "STF",
+   "reforma": true,
+   "citacoes": [
+    "LC 214/2025"
+   ],
+   "chaves": [
+    "lc 214"
+   ],
+   "data": "2026-12-23T08:40:24+00:00",
+   "atualizada": "2026-12-23T08:40:24+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2025/11/daniel-dan-zbmuzk8ijai-unsplash-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Lucro presumido, crédito de CBS na transição tributária e a omissão da LC 214/25",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/lucro-presumido-credito-de-cbs-na-transicao-tributaria-e-a-omissao-da-lc-214-25",
+     "data": "2026-12-23T08:40:24+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0ac48a1873",
+   "tipo": "artigo",
+   "titulo": "Quanto vale um crédito tributário?",
+   "resumo": "Securitização da dívida ativa e a dimensão jurídica da precificação dos créditos públicos",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-23T08:05:26+00:00",
+   "atualizada": "2026-12-23T08:05:26+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2025/07/tributario-pejotizaccca7acc83o-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Quanto vale um crédito tributário?",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/quanto-vale-um-credito-tributario",
+     "data": "2026-12-23T08:05:26+00:00"
+    }
+   ]
+  },
   {
    "id": "0b5517cc78",
    "tipo": "noticia",
@@ -15414,32 +15470,6 @@
      "titulo": "Cuidados nos contratos com clientes para a cobrança do IBS e da CBS",
      "url": "https://www.migalhas.com.br/depeso/468352/cuidados-nos-contratos-com-clientes-para-a-cobranca-do-ibs-e-da-cbs",
      "data": "2026-11-23T10:20:00-03:00"
-    }
-   ]
-  },
-  {
-   "id": "576bb666ae",
-   "tipo": "artigo",
-   "titulo": "Consensualidade e transação tributária",
-   "resumo": "Por João Bosco Won Held Gonçalves de Freitas Filho. A negociação de débitos fiscais aproxima Fazenda e contribuinte, reduz conflitos judiciais e favorece a recuperação de créditos públicos.",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-23T07:40:38-03:00",
-   "atualizada": "2026-11-23T07:40:38-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC468971AT1AP11.jpg?v=20261119153630",
-    "fonte": "Migalhas de Peso"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas de Peso",
-     "categoria": "analise",
-     "titulo": "Consensualidade e transação tributária",
-     "url": "https://www.migalhas.com.br/depeso/468971/consensualidade-e-transacao-tributaria",
-     "data": "2026-11-23T07:40:38-03:00"
     }
    ]
   }
@@ -73144,6 +73174,7 @@
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
+    "8c11fa5c00",
     "a6a9282aa3",
     "0cb3d414df",
     "6fd8c0d6a5",
