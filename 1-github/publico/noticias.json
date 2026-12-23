@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-23T19:00:48.387332+00:00",
+ "gerado_em": "2026-12-23T20:14:04.493217+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,29 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "0bbe164cfa",
+   "tipo": "video",
+   "titulo": "Acertos 2026 - Bárbara Mengardo relembra a cobertura do JOTA PRO Tributos sobre a reforma tributária",
+   "resumo": "Acertos 2026 🎯 Quatro meses antes da solução oficial do governo para o Imposto Seletivo, o JOTA PRO já mostrava que não haveria atalho fora do Congresso e apontava a medida provisória como o caminho mais provável. A editora Bárbara Mengardo relembra a cobertura do JOTA PRO Tributos sobre a reforma tributária ao longo do ano. Veja a retrospectiva completa dos Acertos 2026 no link na bio 🔗",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-23T20:01:21+00:00",
+   "atualizada": "2026-12-23T20:01:21+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "JOTA (vídeos)",
+     "categoria": "video",
+     "titulo": "Acertos 2026 - Bárbara Mengardo relembra a cobertura do JOTA PRO Tributos sobre a reforma tributária",
+     "url": "https://www.youtube.com/shorts/SLJnEvrwbAY",
+     "data": "2026-12-23T20:01:21+00:00"
+    }
+   ]
+  },
   {
    "id": "c9b07ce347",
    "tipo": "noticia",
@@ -15503,32 +15526,6 @@
     }
    ],
    "resumo_ia": "O Senado Federal aprovou o projeto de lei complementar do pacote de ajuste fiscal do governo, que estabelece restrições ao uso de créditos tributários e eleva custos para as empresas. Na prática, a medida dificulta que os contribuintes utilizem valores que têm a receber do governo para abater impostos, o que pode aumentar os gastos financeiros das companhias. As fontes divergem sobre a data exata da aprovação do texto-base, mencionando os dias 12 e 18 de novembro."
-  },
-  {
-   "id": "be77143059",
-   "tipo": "noticia",
-   "titulo": "STF amplia imunidade do ITBI, mas questões relevantes seguem em aberto",
-   "resumo": "Decisão amplia o alcance da imunidade do ITBI e confere maior segurança aos planejamentos, mas questões relevantes seguem em aberto",
-   "editoria": "STF",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-23T19:14:07+00:00",
-   "atualizada": "2026-11-23T19:14:07+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2026/07/business-man-show-money-bank-note-make-financial-plan-invite-people-sell-buy-house-car-monetary-properties-loan-credit-insurance-concept-scaled.jpg",
-    "fonte": "Conjur"
-   },
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "STF amplia imunidade do ITBI, mas questões relevantes seguem em aberto",
-     "url": "https://conjur.com.br/2026-nov-23/stf-amplia-imunidade-do-itbi-mas-questoes-relevantes-seguem-em-aberto/",
-     "data": "2026-11-23T19:14:07+00:00"
-    }
-   ]
   }
  ],
  "historico": [
@@ -79808,7 +79805,7 @@
    "nome": "Decreto nº 12.340",
    "data": "",
    "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12340.htm",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/d12340.htm",
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
@@ -79854,8 +79851,8 @@
    "sigla": "Lei",
    "tipo": "Lei",
    "nome": "Lei nº 12.428",
-   "data": "",
-   "ementa": "",
+   "data": "17 de junho de 2011",
+   "ementa": "Confere ao Município de Holambra, no Estado de São Paulo, o título de Capital Nacional das Flores.",
    "link": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12428.htm",
    "fonte_link": "Planalto",
    "tipo_link": "direto",
