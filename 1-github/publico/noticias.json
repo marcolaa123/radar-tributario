@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-23T08:57:05.944108+00:00",
+ "gerado_em": "2026-12-23T10:52:51.004649+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,59 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "b7838e5339",
+   "tipo": "noticia",
+   "titulo": "Juiz mantém IBS e CBS na base de cálculo do ICMS em Goiás",
+   "resumo": "Decisão liminar nega pedido da Acieg para excluir novos tributos da base do ICMS durante transição",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-23T10:18:57+00:00",
+   "atualizada": "2026-12-23T10:18:57+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://portal.jota.info/wp-content/uploads/2026/12/tjgo-reforma-tributaria-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Juiz mantém IBS e CBS na base de cálculo do ICMS em Goiás",
+     "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/juiz-mantem-ibs-e-cbs-na-base-de-calculo-do-icms-em-goias",
+     "data": "2026-12-23T10:18:57+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1336f6d149",
+   "tipo": "video",
+   "titulo": "Incorporadora no RET precisa pedir habilitação de novo para a CBS em 2027?",
+   "resumo": "Não precisa. O Ato Declaratório Interpretativo RFB nº 9/2026, publicado no DOU de 18/12/2026, diz que os atos de habilitação já expedidos continuam eficazes a partir de 1º/01/2027 e que a troca de PIS e Cofins pela CBS não exige novo requerimento, desde que a habilitação siga válida e os requisitos sejam cumpridos. O art. 2º cita expressamente o regime das incorporações imobiliárias da Lei 10.931/2004, e os efeitos valem pelo prazo remanescente e até o término do empreendimento. O ato não concede benefício novo (art. 9º) e a Receita segue podendo conferir os requisitos.",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [
+    "Lei 10.931/2004"
+   ],
+   "chaves": [
+    "lei 10931"
+   ],
+   "data": "2026-12-23T09:00:13+00:00",
+   "atualizada": "2026-12-23T09:00:13+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Auditor Jefferson Valentin",
+     "categoria": "video",
+     "titulo": "Incorporadora no RET precisa pedir habilitação de novo para a CBS em 2027?",
+     "url": "https://www.youtube.com/shorts/DeprF_BNXJI",
+     "data": "2026-12-23T09:00:13+00:00"
+    }
+   ]
+  },
   {
    "id": "8c11fa5c00",
    "tipo": "artigo",
@@ -68,6 +121,32 @@
      "titulo": "Quanto vale um crédito tributário?",
      "url": "https://www.jota.info/opiniao-e-analise/artigos/quanto-vale-um-credito-tributario",
      "data": "2026-12-23T08:05:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "599f398d12",
+   "tipo": "noticia",
+   "titulo": "Minuto Migalhas: Amigo da onça no STF e reforma tributária no forno",
+   "resumo": "Em clima de Natal, Juliana Prado apresenta um resumo dos destaques do mundo jurídico nos últimos dias.",
+   "editoria": "STF",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-23T07:07:07-03:00",
+   "atualizada": "2026-12-23T07:07:07-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__12__SL__22__SL__cropped_nlko5moa.vq3.png._PROC_CP75CCH31622400.png?v=20261223072310",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Minuto Migalhas: Amigo da onça no STF e reforma tributária no forno",
+     "url": "https://www.migalhas.com.br/quentes/471125/minuto-migalhas-amigo-da-onca-no-stf-e-reforma-tributaria-no-forno",
+     "data": "2026-12-23T07:07:07-03:00"
     }
    ]
   },
@@ -15410,66 +15489,6 @@
      "titulo": "Qual o problema de um ajuste fiscal pelo lado da receita?",
      "url": "https://conjur.com.br/2026-nov-23/qual-o-problema-de-um-ajuste-fiscal-pelo-lado-da-receita/",
      "data": "2026-11-23T11:00:38+00:00"
-    }
-   ]
-  },
-  {
-   "id": "d224800051",
-   "tipo": "noticia",
-   "titulo": "Receita Federal abre consulta ao lote residual de restituição do IRPF 2026 nesta segunda-feira (23)",
-   "resumo": "Lote é composto por 223.793 restituições, destinadas a contribuintes prioritários e não prioritários, com valor total de R$ 666.285.077,46. Crédito bancário será realizado ao longo do dia 30 de novembro.",
-   "editoria": "Normas e Fisco",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-23T07:22:08-03:00",
-   "atualizada": "2026-11-23T10:24:23-03:00",
-   "n_fontes": 2,
-   "imagem": {
-    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-irpf-2026-nesta-segunda-feira-23/restituicao-lote.jpeg/@@images/f4637ad0-14ab-48fc-b213-a6b807aa9be3.jpeg",
-    "fonte": "Receita Federal"
-   },
-   "itens": [
-    {
-     "fonte": "Receita Federal",
-     "categoria": "oficial",
-     "titulo": "Receita Federal abre consulta ao lote residual de restituição do IRPF 2026 nesta segunda-feira (23)",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-irpf-2026-nesta-segunda-feira-23",
-     "data": "2026-11-23T07:22:08-03:00"
-    },
-    {
-     "fonte": "Ministério da Fazenda",
-     "categoria": "oficial",
-     "titulo": "Receita Federal abriu consulta ao lote residual de restituição do Imposto de Renda 2026 nesta segunda-feira (23/11)",
-     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-abriu-consulta-ao-lote-residual-de-restituicao-do-imposto-de-renda-2026-nesta-segunda-feira-23-11",
-     "data": "2026-11-23T10:24:23-03:00"
-    }
-   ],
-   "resumo_ia": "A Receita Federal abriu a consulta ao lote residual de restituição do Imposto de Renda da Pessoa Física (IRPF) 2026 nesta segunda-feira (23). Na prática, 223.793 contribuintes prioritários e não prioritários já podem verificar se vão receber o pagamento, que totaliza R$ 666.285.077,46. O crédito bancário será realizado diretamente na conta dos beneficiários ao longo do dia 30 de novembro."
-  },
-  {
-   "id": "5e4dbf0e51",
-   "tipo": "artigo",
-   "titulo": "Cuidados nos contratos com clientes para a cobrança do IBS e da CBS",
-   "resumo": "Por Aurélio Longo Guerzoni. Cuidados nos contratos com clientes para preservar os preços líquidos de IBS e CBS, definir responsabilidades tributárias e limitar os riscos do fornecedor.",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-23T10:20:00-03:00",
-   "atualizada": "2026-11-23T10:20:00-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC468352AT1AP11.jpg?v=20261117141055",
-    "fonte": "Migalhas de Peso"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas de Peso",
-     "categoria": "analise",
-     "titulo": "Cuidados nos contratos com clientes para a cobrança do IBS e da CBS",
-     "url": "https://www.migalhas.com.br/depeso/468352/cuidados-nos-contratos-com-clientes-para-a-cobranca-do-ibs-e-da-cbs",
-     "data": "2026-11-23T10:20:00-03:00"
     }
    ]
   }
@@ -48884,6 +48903,33 @@
    ]
   },
   {
+   "id": "52b7a63cf3",
+   "tipo": "noticia",
+   "titulo": "Regime especial tributário para condomínio de lotes",
+   "resumo": "Implementado pela Lei nº 10.931/2004, o regime especial de tributação é um regime opcional para incorporadoras imobiliárias que permite às empresas pagarem um percentual fixo de 4% sobre as receitas mensais recebidas, que corresponde ao pagamento unificado do IRPJ, CSLL, PIS e Cofins.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "Lei 10.931/2004"
+   ],
+   "chaves": [
+    "lei 10931"
+   ],
+   "data": "2024-07-25T23:40:15+00:00",
+   "atualizada": "2024-07-25T23:40:15+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Regime especial tributário para condomínio de lotes",
+     "url": "https://conjur.com.br/2024-jul-25/regime-especial-tributario-para-condominio-de-lotes/",
+     "data": "2024-07-25T23:40:15+00:00"
+    }
+   ]
+  },
+  {
    "id": "473655f5e5",
    "tipo": "noticia",
    "titulo": "Lei libera uso do Cadastro Ambiental Rural para apurar área tributável",
@@ -72102,6 +72148,15 @@
    "n_artigos": 0
   },
   {
+   "chave": "lei 10931",
+   "rotulo": "Lei 10.931/2004",
+   "pautas": [
+    "52b7a63cf3",
+    "1336f6d149"
+   ],
+   "n_artigos": 1
+  },
+  {
    "chave": "solução de consulta 220",
    "rotulo": "Solução de Consulta 220/2025",
    "pautas": [
@@ -75816,7 +75871,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+2488%2F2022",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "b67922d1f4",
     "f79927c6ae",
@@ -78159,6 +78214,22 @@
     "344c0b2a91",
     "747071449e",
     "ac85561e25"
+   ]
+  },
+  "lei 10931": {
+   "chave": "lei 10931",
+   "rotulo": "Lei 10.931/2004",
+   "sigla": "Lei",
+   "tipo": "Lei",
+   "nome": "Lei nº 10.931/2004",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10931.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "1336f6d149",
+    "52b7a63cf3"
    ]
   },
   "lei 14597": {
@@ -85427,21 +85498,6 @@
    "tipo_link": "busca",
    "pautas": [
     "ca51c033e1"
-   ]
-  },
-  "lei 10931": {
-   "chave": "lei 10931",
-   "rotulo": "Lei 10.931/2004",
-   "sigla": "Lei",
-   "tipo": "Lei",
-   "nome": "Lei nº 10.931/2004",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10931.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "52b7a63cf3"
    ]
   },
   "in 1585": {
