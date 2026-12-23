@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-23T16:53:43.509267+00:00",
+ "gerado_em": "2026-12-23T19:00:48.387332+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,32 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "c9b07ce347",
+   "tipo": "noticia",
+   "titulo": "Comissão aprova projeto que estende benefício tributário de áreas de livre comércio a todos os estados do Norte",
+   "resumo": "Proposta segue em análise na Câmara",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-23T15:31:00-03:00",
+   "atualizada": "2026-12-23T15:31:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://www.camara.leg.br/midias/image/2026/12/img20261208153531060-768x473.jpg",
+    "fonte": "Agência Câmara"
+   },
+   "itens": [
+    {
+     "fonte": "Agência Câmara",
+     "categoria": "oficial",
+     "titulo": "Comissão aprova projeto que estende benefício tributário de áreas de livre comércio a todos os estados do Norte",
+     "url": "https://www.camara.leg.br/noticias/1332441-comissao-aprova-projeto-que-estende-beneficio-tributario-de-areas-de-livre-comercio-a-todos-os-estados-do-norte",
+     "data": "2026-12-23T15:31:00-03:00"
+    }
+   ]
+  },
   {
    "id": "1904eb1082",
    "tipo": "noticia",
@@ -392,7 +418,7 @@
      "data": "2026-12-23T09:52:50-03:00"
     }
    ],
-   "resumo_ia": "O Supremo Tribunal Federal (STF) formou maioria para rejeitar o adiamento da reforma tributária pedido por entidades do setor produtivo. Com isso, na prática, as novas regras começarão a ser aplicadas sem prazo extra para adaptação. As fontes divergem sobre as datas, pois uma relata a manutenção do cronograma para 2027, enquanto outra afirma que o início ocorre em 1º de janeiro."
+   "resumo_ia": "O Supremo Tribunal Federal (STF) formou maioria para negar o adiamento da reforma tributária, validando decisão do ministro Dias Toffoli. Na prática, a aplicação das novas regras não foi suspensa. Contudo, as matérias divergem sobre os prazos: uma afirma que a Contribuição sobre Bens e Serviços (CBS) começa em 1º de janeiro, enquanto outra diz que o cronograma para 2027 fica mantido."
   },
   {
    "id": "e15f9ddfad",
@@ -71527,7 +71553,11 @@
     "308f30c2cd",
     "5932a8f3da"
    ],
-   "n_artigos": 0
+   "n_artigos": 0,
+   "ficha": {
+    "nome": "(2 to 6 words)",
+    "o_que_e": "(2 to"
+   }
   },
   {
    "chave": "decreto 11322",
@@ -76735,7 +76765,11 @@
     "c5aa68dcdb",
     "5a7501dddb",
     "81cc760504"
-   ]
+   ],
+   "ia": {
+    "simples": "Sem ementa oficial disponível, as notícias mostram que a norma trata do Programa de Integração Social e Programa de Formação do Patrimônio do Servidor Público incidentes na importação (PIS/Pasep-Importação) e da Contribuição para o Financiamento da Seguridade Social incidente na importação (Cofins-Importação). Na prática, a lei instituiu alíquota zero para a venda de livros, permitiu a fixação de alíquotas sobre receita financeira por decreto e previu a incidência de um adicional de 1% sobre a Cofins-Importação.",
+    "discussao": "As notícias debatem a validação do adicional de 1% da Cofins-Importação sobre medicamentos pelo Superior Tribunal de Justiça (STJ) e a alegação de ofensa ao princípio da noventena por Medida Pro"
+   }
   },
   "lc 87": {
    "chave": "lc 87",
@@ -76754,7 +76788,11 @@
     "1835bcad28",
     "db3c658039",
     "36f7f0ad49"
-   ]
+   ],
+   "ia": {
+    "simples": "As notícias informam que a Lei Complementar (LC) nº 87/1996, conhecida como Lei Kandir, ampliou a não cumulatividade do imposto estadual e modificou o cenário normativo do creditamento na aquisição de produtos intermediários. A norma também trata da incidência do tributo na transferência de mercadorias entre estabelecimentos do mesmo contribuinte e das regras de compensação de créditos.",
+    "discussao": "Os textos discutem o entendimento do Superior Tribunal de Justiça (STJ) sobre a ausência de autorização expressa na lei para compensar créditos próprios com valores devidos por ICMS Substituição Tributária (ICMS-ST) e o direito ao crédito em produtos intermediários. Além disso, abordam a decisão do Supremo Tribunal Federal (STF) a respeito da inconstitucionalidade e da modulação de efeitos dos dispositivos da lei que previam fato gerador na transferência interestadual de mercadorias entre estabelecimentos do mesmo titular."
+   }
   },
   "lei 14112": {
    "chave": "lei 14112",
@@ -76773,7 +76811,11 @@
     "cc0cedb43f",
     "bd90a75661",
     "a64399ac12"
-   ]
+   ],
+   "ia": {
+    "simples": "A norma altera a Lei nº 11.101/2005 ao trazer ferramentas para a regularização tributária de empresas em crise e prever o cômputo de prazos do processo falimentar em dias corridos. Na prática, a inclusão do parágrafo 7º-B ao artigo 6º da Lei de Falências e Recuperação Judicial busca viabilizar a exigência de regularidade fiscal das empresas devedoras para a concessão da recuperação judicial.",
+    "discussao": "Os textos abordam a tensão entre o regime fiscal e a insolvência empresarial, destacando divergências quanto à suspensão de execuções fiscais e atos de constrição patrimonial em empresas em recuperação. Também é debatida a conjuntura necessária para a exigência de regularidade fiscal e a decisão do Superior Tribunal de Justiça (STJ) sobre a prescrição de créditos tributários ocorrida antes da nova lei."
+   }
   },
   "resp 1517492": {
    "chave": "resp 1517492",
@@ -76792,7 +76834,11 @@
     "4e0a385395",
     "2f31b246ea",
     "708402f451"
-   ]
+   ],
+   "ia": {
+    "simples": "Diante da ausência de ementa oficial, as notícias informam que o Superior Tribunal de Justiça (STJ) afastou a incidência do Imposto sobre a Renda das Pessoas Jurídicas (IRPJ) e da Contribuição Social sobre o Lucro Líquido (CSLL) sobre os incentivos fiscais estaduais de crédito presumido do Imposto sobre Circulação de Mercadorias e Serviços (ICMS). O efeito prático foi impedir a cobrança desses impostos federais sobre os incentivos concedidos pelos estados.",
+    "discussao": "Os textos debatem a possibilidade de extensão dessa não incidência de IRPJ e CSLL para outros tipos de incentivos fiscais além do crédito presumido. Também são discutidos a dedutibilidade do estorno de créditos de ICMS e o impacto das alterações legislativas relativas às subvenções de ICMS."
+   }
   },
   "plp 128": {
    "chave": "plp 128",
@@ -76811,7 +76857,11 @@
     "1d86de92b5",
     "159bb69bfc",
     "4f778a7280"
-   ]
+   ],
+   "ia": {
+    "simples": "O Projeto de Lei Complementar (PLP) nº 128/2025 altera a Lei Complementar (LC) nº 200, de 30 de agosto de 2023. A proposta estabelece a redução dos benefícios federais de natureza tributária, financeira e creditícia em, no mínimo, 10% (dez por cento). Seu efeito prático é a diminuição desses incentivos concedidos pela União.",
+    "discussao": "As notícias tratam da incerteza de tributaristas sobre quais benefícios serão reduzidos, da dúvida sobre a classificação do lucro presumido como benefício fiscal e do alerta para o aumento da carga tributária a partir de 2026. Também é debatida a mudança que sinaliza o fim da renúncia fiscal permanente, além da abrangência da regulamentação para diferentes setores."
+   }
   },
   "tema 1293": {
    "chave": "tema 1293",
@@ -76830,7 +76880,11 @@
     "66bff7e49b",
     "c326004c02",
     "a148195413"
-   ]
+   ],
+   "ia": {
+    "simples": "Como não há ementa oficial disponível, as notícias informam que o Tema 1.293 dos Recursos Repetitivos do Superior Tribunal de Justiça (STJ) reconheceu a aplicação da prescrição intercorrente de três anos em processos com multas aduaneiras. Na prática, a decisão faz com que processos parados por esse período percam a validade, levando o Conselho Administrativo de Recursos Fiscais (Carf) a priorizar julgamentos para evitar a prescrição.",
+    "discussao": "Os textos abordam desdobramentos da tese no Carf, como a definição de que o recurso voluntário interrompe o prazo prescricional e as medidas para zerar o estoque de processos em risco. Além disso, debate-se a delimitação dessa jurisprudência, com a decisão de que a regra não abrange a multa de perdimento por interposição com alcance penal."
+   }
   },
   "lei 9779": {
    "chave": "lei 9779",
@@ -76887,7 +76941,11 @@
     "099bc6d6ab",
     "35c9d3a057",
     "96a3510957"
-   ]
+   ],
+   "ia": {
+    "simples": "Segundo as notícias, a Lei nº 9.873/1999 trata do prazo para o exercício da ação punitiva pela administração pública federal. Na prática, a norma sujeita os procedimentos paralisados por mais de três anos à prescrição intercorrente, aplicando-se inclusive às multas por infração aduaneira no processo administrativo fiscal (PAF).",
+    "discussao": "As notícias discutem a aplicação da prescrição intercorrente sobre as multas aduaneiras, destacando o entendimento da Segunda Turma do Superior Tribunal de Justiça (STJ) de que tais processos não possuem natureza tributária. Além disso, abordam a controvérsia sobre o afastamento dessa regra em julgamentos administrativos e o reconhecimento da prescrição em processos estagnados."
+   }
   },
   "pl 4173": {
    "chave": "pl 4173",
@@ -76906,7 +76964,11 @@
     "e1387c5535",
     "fb00beac39",
     "466205e314"
-   ]
+   ],
+   "ia": {
+    "simples": "O Projeto de Lei (PL) nº 4.173/2023 dispõe sobre a tributação de fundos de investimento no País e da renda auferida por pessoas físicas residentes no Brasil em aplicações financeiras, entidades controladas e trusts no exterior. Na prática, a norma altera o Código Civil e revoga diversos dispositivos legais para modificar a cobrança de tributos sobre esses recursos.",
+    "discussao": "As notícias debatem o impacto da proposta sobre a tributação de fundos exclusivos, empresas offshores e capitais de contribuintes mais abastados no exterior, prevendo pagamentos anuais de impostos. Além disso, abordam a tramitação e aprovação da matéria pelo Congresso Nacional, culminando na publicação da Lei nº 14.754/2023."
+   }
   },
   "tema 1391": {
    "chave": "tema 1391",
@@ -79956,7 +80018,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+780%2F2019",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "4f8ef7f1dc",
     "e8bdb90d05"
