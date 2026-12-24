@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T02:57:26.809228+00:00",
+ "gerado_em": "2026-12-24T04:56:32.919265+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -77331,7 +77331,11 @@
     "a2e1012a6d",
     "80102ea40f",
     "c55d4087d1"
-   ]
+   ],
+   "ia": {
+    "simples": "A Lei nº 15.265, de 21 de novembro de 2025, instituiu o Regime Especial de Atualização e Regularização Patrimonial (Rearp). A medida abrange a atualização de bens móveis e imóveis, bem como a regularização de bens ou direitos. O objetivo informado é corrigir a histórica defasagem entre o valor fiscal e o valor econômico desses ativos.",
+    "discussao": "As notícias tratam do dilema estratégico entre atualizar os valores de imediato ou tributar posteriormente na gestão corporativa, abordando a antecipação fiscal e seus limites legais. Também é discutida a regulamentação dos artigos da lei por meio de instruções normativas editadas pela Receita Federal do Brasil (RFB)."
+   }
   },
   "lei 12846": {
    "chave": "lei 12846",
@@ -80225,7 +80229,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PEC+132%2F2023",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "f1fc3c115c",
     "4f81ff6c91"
