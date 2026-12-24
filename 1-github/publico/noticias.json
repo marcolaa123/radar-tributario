@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T09:12:37.936689+00:00",
+ "gerado_em": "2026-12-24T10:54:33.188883+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,32 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "e826b94a37",
+   "tipo": "noticia",
+   "titulo": "Carf aplica lei editada neste ano e reduz multa da Starbucks de 150% para 100%",
+   "resumo": "Conselho diminuiu o percentual da multa qualificada de ofício por falta de pagamento de PIS e Cofins",
+   "editoria": "Contencioso administrativo",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-24T09:46:42+00:00",
+   "atualizada": "2026-12-24T09:46:42+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2021/11/tr-jy4t6sy9ax0-unsplash-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Carf aplica lei editada neste ano e reduz multa da Starbucks de 150% para 100%",
+     "url": "https://www.jota.info/tributos/carf-aplica-lei-editada-neste-ano-e-reduz-multa-da-starbucks-de-150-para-100",
+     "data": "2026-12-24T09:46:42+00:00"
+    }
+   ]
+  },
   {
    "id": "d4ad7bf1c8",
    "tipo": "video",
@@ -35,6 +61,58 @@
      "titulo": "Preço líquido manda na conta: Simples, regime regular ou pessoa física?",
      "url": "https://www.youtube.com/shorts/1PrHoU_o8zs",
      "data": "2026-12-24T09:00:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3fc48d3479",
+   "tipo": "noticia",
+   "titulo": "COMUNICADO Conjunto Receita Federal do Brasil – RFB e Comitê Gestor do IBS – CGIBS",
+   "resumo": "",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-24T07:30:20-03:00",
+   "atualizada": "2026-12-24T07:30:20-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs/rtv-banner-site.png/@@images/a438de8b-8b8d-430c-86ca-6c83f9ac437d.png",
+    "fonte": "Receita Federal"
+   },
+   "itens": [
+    {
+     "fonte": "Receita Federal",
+     "categoria": "oficial",
+     "titulo": "COMUNICADO Conjunto Receita Federal do Brasil – RFB e Comitê Gestor do IBS – CGIBS",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs",
+     "data": "2026-12-24T07:30:20-03:00"
+    }
+   ]
+  },
+  {
+   "id": "aef658598e",
+   "tipo": "noticia",
+   "titulo": "Toffoli aplica rito abreviado em ADIn sobre serviços de estética",
+   "resumo": "CNPB questionou ausência de esteticistas, acupunturistas e massoterapeutas entre beneficiados com desconto de 60% nos tributos.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-24T07:04:29-03:00",
+   "atualizada": "2026-12-24T07:04:29-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__12__SL__14__SL__cropped_g4mugi21.thp.jpg._PROC_CP75CCH31622400.jpg?v=20261216175725",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Toffoli aplica rito abreviado em ADIn sobre serviços de estética",
+     "url": "https://www.migalhas.com.br/quentes/470442/toffoli-aplica-rito-abreviado-em-adin-sobre-servicos-de-estetica",
+     "data": "2026-12-24T07:04:29-03:00"
     }
    ]
   },
@@ -15351,63 +15429,6 @@
      "titulo": "Uma mercadoria, duas nomenclaturas: estabilidade ou insegurança?",
      "url": "https://conjur.com.br/2026-nov-24/uma-mercadoria-duas-nomenclaturas-estabilidade-ou-inseguranca/",
      "data": "2026-11-24T11:00:02+00:00"
-    }
-   ]
-  },
-  {
-   "id": "a012a1c1f3",
-   "tipo": "noticia",
-   "titulo": "Comitê Gestor do Simples Nacional publica novas regras para o Simples Nacional e para a transição da Reforma Tributária",
-   "resumo": "As mudanças envolvem procedimentos de declaração, apuração de receitas, repartição dos tributos e adaptações necessárias para a transição ao novo modelo tributário.",
-   "editoria": "Normas e Fisco",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-24T08:36:00-03:00",
-   "atualizada": "2026-11-24T10:45:00-03:00",
-   "n_fontes": 2,
-   "imagem": {
-    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria/simples-site.png/@@images/734fdb69-8910-4652-af90-c7ccfbb7ba79.png",
-    "fonte": "Receita Federal"
-   },
-   "itens": [
-    {
-     "fonte": "Receita Federal",
-     "categoria": "oficial",
-     "titulo": "Comitê Gestor do Simples Nacional publica novas regras para o Simples Nacional e para a transição da Reforma Tributária",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria",
-     "data": "2026-11-24T08:36:00-03:00"
-    },
-    {
-     "fonte": "Ministério da Fazenda",
-     "categoria": "oficial",
-     "titulo": "Comitê Gestor do Simples Nacional publica novas regras para o Simples Nacional e para a transição da Reforma Tributária",
-     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria",
-     "data": "2026-11-24T10:45:00-03:00"
-    }
-   ],
-   "resumo_ia": "O Comitê Gestor do Simples Nacional (CGSN) publicou novas regras que envolvem procedimentos de declaração, apuração de receitas, repartição de tributos e adaptações para a transição ao novo modelo tributário. Na prática, essas mudanças servem para organizar e atualizar a forma como pequenas empresas calculam e informam seus impostos durante a mudança para o novo sistema de tributação. As fontes consultadas não apresentam divergências entre si."
-  },
-  {
-   "id": "37f4d3f7f5",
-   "tipo": "noticia",
-   "titulo": "Mensagens atingidas por falha em Caixa Postal da Receita Federal serão reenviadas",
-   "resumo": "Problema foi identificado entre 9 e 11 de novembro; demais comunicações não foram afetadas",
-   "editoria": "Normas e Fisco",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-24T10:29:43-03:00",
-   "atualizada": "2026-11-24T10:29:43-03:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Ministério da Fazenda",
-     "categoria": "oficial",
-     "titulo": "Mensagens atingidas por falha em Caixa Postal da Receita Federal serão reenviadas",
-     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/mensagens-atingidas-por-falha-em-caixa-postal-da-receita-federal-serao-reenviadas",
-     "data": "2026-11-24T10:29:43-03:00"
     }
    ]
   }
