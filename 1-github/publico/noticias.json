@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T08:56:22.620748+00:00",
+ "gerado_em": "2026-12-24T09:12:37.936689+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,29 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "d4ad7bf1c8",
+   "tipo": "video",
+   "titulo": "Preço líquido manda na conta: Simples, regime regular ou pessoa física?",
+   "resumo": "Preço líquido manda na conta: por que comparar fornecedores pelo preço sem imposto, e não pelo regime do fornecedor (Simples Nacional, regime regular ou pessoa física). Exemplo didático sobre IBS e CBS. #shorts #reformatributaria #ibs #cbs #simplesnacional",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-24T09:00:12+00:00",
+   "atualizada": "2026-12-24T09:00:12+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Auditor Jefferson Valentin",
+     "categoria": "video",
+     "titulo": "Preço líquido manda na conta: Simples, regime regular ou pessoa física?",
+     "url": "https://www.youtube.com/shorts/1PrHoU_o8zs",
+     "data": "2026-12-24T09:00:12+00:00"
+    }
+   ]
+  },
   {
    "id": "19c871d58a",
    "tipo": "video",
