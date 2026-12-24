@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T04:56:32.919265+00:00",
+ "gerado_em": "2026-12-24T06:54:57.097570+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15411,32 +15411,6 @@
      "titulo": "Comissão debate alíquota-base da Contribuição sobre Bens e Serviços",
      "url": "https://www.camara.leg.br/noticias/1320994-comissao-debate-aliquota-base-da-contribuicao-sobre-bens-e-servicos",
      "data": "2026-11-24T08:45:00-03:00"
-    }
-   ]
-  },
-  {
-   "id": "955fe19b32",
-   "tipo": "noticia",
-   "titulo": "Receitas com ativos garantidores integram base do PIS/Cofins, decide Carf",
-   "resumo": "Carf mantém na base do PIS e da Cofins as receitas com ativos garantidores.",
-   "editoria": "Contencioso administrativo",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-24T06:28:46-03:00",
-   "atualizada": "2026-11-24T06:28:46-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2021/01/money-2387280-1920.jpg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "Receitas com ativos garantidores integram base do PIS/Cofins, decide Carf",
-     "url": "https://www.jota.info/tributos/receitas-com-ativos-garantidores-integram-base-do-pis-cofins-decide-carf",
-     "data": "2026-11-24T06:28:46-03:00"
     }
    ]
   }
@@ -36276,6 +36250,33 @@
      "titulo": "Comissão aprova MP 1303, que muda tributação de investimentos",
      "url": "https://www.jota.info/tributos/comissao-aprova-mp-1303-que-muda-tributacao-de-investimentos",
      "data": "2025-10-07T20:44:41-03:00"
+    }
+   ]
+  },
+  {
+   "id": "01be81d6b4",
+   "tipo": "noticia",
+   "titulo": "Deixar de votar MP do IOF é perder R$ 35 bilhões na arrecadação do governo, diz líder do PT",
+   "resumo": "O líder do PT, deputado Lindbergh Farias (RJ), afirmou que ainda não foi fechado acordo para aprovar a Medida Provisória 1303/25, que trata de novas regras de tributação de investimentos.",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [
+    "MP 1.303/2025"
+   ],
+   "chaves": [
+    "mp 1303"
+   ],
+   "data": "2025-10-07T16:12:00-03:00",
+   "atualizada": "2025-10-07T16:12:00-03:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Agência Câmara",
+     "categoria": "oficial",
+     "titulo": "Deixar de votar MP do IOF é perder R$ 35 bilhões na arrecadação do governo, diz líder do PT",
+     "url": "https://www.camara.leg.br/noticias/1208691-deixar-de-votar-mp-do-iof-e-perder-r-35-bilhoes-na-arrecadacao-do-governo-diz-lider-do-pt",
+     "data": "2025-10-07T16:12:00-03:00"
     }
    ]
   },
@@ -69533,6 +69534,28 @@
    "n_artigos": 7
   },
   {
+   "chave": "mp 1303",
+   "rotulo": "MP 1.303/2025",
+   "pautas": [
+    "231c241237",
+    "da8b8e56a5",
+    "56f3a5aa22",
+    "52aafab338",
+    "f9085ea1aa",
+    "0d261a10fa",
+    "2ed3dc351e",
+    "9634e2e360",
+    "22cda3ad8a",
+    "f743f581fb",
+    "b073b713a8",
+    "7af542958b",
+    "01be81d6b4",
+    "d1f8140ae1",
+    "2e1242fc00"
+   ],
+   "n_artigos": 0
+  },
+  {
    "chave": "tema 796",
    "rotulo": "Tema 796",
    "pautas": [
@@ -69605,27 +69628,6 @@
     "discussao": "O Supremo Tribunal Federal (STF) avalia se essa proteção contra a cobrança municipal se aplica mesmo a empresas que têm como atividade preponderante a compra, venda ou locação imobiliária.",
     "recente": "O Plenário do STF concluiu o julgamento do recurso e decidiu que não incide o tributo na transferência de imóveis para integralizar capital social, mesmo quando a empresa tem atividade imobiliária preponderante."
    }
-  },
-  {
-   "chave": "mp 1303",
-   "rotulo": "MP 1.303/2025",
-   "pautas": [
-    "231c241237",
-    "da8b8e56a5",
-    "56f3a5aa22",
-    "52aafab338",
-    "f9085ea1aa",
-    "0d261a10fa",
-    "2ed3dc351e",
-    "9634e2e360",
-    "22cda3ad8a",
-    "f743f581fb",
-    "b073b713a8",
-    "7af542958b",
-    "d1f8140ae1",
-    "2e1242fc00"
-   ],
-   "n_artigos": 0
   },
   {
    "chave": "lc 190",
@@ -75165,6 +75167,39 @@
     "discussao": "Os textos debatem as disputas judiciais e os impactos da retomada da tributação de dividendos, além de polêmicas envolvendo cobrança previdenciária e limites ao cálculo do JCP. Também se discute a ocorrência de uso indevido do benefício fiscal de equiparação hospitalar."
    }
   },
+  "mp 1303": {
+   "chave": "mp 1303",
+   "rotulo": "MP 1.303/2025",
+   "sigla": "MP",
+   "tipo": "Medida Provisória",
+   "nome": "Medida Provisória nº 1.303/2025",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/mpv/mpv1303.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "2e1242fc00",
+    "d1f8140ae1",
+    "7af542958b",
+    "b073b713a8",
+    "01be81d6b4",
+    "f743f581fb",
+    "22cda3ad8a",
+    "9634e2e360",
+    "2ed3dc351e",
+    "0d261a10fa",
+    "f9085ea1aa",
+    "52aafab338",
+    "56f3a5aa22",
+    "da8b8e56a5",
+    "231c241237"
+   ],
+   "ia": {
+    "simples": "Diante da ausência de ementa oficial, as notícias informam que a Medida Provisória (MP) nº 1.303/2025 altera a tributação de investimentos, unifica a alíquota do Imposto de Renda (IR) em 17,5% e modifica a taxação de ativos virtuais e instituições financeiras. Na prática, a norma revê isenções em aplicações financeiras com o objetivo de arrecadar R$ 20 bilhões para o ajuste fiscal do governo federal.",
+    "discussao": "As matérias destacam a forte resistência enfrentada no Congresso Nacional, o risco de perda de vigência da norma e a apreensão no setor econômico provocada pela falta de previsibilidade tributária. Além disso, debatem-se as alterações nas alíquotas para investimentos e a presença de um vácuo legal na regulação de ativos virtuais em comparação com outros países."
+   }
+  },
   "tema 1348": {
    "chave": "tema 1348",
    "rotulo": "Tema 1.348",
@@ -75227,38 +75262,6 @@
    "ia": {
     "simples": "As notícias informam que o Tema 796 do Supremo Tribunal Federal (STF) fixou a tese de que a imunidade do Imposto sobre Transmissão de Bens Imóveis (ITBI) na integralização de imóveis ao capital social não alcança o valor dos bens destinado à reserva de capital. Na prática, o entendimento estabelece que o excesso voltado para essa reserva não goza da garantia constitucional, não tratando a mera diferença entre valores do imóvel como excesso tributável.",
     "discussao": "Os artigos debatem a insegurança jurídica gerada por interpretações apressadas, equivocadas e extensivas do precedente por tribunais e fiscos, que passaram a usar a decisão como pretexto para exigências fiscais sobre a diferença de valores dos bens. Também são abordados novos esclarecimentos prestados pelo tribunal em recursos posteriores e a diferenciação entre os fundamentos determinantes da tese e os argumentos de passagem contidos no acórdão."
-   }
-  },
-  "mp 1303": {
-   "chave": "mp 1303",
-   "rotulo": "MP 1.303/2025",
-   "sigla": "MP",
-   "tipo": "Medida Provisória",
-   "nome": "Medida Provisória nº 1.303/2025",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/mpv/mpv1303.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "2e1242fc00",
-    "d1f8140ae1",
-    "7af542958b",
-    "b073b713a8",
-    "f743f581fb",
-    "22cda3ad8a",
-    "9634e2e360",
-    "2ed3dc351e",
-    "0d261a10fa",
-    "f9085ea1aa",
-    "52aafab338",
-    "56f3a5aa22",
-    "da8b8e56a5",
-    "231c241237"
-   ],
-   "ia": {
-    "simples": "Diante da ausência de ementa oficial, as notícias informam que a Medida Provisória (MP) nº 1.303/2025 altera a tributação de investimentos, unifica a alíquota do Imposto de Renda (IR) em 17,5% e modifica a taxação de ativos virtuais e instituições financeiras. Na prática, a norma revê isenções em aplicações financeiras com o objetivo de arrecadar R$ 20 bilhões para o ajuste fiscal do governo federal.",
-    "discussao": "As matérias destacam a forte resistência enfrentada no Congresso Nacional, o risco de perda de vigência da norma e a apreensão no setor econômico provocada pela falta de previsibilidade tributária. Além disso, debatem-se as alterações nas alíquotas para investimentos e a presença de um vácuo legal na regulação de ativos virtuais em comparação com outros países."
    }
   },
   "mp 1185": {
@@ -77353,7 +77356,11 @@
     "2120207403",
     "fcda57f929",
     "93a6afaad6"
-   ]
+   ],
+   "ia": {
+    "simples": "A Lei nº 12.846/2013, denominada Lei Anticorrupção (LAC), é uma norma voltada ao combate de ilícitos no âmbito licitatório e de atos ilegais cometidos por empresas. Conforme informam as notícias, a legislação envolve mecanismos como os acordos de leniência e penalidades que podem chegar à dissolução compulsória da organização envolvida.",
+    "discussao": "Os textos debatem a aplicação da norma a casos de elusão tributária e a possibilidade de deduzir as multas decorrentes de acordos de leniência da base do Imposto de Renda da Pessoa Jurídica (IRPJ). Também são destacados posicionamentos do Conselho Administrativo de Recursos Fiscais (CARF) sobre a dedutibilidade dessas despesas e decisões do Superior Tribunal de Justiça (STJ) relativas à dissolução de empresas envolvidas em sonegação."
+   }
   },
   "ec 32": {
    "chave": "ec 32",
