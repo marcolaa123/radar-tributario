@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T16:57:33.218592+00:00",
+ "gerado_em": "2026-12-24T17:20:56.441859+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -50294,10 +50294,10 @@
    ]
   },
   {
-   "id": "3bfe36077b",
+   "id": "4eb9433c4d",
    "tipo": "noticia",
-   "titulo": "MP 1227: contribuintes deverão informar benefícios fiscais até 20 de julho",
-   "resumo": "Declaração é obrigatória para uma lista de 16 incentivos usufruídos a partir de janeiro de 2024",
+   "titulo": "A medida provisória da tragédia tributária para o agronegócio",
+   "resumo": "A Medida Provisória nº 1.227, de 4 de junho de 2024, instituiu condições para a fruição de benefícios fiscais, delegou competência para os municípios e Distrito Federal fiscalizarem, lançarem, cobrarem, instruírem e julgarem os processos administrativos de Imposto sobre a Propriedade Territorial Rural (ITR), proibiu a…",
    "editoria": "Contencioso administrativo",
    "reforma": true,
    "citacoes": [
@@ -50308,21 +50308,11 @@
     "lei 11250",
     "mp 1227"
    ],
-   "data": "2024-06-21T07:48:13-03:00",
+   "data": "2024-06-23T12:22:34+00:00",
    "atualizada": "2024-06-26T22:39:16+00:00",
-   "n_fontes": 2,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2024/06/beneficios-fiscais.jpg",
-    "fonte": "JOTA"
-   },
+   "n_fontes": 1,
+   "imagem": null,
    "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "MP 1227: contribuintes deverão informar benefícios fiscais até 20 de julho",
-     "url": "https://www.jota.info/tributos/mp-1227-contribuintes-deverao-informar-beneficios-fiscais-ate-20-de-julho",
-     "data": "2024-06-21T07:48:13-03:00"
-    },
     {
      "fonte": "Conjur",
      "categoria": "imprensa",
@@ -50336,13 +50326,6 @@
      "titulo": "ITR municipalizado: entre boa intenção e insegurança jurídica da MP 1.227",
      "url": "https://conjur.com.br/2024-jun-24/itr-municipalizado-entre-a-boa-intencao-e-a-inseguranca-juridica-da-mp-1-227/",
      "data": "2024-06-24T09:09:36+00:00"
-    },
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Irregularidades da recente declaração de renúncias e benefícios",
-     "url": "https://conjur.com.br/2024-jun-25/irregularidades-da-recente-declaracao-de-beneficios-dirbi-e-suas-irregularidades/",
-     "data": "2024-06-25T20:18:34+00:00"
     },
     {
      "fonte": "Conjur",
@@ -50410,6 +50393,43 @@
      "titulo": "Lei 14.754/23 e tributação de rendimentos de fundos fechados",
      "url": "https://www.jota.info/opiniao-e-analise/artigos/lei-14-754-23-e-tributacao-de-rendimentos-de-fundos-fechados-vicio-ou-virtude",
      "data": "2024-06-26T05:10:32-03:00"
+    }
+   ]
+  },
+  {
+   "id": "3bfe36077b",
+   "tipo": "noticia",
+   "titulo": "MP 1227: contribuintes deverão informar benefícios fiscais até 20 de julho",
+   "resumo": "Declaração é obrigatória para uma lista de 16 incentivos usufruídos a partir de janeiro de 2024",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [
+    "MP 1.227/2024"
+   ],
+   "chaves": [
+    "mp 1227"
+   ],
+   "data": "2024-06-21T07:48:13-03:00",
+   "atualizada": "2024-06-25T20:18:34+00:00",
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2024/06/beneficios-fiscais.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "MP 1227: contribuintes deverão informar benefícios fiscais até 20 de julho",
+     "url": "https://www.jota.info/tributos/mp-1227-contribuintes-deverao-informar-beneficios-fiscais-ate-20-de-julho",
+     "data": "2024-06-21T07:48:13-03:00"
+    },
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Irregularidades da recente declaração de renúncias e benefícios",
+     "url": "https://conjur.com.br/2024-jun-25/irregularidades-da-recente-declaracao-de-beneficios-dirbi-e-suas-irregularidades/",
+     "data": "2024-06-25T20:18:34+00:00"
     }
    ]
   },
@@ -70094,6 +70114,21 @@
    "n_artigos": 0
   },
   {
+   "chave": "mp 1227",
+   "rotulo": "MP 1.227/2024",
+   "pautas": [
+    "e6739f851d",
+    "3bfe36077b",
+    "4eb9433c4d",
+    "ed7791da7d",
+    "1bc7fe7e66",
+    "01f037857a",
+    "a3b9afd5f7",
+    "3e89f50bff"
+   ],
+   "n_artigos": 0
+  },
+  {
    "chave": "tema 1309",
    "rotulo": "Tema 1.309",
    "pautas": [
@@ -70196,20 +70231,6 @@
     "8a322e0660",
     "6c8ad39da6",
     "1b72615736"
-   ],
-   "n_artigos": 0
-  },
-  {
-   "chave": "mp 1227",
-   "rotulo": "MP 1.227/2024",
-   "pautas": [
-    "e6739f851d",
-    "3bfe36077b",
-    "ed7791da7d",
-    "1bc7fe7e66",
-    "01f037857a",
-    "a3b9afd5f7",
-    "3e89f50bff"
    ],
    "n_artigos": 0
   },
@@ -76063,6 +76084,32 @@
     "discussao": "As matérias analisam as controvérsias jurídicas e a aplicabilidade concreta do dispositivo no Conselho Administrativo de Recursos Fiscais (Carf). Também é debatida a atuação das autoridades fiscais ao aplicarem a norma em casos da esfera criminal envolvendo propina, investigações, condenações e acordos de leniência."
    }
   },
+  "mp 1227": {
+   "chave": "mp 1227",
+   "rotulo": "MP 1.227/2024",
+   "sigla": "MP",
+   "tipo": "Medida Provisória",
+   "nome": "Medida Provisória nº 1.227/2024",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/mpv/mpv1227.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "3e89f50bff",
+    "a3b9afd5f7",
+    "01f037857a",
+    "1bc7fe7e66",
+    "4eb9433c4d",
+    "3bfe36077b",
+    "ed7791da7d",
+    "e6739f851d"
+   ],
+   "ia": {
+    "simples": "A Medida Provisória (MP) nº 1.227/2024 foi proposta para recompor a receita da União, prevendo condições para fruição de benefícios fiscais e delegando competência para julgamento de processo administrativo. Na prática, a norma criou a Declaração de Informações de Benefícios Fiscais (Dirbi), obrigando contribuintes a prestarem informações sobre incentivos usufruídos a partir de janeiro de 2024. Embora a medida provisória não tenha sido convertida em lei, a exigência dessa declaração foi mantida em legislação posterior.",
+    "discussao": "As notícias abordam a insatisfação do agronegócio e do setor produtivo quanto aos efeitos nefastos da norma, criticando a criação da obrigação acessória como uma privatização desproporcional da administração tributária. Também são debatidos os prazos para prestação das informações, a postergação de multas pela Receita Federal e o levantamento de dados sobre os benefícios fiscais."
+   }
+  },
   "re 949297": {
    "chave": "re 949297",
    "rotulo": "RE 949.297",
@@ -76262,31 +76309,6 @@
    "ia": {
     "simples": "Diante da ausência de ementa oficial, as notícias informam que a Lei nº 14.596/2023 promoveu uma profunda reformulação nas regras de preços de transferência no Brasil, encerrando o modelo de margens fixas e aderindo ao padrão da Organização para a Cooperação e Desenvolvimento Econômico (OCDE). Na prática, a legislação introduziu o mecanismo de advanced pricing agreements (APA), alterou os limites à dedutibilidade de royalties e ampliou o rol de pessoas submetidas ao controle de operações artificiais para fins tributários.",
     "discussao": "Os artigos discutem os desafios práticos de adaptação enfrentados pelo setor de commodities, os impactos nas estruturas de thin capitalization e a elevação da carga tributária sobre grupos multinacionais. Também são debatidos o risco tributário gerado após o vencimento do prazo para adequação das estruturas empresariais e as dificuldades diante da iminente implementação dos acordos de precificação antecipada."
-   }
-  },
-  "mp 1227": {
-   "chave": "mp 1227",
-   "rotulo": "MP 1.227/2024",
-   "sigla": "MP",
-   "tipo": "Medida Provisória",
-   "nome": "Medida Provisória nº 1.227/2024",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/mpv/mpv1227.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "3e89f50bff",
-    "a3b9afd5f7",
-    "01f037857a",
-    "1bc7fe7e66",
-    "3bfe36077b",
-    "ed7791da7d",
-    "e6739f851d"
-   ],
-   "ia": {
-    "simples": "A Medida Provisória (MP) nº 1.227/2024 foi proposta para recompor a receita da União, prevendo condições para fruição de benefícios fiscais e delegando competência para julgamento de processo administrativo. Na prática, a norma criou a Declaração de Informações de Benefícios Fiscais (Dirbi), obrigando contribuintes a prestarem informações sobre incentivos usufruídos a partir de janeiro de 2024. Embora a medida provisória não tenha sido convertida em lei, a exigência dessa declaração foi mantida em legislação posterior.",
-    "discussao": "As notícias abordam a insatisfação do agronegócio e do setor produtivo quanto aos efeitos nefastos da norma, criticando a criação da obrigação acessória como uma privatização desproporcional da administração tributária. Também são debatidos os prazos para prestação das informações, a postergação de multas pela Receita Federal e o levantamento de dados sobre os benefícios fiscais."
    }
   },
   "pl 15": {
@@ -77570,7 +77592,11 @@
     "5932a8f3da",
     "308f30c2cd",
     "a7c07709f0"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa não está disponível, as notícias informam que o Decreto nº 13.194/2026 deu nova redação ao artigo 291 do Decreto nº 12.955/2026, que é o Regulamento da Contribuição sobre Bens e Serviços (CBS). A norma disciplina o momento e a medida da apropriação de créditos dos artigos 288 a 290, gerando efeitos práticos sobre adiantamentos de clientes e tributação de imóveis.",
+    "discussao": "As matérias discutem a legalidade e os riscos do rateio previsto no dispositivo alterado, regra replicada para o Imposto sobre Bens e Serviços (IBS) por resolução do"
+   }
   },
   "mp 1399": {
    "chave": "mp 1399",
@@ -81666,7 +81692,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PEC+1",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "4c256b3ffd"
    ]
@@ -85910,7 +85936,7 @@
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
-    "3bfe36077b"
+    "4eb9433c4d"
    ]
   },
   "pl 2238": {
