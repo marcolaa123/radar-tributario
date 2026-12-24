@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T17:20:56.441859+00:00",
+ "gerado_em": "2026-12-24T18:55:42.663785+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15348,32 +15348,6 @@
      "titulo": "Alíquotas do IS não podem seguir as do IPI: caso das bebidas quentes",
      "url": "https://conjur.com.br/2026-nov-24/aliquotas-do-is-nao-podem-seguir-as-do-ipi-caso-das-bebidas-quentes/",
      "data": "2026-11-24T19:22:06+00:00"
-    }
-   ]
-  },
-  {
-   "id": "c2376ba022",
-   "tipo": "noticia",
-   "titulo": "30 anos de compensação em mandado de segurança: a palavra volta ao STJ",
-   "resumo": "Contribuintes que usam o mandado de segurança para obter a declaração do direito de compensar tributos receberam uma notícia de alívio",
-   "editoria": "STJ",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-24T18:21:48+00:00",
-   "atualizada": "2026-11-24T18:21:48+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2025/05/moeda-ampulheta-divida-scaled-1.jpg",
-    "fonte": "Conjur"
-   },
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "30 anos de compensação em mandado de segurança: a palavra volta ao STJ",
-     "url": "https://conjur.com.br/2026-nov-24/30-anos-de-compensacao-em-mandado-de-seguranca-a-palavra-volta-ao-stj/",
-     "data": "2026-11-24T18:21:48+00:00"
     }
    ]
   }
@@ -81692,7 +81666,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PEC+1",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "4c256b3ffd"
    ]
