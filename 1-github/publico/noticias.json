@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T21:03:43.754578+00:00",
+ "gerado_em": "2026-12-24T22:56:50.829050+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,32 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "d86296ddb6",
+   "tipo": "noticia",
+   "titulo": "O IVA dual não pode virar conta de somar no restaurante",
+   "resumo": "Cálculo do IBS e da CBS é regra de apuração, não de exibição: cardápio deve continuar mostrando o preço final",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-24T22:17:00+00:00",
+   "atualizada": "2026-12-24T22:17:00+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://portal.jota.info/wp-content/uploads/2026/12/restaurante-reforma-tributaria-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "O IVA dual não pode virar conta de somar no restaurante",
+     "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/o-iva-dual-nao-pode-virar-conta-de-somar-no-restaurante",
+     "data": "2026-12-24T22:17:00+00:00"
+    }
+   ]
+  },
   {
    "id": "c372f854c6",
    "tipo": "video",
@@ -15326,32 +15352,6 @@
      "titulo": "A subordinação como limite à pejotização no Carf",
      "url": "https://conjur.com.br/2026-nov-24/a-subordinacao-como-limite-a-pejotizacao-no-carf/",
      "data": "2026-11-24T23:11:39+00:00"
-    }
-   ]
-  },
-  {
-   "id": "3c1b5d7d99",
-   "tipo": "noticia",
-   "titulo": "Difal sobre medicamento manipulado: quando o Estado tenta tributar um serviço",
-   "resumo": "A cobrança de Difal sobre remessas interestaduais de medicamentos manipulados sob encomenda inverte a ordem lógica do sistema: trata o diferencial de alíquotas como se fosse um tributo autônomo.",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-24T22:19:22+00:00",
-   "atualizada": "2026-11-24T22:19:22+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2026/11/medicamento-manipulado-remedio-fitoterapico.jpg",
-    "fonte": "Conjur"
-   },
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Difal sobre medicamento manipulado: quando o Estado tenta tributar um serviço",
-     "url": "https://conjur.com.br/2026-nov-24/difal-sobre-medicamento-manipulado-quando-o-estado-tenta-tributar-um-servico/",
-     "data": "2026-11-24T22:19:22+00:00"
     }
    ]
   }
@@ -77889,7 +77889,11 @@
     "5902777c36",
     "d715b47107",
     "d14f7ed725"
-   ]
+   ],
+   "ia": {
+    "simples": "O Tema 962 da Repercussão Geral do Supremo Tribunal Federal (STF) trata da incidência do Imposto de Renda Pessoa Jurídica (IRPJ) e da Contribuição Social sobre o Lucro Líquido (CSLL) sobre valores recebidos em razão da repetição de indébito tributário. Na prática, a tese fixada também serve de base para decisões que afastam o Programa de Integração Social (PIS) e a Contribuição para o Financiamento da Seguridade Social (Cofins) sobre a taxa Selic nessa devolução.",
+    "discussao": "As notícias discutem o que foi decidido pelo STF e o que permaneceu em aberto sobre essa controvérsia tributária. Além disso, debatem se o entendimento se aplica a julgamentos do Superior Tribunal de Justiça (STJ) sobre juros de mora decorrentes de inadimplemento de contrato."
+   }
   },
   "mp 1357": {
    "chave": "mp 1357",
@@ -77906,7 +77910,11 @@
     "0e1f5ca214",
     "ee647d865c",
     "2fb4754d4e"
-   ]
+   ],
+   "ia": {
+    "simples": "Como não há ementa oficial disponível, as notícias informam que a Medida Provisória (MP) nº 1.357/2026 zera o Imposto de Importação sobre remessas internacionais de até US$ 50. O seu Projeto de Lei de Conversão foi sancionado pelo presidente em 10/09/2026. O efeito prático da norma relaciona-se com o fim da chamada taxa das blusinhas e sua isenção.",
+    "discussao": "As matérias debatem temas como delegação normativa, jabuti legislativo e os limites entre política fiscal e cálculo eleitoral. Também discutem alertas de parlamentares e especialistas sobre ameaças aos empregos, à competitividade e à economia, em especial às micro e pequenas empresas, o que motivou a Confederação Nacional da Indústria (CNI) a recorrer ao Supremo Tribunal Federal (STF)."
+   }
   },
   "resp 2196073": {
    "chave": "resp 2196073",
@@ -77923,7 +77931,11 @@
     "1e89836c3f",
     "0aaa6f6d7b",
     "2201000a86"
-   ]
+   ],
+   "ia": {
+    "simples": "O Recurso Especial (REsp) nº 2.196.073/SE, julgado pela 3ª Turma do Superior Tribunal de Justiça (STJ), estabelece que a Fazenda Pública tem legitimidade para requerer a decretação de falência de sociedade empresária quando a execução fiscal for frustrada ou ineficaz. Como efeito prático, a decisão altera a matriz de riscos do inadimplemento e supera o entendimento jurisprudencial anterior sobre a ausência dessa legitimidade.",
+    "discussao": "Os textos debatem a agilidade da Procuradoria-Geral da Fazenda Nacional (PGFN) em reagir ao julgado e a preocupação de especialistas de que o novo entendimento possa banalizar os pedidos de falência no âmbito de estados e municípios."
+   }
   },
   "tema 390": {
    "chave": "tema 390",
@@ -77940,7 +77952,11 @@
     "935f1aa1ec",
     "5812567719",
     "bcde1ee03f"
-   ]
+   ],
+   "ia": {
+    "simples": "As notícias informam que o Tema 390 da Repercussão Geral do Supremo Tribunal Federal (STF) definiu que o artigo 40 da Lei de Execuções Fiscais (LEF) é constitucional. A decisão estabelece que, após um ano de suspensão da execução fiscal, inicia-se o prazo prescricional de cinco anos para a extinção da ação. Dessa forma, a norma disciplina a aplicação da prescrição intercorrente nas cobranças tributárias.",
+    "discussao": "As matérias abordam a constitucionalidade da prescrição intercorrente em execuções fiscais tributárias no âmbito do Recurso Extraordinário (RE) nº 636.562/SC. Discute-se também que, um ano após a decisão do STF, o entendimento fixado pouco contribuiu para resolver os processos de execução fiscal."
+   }
   },
   "lei 13606": {
    "chave": "lei 13606",
@@ -77957,7 +77973,11 @@
     "711704db82",
     "7e5f9b297a",
     "7e9855cba5"
-   ]
+   ],
+   "ia": {
+    "simples": "As notícias informam que a Lei nº 13.606/2018 alterou a Lei nº 10.522/2002 para fixar novas regras de cobrança e fundamentar o Procedimento Administrativo de Reconhecimento de Responsabilidade (PARR). Na prática, a norma concedeu à Procuradoria-Geral da Fazenda Nacional (PGFN) a prerrogativa de anotar a indisponibilidade de bens do devedor nos órgãos de registros competentes.",
+    "discussao": "As matérias debatem a inconstitucionalidade da limitação do direito de defesa decorrente do procedimento administrativo de responsabilidade tributária. Também discutem o desconforto gerado ao contribuinte pela indisponibilidade de bens e o uso da oferta antecipada de garantia como instrumento extrajudicial."
+   }
   },
   "tema 1319": {
    "chave": "tema 1319",
@@ -77974,7 +77994,11 @@
     "eee8f5b326",
     "75bff6d900",
     "46cb8d156f"
-   ]
+   ],
+   "ia": {
+    "simples": "O Tema 1.319 do Superior Tribunal de Justiça (STJ) consolidou a possibilidade de dedução dos Juros sobre Capital Próprio (JCP) da base de cálculo, aplicando-se inclusive a valores apurados em exercícios anteriores. Como efeito prático, a decisão reduziu a controvérsia sobre o tema e levou a Procuradoria-Geral da Fazenda Nacional (PGFN) a publicar parecer que dispensa a apresentação de contestações e recursos nessa matéria.",
+    "discussao": "As notícias tratam da pacificação do entendimento sobre a época da dedução do JCP e os benefícios dessa medida para o planejamento tributário. Além disso, debatem como o julgamento da tese dialoga com as regras de tributação de dividendos previstas no Projeto de Lei nº 1.078/2025."
+   }
   },
   "ec 113": {
    "chave": "ec 113",
@@ -78306,8 +78330,8 @@
    "tipo": "Proposta de Emenda à Constituição",
    "nome": "Proposta de Emenda à Constituição nº 66/2023",
    "data": "",
-   "ementa": "",
-   "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PEC+66",
+   "ementa": "Institui limite para o pagamento de precatórios pelos Municípios, abre novo prazo de parcelamento especial de débitos dos Municípios com seus regimes próprios de previdência social e com o Regime Geral de Previdência Social e dá outras providências.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2454495",
    "fonte_link": "Câmara dos Deputados",
    "tipo_link": "direto",
    "pautas": [
@@ -79271,7 +79295,7 @@
    "nome": "Lei nº 9.363/2096",
    "data": "",
    "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/leis/l9363.htm",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2095-2098/2096/lei/l9363.htm",
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
@@ -79961,7 +79985,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PLP+1087%2F2025",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "415d930409",
     "2b4457b409"
@@ -82285,7 +82309,7 @@
    "ementa": "",
    "link": "https://www.lexml.gov.br/busca/search?keyword=11",
    "fonte_link": "LexML",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "4189187e1f"
    ]
@@ -83083,7 +83107,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PLP+508%2F2024",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "76505ef91a"
    ]
@@ -83218,7 +83242,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+5473%2F2025",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "164b077dcc"
    ]
@@ -83248,7 +83272,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+1078%2F2025",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "75bff6d900"
    ]
