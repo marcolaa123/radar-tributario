@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T18:55:42.663785+00:00",
+ "gerado_em": "2026-12-24T21:03:43.754578+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,228 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "c372f854c6",
+   "tipo": "video",
+   "titulo": "Acertos 2026 - Fábio Pupo apresenta as pautas economicas que marcaram o JOTA PRO",
+   "resumo": "Acertos 2026 🎯 Na economia, o JOTA PRO antecipou diversas pautas que marcaram 2026, dentre elas a proibição do mercado preditivo e a tributação de títulos isentos. Quatro meses antes das eleições, o JOTA já mostrava que a revisão de gastos do governo Lula estava na mesa para 2027, caso o presidente fosse reeleito.. Fábio Pupo, analista de economia do JOTA PRO, apresenta no vídeo os destaques da cobertura do ano. Veja a retrospectiva completa dos Acertos 2026 no link na bio 🔗",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-24T20:01:12+00:00",
+   "atualizada": "2026-12-24T20:01:12+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "JOTA (vídeos)",
+     "categoria": "video",
+     "titulo": "Acertos 2026 - Fábio Pupo apresenta as pautas economicas que marcaram o JOTA PRO",
+     "url": "https://www.youtube.com/shorts/FCbXs1S46z4",
+     "data": "2026-12-24T20:01:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a6a9282aa3",
+   "tipo": "artigo",
+   "titulo": "Imposto Seletivo e MP 1.399/26: limites da reserva legal",
+   "resumo": "A medida provisória 1.399, de 4 de novembro de 2026, estabeleceu as alíquotas e normas complementares aplicáveis ao Imposto Seletivo para 2027, sob o denominado Regime de Implementação Gradual. A disciplina procura compatibilizar a entrada em funcionamento do novo tributo com as alterações estruturais da reforma da tributação sobre o consumo.",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [
+    "EC 132/2023",
+    "LC 214/2025",
+    "LC 227/2026",
+    "MP 1.399/2026"
+   ],
+   "chaves": [
+    "ec 132",
+    "lc 214",
+    "lc 227",
+    "mp 1399"
+   ],
+   "data": "2026-11-30T10:00:17+00:00",
+   "atualizada": "2026-12-24T20:00:21+00:00",
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC470212AT1AP11.jpg?v=20261222102318",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "O Imposto Seletivo na Reforma Tributária: incidência e fato gerador (parte 3)",
+     "url": "https://www.youtube.com/watch?v=iC_w6HHAbAc",
+     "data": "2026-11-30T10:00:17+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: só incide sobre o que a Lei Complementar 214/2025 lista",
+     "url": "https://www.youtube.com/shorts/g6wOmla091U",
+     "data": "2026-12-01T20:00:02+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: sobre quais bens e serviços ele incide, segundo a Lei Complementar 214",
+     "url": "https://www.youtube.com/shorts/fK69j4yK-aE",
+     "data": "2026-12-03T20:00:33+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: onde ele não incide (energia, telecomunicações e redução de 60%)",
+     "url": "https://www.youtube.com/shorts/i0x27L6505M",
+     "data": "2026-12-04T20:00:32+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo e os bens com redução de 100%: uma questão em aberto",
+     "url": "https://www.youtube.com/shorts/2RDMYuwYUhM",
+     "data": "2026-12-05T20:00:04+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo e a exportação: venda à comercial exportadora e o limite de 1% na extração",
+     "url": "https://www.youtube.com/shorts/xderIG_gkIA",
+     "data": "2026-12-06T20:00:31+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "O Imposto Seletivo na Reforma Tributária: base de cálculo e alíquotas (parte 4)",
+     "url": "https://www.youtube.com/watch?v=fwTKPtg50h0",
+     "data": "2026-12-07T10:00:25+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: qual é a base de cálculo, segundo a Lei Complementar 214",
+     "url": "https://www.youtube.com/shorts/hg0aZBuuDOY",
+     "data": "2026-12-08T20:00:38+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: o que não entra na base de cálculo (CBS, IBS, descontos, ICMS e ISS)",
+     "url": "https://www.youtube.com/shorts/YQpszEydlqA",
+     "data": "2026-12-10T20:00:32+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: as alíquotas por produto e pela NCM, na Medida Provisória 1.399/2026",
+     "url": "https://www.youtube.com/shorts/GS2DXEZFqBw",
+     "data": "2026-12-11T20:00:12+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: alíquotas de zero a 66,7%, dos refrigerantes aos cigarros",
+     "url": "https://www.youtube.com/shorts/wOT_ksecjEs",
+     "data": "2026-12-12T20:00:08+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: a base de cálculo na LC 214/2025 e as alíquotas na MP 1.399/2026",
+     "url": "https://www.youtube.com/shorts/QyQQ5ztZzpk",
+     "data": "2026-12-13T20:00:13+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "O Imposto Seletivo na Reforma Tributária: contribuintes, responsáveis e apuração (parte 5)",
+     "url": "https://www.youtube.com/watch?v=RmPIQ8zs6FY",
+     "data": "2026-12-14T10:00:39+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: quando o fabricante é contribuinte, segundo a Lei Complementar 214",
+     "url": "https://www.youtube.com/shorts/z1UsWN-Aotc",
+     "data": "2026-12-15T20:00:07+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: transportador e possuidor sem documento fiscal respondem pelo imposto",
+     "url": "https://www.youtube.com/shorts/K7Kn1Viqhxc",
+     "data": "2026-12-18T20:00:16+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: o produto que saiu imune para exportação e ficou no país",
+     "url": "https://www.youtube.com/shorts/ef6dEhogxtM",
+     "data": "2026-12-19T20:00:26+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: quando o fabricante responde solidariamente pelo imposto",
+     "url": "https://www.youtube.com/shorts/fu84XAEnN8M",
+     "data": "2026-12-20T20:00:21+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "O Imposto Seletivo na Reforma Tributária: a importação (parte 6)",
+     "url": "https://www.youtube.com/watch?v=nz0lQotJxTE",
+     "data": "2026-12-21T10:00:37+00:00"
+    },
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Imposto Seletivo e MP 1.399/26: limites da reserva legal",
+     "url": "https://www.migalhas.com.br/depeso/470212/imposto-seletivo-e-mp-1-399-26-limites-da-reserva-legal",
+     "data": "2026-12-22T10:25:37-03:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo na importação: o fato gerador é a entrada do bem no país",
+     "url": "https://www.youtube.com/shorts/yTZ_qPqtvCY",
+     "data": "2026-12-22T20:00:31+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo na importação: quando não incide e a dúvida da redução de 100%",
+     "url": "https://www.youtube.com/shorts/dE8PTT89I7E",
+     "data": "2026-12-24T20:00:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7fa6963d4f",
+   "tipo": "video",
+   "titulo": "Comunicado RFB e CGIBS: o que vale até 1º/03/2027 (CBS e IBS)",
+   "resumo": "Saiu o primeiro comunicado conjunto da Receita Federal e do Comitê Gestor do IBS depois do adiamento da reforma. Em resumo: CBS, IBS e Imposto Seletivo começam em 1º/03/2027; em janeiro e fevereiro seguem PIS/Cofins, IPI e IOF-Seguros; o destaque na nota é só teste até 28/02, sem recolhimento; o Programa de Conformidade foi prorrogado; Simples Nacional puro não muda nada; o ambiente BETA reabre em 04/01; e o crédito de PIS/Cofins de janeiro e fevereiro poderá ser usado na CBS a partir de março.",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-24T20:00:13+00:00",
+   "atualizada": "2026-12-24T20:00:13+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Auditor Jefferson Valentin",
+     "categoria": "video",
+     "titulo": "Comunicado RFB e CGIBS: o que vale até 1º/03/2027 (CBS e IBS)",
+     "url": "https://www.youtube.com/shorts/ID4LQhSoabQ",
+     "data": "2026-12-24T20:00:13+00:00"
+    }
+   ]
+  },
   {
    "id": "20539b4ebd",
    "tipo": "noticia",
@@ -38,6 +260,32 @@
      "categoria": "imprensa",
      "titulo": "Lucro presumido não se equipara a incentivo tributário para aumento de imposto",
      "url": "https://conjur.com.br/2026-dez-24/lucro-presumido-nao-se-equipara-a-incentivo-tributario-para-aumento-de-imposto/",
+     "data": "2026-12-24T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b59a459ddc",
+   "tipo": "noticia",
+   "titulo": "Fonte pagadora pode impugnar IRRF incidente sobre remessas ao exterior",
+   "resumo": "A fonte pagadora dos valores enviados ao exterior tem legitimidade para impugnar a incidência de IRRF, pois atua como substituto tributário",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-24T12:00:00+00:00",
+   "atualizada": "2026-12-24T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://conjur.com.br/wp-content/uploads/2023/11/flamengo-torcida-futebol-estadio.jpeg",
+    "fonte": "Conjur"
+   },
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Fonte pagadora pode impugnar IRRF incidente sobre remessas ao exterior",
+     "url": "https://conjur.com.br/2026-dez-24/fonte-pagadora-pode-impugnar-irrf-incidente-sobre-remessas-ao-exterior/",
      "data": "2026-12-24T12:00:00+00:00"
     }
    ]
@@ -957,175 +1205,6 @@
      "titulo": "Minuto Migalhas: Amigo da onça no STF e reforma tributária no forno",
      "url": "https://www.migalhas.com.br/quentes/471125/minuto-migalhas-amigo-da-onca-no-stf-e-reforma-tributaria-no-forno",
      "data": "2026-12-23T07:07:07-03:00"
-    }
-   ]
-  },
-  {
-   "id": "a6a9282aa3",
-   "tipo": "artigo",
-   "titulo": "Imposto Seletivo e MP 1.399/26: limites da reserva legal",
-   "resumo": "A medida provisória 1.399, de 4 de novembro de 2026, estabeleceu as alíquotas e normas complementares aplicáveis ao Imposto Seletivo para 2027, sob o denominado Regime de Implementação Gradual. A disciplina procura compatibilizar a entrada em funcionamento do novo tributo com as alterações estruturais da reforma da tributação sobre o consumo.",
-   "editoria": "Normas e Fisco",
-   "reforma": true,
-   "citacoes": [
-    "EC 132/2023",
-    "LC 214/2025",
-    "LC 227/2026",
-    "MP 1.399/2026"
-   ],
-   "chaves": [
-    "ec 132",
-    "lc 214",
-    "lc 227",
-    "mp 1399"
-   ],
-   "data": "2026-11-30T10:00:17+00:00",
-   "atualizada": "2026-12-22T20:00:31+00:00",
-   "n_fontes": 2,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC470212AT1AP11.jpg?v=20261222102318",
-    "fonte": "Migalhas de Peso"
-   },
-   "itens": [
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "O Imposto Seletivo na Reforma Tributária: incidência e fato gerador (parte 3)",
-     "url": "https://www.youtube.com/watch?v=iC_w6HHAbAc",
-     "data": "2026-11-30T10:00:17+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: só incide sobre o que a Lei Complementar 214/2025 lista",
-     "url": "https://www.youtube.com/shorts/g6wOmla091U",
-     "data": "2026-12-01T20:00:02+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: sobre quais bens e serviços ele incide, segundo a Lei Complementar 214",
-     "url": "https://www.youtube.com/shorts/fK69j4yK-aE",
-     "data": "2026-12-03T20:00:33+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: onde ele não incide (energia, telecomunicações e redução de 60%)",
-     "url": "https://www.youtube.com/shorts/i0x27L6505M",
-     "data": "2026-12-04T20:00:32+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo e os bens com redução de 100%: uma questão em aberto",
-     "url": "https://www.youtube.com/shorts/2RDMYuwYUhM",
-     "data": "2026-12-05T20:00:04+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo e a exportação: venda à comercial exportadora e o limite de 1% na extração",
-     "url": "https://www.youtube.com/shorts/xderIG_gkIA",
-     "data": "2026-12-06T20:00:31+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "O Imposto Seletivo na Reforma Tributária: base de cálculo e alíquotas (parte 4)",
-     "url": "https://www.youtube.com/watch?v=fwTKPtg50h0",
-     "data": "2026-12-07T10:00:25+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: qual é a base de cálculo, segundo a Lei Complementar 214",
-     "url": "https://www.youtube.com/shorts/hg0aZBuuDOY",
-     "data": "2026-12-08T20:00:38+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: o que não entra na base de cálculo (CBS, IBS, descontos, ICMS e ISS)",
-     "url": "https://www.youtube.com/shorts/YQpszEydlqA",
-     "data": "2026-12-10T20:00:32+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: as alíquotas por produto e pela NCM, na Medida Provisória 1.399/2026",
-     "url": "https://www.youtube.com/shorts/GS2DXEZFqBw",
-     "data": "2026-12-11T20:00:12+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: alíquotas de zero a 66,7%, dos refrigerantes aos cigarros",
-     "url": "https://www.youtube.com/shorts/wOT_ksecjEs",
-     "data": "2026-12-12T20:00:08+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: a base de cálculo na LC 214/2025 e as alíquotas na MP 1.399/2026",
-     "url": "https://www.youtube.com/shorts/QyQQ5ztZzpk",
-     "data": "2026-12-13T20:00:13+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "O Imposto Seletivo na Reforma Tributária: contribuintes, responsáveis e apuração (parte 5)",
-     "url": "https://www.youtube.com/watch?v=RmPIQ8zs6FY",
-     "data": "2026-12-14T10:00:39+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: quando o fabricante é contribuinte, segundo a Lei Complementar 214",
-     "url": "https://www.youtube.com/shorts/z1UsWN-Aotc",
-     "data": "2026-12-15T20:00:07+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: transportador e possuidor sem documento fiscal respondem pelo imposto",
-     "url": "https://www.youtube.com/shorts/K7Kn1Viqhxc",
-     "data": "2026-12-18T20:00:16+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: o produto que saiu imune para exportação e ficou no país",
-     "url": "https://www.youtube.com/shorts/ef6dEhogxtM",
-     "data": "2026-12-19T20:00:26+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: quando o fabricante responde solidariamente pelo imposto",
-     "url": "https://www.youtube.com/shorts/fu84XAEnN8M",
-     "data": "2026-12-20T20:00:21+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "O Imposto Seletivo na Reforma Tributária: a importação (parte 6)",
-     "url": "https://www.youtube.com/watch?v=nz0lQotJxTE",
-     "data": "2026-12-21T10:00:37+00:00"
-    },
-    {
-     "fonte": "Migalhas de Peso",
-     "categoria": "analise",
-     "titulo": "Imposto Seletivo e MP 1.399/26: limites da reserva legal",
-     "url": "https://www.migalhas.com.br/depeso/470212/imposto-seletivo-e-mp-1-399-26-limites-da-reserva-legal",
-     "data": "2026-12-22T10:25:37-03:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo na importação: o fato gerador é a entrada do bem no país",
-     "url": "https://www.youtube.com/shorts/yTZ_qPqtvCY",
-     "data": "2026-12-22T20:00:31+00:00"
     }
    ]
   },
@@ -15273,81 +15352,6 @@
      "titulo": "Difal sobre medicamento manipulado: quando o Estado tenta tributar um serviço",
      "url": "https://conjur.com.br/2026-nov-24/difal-sobre-medicamento-manipulado-quando-o-estado-tenta-tributar-um-servico/",
      "data": "2026-11-24T22:19:22+00:00"
-    }
-   ]
-  },
-  {
-   "id": "0cc9599a72",
-   "tipo": "video",
-   "titulo": "Folha de pagamento gera créditos de IBS e CBS?",
-   "resumo": "",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-24T20:33:11+00:00",
-   "atualizada": "2026-11-24T20:33:11+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Aprendendo Contabilidade",
-     "categoria": "video",
-     "titulo": "Folha de pagamento gera créditos de IBS e CBS?",
-     "url": "https://www.youtube.com/shorts/R0sEtX1MFHk",
-     "data": "2026-11-24T20:33:11+00:00"
-    }
-   ]
-  },
-  {
-   "id": "e360d1007c",
-   "tipo": "noticia",
-   "titulo": "Especialista aponta desafios tributários para empresas em 2027",
-   "resumo": "Bruno Medeiros Durão analisa os efeitos das restrições a créditos tributários no caixa das empresas e aponta cuidados para o planejamento financeiro e tributário.",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-24T19:41:00-03:00",
-   "atualizada": "2026-11-24T19:41:00-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__11__SL__24__SL__cropped_ofs4vlpx.40q.jpg._PROC_CP75CCH31622400.jpg?v=20261124194411",
-    "fonte": "Migalhas"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas",
-     "categoria": "imprensa",
-     "titulo": "Especialista aponta desafios tributários para empresas em 2027",
-     "url": "https://www.migalhas.com.br/quentes/469213/especialista-aponta-desafios-tributarios-para-empresas-em-2027",
-     "data": "2026-11-24T19:41:00-03:00"
-    }
-   ]
-  },
-  {
-   "id": "042592729c",
-   "tipo": "noticia",
-   "titulo": "Alíquotas do IS não podem seguir as do IPI: caso das bebidas quentes",
-   "resumo": "MP que definiu as alíquotas do IS estabelece que a cachaça terá uma tributação inferior às demais bebidas “quentes”",
-   "editoria": "Normas e Fisco",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-24T19:22:06+00:00",
-   "atualizada": "2026-11-24T19:22:06+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2025/11/zetong-li-eCj3F24lVO0-unsplash-300x200-1.jpg",
-    "fonte": "Conjur"
-   },
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Alíquotas do IS não podem seguir as do IPI: caso das bebidas quentes",
-     "url": "https://conjur.com.br/2026-nov-24/aliquotas-do-is-nao-podem-seguir-as-do-ipi-caso-das-bebidas-quentes/",
-     "data": "2026-11-24T19:22:06+00:00"
     }
    ]
   }
@@ -73372,8 +73376,8 @@
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
-    "8c11fa5c00",
     "a6a9282aa3",
+    "8c11fa5c00",
     "0cb3d414df",
     "6fd8c0d6a5",
     "bde5595bfc",
@@ -77439,7 +77443,11 @@
     "745c8f4f28",
     "e84ab22f79",
     "e67f9190a1"
-   ]
+   ],
+   "ia": {
+    "simples": "A Lei nº 12.546/2011 resultou da conversão da Medida Provisória nº 540 e instituiu a Contribuição Previdenciária sobre a Receita Bruta (CPRB) no âmbito do programa Plano Brasil Maior. A legislação estabeleceu o benefício fiscal da desoneração da folha de pagamento para empresas de determinados setores econômicos. Na prática, a medida visava reduzir custos trabalhistas e aumentar a competitividade da indústria nacional.",
+    "discussao": "Os textos debatem a prorrogação e continuidade da política de desoneração da folha, tema de discussões entre o Poder Executivo, o Congresso e os dezessete setores beneficiados. Além disso, analisam-se os desafios e impactos da contribuição sobre a receita, bem como a reoneração gradual e suas consequências nos contratos administrativos."
+   }
   },
   "mp 1184": {
    "chave": "mp 1184",
@@ -77551,6 +77559,27 @@
     "discussao": "As notícias discutem a relação entre a liberação de gastos sociais e o ajuste fiscal viabilizados pela aprovação da emenda. Debatem também o envio do projeto e a posterior edição da Lei Complementar (LC) nº 200, que instituiu o Novo Arcabouço Fiscal (NAF) com fundamento no texto da norma."
    }
   },
+  "mp 1399": {
+   "chave": "mp 1399",
+   "rotulo": "MP 1.399/2026",
+   "sigla": "MP",
+   "tipo": "Medida Provisória",
+   "nome": "Medida Provisória nº 1.399/2026",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1399.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "a6a9282aa3",
+    "3eb5fb02ef",
+    "695f9269b8"
+   ],
+   "ia": {
+    "simples": "A Medida Provisória (MP) nº 1.399/2026 estabelece as alíquotas e normas complementares do Imposto Seletivo (IS) para 2027, sob o Regime de Implementação Gradual. Na prática, a regra define a tributação de itens como cigarros, bebidas e veículos, com efeitos a partir de 2 de fevereiro de 2027. O texto publicado ainda será analisado pelo Congresso.",
+    "discussao": "As publicações debatem os limites da reserva legal e a inconstitucionalidade da competência conferida ao Executivo para reduzir alíquotas. Analisa-se também a entrada do tributo tendo como referência a tributação aplicada a produtos industrializados."
+   }
+  },
   "decreto 13194": {
    "chave": "decreto 13194",
    "rotulo": "Decreto 13.194/2026",
@@ -77572,23 +77601,6 @@
     "discussao": "As matérias discutem a legalidade e os riscos do rateio previsto no dispositivo alterado, regra replicada para o Imposto sobre Bens e Serviços (IBS) por resolução do"
    }
   },
-  "mp 1399": {
-   "chave": "mp 1399",
-   "rotulo": "MP 1.399/2026",
-   "sigla": "MP",
-   "tipo": "Medida Provisória",
-   "nome": "Medida Provisória nº 1.399/2026",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1399.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "a6a9282aa3",
-    "3eb5fb02ef",
-    "695f9269b8"
-   ]
-  },
   "lc 105": {
    "chave": "lc 105",
    "rotulo": "LC 105/2001",
@@ -77604,7 +77616,11 @@
     "283e1bd939",
     "4b32dddaf1",
     "da0beb80b3"
-   ]
+   ],
+   "ia": {
+    "simples": "A Lei Complementar (LC) nº 105/2001 serve de base para normas de repasse de informações como a e-Financeira e permite que a administração tributária obtenha dados bancários de contribuintes sem prévia autorização judicial. O efeito prático é condicionar essa obtenção de informações à existência de um procedimento fiscal ou processo administrativo em curso.",
+    "discussao": "As notícias questionam a legalidade de enquadrar instituições de pagamento na LC 105/2001 para exigências sobre movimentações do Pix. Além disso, abordam a anulação de auto de infração pelo Tribunal de Justiça do Piauí (TJ-PI) decorrente do uso de dados bancários obtidos sem um processo prévio instaurado."
+   }
   },
   "tema 816": {
    "chave": "tema 816",
@@ -77621,7 +77637,11 @@
     "a6a4c326e3",
     "b633c9d2b1",
     "3e0808696f"
-   ]
+   ],
+   "ia": {
+    "simples": "O Tema 816 da Repercussão Geral do Supremo Tribunal Federal (STF), julgado no Recurso Extraordinário (RE) 882.461, definiu que o Imposto Sobre Serviços de Qualquer Natureza (ISSQN) não incide sobre serviços de beneficiamento ou industrialização por encomenda executados no decorrer de uma cadeia produtiva. Com isso, o efeito prático é afastar a incidência desse tributo sobre tais atividades quando integradas ao processo de produção.",
+    "discussao": "As notícias debatem os reflexos do entendimento na tributação da renda da agroindústria e a reabertura das discussões sobre o conceito de serviço para fins de incidência tributária. Além disso, analisam a aplicação da razão determinante da decisão ao Imposto Sobre Serviços (ISS) da construção civil quanto à exigência de produção própria e comercialização destacada para dedução de materiais."
+   }
   },
   "adi 7943": {
    "chave": "adi 7943",
@@ -77638,7 +77658,11 @@
     "c2be5f367d",
     "f3e05d270e",
     "61093abb20"
-   ]
+   ],
+   "ia": {
+    "simples": "A Ação Direta de Inconstitucionalidade (ADI) nº 7.943 refere-se ao julgamento no qual o Supremo Tribunal Federal (STF) validou a norma que impede o devedor contumaz de propor ou prosseguir em recuperação judicial. O efeito prático é proibir que a empresa enquadrada nessa condição requira a recuperação ou mantenha o processo já em curso.",
+    "discussao": "As notícias discutem o significado da decisão para a empresa em crise, o progressivo estreitamento do regime recuperacional brasileiro e a migração do debate para a aplicação concreta dos critérios."
+   }
   },
   "adi 5161": {
    "chave": "adi 5161",
@@ -77655,7 +77679,11 @@
     "d896ae5ce5",
     "110a0e3f22",
     "e00e55d7b5"
-   ]
+   ],
+   "ia": {
+    "simples": "A Ação Direta de Inconstitucionalidade (ADI) 5.161 aborda as restrições impostas a empresas devedoras quanto à distribuição de lucros. O Supremo Tribunal Federal (STF) estabeleceu que as condições para aplicar multas sobre essa distribuição exigem a análise individualizada dos débitos tributários antes do pagamento. Com isso, a empresa devedora não fica liberada para distribuir resultados, mas também impede-se que qualquer dívida seja suficiente para gerar a multa.",
+    "discussao": "As publicações debatem os limites da intervenção tributária na liberdade empresarial e como a proteção do crédito público condiciona as decisões financeiras sobre quando o dinheiro deixa o caixa. Discute-se também a necessidade de uma análise individualizada dos débitos fiscais antes do pagamento de resultados para a aplicação adequada de multas."
+   }
   },
   "tema 1385": {
    "chave": "tema 1385",
@@ -77672,7 +77700,11 @@
     "3e71ae81a6",
     "dafe1901e4",
     "bfce66718d"
-   ]
+   ],
+   "ia": {
+    "simples": "Diante da ausência de ementa oficial, as notícias informam que o Superior Tribunal de Justiça (STJ) fixou tese no Tema 1.385 determinando que a fiança bancária e o seguro garantia oferecidos na execução fiscal tributária não podem ser recusados com fundamento na ordem legal de preferência prevista no artigo 11 da Lei nº 6.830/80. Como efeito prático, o credor não pode rejeitar tais garantias sob a alegação de desrespeito a essa ordem de preferência.",
+    "discussao": "As notícias abordam o funcionamento de seguro garantia e fiança bancária na execução fiscal, destacando que a decisão da Primeira Seção não esgotou as questões sobre o tema. Além disso, debate-se a existência de confusão entre os conceitos de garantia e penhora no âmbito dos recursos afetados."
+   }
   },
   "tema 1323": {
    "chave": "tema 1323",
@@ -77689,7 +77721,11 @@
     "4cb74e3b65",
     "0fb220a971",
     "53522f06c3"
-   ]
+   ],
+   "ia": {
+    "simples": "Como não há ementa oficial disponível, as notícias informam que o Superior Tribunal de Justiça (STJ) definiu que sociedades uniprofissionais de responsabilidade limitada podem recolher o Imposto Sobre Serviços (ISS) por alíquota fixa. Na prática, esse entendimento garante a aplicação do regime tributário diferenciado a essas estruturas societárias, desde que atendidas três condições cumulativas, incluindo a prestação pessoal do serviço.",
+    "discussao": "Os textos discutem o direito ao recolhimento do imposto fixo por tais sociedades e os requisitos fixados para a concessão do benefício. Debate-se também o impacto dessa decisão na tributação de clínicas e na base reduzida do Imposto de Renda Pessoa Jurídica (IRPJ) e da Contribuição Social sobre o Lucro Líquido (CSLL), em conjunto com a Lei Complementar (LC) 224/25."
+   }
   },
   "tema 1093": {
    "chave": "tema 1093",
@@ -77706,7 +77742,11 @@
     "c3a6487d25",
     "9a7eea66be",
     "da6d2342e6"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa não está disponível, as notícias informam que o Tema 1.093 da Repercussão Geral do Supremo Tribunal Federal (STF) vedou o aproveitamento de créditos no regime monofásico. O entendimento também se relaciona com a controvérsia sobre a cobrança do Diferencial de Alíquotas (Difal) do Imposto sobre Circulação de Mercadorias e Serviços (ICMS) nas operações interestaduais destinadas a consumidor final não contribuinte.",
+    "discussao": "As notícias tratam de ação rescisória no Superior Tribunal de Justiça (STJ) movida pela Fazenda para reverter decisões anteriores que garantiam créditos de PIS/Cofins no regime monofásico. Além disso, debatem-se os"
+   }
   },
   "tema 1455": {
    "chave": "tema 1455",
@@ -77723,7 +77763,11 @@
     "add2400a5b",
     "cfd64c0a61",
     "e140b16d60"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa não está disponível, as notícias indicam que o Tema 1.455 dos Recursos Repetitivos do Superior Tribunal de Justiça (STJ) trata da inconstitucionalidade de elevar a alíquota do Imposto Predial e Territorial Urbano (IPTU) estritamente pelo tamanho físico do imóvel. Na prática, essa definição considera o critério não autorizado constitucionalmente e exige que os municípios revisem suas regras de cobrança.",
+    "discussao": "As notícias discutem o fim da alíquota do IPTU baseada na metragem e os limites da progressividade do imposto após o Tema 1.455. Também é debatida a redefinição dos critérios que os municípios deverão adotar para adequar a tributação."
+   }
   },
   "lei 11941": {
    "chave": "lei 11941",
@@ -77740,7 +77784,11 @@
     "accf12ac2b",
     "a2db8a132e",
     "0500595ca7"
-   ]
+   ],
+   "ia": {
+    "simples": "Diante da ausência de ementa oficial, as notícias informam que a norma prevê parcelamentos ordinários de débitos tributários federais em seu artigo 1º. Além disso, o texto alterou a legislação anterior para iniciar o processo de convergência das normas contábeis ao padrão internacional e contém dispositivos relativos a crimes tributários.",
+    "discussao": "As publicações discutem os efeitos do parcelamento de débitos tributários e os impactos da lei no uso das amortizações de ativos intangíveis gerados internamente. Ademais, abordam a decisão unânime do Supremo Tribunal Federal (STF) na Ação Direta de Inconstitucionalidade (ADI) nº 4.273, que declarou a constitucionalidade dos artigos 67 a 69 sobre a perda da pretensão punitiva em crimes tributários."
+   }
   },
   "lei 10684": {
    "chave": "lei 10684",
@@ -77757,7 +77805,11 @@
     "accf12ac2b",
     "df01d258f5",
     "0500595ca7"
-   ]
+   ],
+   "ia": {
+    "simples": "Diante da ausência de ementa oficial, as notícias informam que a Lei nº 10.684/2003 estabelece que o pagamento integral do tributo a qualquer tempo extingue a punibilidade nos crimes contra a ordem tributária. Com isso, o efeito prático é afastar a sanção penal do contribuinte mediante a quitação total da dívida fiscal.",
+    "discussao": "As notícias tratam de contradições no Direito Penal Tributário e informam que o Supremo Tribunal Federal (STF) analisou a norma. Por unanimidade, na Ação Direta de Inconstitucionalidade (ADI) nº 4.273, o STF decidiu pela constitucionalidade do artigo 9º, parágrafos 1º e 2º, da Lei nº 10.684/2003."
+   }
   },
   "lei 9718": {
    "chave": "lei 9718",
@@ -77774,7 +77826,11 @@
     "64f6a6f446",
     "41265eefda",
     "f76f5d01cb"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias indicam que a lei disciplina o regime cumulativo e exige a apuração pelo lucro real para empresas de fomento mercantil ou factoring. Na prática, a norma orienta a incidência e a forma de cálculo do Programa de Integração Social (PIS) e da Contribuição para o Financiamento da Seguridade Social (Cofins).",
+    "discussao": "Os textos abordam decisões do Superior Tribunal de Justiça (STJ) negando a dedução de Juros sobre Capital Próprio (JCP) da base do PIS e da Cofins no regime cumulativo e do Supremo Tribunal Federal (STF) excluindo rendimentos de reservas técnicas de seguradoras do faturamento. Também se debate a regra descrita na legislação que submete as pessoas jurídicas que exploram atividades de fomento mercantil ao regime do lucro real."
+   }
   },
   "tema 1393": {
    "chave": "tema 1393",
@@ -77791,7 +77847,11 @@
     "ddee9ccf1b",
     "c5fd6c93c5",
     "02885238fc"
-   ]
+   ],
+   "ia": {
+    "simples": "O tema fixa tese vinculante do Superior Tribunal de Justiça (STJ) sobre os efeitos do falecimento do devedor na execução fiscal. Na prática, o processo só pode alcançar o espólio ou os sucessores se o contribuinte foi citado antes de morrer. O julgamento estabeleceu a distinção entre responsabilidade tributária e sucessão processual.",
+    "discussao": "As notícias tratam dos limites do redirecionamento da cobrança pela Fazenda Pública e da divergência inicial na 1ª Seção sobre o que ocorre com a dívida tributária se o contribuinte falece sem ter sido citado."
+   }
   },
   "lc 235": {
    "chave": "lc 235",
@@ -77808,7 +77868,11 @@
     "a2b9099200",
     "dfc8a7a2b2",
     "76baf135d8"
-   ]
+   ],
+   "ia": {
+    "simples": "A Lei Complementar (LC) nº 235/2026 reduz impostos federais sobre diesel, gasolina, etanol, biodiesel e combustível de aviação para conter os impactos econômicos causados pela guerra entre Estados Unidos da América (EUA) e Irã. Como efeito prático, a legislação estabelece um regime fiscal favorecido, concedendo R$ 1,2 bilhão em subsídios para produtores de etanol e até R$ 5 bilhões em créditos.",
+    "discussao": "As notícias debatem os limites da regulamentação impostos aos produtores de etanol pela Instrução Normativa da Receita Federal do Brasil (IN RFB) nº 2.344/2026, destacando a urgência do prazo para pedir a habilitação dos créditos de Programa de Integração Social e Contribuição para o Financiamento da Seguridade Social (PIS/Cofins) previstos na lei."
+   }
   },
   "tema 962": {
    "chave": "tema 962",
@@ -82221,7 +82285,7 @@
    "ementa": "",
    "link": "https://www.lexml.gov.br/busca/search?keyword=11",
    "fonte_link": "LexML",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "4189187e1f"
    ]
@@ -83154,7 +83218,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+5473%2F2025",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "164b077dcc"
    ]
