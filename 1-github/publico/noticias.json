@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-23T22:56:30.694350+00:00",
+ "gerado_em": "2026-12-24T00:32:34.862943+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,29 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "19c871d58a",
+   "tipo": "video",
+   "titulo": "RFB e CGIBS se pronunciaram sobre o adiamento da reforma",
+   "resumo": "COMUNICADO CONJUNTO RFB/CGIBS SOBRE O ADIAMENTO (23/12/2026) Publicado em cumprimento ao acordo homologado nas ADIs 8.053 e 8.071. Traz 6 orientações e 13 perguntas e respostas. DATAS CBS, IBS e Imposto Seletivo: 1º/3/2027, em caráter definitivo. PIS/Cofins, IPI e IOF-Seguros: sem alteração até 28/2/2027. ICMS e ISS: legislação estadual e municipal. DOCUMENTOS FISCAIS Segue o cronograma do Ato Conjunto RFB/CGIBS nº 4/2026, alterado pelos Atos nº 7 e nº 27, inclusive para os documentos com obrigatoriedade em 1º/1, 15/2 e 1º/3/2027.",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-23T23:14:44+00:00",
+   "atualizada": "2026-12-23T23:14:44+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Flávia Holanda Gaeta",
+     "categoria": "video",
+     "titulo": "RFB e CGIBS se pronunciaram sobre o adiamento da reforma",
+     "url": "https://www.youtube.com/shorts/62ZOk4FdnGw",
+     "data": "2026-12-23T23:14:44+00:00"
+    }
+   ]
+  },
   {
    "id": "77bf44fc8f",
    "tipo": "noticia",
@@ -15445,7 +15468,9 @@
      "data": "2026-11-24T02:43:48-03:00"
     }
    ]
-  },
+  }
+ ],
+ "historico": [
   {
    "id": "d44c14cd3a",
    "tipo": "noticia",
@@ -15472,9 +15497,7 @@
      "data": "2026-11-23T23:18:28+00:00"
     }
    ]
-  }
- ],
- "historico": [
+  },
   {
    "id": "d896ae5ce5",
    "tipo": "noticia",
@@ -76987,7 +77010,11 @@
     "0a15ebed1b",
     "b189d5f9b5",
     "97df3d1ad4"
-   ]
+   ],
+   "ia": {
+    "simples": "As notícias informam que a Lei nº 10.637/2002 disciplina a sistemática de não cumulatividade e creditamento da contribuição para o Programa de Integração Social (PIS). O diploma também viabiliza a realização de compensação de débitos e estabelece infrações de interposição fraudulenta consideradas dano ao erário na importação ou exportação. Seu efeito prático recai sobre a apuração de valores devidos, a utilização de créditos e a fiscalização de sujeitos passivos no comércio exterior.",
+    "discussao": "Os relatos abordam divergências judiciais e administrativas sobre a aplicação do conceito de insumo para creditamento e a validade de compensar débitos não previstos em decisões judiciais. Discute-se ainda a constitucionalidade da revogação de dispositivo da lei que previa a exclusão de subvenções da base de cálculo contributiva."
+   }
   },
   "lei 9873": {
    "chave": "lei 9873",
@@ -77051,7 +77078,11 @@
     "aecdcccdea",
     "69fc18a4f3",
     "9315567776"
-   ]
+   ],
+   "ia": {
+    "simples": "O Tema 1.391 do Supremo Tribunal Federal (STF), tratado no Recurso Extraordinário (RE) 1.522.312, analisa se é constitucional a incidência do Imposto de Renda da Pessoa Física (IRPF) sobre o ganho de capital auferido por doadores em transferências gratuitas de bens a título de adiantamento da herança legítima. A deliberação tem como finalidade solucionar a divergência sobre essa cobrança tributária. Como efeito prático, a decisão deve redefinir o planejamento sucessório das famílias empresárias.",
+    "discussao": "As notícias debatem a divergência existente entre as turmas do STF sobre a tributação do ganho financeiro nessas doações. Discute-se também o risco de desfigurar o conceito de renda ao tributar transferências gratuitas e heranças."
+   }
   },
   "lei 9250": {
    "chave": "lei 9250",
@@ -77113,7 +77144,11 @@
     "a7237b19f3",
     "7e436dedf3",
     "4b0f9f0faf"
-   ]
+   ],
+   "ia": {
+    "simples": "O Projeto de Lei Complementar (PLP) nº 299/2026 altera legislações federais para conceder ao Poder Executivo federal novos instrumentos de gestão. A medida tem como efeito prático buscar a garantia da estabilidade macroeconômica do País. Além disso, o texto estabelece como finalidade criar as condições adequadas para o desenvolvimento socioeconômico.",
+    "discussao": "As notícias tratam do projeto como um pacote de ajuste fiscal com previsão de arrecadar até R$ 60 bilhões em 2027, destacando o aumento da tributação sobre o lucro presumido e restrições à compensação de créditos que podem afetar o caixa das empresas e a confiança na reforma tributária. Também são discutidas as disputas no Senado sobre a Lei Kandir e a compensação tributária antes do envio da matéria à Câmara."
+   }
   },
   "re 592616": {
    "chave": "re 592616",
@@ -77131,7 +77166,11 @@
     "69f0c946f6",
     "06f4856dc7",
     "939f6edf37"
-   ]
+   ],
+   "ia": {
+    "simples": "Diante da ausência de ementa oficial, as notícias informam que o Recurso Extraordinário (RE) 592.616 trata do Tema 118 da repercussão geral e versa sobre a retirada do ISS da base de cálculo do PIS e da Cofins. Como efeito prático, o Supremo Tribunal Federal (STF) decidiu afastar o ISS da base dessas contribuições, alinhando-se a entendimentos que aplicam a essa matéria a analogia ao tratamento do ICMS.",
+    "discussao": "As notícias discutem como a modulação dos efeitos da decisão pelo STF pode alterar o valor a ser recuperado e impactar o resultado final para os contribuintes. Debatem-se também os votos dos ministros e os questionamentos sobre insegurança jurídica e violação à isonomia provocados pela proposta dessa modulação."
+   }
   },
   "lc 200": {
    "chave": "lc 200",
@@ -77149,7 +77188,11 @@
     "86c8e6e545",
     "74b3f33d83",
     "09fb9b0ac8"
-   ]
+   ],
+   "ia": {
+    "simples": "A Lei Complementar (LC) nº 200/2023 instituiu o novo marco fiscal para conter despesas e substituir o antigo teto de gastos, estabelecendo um regime de governança fiscal sustentável. A norma busca garantir a estabilidade macroeconômica e criar condições adequadas ao crescimento socioeconômico com fundamento na Emenda Constitucional (EC) nº 126.",
+    "discussao": "As notícias debatem as mudanças e continuidades trazidas pelo marco fiscal, questionando se houve uma oportunidade perdida na revisão do regime de austeridade. Além disso, discute-se que a substituição do resultado convencional pelo estrutural como meta da norma tornaria a regra menos pró-cíclica."
+   }
   },
   "tema 986": {
    "chave": "tema 986",
@@ -77167,7 +77210,11 @@
     "d0fd00e61a",
     "cee2e15b92",
     "7b738aa392"
-   ]
+   ],
+   "ia": {
+    "simples": "O Tema 986 dos Recursos Repetitivos do Superior Tribunal de Justiça (STJ) trata da inclusão da Tarifa de Uso do Sistema de Distribuição (Tusd) e da Tarifa de Uso do Sistema de Transmissão (Tust) na base de cálculo do Imposto sobre Circulação de Mercadorias e Serviços (ICMS). Como efeito prático, a modulação assegura o pagamento de honorários aos advogados de consumidores que deixaram de recolher o tributo sobre essas tarifas amparados por decisões judiciais no período protegido.",
+    "discussao": "As notícias abordam a postergação do julgamento da tese e ressaltam a insegurança jurídica decorrente de conflitos entre os entendimentos do STJ e do Supremo Tribunal Federal (STF)."
+   }
   },
   "lei 9964": {
    "chave": "lei 9964",
@@ -77185,7 +77232,11 @@
     "55a7f19e50",
     "a48bfd2a1a",
     "137b009fef"
-   ]
+   ],
+   "ia": {
+    "simples": "A Lei nº 9.964/2000 instituiu o Programa de Recuperação Fiscal (Refis), voltado ao parcelamento de débitos tributários dos contribuintes. O texto estabelece regras para essa quitação de débitos federais e é citado na legislação de crimes contra a ordem tributária.",
+    "discussao": "As notícias abordam o julgamento no Supremo Tribunal Federal (STF) da Ação Direta de Inconstitucionalidade (ADI) nº 7.370, ajuizada pela Ordem dos Advogados do Brasil (OAB) para questionar artigos da norma que tratam da exclusão do Refis por parcelas ínfimas ou impagáveis."
+   }
   },
   "tema 779": {
    "chave": "tema 779",
@@ -77203,7 +77254,11 @@
     "81a2e343e2",
     "0ac18e742c",
     "ac490c26a6"
-   ]
+   ],
+   "ia": {
+    "simples": "As notícias explicam que o Tema 779 do Superior Tribunal de Justiça (STJ) estabeleceu a tese sobre o conceito de insumo para creditamento de PIS e Cofins no regime não cumulativo. A decisão afastou a interpretação restritiva da Receita Federal com o objetivo de conferir segurança jurídica e pacificar a legislação.",
+    "discussao": "Os artigos discutem se gastos com call center geram créditos e o que a decisão do Carf sobre a Uber revela para a economia digital. Também é debatido como o julgamento acabou aumentando os litígios sobre a não cumulatividade e seu impacto nos investimentos em segurança do trabalho."
+   }
   },
   "lc 118": {
    "chave": "lc 118",
