@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T14:53:37.861523+00:00",
+ "gerado_em": "2026-12-24T16:57:33.218592+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15374,32 +15374,6 @@
      "titulo": "30 anos de compensação em mandado de segurança: a palavra volta ao STJ",
      "url": "https://conjur.com.br/2026-nov-24/30-anos-de-compensacao-em-mandado-de-seguranca-a-palavra-volta-ao-stj/",
      "data": "2026-11-24T18:21:48+00:00"
-    }
-   ]
-  },
-  {
-   "id": "dca4f84612",
-   "tipo": "noticia",
-   "titulo": "Banco Central trabalha em medidas para intermediadores em arranjos de pagamento",
-   "resumo": "BC está trabalhando em medidas voltadas para intermediadores em arranjos de pagamento, tanto em cartões como no Pix, e começou um diálogo com o mercado sobre o tema",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-24T14:53:15-03:00",
-   "atualizada": "2026-11-24T14:53:15-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2026/11/53287715471-62cb2a8ee9-k.jpg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "Banco Central trabalha em medidas para intermediadores em arranjos de pagamento",
-     "url": "https://www.jota.info/tributos-e-empresas/mercado/banco-central-trabalha-em-medidas-para-intermediadores-em-arranjos-de-pagamento",
-     "data": "2026-11-24T14:53:15-03:00"
     }
    ]
   }
@@ -77319,7 +77293,11 @@
     "9657573e8e",
     "a2452e075a",
     "0b19df4099"
-   ]
+   ],
+   "ia": {
+    "simples": "A Lei nº 14.395/2022 modifica o artigo 15 da Lei nº 4.502 de 1964 ao estabelecer que o termo praça corresponde ao município onde está situado o remetente da mercadoria. Essa definição restringe o conceito usado no cálculo do Imposto sobre Produtos Industrializados (IPI) e no controle do Valor Tributável Mínimo (VTM). Na prática, a medida esclarece normas já existentes para a cobrança do imposto sem instituir uma regra inédita.",
+    "discussao": "As notícias debatem se a definição de praça como município deve ser aplicada retroativamente a fatos pretéritos por ser mais benéfica ao contribuinte. Também se discute o impacto da derrubada do veto presidencial à matéria como instrumento para reduzir litígios e insegurança jurídica."
+   }
   },
   "lei 15265": {
    "chave": "lei 15265",
@@ -77381,7 +77359,11 @@
     "7b0f7cd0cf",
     "7626348c06",
     "ef9f127f00"
-   ]
+   ],
+   "ia": {
+    "simples": "As notícias informam que a Emenda Constitucional (EC) nº 32/2023 instituiu a reforma tributária do consumo, promovendo alterações profundas para as empresas brasileiras. O texto constitucional ampliou as imunidades tributárias aplicadas à Contribuição Social sobre Bens e Serviços (CBS), protegendo determinadas atividades e instituições contra a incidência de tributos.",
+    "discussao": "As publicações debatem os impactos diretos das alterações sobre o segmento da construção civil e as etapas de regulamentação que envolvem o Imposto sobre Bens e Serviços (IBS). Também estão em pauta as discussões no Congresso sobre a criação do Imposto Seletivo e o alcance do equilíbrio entre justiça fiscal e poder de tributar."
+   }
   },
   "tema 677": {
    "chave": "tema 677",
@@ -77399,7 +77381,11 @@
     "819f96b0ee",
     "7210b32dad",
     "3ecc7a6439"
-   ]
+   ],
+   "ia": {
+    "simples": "O Tema 677 do Superior Tribunal de Justiça (STJ), fixado no julgamento do Recurso Especial (REsp) 1.348.640/RS, dispõe sobre a interpretação dos efeitos do depósito judicial e a responsabilidade do devedor depositante pelos consectários legais da mora. Inicialmente, a tese previa que o depósito integral ou parcial extinguia a obrigação nos limites da quantia depositada, mas a diretriz foi revisada em 2022. Na prática, tribunais do país têm aplicado esse entendimento para reconhecer a existência de saldo devedor contra o contribuinte que realizou o depósito judicial da dívida como garantia.",
+    "discussao": "Os textos debatem a inaplicabilidade do Tema 677 ao Direito Tributário e os ruídos que a alteração do entendimento causou no âmbito do processo tributário. Analisa-se pontualmente a não incidência dessa tese sobre execuções fiscais de crédito tributário diante das decisões que passaram a apontar a abertura de saldo devedor."
+   }
   },
   "tema 1226": {
    "chave": "tema 1226",
@@ -77417,7 +77403,11 @@
     "9f47cade74",
     "73d9999808",
     "82b0616c5e"
-   ]
+   ],
+   "ia": {
+    "simples": "O Tema 1.226 do Superior Tribunal de Justiça (STJ) foi julgado sob o rito dos recursos repetitivos para definir a natureza jurídica dos planos de opção de compra de ações por executivos. Esses instrumentos concedem a empregados e administradores o direito de adquirir ações da companhia por um preço prefixado como incentivo de remuneração variável. Na prática, a resolução da controvérsia relaciona a natureza contratual dessas opções à tributação pelo ganho de capital.",
+    "discussao": "Os textos debatem o acerto da corte em definir a natureza contratual dos planos com incidência de ganho de capital e discutem o futuro desse modelo no país. Analisam-se também as implicações desse julgamento em casos que envolvem contribuições previdenciárias."
+   }
   },
   "eresp 1517492": {
    "chave": "eresp 1517492",
@@ -77471,7 +77461,11 @@
     "466205e314",
     "92d7d4739c",
     "07074f1482"
-   ]
+   ],
+   "ia": {
+    "simples": "A Medida Provisória nº 1.184/2023 alterou as regras de tributação de investimentos no exterior e de fundos de investimento no país, com foco em fundos fechados e exclusivos. Como efeito prático, a norma instituiu uma sistemática de incidência periódica do come-cotas como regra geral para essas aplicações. As medidas foram posteriormente convertidas na Lei nº 14.754/2023.",
+    "discussao": "Os textos debatem os impactos da medida provisória na tributação e no tratamento conferido a fundos de investimentos e ativos mantidos no exterior. Questiona-se também a incidência da tributação sobre o estoque dos fundos fechados em relação a uma possível afronta ao princípio da irretroatividade tributária."
+   }
   },
   "lei 9532": {
    "chave": "lei 9532",
@@ -77489,7 +77483,11 @@
     "113c596a63",
     "02bcb79247",
     "7cbcd5bcc6"
-   ]
+   ],
+   "ia": {
+    "simples": "Diante da ausência de ementa oficial, as notícias informam que a norma trata de regras tributárias para a transferência de propriedade por doação ou herança, a amortização de ágio, a concessão de isenções e o arrolamento de bens. Na prática, ela estabelece os limites legais para a tributação de operações patrimoniais e para a atuação da autoridade fiscal sobre o patrimônio do sujeito passivo.",
+    "discussao": "Os textos discutem se atos infralegais extrapolaram a lei ao tratar da doação de cotas de fundos pelo valor de custo, além de abordarem mudanças na jurisprudência sobre a amortização de ágio. Também são debatidas a fruição de isenções tributárias por clubes de futebol e a aplicação do arrolamento de bens quando o crédito tributário excede dois milhões de reais e trinta por cento do patrimônio."
+   }
   },
   "mp 1182": {
    "chave": "mp 1182",
@@ -77507,7 +77505,11 @@
     "be1b0576ce",
     "4d62c1d1fb",
     "a9fdf35f57"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que a Medida Provisória (MP) nº 1.182/2023 altera a Lei nº 13.756/2018 para regulamentar e tributar as apostas de quota fixa no Brasil. Na prática, a norma estabelece regras para o setor e prevê uma alíquota de 18% sobre a receita das empresas operadoras autorizadas, descontado o pagamento dos prêmios.",
+    "discussao": "Os textos discutem a expectativa de arrecadação da União para equilibrar a balança financeira a partir da taxação inédita dessas empresas. Também é abordada a caducidade da medida em favor de um projeto de lei com urgência e o enquadramento do mercado na reforma tributária via imposto seletivo e Imposto sobre Bens e Serviços (IBS)."
+   }
   },
   "tema 885": {
    "chave": "tema 885",
@@ -77525,7 +77527,11 @@
     "0300917675",
     "5c3edcb859",
     "977a83fb41"
-   ]
+   ],
+   "ia": {
+    "simples": "O tema com repercussão geral tratado pelo Supremo Tribunal Federal (STF) discute a possibilidade de cancelamento de decisões tributárias definitivas, transitadas em julgado, a partir da mudança de entendimento da corte. Como efeito prático, a medida inova ao equiparar os efeitos das decisões proferidas em controle difuso de constitucionalidade no sistema tributário.",
+    "discussao": "As notícias debatem a modulação de efeitos da coisa julgada tributária, ressaltando que os ministros negaram essa modulação ao analisar o mérito dos recursos em 8 de fevereiro. Além disso, questiona-se como a nova solução jurídica abala simultaneamente os conceitos de coisa julgada, ação rescisória e segurança jurídica."
+   }
   },
   "ec 126": {
    "chave": "ec 126",
@@ -77543,7 +77549,11 @@
     "85eb2d68e6",
     "96caf975b4",
     "1fd1f50cf1"
-   ]
+   ],
+   "ia": {
+    "simples": "A Emenda Constitucional (EC) nº 126/2022 altera a Constituição Federal (CF) e é identificada nas notícias como a Proposta de Emenda à Constituição (PEC) da Transição. Como efeito prático, a norma permitiu manter o pagamento do Auxílio Brasil e viabilizou a realização de outros gastos sociais e investimentos. Além disso, o texto estabeleceu as bases para substituir o teto de gastos por um regime fiscal sustentável.",
+    "discussao": "As notícias discutem a relação entre a liberação de gastos sociais e o ajuste fiscal viabilizados pela aprovação da emenda. Debatem também o envio do projeto e a posterior edição da Lei Complementar (LC) nº 200, que instituiu o Novo Arcabouço Fiscal (NAF) com fundamento no texto da norma."
+   }
   },
   "decreto 13194": {
    "chave": "decreto 13194",
