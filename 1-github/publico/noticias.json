@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T10:54:33.188883+00:00",
+ "gerado_em": "2026-12-24T12:55:34.830186+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,32 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "ed6feec4a2",
+   "tipo": "noticia",
+   "titulo": "OAB pede ao STF que a reforma tributária tenha início em 2028",
+   "resumo": "De acordo com a OAB, o prazo se justifica pelas providências ainda necessárias para o início da reforma, como edição de atos regulamentares e realização de testes",
+   "editoria": "STF",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-24T11:15:38+00:00",
+   "atualizada": "2026-12-24T11:15:38+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2026/10/nota-fiscal-reforma-tributaria-150x150.png",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "OAB pede ao STF que a reforma tributária tenha início em 2028",
+     "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/oab-pede-ao-stf-que-a-reforma-tributaria-tenha-inicio-em-2028",
+     "data": "2026-12-24T11:15:38+00:00"
+    }
+   ]
+  },
   {
    "id": "e826b94a37",
    "tipo": "noticia",
@@ -61,6 +87,32 @@
      "titulo": "Preço líquido manda na conta: Simples, regime regular ou pessoa física?",
      "url": "https://www.youtube.com/shorts/1PrHoU_o8zs",
      "data": "2026-12-24T09:00:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "cb041bdf50",
+   "tipo": "artigo",
+   "titulo": "A escala 5x2 e o renascimento das relações sindicais - O que o empresário ainda não percebeu?",
+   "resumo": "Por Richard Abecassis. A redução da jornada de trabalho e a reforma tributária exigem integração entre as áreas trabalhista, fiscal, financeira e de recursos humanos.",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-24T08:35:33-03:00",
+   "atualizada": "2026-12-24T08:35:33-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC471132AT1AP11.jpg?v=20261223084513",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "A escala 5x2 e o renascimento das relações sindicais - O que o empresário ainda não percebeu?",
+     "url": "https://www.migalhas.com.br/depeso/471132/a-escala-5x2-e-o-renascimento-das-relacoes-sindicais",
+     "data": "2026-12-24T08:35:33-03:00"
     }
    ]
   },
@@ -15349,12 +15401,14 @@
      "data": "2026-11-24T14:33:00-03:00"
     }
    ]
-  },
+  }
+ ],
+ "historico": [
   {
    "id": "3eb5fb02ef",
    "tipo": "artigo",
    "titulo": "Inconstitucionalidade de competência para Executivo reduzir alíquotas",
-   "resumo": "A publicação da Medida Provisória 1.399/26 confirmou a expectativa de que o Imposto Seletivo (“IS”) ingressaria no sistema tributário brasileiro, ao menos neste primeiro momento, como um IPI de nova roupagem jurídica. A disciplina adotada toma a tributação dos produtos industrializados como referência e procura preservar sua carga, adiando para um futuro incerto a construção de um modelo de tributação que seja efetivamente orientado pela nocividade dos bens e serviços que se pretende onerar.",
+   "resumo": "A publicação da Medida Provisória 1.399/26 confirmou a expectativa de que o Imposto Seletivo (“IS”) ingressaria no sistema tributário brasileiro, ao menos neste primeiro momento, como um IPI de nova roupagem jurídica.",
    "editoria": "Normas e Fisco",
    "reforma": true,
    "citacoes": [
@@ -15380,60 +15434,6 @@
     }
    ]
   },
-  {
-   "id": "7a9c3f01d5",
-   "tipo": "noticia",
-   "titulo": "Reforma tributária: governo promete tolerância com contribuinte que errar de boa-fé",
-   "resumo": "Representantes da União, de estados e de municípios afirmaram que os ajustes da transição serão administrativos e defenderam a alíquota de 11,3% da CBS",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-24T11:58:18-03:00",
-   "atualizada": "2026-11-24T11:58:18-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2026/11/fabio-pupo-jota-pricilla-maria-santana-sefaz-rs-e-comite-gestor-do-ibs-e-joao-pedro-machado-nobre-fazenda-credito-michael-borges-albergariajota-scaled.jpg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "Reforma tributária: governo promete tolerância com contribuinte que errar de boa-fé",
-     "url": "https://www.jota.info/coberturas-especiais/ambiente-negocios-oportunidades/reforma-tributaria-governo-promete-tolerancia-com-contribuinte-que-errar-de-boa-fe",
-     "data": "2026-11-24T11:58:18-03:00"
-    }
-   ]
-  },
-  {
-   "id": "587637eb64",
-   "tipo": "noticia",
-   "titulo": "Uma mercadoria, duas nomenclaturas: estabilidade ou insegurança?",
-   "resumo": "A partir de 2028, o Brasil passará a conviver com duas referências normativas distintas para a classificação de uma mesma mercadoria",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-24T11:00:02+00:00",
-   "atualizada": "2026-11-24T11:00:02+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2023/11/fernanda-kotzias-tarja-e1700572355730.jpeg",
-    "fonte": "Conjur"
-   },
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Uma mercadoria, duas nomenclaturas: estabilidade ou insegurança?",
-     "url": "https://conjur.com.br/2026-nov-24/uma-mercadoria-duas-nomenclaturas-estabilidade-ou-inseguranca/",
-     "data": "2026-11-24T11:00:02+00:00"
-    }
-   ]
-  }
- ],
- "historico": [
   {
    "id": "d44c14cd3a",
    "tipo": "noticia",
