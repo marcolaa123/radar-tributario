@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T06:54:57.097570+00:00",
+ "gerado_em": "2026-12-24T08:56:22.620748+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15385,32 +15385,6 @@
      "titulo": "Mensagens atingidas por falha em Caixa Postal da Receita Federal serão reenviadas",
      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/mensagens-atingidas-por-falha-em-caixa-postal-da-receita-federal-serao-reenviadas",
      "data": "2026-11-24T10:29:43-03:00"
-    }
-   ]
-  },
-  {
-   "id": "3fbd86077b",
-   "tipo": "noticia",
-   "titulo": "Comissão debate alíquota-base da Contribuição sobre Bens e Serviços",
-   "resumo": "Alíquota foi fixada em 11,3%",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-24T08:45:00-03:00",
-   "atualizada": "2026-11-24T08:45:00-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://www.camara.leg.br/midias/image/2026/01/img20200924125935202-768x509.jpg",
-    "fonte": "Agência Câmara"
-   },
-   "itens": [
-    {
-     "fonte": "Agência Câmara",
-     "categoria": "oficial",
-     "titulo": "Comissão debate alíquota-base da Contribuição sobre Bens e Serviços",
-     "url": "https://www.camara.leg.br/noticias/1320994-comissao-debate-aliquota-base-da-contribuicao-sobre-bens-e-servicos",
-     "data": "2026-11-24T08:45:00-03:00"
     }
    ]
   }
@@ -78550,10 +78524,10 @@
    "tipo": "Proposta de Emenda à Constituição",
    "nome": "Proposta de Emenda à Constituição nº 26/2026",
    "data": "",
-   "ementa": "",
-   "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PEC+26%2F2026",
+   "ementa": "Altera a Constituição Federal para dispor sobre transparência remuneratória, o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a câmara de conciliação prévia para precatórios de elevado valor, a instituição pela União de contribuição de intervenção no domínio econômico sobre serviços digitais prestados por agentes econômicos de grande porte, programa permanente de aperfeiçoamento da gestão de benefícios, a criação pela União de Fundo de Investimentos Estruturantes, a instituição do Conselho Federal de Governança Fiscal, mecanismo de contenção de despesas acionado quando constatado o crescimento da dívida pública e a explicitação dos critérios para a concessão de benefícios da seguridade social nas vias administrativa e judicial; e dá outras providências.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2664325",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "6ffdb25b38",
     "afb3fd5c1a"
