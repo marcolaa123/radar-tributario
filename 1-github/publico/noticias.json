@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T01:00:48.448318+00:00",
+ "gerado_em": "2026-12-24T02:57:26.809228+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -90,7 +90,8 @@
      "url": "https://www.youtube.com/shorts/isgE0RmNe0c",
      "data": "2026-12-23T21:40:07+00:00"
     }
-   ]
+   ],
+   "resumo_ia": "O ministro Flávio Dino interrompeu o julgamento no Supremo Tribunal Federal (STF) sobre o adiamento da reforma tributária. Ele apontou insegurança jurídica, a ausência do Congresso no acordo homologado por Toffoli e lembrou que o colegiado decidira contra o adiamento três dias antes. Na prática, a paralisação adia a decisão final sobre se a entrada em vigor das novas regras de impostos será postergada."
   },
   {
    "id": "4e0a0e3fde",
@@ -15436,36 +15437,6 @@
      "titulo": "Receitas com ativos garantidores integram base do PIS/Cofins, decide Carf",
      "url": "https://www.jota.info/tributos/receitas-com-ativos-garantidores-integram-base-do-pis-cofins-decide-carf",
      "data": "2026-11-24T06:28:46-03:00"
-    }
-   ]
-  },
-  {
-   "id": "88df9a225a",
-   "tipo": "artigo",
-   "titulo": "Stablecoins e IOF: Receita Federal, operações de câmbio e as diferenças conceituais entre os perímetros regulatório e tributário",
-   "resumo": "A Solução de Consulta Cosit nº 218/2026 reafirma a regra de incidência de IOF-Câmbio somente para ocasiões com claro envolvimento de moeda estrangeira e mediante observância estrita aos princípios constitucionais e da legislação tributária.",
-   "editoria": "Normas e Fisco",
-   "reforma": false,
-   "citacoes": [
-    "Solução de Consulta 218/2026"
-   ],
-   "chaves": [
-    "solução de consulta 218"
-   ],
-   "data": "2026-11-24T02:43:48-03:00",
-   "atualizada": "2026-11-24T02:43:48-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2026/11/moedas-usd-magnific.jpg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "analise",
-     "titulo": "Stablecoins e IOF: Receita Federal, operações de câmbio e as diferenças conceituais entre os perímetros regulatório e tributário",
-     "url": "https://www.jota.info/opiniao-e-analise/artigos/stablecoins-e-iof-receita-federal-operacoes-de-cambio-e-as-diferencas-conceituais-entre-os-perimetros-regulatorio-e-tributario",
-     "data": "2026-11-24T02:43:48-03:00"
     }
    ]
   }
@@ -77276,7 +77247,11 @@
     "dbe0e9ab46",
     "4a1b75ac24",
     "d1b0f66a41"
-   ]
+   ],
+   "ia": {
+    "simples": "As notícias informam que a Lei Complementar (LC) nº 118/2005 alterou o Código Tributário Nacional (CTN) para presumir fraudulenta a alienação ou oneração de bens realizada após a inscrição do débito tributário em dívida ativa, salvo se reservada quantia suficiente. Na prática, a norma também alterou os critérios aplicados à interrupção da prescrição do crédito tributário em execuções fiscais.",
+    "discussao": "As decisões abordam a ocorrência da prescrição em execuções fiscais ajuizadas antes da lei devido à ausência de citação válida do devedor ou da massa falida no prazo de cinco anos. Além disso, debatem o entendimento da 1ª Turma do Superior Tribunal de Justiça (STJ) sobre a presunção de fraude à dívida ativa tributária em confronto com o princípio da segurança jurídica."
+   }
   },
   "tema 1371": {
    "chave": "tema 1371",
@@ -77294,7 +77269,11 @@
     "2344ae9604",
     "702444c12b",
     "d5332cb1e3"
-   ]
+   ],
+   "ia": {
+    "simples": "Diante da ausência de ementa oficial, as notícias informam que o Superior Tribunal de Justiça (STJ) autorizou os Estados a instaurarem processo administrativo para revisar a base de cálculo do Imposto de Transmissão Causa Mortis e Doação (ITCMD). Na prática, a decisão permite ao Fisco reavaliar o imposto se entender que o valor declarado pelo contribuinte não corresponde ao valor real de mercado do bem transmitido.",
+    "discussao": "As matérias discutem o trânsito em julgado favorável à Procuradoria Geral do Estado de São Paulo (PGE/SP) e a proposta de deixar a palavra final sobre a possibilidade de arbitramento com os Tribunais de Justiça (TJs). Também se debate a sustentação técnica de que a reavaliação de quotas de holding é ilegal e que a irretroatividade protege doações passadas."
+   }
   },
   "lei 10101": {
    "chave": "lei 10101",
@@ -77312,7 +77291,11 @@
     "9a2b51716d",
     "2934cc9a7f",
     "0d80001b79"
-   ]
+   ],
+   "ia": {
+    "simples": "Segundo as notícias, a norma regulamenta a Participação nos Lucros e Resultados (PLR) e o Plano de Participação nos Resultados (PPR), atuando como um instrumento de integração entre o capital e o trabalho. O seu efeito prático é permitir a desvinculação dos pagamentos efetuados aos empregados da base de cálculo tributária.",
+    "discussao": "Os textos abordam a permissão para que associações sem fins lucrativos distribuam a PLR e a tributação desse pagamento feito a diretores de empresas por não serem caracterizados como empregados. Além disso, discute-se o afastamento da dedutibilidade do benefício caso haja o descumprimento da legislação ou do acordo aplicável."
+   }
   },
   "lei 14395": {
    "chave": "lei 14395",
