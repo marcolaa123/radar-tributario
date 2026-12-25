@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T05:06:36.449955+00:00",
+ "gerado_em": "2026-12-25T06:04:10.096490+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -70877,10 +70877,10 @@
    ],
    "n_artigos": 0,
    "ficha": {
-    "nome": "Imposto de Renda sobre antecipação de herança",
-    "o_que_e": "Trata-se da cobrança de Imposto de Renda da Pessoa Física (IRPF) sobre o ganho financeiro na doação de bens a título de adiantamento de herança. Na prática, o resultado afetará o cálculo de tributos e a organização do planejamento sucessório de famílias empresárias.",
-    "discussao": "A disputa gira em torno da constitucionalidade dessa cobrança e do risco de desfigurar o conceito de renda. As turmas do Supremo Tribunal Federal (STF) divergem sobre a incidência do tributo no ganho de capital nessas doações.",
-    "recente": "O STF vai julgar a matéria no Recurso Extraordinário (RE) 1.522.312/SP, que teve a repercussão geral reconhecida sob o Tema 1.391, para encerrar a controvérsia."
+    "nome": "Imposto de Renda sobre doação de herança",
+    "o_que_e": "A norma trata da incidência do Imposto de Renda da Pessoa Física (IRPF) sobre o ganho de capital obtido ao doar bens como antecipação de herança. Na prática, a medida define se a pessoa que transfere patrimônio aos herdeiros em vida precisa pagar imposto caso o bem tenha valorizado.",
+    "discussao": "As turmas do Supremo Tribunal Federal (STF) divergem sobre a constitucionalidade dessa cobrança e sobre o risco de desfigurar o conceito de renda ao tributar transferências gratuitas.",
+    "recente": "O STF reconheceu a repercussão geral no Recurso Extraordinário (RE) 1.522.312, autuado como Tema 1.391, e vai julgar a matéria para pacificar a controvérsia. A decisão final deve redefinir o planejamento sucessório de famílias empresárias."
    }
   },
   {
@@ -78036,7 +78036,11 @@
     "41eb38f9cd",
     "b0adfb3a08",
     "ea81b45096"
-   ]
+   ],
+   "ia": {
+    "simples": "O Tema 1.239 dos Recursos Repetitivos do Superior Tribunal de Justiça (STJ) estabelece um precedente vinculante de grande impacto para contribuintes que vendem mercadorias nacionalizadas ou prestam serviços na Zona Franca de Manaus (ZFM). A decisão trata da não incidência das contribuições para o Programa de Integração Social (PIS) e para a Contribuição para o Financiamento da Seguridade Social (Cofins) sobre essas operações na região.",
+    "discussao": "As notícias discutem a possibilidade de creditamento de PIS e Cofins, na sistemática da não-cumulatividade, em aquisições de mercadorias destinadas à ZFM. Além disso, debatem a incidência ou exclusão dessas contribuições sobre as receitas geradas por vendas de mercadorias de origem nacional a pessoas físicas e jurídicas na área abrangida."
+   }
   },
   "re 640452": {
    "chave": "re 640452",
@@ -86131,7 +86135,7 @@
    "ementa": "",
    "link": "https://www.lexml.gov.br/busca/search?keyword=1963",
    "fonte_link": "LexML",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "e902b01bd8"
    ]
