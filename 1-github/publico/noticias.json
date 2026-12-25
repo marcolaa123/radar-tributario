@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T14:53:37.402775+00:00",
+ "gerado_em": "2026-12-25T16:52:01.316269+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,32 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "6e4f6441ee",
+   "tipo": "artigo",
+   "titulo": "O destaque de Dino e a pergunta que o acordo da reforma evitou",
+   "resumo": "Plenário terá de dizer se acordo pode suspender a extinção do PIS e da Cofins prevista em emenda constitucional",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-25T15:38:10+00:00",
+   "atualizada": "2026-12-25T15:38:10+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2026/10/55616205049-84bf9984fa-o-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "O destaque de Dino e a pergunta que o acordo da reforma evitou",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/o-destaque-de-dino-e-a-pergunta-que-o-acordo-da-reforma-evitou",
+     "data": "2026-12-25T15:38:10+00:00"
+    }
+   ]
+  },
   {
    "id": "d7416fa7ce",
    "tipo": "artigo",
@@ -15182,139 +15208,6 @@
      "titulo": "Reforma tributária e impacto no regime de caixa do simples nacional",
      "url": "https://www.youtube.com/watch?v=_W1Z9OBjgNw",
      "data": "2026-11-25T16:58:16+00:00"
-    }
-   ]
-  },
-  {
-   "id": "4e31840c01",
-   "tipo": "artigo",
-   "titulo": "Imposto sobre grandes fortunas volta à pauta com PLPs 297/26 e 307/26",
-   "resumo": "O art. 153, VII, da Constituição Federal autoriza a União, desde 1988, a instituir um imposto sobre grandes fortunas por meio de lei complementar. Passados quase quarenta anos, nenhum dos projetos apresentados para regulamentá-lo foi aprovado, e o IGF segue sendo o único imposto federal previsto naquele artigo que nunca saiu do papel: até o imposto seletivo, acrescentado pela EC 132/23, já foi instituído pela LC 214/25 e passará a ser cobrado em 2027.",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [
-    "EC 132/2023",
-    "LC 214/2025"
-   ],
-   "chaves": [
-    "ec 132",
-    "lc 214"
-   ],
-   "data": "2026-11-25T16:32:01-03:00",
-   "atualizada": "2026-11-25T16:32:01-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC469276AT1AP11.jpg?v=20261125155811",
-    "fonte": "Migalhas de Peso"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas de Peso",
-     "categoria": "analise",
-     "titulo": "Imposto sobre grandes fortunas volta à pauta com PLPs 297/26 e 307/26",
-     "url": "https://www.migalhas.com.br/depeso/469276/imposto-sobre-grandes-fortunas-volta-a-pauta-com-plps-297-26-e-307-26",
-     "data": "2026-11-25T16:32:01-03:00"
-    }
-   ]
-  },
-  {
-   "id": "876ea2fd49",
-   "tipo": "artigo",
-   "titulo": "Reforma tributária no campo: Não ser contribuinte pode custar mais?",
-   "resumo": "Por Patrícia Campos de Lima. A escolha pelo regime regular pode influenciar o aproveitamento de créditos tributários, os custos de produção e a margem do produtor rural na comercialização da safra.",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-25T16:15:16-03:00",
-   "atualizada": "2026-11-25T16:15:16-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC469268AT1AP11.jpg?v=20261125162059",
-    "fonte": "Migalhas de Peso"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas de Peso",
-     "categoria": "analise",
-     "titulo": "Reforma tributária no campo: Não ser contribuinte pode custar mais?",
-     "url": "https://www.migalhas.com.br/depeso/469268/reforma-tributaria-no-campo-nao-ser-contribuinte-pode-custar-mais",
-     "data": "2026-11-25T16:15:16-03:00"
-    }
-   ]
-  },
-  {
-   "id": "63ecb5931e",
-   "tipo": "artigo",
-   "titulo": "Novo Acordo Paulista: Transação de ICMS com desconto de até 100%",
-   "resumo": "Por Hayna Bittencourt Zecchin, Isabella Peclat de Sá. A revisão de multas tributárias e o uso de precatórios ampliam as possibilidades de regularização fiscal para empresas em recuperação judicial.",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-25T16:05:43-03:00",
-   "atualizada": "2026-11-25T16:05:43-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC469263AT1AP11.jpg?v=20261125153234",
-    "fonte": "Migalhas de Peso"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas de Peso",
-     "categoria": "analise",
-     "titulo": "Novo Acordo Paulista: Transação de ICMS com desconto de até 100%",
-     "url": "https://www.migalhas.com.br/depeso/469263/novo-acordo-paulista-transacao-de-icms-com-desconto-de-ate-100",
-     "data": "2026-11-25T16:05:43-03:00"
-    }
-   ]
-  },
-  {
-   "id": "0f92f93b7b",
-   "tipo": "noticia",
-   "titulo": "Receita Federal do Brasil e Receita e Alfândega do Reino Unido, assinam novo acordo de cooperação aduaneira",
-   "resumo": "Iniciativa fortalece a parceria estratégica entre os dois países, amplia a troca de informações e reforça o combate a fraudes e ilícitos no comércio internacional",
-   "editoria": "Normas e Fisco",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-25T16:05:00-03:00",
-   "atualizada": "2026-11-25T16:05:00-03:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Ministério da Fazenda",
-     "categoria": "oficial",
-     "titulo": "Receita Federal do Brasil e Receita e Alfândega do Reino Unido, assinam novo acordo de cooperação aduaneira",
-     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-do-brasil-e-receita-e-alfandega-do-reino-unido-assinam-novo-acordo-de-cooperacao-aduaneira",
-     "data": "2026-11-25T16:05:00-03:00"
-    }
-   ]
-  },
-  {
-   "id": "5c63fca42c",
-   "tipo": "noticia",
-   "titulo": "Delegacia de Maiores Contribuintes no Rio de Janeiro recebe liderança global da Shell e reforça avanços do Programa Confia",
-   "resumo": "Encontro destacou os benefícios da conformidade cooperativa, a segurança jurídica e o fortalecimento da relação de confiança entre a Receita Federal e grandes contribuintes.",
-   "editoria": "Normas e Fisco",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-25T15:57:09-03:00",
-   "atualizada": "2026-11-25T15:57:09-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/delegacia-de-maiores-contribuintes-no-rio-de-janeiro-recebe-lideranca-global-da-shell-e-reforca-avancos-do-programa-confia/confia-site.jpg/@@images/29062672-08fb-4868-af56-a8c184dd11ff.jpeg",
-    "fonte": "Receita Federal"
-   },
-   "itens": [
-    {
-     "fonte": "Receita Federal",
-     "categoria": "oficial",
-     "titulo": "Delegacia de Maiores Contribuintes no Rio de Janeiro recebe liderança global da Shell e reforça avanços do Programa Confia",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/delegacia-de-maiores-contribuintes-no-rio-de-janeiro-recebe-lideranca-global-da-shell-e-reforca-avancos-do-programa-confia",
-     "data": "2026-11-25T15:57:09-03:00"
     }
    ]
   }
