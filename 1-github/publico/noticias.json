@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T23:03:38.394181+00:00",
+ "gerado_em": "2026-12-25T00:53:52.190484+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15300,58 +15300,6 @@
      "titulo": "📚⚖️ 14º ENCONTRO ORDINÁRIO DO OBSERVATÓRIO DE JURISPRUDÊNCIA TRIBUTÁRIA",
      "url": "https://www.youtube.com/watch?v=QoVwKYn4SrY",
      "data": "2026-11-25T02:16:59+00:00"
-    }
-   ]
-  },
-  {
-   "id": "7d414916da",
-   "tipo": "noticia",
-   "titulo": "Presidente sanciona texto do ajuste fiscal aprovado no Congresso",
-   "resumo": "O presidente Luiz Inácio Lula da Silva (PT) sancionou nesta terça-feira (24/11) a lei que prevê o ajuste fiscal nas contas públicas em 2027.",
-   "editoria": "Legislativo",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-24T23:56:47+00:00",
-   "atualizada": "2026-11-24T23:56:47+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2021/09/ebc.png",
-    "fonte": "Conjur"
-   },
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Presidente sanciona texto do ajuste fiscal aprovado no Congresso",
-     "url": "https://conjur.com.br/2026-nov-24/presidente-sanciona-texto-do-ajuste-fiscal-aprovado-no-congresso/",
-     "data": "2026-11-24T23:56:47+00:00"
-    }
-   ]
-  },
-  {
-   "id": "91cae02a37",
-   "tipo": "noticia",
-   "titulo": "A subordinação como limite à pejotização no Carf",
-   "resumo": "Carf afastou exigência de contribuições previdenciárias. Em outro caso, manteve a cobrança de IRPF, reduzindo apenas a multa qualificada",
-   "editoria": "Contencioso administrativo",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-24T23:11:39+00:00",
-   "atualizada": "2026-11-24T23:11:39+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2024/07/17300530326_3b06edb00e_k-300x200-1.jpg",
-    "fonte": "Conjur"
-   },
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "A subordinação como limite à pejotização no Carf",
-     "url": "https://conjur.com.br/2026-nov-24/a-subordinacao-como-limite-a-pejotizacao-no-carf/",
-     "data": "2026-11-24T23:11:39+00:00"
     }
    ]
   }
@@ -77933,8 +77881,8 @@
     "2201000a86"
    ],
    "ia": {
-    "simples": "O Recurso Especial (REsp) nº 2.196.073/SE, julgado pela 3ª Turma do Superior Tribunal de Justiça (STJ), estabelece que a Fazenda Pública tem legitimidade para requerer a decretação de falência de sociedade empresária quando a execução fiscal for frustrada ou ineficaz. Como efeito prático, a decisão altera a matriz de riscos do inadimplemento e supera o entendimento jurisprudencial anterior sobre a ausência dessa legitimidade.",
-    "discussao": "Os textos debatem a agilidade da Procuradoria-Geral da Fazenda Nacional (PGFN) em reagir ao julgado e a preocupação de especialistas de que o novo entendimento possa banalizar os pedidos de falência no âmbito de estados e municípios."
+    "simples": "O Recurso Especial (REsp) nº 2.196.073 consolidou o entendimento do Superior Tribunal de Justiça (STJ) de que a Fazenda Pública possui legitimidade para requerer a falência de sociedade empresária devedora. Como efeito prático, a Fazenda pode pedir a decretação de falência quando a execução fiscal se mostrar frustrada ou ineficaz, superando a jurisprudência anterior e alterando a matriz de riscos do inadimplemento.",
+    "discussao": "As notícias destacam que a decisão provocou rápida atuação da Procuradoria-Geral da Fazenda Nacional (PGFN) e é considerada um ponto de virada para a União, contudo tributaristas demonstram temor de que o entendimento banalize os pedidos de falência no âmbito de estados e municípios."
    }
   },
   "tema 390": {
@@ -77954,8 +77902,8 @@
     "bcde1ee03f"
    ],
    "ia": {
-    "simples": "As notícias informam que o Tema 390 da Repercussão Geral do Supremo Tribunal Federal (STF) definiu que o artigo 40 da Lei de Execuções Fiscais (LEF) é constitucional. A decisão estabelece que, após um ano de suspensão da execução fiscal, inicia-se o prazo prescricional de cinco anos para a extinção da ação. Dessa forma, a norma disciplina a aplicação da prescrição intercorrente nas cobranças tributárias.",
-    "discussao": "As matérias abordam a constitucionalidade da prescrição intercorrente em execuções fiscais tributárias no âmbito do Recurso Extraordinário (RE) nº 636.562/SC. Discute-se também que, um ano após a decisão do STF, o entendimento fixado pouco contribuiu para resolver os processos de execução fiscal."
+    "simples": "Como não há ementa disponível, as notícias informam que o Tema 390 do Supremo Tribunal Federal (STF) considerou constitucional o artigo 40 da Lei de Execuções Fiscais (LEF) referente à prescrição intercorrente. Na prática, definiu-se que, completado um ano da suspensão da execução fiscal, começa o prazo prescricional de cinco anos para extinguir a ação tributária.",
+    "discussao": "Os textos debatem as novidades sobre a prescrição intercorrente e o alcance da constitucionalidade do artigo 40 da LEF. Discute-se também que, um ano após a finalização do julgamento pelo STF, a decisão fixada pouco contribuiu para resolver o problema das execuções fiscais."
    }
   },
   "lei 13606": {
@@ -77973,11 +77921,7 @@
     "711704db82",
     "7e5f9b297a",
     "7e9855cba5"
-   ],
-   "ia": {
-    "simples": "As notícias informam que a Lei nº 13.606/2018 alterou a Lei nº 10.522/2002 para fixar novas regras de cobrança e fundamentar o Procedimento Administrativo de Reconhecimento de Responsabilidade (PARR). Na prática, a norma concedeu à Procuradoria-Geral da Fazenda Nacional (PGFN) a prerrogativa de anotar a indisponibilidade de bens do devedor nos órgãos de registros competentes.",
-    "discussao": "As matérias debatem a inconstitucionalidade da limitação do direito de defesa decorrente do procedimento administrativo de responsabilidade tributária. Também discutem o desconforto gerado ao contribuinte pela indisponibilidade de bens e o uso da oferta antecipada de garantia como instrumento extrajudicial."
-   }
+   ]
   },
   "tema 1319": {
    "chave": "tema 1319",
@@ -77994,11 +77938,7 @@
     "eee8f5b326",
     "75bff6d900",
     "46cb8d156f"
-   ],
-   "ia": {
-    "simples": "O Tema 1.319 do Superior Tribunal de Justiça (STJ) consolidou a possibilidade de dedução dos Juros sobre Capital Próprio (JCP) da base de cálculo, aplicando-se inclusive a valores apurados em exercícios anteriores. Como efeito prático, a decisão reduziu a controvérsia sobre o tema e levou a Procuradoria-Geral da Fazenda Nacional (PGFN) a publicar parecer que dispensa a apresentação de contestações e recursos nessa matéria.",
-    "discussao": "As notícias tratam da pacificação do entendimento sobre a época da dedução do JCP e os benefícios dessa medida para o planejamento tributário. Além disso, debatem como o julgamento da tese dialoga com as regras de tributação de dividendos previstas no Projeto de Lei nº 1.078/2025."
-   }
+   ]
   },
   "ec 113": {
    "chave": "ec 113",
@@ -79199,7 +79139,7 @@
    "nome": "Lei nº 9.393/2096",
    "data": "",
    "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/leis/l9393.htm",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2095-2098/2096/lei/l9393.htm",
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
@@ -79985,7 +79925,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PLP+1087%2F2025",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "415d930409",
     "2b4457b409"
@@ -83107,7 +83047,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PLP+508%2F2024",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "76505ef91a"
    ]
@@ -83272,7 +83212,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+1078%2F2025",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "75bff6d900"
    ]
@@ -85108,7 +85048,7 @@
    "ementa": "",
    "link": "https://www.lexml.gov.br/busca/search?keyword=540",
    "fonte_link": "LexML",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "c38bded734"
    ]
@@ -85468,7 +85408,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+2110%2F2019",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "a2452e075a"
    ]
