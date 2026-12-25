@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T08:52:22.007926+00:00",
+ "gerado_em": "2026-12-25T11:17:42.117379+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,109 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "42a209cc34",
+   "tipo": "noticia",
+   "titulo": "PLP 342/2026: diferimento do IBS e da CBS nos produtos in natura como exigência de neutralidade",
+   "resumo": "Neutralidade não se mede apenas pela alíquota. Mede-se também pelo tempo e pelo custo de recuperar o tributo",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "PLP 342/2026"
+   ],
+   "chaves": [
+    "plp 342"
+   ],
+   "data": "2026-12-25T12:00:00+00:00",
+   "atualizada": "2026-12-25T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "PLP 342/2026: diferimento do IBS e da CBS nos produtos in natura como exigência de neutralidade",
+     "url": "https://conjur.com.br/2026-dez-25/plp-342-2026-o-diferimento-do-ibs-e-da-cbs-nos-produtos-in-natura-como-exigencia-de-neutralidade/",
+     "data": "2026-12-25T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "efb6a37ed0",
+   "tipo": "noticia",
+   "titulo": "2026, o ano que só termina depois do Carnaval",
+   "resumo": "O agro cruzou a avenida sambando, mas não ao som de samba-enredo nem de axé. Foi com o governo cantando \"Me dá um dinheiro aí\"",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-25T12:00:00+00:00",
+   "atualizada": "2026-12-25T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "2026, o ano que só termina depois do Carnaval",
+     "url": "https://conjur.com.br/2026-dez-25/2026-o-ano-que-so-termina-depois-do-carnaval/",
+     "data": "2026-12-25T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "05a3749c42",
+   "tipo": "noticia",
+   "titulo": "Chef Henrique Fogaça não praticou fraude ao declarar IRPJ, decide Carf",
+   "resumo": "Venceu a posição de que a fiscalização não conseguiu juntar provas que comprovem a alegada fraude da operação",
+   "editoria": "Contencioso administrativo",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-25T10:11:23+00:00",
+   "atualizada": "2026-12-25T10:11:23+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2026/12/henrique-fogaca-e-o-jurado-da-12a-temporada-do-masterchef-brasil-2025-123255-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Chef Henrique Fogaça não praticou fraude ao declarar IRPJ, decide Carf",
+     "url": "https://www.jota.info/tributos/chef-henrique-fogaca-nao-praticou-fraude-ao-declarar-irpj-decide-carf",
+     "data": "2026-12-25T10:11:23+00:00"
+    }
+   ]
+  },
+  {
+   "id": "132e829e82",
+   "tipo": "video",
+   "titulo": "Liminar do TJ-SP tira IBS e CBS da base do ISS (só para uma empresa)",
+   "resumo": "Liminar do TJ-SP tira IBS e CBS da base do ISS, mas vale só para uma empresa. O que a decisão diz, o que a LC 214 diz e por que o mérito ainda vem depois. Quer ler a decisão inteira? Comenta DECISÃO no Instagram @auditor.jeffersonvalentin que eu te mando a íntegra. #shorts #reformatributaria #ibs #cbs #iss",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [
+    "LC 214"
+   ],
+   "chaves": [
+    "lc 214"
+   ],
+   "data": "2026-12-25T09:00:17+00:00",
+   "atualizada": "2026-12-25T09:00:17+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Auditor Jefferson Valentin",
+     "categoria": "video",
+     "titulo": "Liminar do TJ-SP tira IBS e CBS da base do ISS (só para uma empresa)",
+     "url": "https://www.youtube.com/shorts/LSluPj2Ahdo",
+     "data": "2026-12-25T09:00:17+00:00"
+    }
+   ]
+  },
   {
    "id": "d86296ddb6",
    "tipo": "noticia",
@@ -15173,58 +15276,6 @@
      "titulo": "Subvenções de investimento e seu reflexo sobre custo da participação societária",
      "url": "https://conjur.com.br/2026-nov-25/as-subvencoes-de-investimento-e-seu-reflexo-sobre-o-custo-da-participacao-societaria/",
      "data": "2026-11-25T11:00:50+00:00"
-    }
-   ]
-  },
-  {
-   "id": "f271b97507",
-   "tipo": "noticia",
-   "titulo": "Advogado avalia efeitos da decisão do STJ sobre PIS e Cofins no varejo",
-   "resumo": "Angelo Ferraro, do escritório Ferraro e Novaes Advogados, avalia os reflexos do julgamento nas relações comerciais entre fornecedores e varejistas.",
-   "editoria": "STJ",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-25T10:20:02-03:00",
-   "atualizada": "2026-11-25T10:20:02-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__11__SL__25__SL__cropped_lipmbbww.cbj.png._PROC_CP75CCH31622400.png?v=20261125112044",
-    "fonte": "Migalhas"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas",
-     "categoria": "imprensa",
-     "titulo": "Advogado avalia efeitos da decisão do STJ sobre PIS e Cofins no varejo",
-     "url": "https://www.migalhas.com.br/quentes/469241/advogado-avalia-efeitos-da-decisao-do-stj-sobre-pis-e-cofins-no-varejo",
-     "data": "2026-11-25T10:20:02-03:00"
-    }
-   ]
-  },
-  {
-   "id": "260a7a467b",
-   "tipo": "noticia",
-   "titulo": "Legado de Richard Posner no Brasil: do solidarismo ao pragmatismo contratual",
-   "resumo": "Falecimento de Richard Posner representa a perda de um dos mais prolíficos e influentes intelectuais do Direito do último século",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-25T09:03:07+00:00",
-   "atualizada": "2026-11-25T09:03:07+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2026/01/Luciano-Timm-tarja.jpeg",
-    "fonte": "Conjur"
-   },
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Legado de Richard Posner no Brasil: do solidarismo ao pragmatismo contratual",
-     "url": "https://conjur.com.br/2026-nov-25/legado-de-richard-posner-no-brasil-do-solidarismo-ao-pragmatismo-contratual/",
-     "data": "2026-11-25T09:03:07+00:00"
     }
    ]
   }
@@ -69477,10 +69528,10 @@
    ],
    "n_artigos": 1,
    "ficha": {
-    "nome": "Imunidade tributária na integralização imobiliária",
-    "o_que_e": "A norma prevê a imunidade do Imposto de Transmissão de Bens Imóveis (ITBI) quando imóveis são transferidos para formar o capital social de uma empresa. Na prática, a medida reduz os custos de empresários e holdings patrimoniais ao colocarem seus bens no nome de pessoas jurídicas.",
-    "discussao": "O Supremo Tribunal Federal (STF) avalia se essa proteção contra a cobrança municipal se aplica mesmo a empresas que têm como atividade preponderante a compra, venda ou locação imobiliária.",
-    "recente": "O Plenário do STF concluiu o julgamento do recurso e decidiu que não incide o tributo na transferência de imóveis para integralizar capital social, mesmo quando a empresa tem atividade imobiliária preponderante."
+    "nome": "Imposto na transferência de imóveis",
+    "o_que_e": "A regra trata da imunidade do Imposto de Transmissão de Bens Imóveis (ITBI) na entrega de bens para compor o capital de uma empresa. O efeito prático é impedir a cobrança desse tributo municipal quando sócios repassam propriedades para formar o patrimônio societário.",
+    "discussao": "Contribuintes e municípios debatem se essa proteção tributária vale quando a pessoa jurídica tem como atividade preponderante a compra, venda ou locação de imóveis.",
+    "recente": "O Supremo Tribunal Federal (STF) concluiu o julgamento do tema e decidiu que não incide o imposto na transferência de imóveis para integralizar capital social, mesmo quando a empresa possui atividade imobiliária preponderante."
    }
   },
   {
@@ -70022,10 +70073,9 @@
    ],
    "n_artigos": 0,
    "ficha": {
-    "nome": "Tributação de reservas de seguradoras",
-    "o_que_e": "O tema trata da cobrança do Programa de Integração Social (PIS) e da Contribuição para o Financiamento da Seguridade Social (Cofins) sobre aplicações financeiras das reservas de seguradoras. Na prática, a definição estabelece se esses rendimentos entram no faturamento das empresas para pagar tributos ou se ficam livres da incidência.",
-    "discussao": "A Fazenda Pública e as seguradoras debatem se esses ganhos financeiros atendem aos conceitos de receita e faturamento. A matéria é discutida no Supremo Tribunal Federal (STF) sob o rito da repercussão geral.",
-    "recente": "A Procuradoria-Geral da Fazenda Nacional (P"
+    "nome": "Tributação de aplicações de seguradoras",
+    "o_que_e": "O tema define se os rendimentos de aplicações financeiras das reservas técnicas de seguradoras sofrem a incidência do Programa de Integração Social (PIS) e da Contribuição para o Financiamento da Seguridade Social (Cofins). Na prática, a definição estabelece se esses ganhos entram na base de cálculo do faturamento, alterando o volume de tributos pagos pelas empresas.",
+    "discussao": "A Fazenda Pública e as seguradoras disputam se esses rendimentos configuram faturamento nos termos da Lei nº 9.718/1998 e da Constituição. O debate central envolve os conceitos constitucionais de receita e faturamento aplic"
    }
   },
   {
@@ -71473,10 +71523,10 @@
    ],
    "n_artigos": 0,
    "ficha": {
-    "nome": "Alíquotas do Imposto Seletivo",
-    "o_que_e": "A Medida Provisória (MP) nº 1.399/2026 regulamenta as alíquotas do Imposto Seletivo (IS), apelidado de imposto do pecado. Na prática, a regra define a cobrança que incidirá sobre itens como bebidas, cigarros e veículos.",
-    "discussao": "A disputa gira em torno da inconstitucionalidade de conceder competência ao Poder Executivo para reduzir alíquotas. Também se questiona a opção de usar a tributação de produtos industrializados como referência para preservar a carga fiscal.",
-    "recente": "O Congresso analisará a medida provisória que complementa"
+    "nome": "Regras do Imposto Seletivo",
+    "o_que_e": "A Medida Provisória (MP) nº 1.399/2026 estabelece as alíquotas e normas complementares do Imposto Seletivo (IS) para o ano de 2027. Na prática, a regra determina a cobrança do tributo sobre itens como cigarros, bebidas e veículos a partir de 2 de fevereiro de 2027.",
+    "discussao": "A controvérsia envolve os limites da reserva legal e a inconstitucionalidade da competência dada ao Executivo para reduzir alíquotas. Também se questiona a referência na tributação de produtos industrializados para preservar a carga tributária.",
+    "recente": "O Congresso Nacional analisará a medida provisória que definiu as alíquotas do novo tributo sob o Regime de Implementação Gradual."
    }
   },
   {
@@ -73277,6 +73327,7 @@
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
+    "132e829e82",
     "a6a9282aa3",
     "8c11fa5c00",
     "0cb3d414df",
@@ -73591,7 +73642,8 @@
     "eabd53b3d4"
    ],
    "ia": {
-    "simples": "As notícias informam que a Lei Complementar (LC) nº 214/2025 estabelece a incidência da Contribuição Social sobre Bens e Serviços (CBS) sobre operações"
+    "simples": "De acordo com as notícias, a Lei Complementar (LC) nº 214, de 16 de janeiro de 2025, disciplina a incidência de tributos sobre operações com bens e serviços e prevê ressarcimento automático por meio do Cadastro Único. Na prática, a norma estabelece que as informações prestadas pelos contribuintes em documentos fiscais eletrônicos possuem caráter declaratório e constituem confissão do valor devido. Além disso, as publicações esclarecem que as regras não preveem incidência sobre o salário de empregados.",
+    "discussao": "Os textos debatem decisões judiciais sobre a exclusão das novas cobranças da base do tributo municipal e acordos apresentados ao Supremo Tribunal Federal (STF) para postergar"
    }
   },
   "lc 224": {
@@ -78005,7 +78057,11 @@
     "7a75f3b4ae",
     "7229829676",
     "fddce91612"
-   ]
+   ],
+   "ia": {
+    "simples": "Conforme informam as notícias, o julgamento do Recurso Extraordinário (RE) nº 640.452 pelo Supremo Tribunal Federal (STF) estabeleceu limites e fixou parâmetros constitucionais objetivos para a aplicação de multas tributárias isoladas por descumprimento de obrigações acessórias. Essas sanções são aplicadas pela Receita Federal contra empresas em casos de atraso, erros ou omissão. Com isso, a decisão teve como efeito prático redesenhar o regime sancionatório das autuações no âmbito federal.",
+    "discussao": "Os textos discutem a limitação dessas sanções pelo STF após pedido de vista e alertam que o risco de efeito confiscatório continua mesmo após a decisão. Também abordam as mudanças geradas no regime sancionatório e a conclusão da análise do tema pelo tribunal."
+   }
   },
   "tema 1209": {
    "chave": "tema 1209",
@@ -78022,7 +78078,11 @@
     "ddcb800697",
     "f1dea3aa3c",
     "e6e098afa2"
-   ]
+   ],
+   "ia": {
+    "simples": "As notícias informam que o Superior Tribunal de Justiça (STJ) afetou o Tema 1.209 para fixar a compatibilidade e a necessidade de instauração do incidente de desconsideração de personalidade jurídica (IDPJ) no rito da execução fiscal. O propósito prático da definição dessa tese é estabelecer as regras para a atribuição de responsabilidade por dívidas a terceiros.",
+    "discussao": "Os textos debatem a real utilidade do IDPJ dentro das cobranças fiscais e tratam da frequência crescente dos pedidos de redirecionamento dessas execuções para outras partes ou integrantes de grupos econômicos."
+   }
   },
   "decreto 12808": {
    "chave": "decreto 12808",
@@ -78039,7 +78099,11 @@
     "5bf20bd352",
     "6612a30211",
     "563b40537a"
-   ]
+   ],
+   "ia": {
+    "simples": "O Decreto nº 12.808/2025 regulamenta a Lei Complementar (LC) nº 224/2025, voltada à redução ampla de incentivos e benefícios tributários federais. A norma lista expressamente os regimes e incentivos que estão sujeitos a essa redução. Na prática, ela altera a relação entre Estado e contribuinte ao requalificar benefícios historicamente consolidados como instrumentos revisáveis.",
+    "discussao": "As notícias debatem o alcance jurídico do decreto, os impactos no planejamento e as controvérsias geradas pela redução tributária. Também é discutida uma alteração do referencial normativo que provocaria a indevida transmutação do lucro presumido em gasto tributário."
+   }
   },
   "tema 1217": {
    "chave": "tema 1217",
@@ -78056,7 +78120,11 @@
     "12095e3c39",
     "78fe448030",
     "66a6079859"
-   ]
+   ],
+   "ia": {
+    "simples": "O Tema 1.217 da repercussão geral, julgado pelo Supremo Tribunal Federal (STF), fixou a Selic como teto para os encargos moratórios aplicados na atualização de créditos de tributos municipais. Na prática, a decisão restringe encargos e reduz excessos na cobrança ao impor critérios de proporcionalidade e previsibilidade. Com isso, o entendimento gera efeitos diretos no contencioso de tributos municipais em todo o país.",
+    "discussao": "Os textos debatem como a imposição da Selic redefine a cobrança tributária e afeta litígios municipais, reduzindo encargos considerados excessivos. Além disso, discute-se o tema sob o prisma da organização estrutural do Estado e do modelo constitucional de freios e contrapesos da República Federativa do Brasil."
+   }
   },
   "portaria conjunta 6": {
    "chave": "portaria conjunta 6",
@@ -78073,7 +78141,11 @@
     "bb82898f86",
     "964cd810e7",
     "d099a867a3"
-   ]
+   ],
+   "ia": {
+    "simples": "Conforme as notícias, a Portaria Conjunta nº 6/2026 regulamenta a qualificação e o tratamento do devedor contumaz. A norma consolida um modelo de fiscalização tributária orientado por critérios de risco e segmentação de contribuintes. Na prática, esse regime é voltado a quem não apenas deixa de quitar obrigações fiscais, mas estrutura sua atividade econômica a partir dessa inadimplência.",
+    "discussao": "As notícias debatem que a regulamentação manteve uma omissão e apontam que a apresentação de defesa pode pesar contra o contribuinte fiscalmente. Também estão em debate os limites administrativos desse novo modelo de controle fiscal frente ao avanço de um Direito Tributário de exceção."
+   }
   },
   "lc 101": {
    "chave": "lc 101",
@@ -79891,7 +79963,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PLP+164%2F2022",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "cea265c3b5",
     "194e05b699"
@@ -80839,6 +80911,21 @@
    "pautas": [
     "ed0e09bf33",
     "63e38eeaea"
+   ]
+  },
+  "plp 342": {
+   "chave": "plp 342",
+   "rotulo": "PLP 342/2026",
+   "sigla": "PLP",
+   "tipo": "Projeto de Lei Complementar",
+   "nome": "Projeto de Lei Complementar nº 342/2026",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PLP+342%2F2026",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "busca",
+   "pautas": [
+    "42a209cc34"
    ]
   },
   "resolução cgibs 23": {
@@ -84049,7 +84136,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PLP+116",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "fc49dd6778"
    ]
@@ -87646,7 +87733,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PEC+46",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "e6fa1d415a"
    ]
