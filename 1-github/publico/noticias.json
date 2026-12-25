@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T18:58:09.916963+00:00",
+ "gerado_em": "2026-12-25T20:01:56.976552+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15165,29 +15165,6 @@
      "titulo": "Alíquota da CBS: Revisão do ‘tax gap’ vira alvo no Senado",
      "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/aliquota-da-cbs-revisao-do-tax-gap-vira-alvo-no-senado",
      "data": "2026-11-26T07:12:01-03:00"
-    }
-   ]
-  },
-  {
-   "id": "275e429c95",
-   "tipo": "noticia",
-   "titulo": "Receita Federal realiza live sobre o novo Programa Gerador do Documento de Arrecadação do Simples Nacional (PGDAS) no contexto da Reforma Tributária",
-   "resumo": "Transmissão ao vivo abordará a implementação do sistema, os impactos para optantes pelo Simples Nacional e as adequações necessárias nos sistemas contábeis e fiscais",
-   "editoria": "Normas e Fisco",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-25T19:45:00-03:00",
-   "atualizada": "2026-11-25T19:45:00-03:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Ministério da Fazenda",
-     "categoria": "oficial",
-     "titulo": "Receita Federal realiza live sobre o novo Programa Gerador do Documento de Arrecadação do Simples Nacional (PGDAS) no contexto da Reforma Tributária",
-     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-realiza-live-sobre-o-novo-programa-gerador-do-documento-de-arrecadacao-do-simples-nacional-pgdas-no-contexto-da-reforma-tributaria",
-     "data": "2026-11-25T19:45:00-03:00"
     }
    ]
   }
@@ -68703,10 +68680,9 @@
    ],
    "n_artigos": 2,
    "ficha": {
-    "nome": "Regras sobre o devedor contumaz",
-    "o_que_e": "A Lei Complementar (LC) nº 225/2026 instituiu o Código de Defesa do Contribuinte e disciplinou o devedor contumaz. Na prática, a lei garante orientação prévia ao contribuinte, mas proíbe a empresa devedora de solicitar ou continuar em recuperação judicial. Além disso, a Fazenda Pública pode pedir a conversão desse processo em falência.",
-    "discussao": "O Conselho Federal da Ordem dos Advogados do Brasil e juristas questionam o bloqueio à recuperação judicial, as regras do contencioso administrativo, os efeitos penais da norma e a autonomia patrimonial dos sócios.",
-    "recente": "O Supremo"
+    "nome": "Regras para o devedor contumaz",
+    "o_que_e": "A Lei Complementar (LC) nº 225/2026 institui o Código de Defesa do Contribuinte e disciplina a figura do devedor contumaz. Na prática, a norma garante ao bom pagador o direito de orientação prévia antes de fiscalizações, mas proíbe empresas que atrasam tributos sistematicamente de solicitarem ou continuarem com processos de reorganização de dívidas para evitar falência.",
+    "discussao": "O Conselho Federal da Ordem dos Advogados do Brasil (OAB) ajuizou a Ação Direta de Inconstitucionalidade (ADI) 7.943 no Supremo Tribunal Federal (STF) contra"
    }
   },
   {
@@ -78224,7 +78200,11 @@
     "bd44a6c986",
     "b7f7fa26c0",
     "1d8b50385f"
-   ]
+   ],
+   "ia": {
+    "simples": "As notícias informam que a decisão referente ao Tema 1.224 do Superior Tribunal de Justiça (STJ) permite deduzir os valores de contribuições extraordinárias para previdência privada complementar da base de cálculo do Imposto de Renda Pessoa Física (IRPF). O efeito prático é a autorização para realizar esse abatimento até o limite de 12% do total de rendimentos computados na declaração.",
+    "discussao": "As notícias tratam da afetação de recursos especiais de relatoria do ministro Benedito Gonçalves para julgamento na 1ª Seção do STJ sob o rito dos recursos repetitivos. O ponto em debate é a controvérsia referente à dedutibilidade dessas contribuições extraordinárias de previdência complementar no imposto."
+   }
   },
   "lei 10168": {
    "chave": "lei 10168",
@@ -78241,7 +78221,11 @@
     "6d34fb37c2",
     "a5fe3af4c9",
     "c89dc6b106"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que a lei instituiu a Contribuição de Intervenção no Domínio Econômico (Cide) com caráter extrafiscal sobre remessas ao exterior. A norma tem como propósito primordial financiar o Programa de Estímulo à Interação Universidade-Empresa para o Apoio à Inovação. Seu efeito prático é gerar arrecadação por meio da tributação dessas remessas para destinar os recursos a investimentos em tecnologia.",
+    "discussao": "Os textos discutem o julgamento do Tema 914 de repercussão geral no Supremo Tribunal Federal (STF) sobre a constitucionalidade da cobrança e suas consequências na tributação de SaaS. O tribunal decidiu por maioria que a norma é constitucional e que a arrecadação obtida deve ser investida na área tecnológica."
+   }
   },
   "decreto 12466": {
    "chave": "decreto 12466",
@@ -78258,7 +78242,11 @@
     "d1f8140ae1",
     "8ea82d25d7",
     "8c56b5b1c5"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que o Decreto nº 12.466/2025 promoveu a elevação repentina de alíquotas do Imposto sobre Operações Financeiras (IOF). Na prática, a medida visa aumentar a arrecadação federal, com estimativas do Ministério da Fazenda de acrescentar cerca de R$ 20,5 bilhões em 2025 e atingir R$ 41 bilhões em 2026.",
+    "discussao": "As matérias discutem a apreensão nos meios jurídico e econômico sobre o uso do imposto como ferramenta de ajuste fiscal e sobre a perda de vigência da Medida Provisória (MP) 1.303. Também se debate a alegada ilegalidade da nova cobrança do tributo sobre operações de risco sacado promovida pelo decreto."
+   }
   },
   "adi 7324": {
    "chave": "adi 7324",
@@ -78275,7 +78263,11 @@
     "52e58e1a19",
     "bc00119ef1",
     "613fe1a138"
-   ]
+   ],
+   "ia": {
+    "simples": "Diante da ausência de ementa oficial, as notícias indicam que a Ação Direta de Inconstitucionalidade (ADI) 7.324 é uma ação no Supremo Tribunal Federal (STF) sobre créditos de PIS/Cofins e a restituição ao consumidor de tributos devolvidos a concessionárias. Na prática, o julgamento a ser retomado em meados de agosto de 2025 pode impactar a conta de energia elétrica dos brasileiros com um aumento médio de 20,20%, a depender do desfecho decidido.",
+    "discussao": "Os textos discutem os impactos tarifários e inflacionários na energia elétrica, o papel das agências reguladoras em equilibrar garantias constitucionais com o interesse coletivo e a promoção da justiça tarifária por meio da modulação temporal no STF."
+   }
   },
   "re 870214": {
    "chave": "re 870214",
@@ -78292,7 +78284,11 @@
     "7c4bc05d56",
     "d0039aa2e4",
     "f266b49e12"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que o Recurso Extraordinário (RE) nº 870.214 trata da tributação de lucros de empresas controladas no exterior. O tema envolve medidas alinhadas à Organização para a Cooperação e Desenvolvimento Econômico (OCDE) voltadas a aumentar a arrecadação incidente sobre grupos multinacionais.",
+    "discussao": "As matérias analisam a legalidade dessa cobrança e o julgamento do processo no Supremo Tribunal Federal (STF), destacando o voto do ministro André Mendonça. O debate foca na incompatibilidade do artigo 74 da Medida Provisória (MP) nº 2.158 com o artigo 7 dos tratados para evitar a dupla tributação."
+   }
   },
   "tema 1273": {
    "chave": "tema 1273",
