@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T06:52:13.327435+00:00",
+ "gerado_em": "2026-12-25T08:52:22.007926+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15225,32 +15225,6 @@
      "titulo": "Legado de Richard Posner no Brasil: do solidarismo ao pragmatismo contratual",
      "url": "https://conjur.com.br/2026-nov-25/legado-de-richard-posner-no-brasil-do-solidarismo-ao-pragmatismo-contratual/",
      "data": "2026-11-25T09:03:07+00:00"
-    }
-   ]
-  },
-  {
-   "id": "cf0e457333",
-   "tipo": "noticia",
-   "titulo": "Receita Federal participa da Operação Jogo do Ouro",
-   "resumo": "Operação busca apurar indícios da atuação de organização criminosa supostamente voltada à aquisição, transporte e comercialização de ouro de origem ilícita. Informações fiscais dos envolvidos revelam indícios de movimentação financeira incompatível da ordem de R$ 400 milhões.",
-   "editoria": "Normas e Fisco",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-25T07:49:00-03:00",
-   "atualizada": "2026-11-25T07:49:00-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-participa-da-operacao-jogo-do-ouro/jogo-do-ouro.jpg/@@images/2c14d9ce-69c4-44a5-9c45-bfc0a56588b9.jpeg",
-    "fonte": "Receita Federal"
-   },
-   "itens": [
-    {
-     "fonte": "Receita Federal",
-     "categoria": "oficial",
-     "titulo": "Receita Federal participa da Operação Jogo do Ouro",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-participa-da-operacao-jogo-do-ouro",
-     "data": "2026-11-25T07:49:00-03:00"
     }
    ]
   }
@@ -79707,7 +79681,7 @@
    "nome": "Lei nº 37/1966",
    "data": "",
    "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2063-2066/2066/lei/l37.htm",
+   "link": "https://www.planalto.gov.br/ccivil_03/leis/1950-1969/l37.htm",
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
@@ -84075,7 +84049,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PLP+116",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "fc49dd6778"
    ]
@@ -86949,7 +86923,7 @@
    "ementa": "",
    "link": "https://www.lexml.gov.br/busca/search?keyword=400",
    "fonte_link": "LexML",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "a144e739b2"
    ]
@@ -87672,7 +87646,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PEC+46",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "e6fa1d415a"
    ]
