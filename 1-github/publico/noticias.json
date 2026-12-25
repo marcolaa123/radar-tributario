@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T02:57:10.802492+00:00",
+ "gerado_em": "2026-12-25T05:06:36.449955+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -77994,7 +77994,11 @@
     "603864ec1e",
     "8cff0c52b4",
     "ce33994501"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que a norma impede que pessoas jurídicas com débito tributário não garantido perante a União distribuam lucros. Na prática, a regra proíbe a entrega de lucros, bonificações ou quaisquer participações a acionistas, sócios e diretores de empresas devedoras.",
+    "discussao": "As notícias debatem a constitucionalidade do artigo 32 no Supremo, onde não há consenso sobre o tema, embora haja propostas para validar o dispositivo. Além disso, abordam discussões em precedentes do Conselho Administrativo de Recursos Fiscais (CARF) sobre o cabimento de multa decorrente dessa distribuição de lucros."
+   }
   },
   "tema 1317": {
    "chave": "tema 1317",
@@ -78011,7 +78015,11 @@
     "cd1c3acb85",
     "0c48b1a3f1",
     "d20cb2d7af"
-   ]
+   ],
+   "ia": {
+    "simples": "O Tema 1.317 fixado pela 1ª Seção do Superior Tribunal de Justiça (STJ) estabelece que é vedada a condenação em honorários advocatícios do contribuinte que desiste dos embargos à execução fiscal para aderir a programa de anistia ou parcelamento fiscal. Na prática, a decisão impede uma nova cobrança ou condenação em honorários quando os embargos são extintos por desistência ou renúncia motivada por essa adesão.",
+    "discussao": "As notícias abordam como a divergência entre os tribunais em relação à cobrança de honorários ameaçava parcelamentos e transações fiscais. Elas também destacam a unificação do entendimento pelo STJ sobre a impossibilidade de cobrar honorários advocatícios nos embargos à execução fiscal após a adesão do contribuinte ao parcelamento."
+   }
   },
   "tema 1239": {
    "chave": "tema 1239",
@@ -80219,7 +80227,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+2483%2F2022",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "43311102a4",
     "5b475dbff3"
@@ -80267,7 +80275,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+2481%2F2022",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "138d276ce5",
     "5b475dbff3"
@@ -82874,7 +82882,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PLP+14",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "19515831de"
    ]
@@ -85070,7 +85078,7 @@
    "ementa": "",
    "link": "https://www.lexml.gov.br/busca/search?keyword=540",
    "fonte_link": "LexML",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "c38bded734"
    ]
@@ -85430,7 +85438,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+2110%2F2019",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "a2452e075a"
    ]
@@ -86273,7 +86281,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+2484%2F2022",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "5b475dbff3"
    ]
@@ -86288,7 +86296,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+2485%2F2022",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "5b475dbff3"
    ]
@@ -86303,7 +86311,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+2489%2F2022",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "5b475dbff3"
    ]
@@ -86513,7 +86521,7 @@
    "ementa": "",
    "link": "https://www.lexml.gov.br/busca/search?keyword=960",
    "fonte_link": "LexML",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "08e65b5192"
    ]
@@ -86768,7 +86776,7 @@
    "ementa": "",
    "link": "https://www.lexml.gov.br/busca/search?keyword=1175",
    "fonte_link": "LexML",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "ddda54357e"
    ]
@@ -86963,7 +86971,7 @@
    "ementa": "",
    "link": "https://www.lexml.gov.br/busca/search?keyword=400",
    "fonte_link": "LexML",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "a144e739b2"
    ]
