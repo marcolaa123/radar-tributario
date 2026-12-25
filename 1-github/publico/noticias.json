@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T21:01:09.980418+00:00",
+ "gerado_em": "2026-12-25T22:54:52.366046+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -397,6 +397,32 @@
      "categoria": "imprensa",
      "titulo": "Óleo de soja para biodiesel também tem alíquota zero de PIS e Cofins",
      "url": "https://conjur.com.br/2026-dez-25/aliquota-zero-de-pis-e-cofins-nao-e-condicionada-a-destinacao-do-oleo-de-soja/",
+     "data": "2026-12-25T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "620818d4ae",
+   "tipo": "noticia",
+   "titulo": "Curado da tuberculose, tributado de novo? O que a lei quer dizer com ‘ativa’",
+   "resumo": "A legalidade tributária não exige confundir o diagnóstico que originou a proteção com uma condição de adoecimento permanente",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-25T12:00:00+00:00",
+   "atualizada": "2026-12-25T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://conjur.com.br/wp-content/uploads/2026/12/tuberculose.jpeg",
+    "fonte": "Conjur"
+   },
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Curado da tuberculose, tributado de novo? O que a lei quer dizer com ‘ativa’",
+     "url": "https://conjur.com.br/2026-dez-25/curado-da-tuberculose-tributado-de-novo-o-que-a-lei-quer-dizer-com-ativa/",
      "data": "2026-12-25T12:00:00+00:00"
     }
    ]
@@ -69620,7 +69646,12 @@
     "5932a8f3da"
    ],
    "n_artigos": 0,
-   "ficha": {}
+   "ficha": {
+    "nome": "Regulamento da CBS",
+    "o_que_e": "O Decreto nº 12.955/2026 estabelece o regulamento da Contribuição sobre Bens e Serviços (CBS) para estruturar a cobrança do novo tributo federal sobre o consumo. O texto define procedimentos de pagamento imediato, normas para combustíveis e critérios para operações imobiliárias. Na prática, a norma transforma essas regras em rotinas operacionais para as empresas.",
+    "discussao": "Contribuintes apontam dúvidas sobre temas não esclarecidos na norma, como o tratamento de perdas técnicas e a tributação na arrematação de imóveis. Também há questionamentos sobre o bloqueio de ressarcimentos a quem responde a autos de infração ainda sem julgamento definitivo.",
+    "recente": "O Decreto nº 13.194/2026 alterou o regulamento para estabelecer regras de apropriação e rateio de créditos em operações de crédito e antecipação de recebíveis. A nova exigência afeta diretamente os tomadores enquadrados no regime regular."
+   }
   },
   {
    "chave": "tema 1113",
@@ -78456,7 +78487,11 @@
     "bb0c2207c0",
     "f4e4300fb9",
     "1baf9265fa"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que a Instrução Normativa (IN) nº 2.121/2002 trata das regras relativas às contribuições para o Programa de Integração Social (PIS) e para a Contribuição para o Financiamento da Seguridade Social (Cofins). A norma passa por atualizações de suas disposições e abrange questões sobre o regime não cumulativo desses tributos.",
+    "discussao": "As notícias debatem as inovações trazidas pela IN nº 2.264/2025 para o agronegócio e os impactos da Medida Provisória (MP) nº 1.159/2023 sobre a regra. Discute-se principalmente a exclusão do Imposto sobre Circulação de Mercadorias e Serviços (ICMS) do cálculo do crédito de PIS/Cofins e o inevitável aumento da carga tributária."
+   }
   },
   "lei 4320": {
    "chave": "lei 4320",
@@ -78473,7 +78508,11 @@
     "e2a03b42a8",
     "6fe00ffaee",
     "bb345dd37c"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias explicam que a norma regula as subvenções sociais e econômicas, caracterizadas como transferências financeiras do Poder Público para cobrir despesas de custeio de entidades públicas ou privadas. Na prática, a legislação estabelece diretrizes para esses repasses a empresas e entes públicos, impactando o direito tributário e financeiro.",
+    "discussao": "As matérias debatem controvérsias na jurisprudência sobre a tributação de subvenções, além de temas como pacto federativo e guerra fiscal vertical. Discute-se ainda a alteração de dispositivos da norma pela Lei Complementar (LC) nº 208, que modificou a sistemática da cessão de direitos creditórios na gestão de créditos públicos."
+   }
   },
   "tema 247": {
    "chave": "tema 247",
