@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T11:17:42.117379+00:00",
+ "gerado_em": "2026-12-25T12:58:03.187224+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15224,58 +15224,6 @@
      "titulo": "Compensação tributária e segurança jurídica: os direitos dos contribuintes em debate.",
      "url": "https://www.youtube.com/watch?v=jWkQveUqMU8",
      "data": "2026-11-25T13:29:13+00:00"
-    }
-   ]
-  },
-  {
-   "id": "e4ea6e48b9",
-   "tipo": "artigo",
-   "titulo": "Reforma tributária: IBS e da CBS nos contratos intercompany",
-   "resumo": "Por Aurélio Longo Guerzoni. A reforma tributária traz novas regras para a tributação das operações intercompany, com impactos sobre os contratos de compartilhamento de custos.",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-25T11:05:42-03:00",
-   "atualizada": "2026-11-25T11:05:42-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC468429AT1AP11.jpg?v=20261117141500",
-    "fonte": "Migalhas de Peso"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas de Peso",
-     "categoria": "analise",
-     "titulo": "Reforma tributária: IBS e da CBS nos contratos intercompany",
-     "url": "https://www.migalhas.com.br/depeso/468429/reforma-tributaria-ibs-e-da-cbs-nos-contratos-intercompany",
-     "data": "2026-11-25T11:05:42-03:00"
-    }
-   ]
-  },
-  {
-   "id": "9646e93234",
-   "tipo": "noticia",
-   "titulo": "Subvenções de investimento e seu reflexo sobre custo da participação societária",
-   "resumo": "Apontamos graves problemas na abordagem do Carf sobre o tema, então inexplorado, da capitalização de subvenções de investimento",
-   "editoria": "Contencioso administrativo",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-25T11:00:50+00:00",
-   "atualizada": "2026-11-25T11:00:50+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2026/05/carlos-augusto-daniel-neto-2.png",
-    "fonte": "Conjur"
-   },
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Subvenções de investimento e seu reflexo sobre custo da participação societária",
-     "url": "https://conjur.com.br/2026-nov-25/as-subvencoes-de-investimento-e-seu-reflexo-sobre-o-custo-da-participacao-societaria/",
-     "data": "2026-11-25T11:00:50+00:00"
     }
    ]
   }
