@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T13:50:16.354960+00:00",
+ "gerado_em": "2026-12-25T14:53:37.402775+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -114,6 +114,113 @@
      "titulo": "Empresa do Simples pode restituir ISS sem provar que assumiu encargo",
      "url": "https://conjur.com.br/2026-dez-25/empresa-do-simples-pode-restituir-iss-sem-provar-que-assumiu-encargo/",
      "data": "2026-12-25T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d8ad14eba3",
+   "tipo": "noticia",
+   "titulo": "STF modula efeitos de decisão que afastou ICMS sobre tarifa social de energia",
+   "resumo": "Corte considerou a necessidade de preservar a segurança jurídica e evitar impactos na arrecadação dos estados",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-25T12:00:00+00:00",
+   "atualizada": "2026-12-25T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://conjur.com.br/wp-content/uploads/2026/11/large-light-bulb-restaurant-scaled.jpg",
+    "fonte": "Conjur"
+   },
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "STF modula efeitos de decisão que afastou ICMS sobre tarifa social de energia",
+     "url": "https://conjur.com.br/2026-dez-25/stf-modula-efeitos-de-decisao-que-afastou-icms-sobre-tarifa-social-de-energia/",
+     "data": "2026-12-25T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a1d5e62ff2",
+   "tipo": "noticia",
+   "titulo": "Toffoli homologa acordo que adia implementação da reforma tributária para março",
+   "resumo": "Ministro manteve o atual regime de tributação até fevereiro de 2027; Plenário deve referendar adiamento em sessão que começa nesta segunda",
+   "editoria": "STF",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-21T12:00:00+00:00",
+   "atualizada": "2026-12-25T11:27:44-03:00",
+   "n_fontes": 4,
+   "imagem": {
+    "src": "https://conjur.com.br/wp-content/uploads/2025/09/54322484262_393a6ae833_c-300x200-1.jpg",
+    "fonte": "Conjur"
+   },
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Toffoli homologa acordo que adia implementação da reforma tributária para março",
+     "url": "https://conjur.com.br/2026-dez-21/toffoli-homologa-acordo-que-adia-implementacao-da-reforma-tributaria-para-marco/",
+     "data": "2026-12-21T12:00:00+00:00"
+    },
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Toffoli homologa acordo e adia reforma tributária para março de 2027",
+     "url": "https://www.migalhas.com.br/quentes/471035/toffoli-homologa-acordo-e-adia-reforma-tributaria-para-marco-de-2027",
+     "data": "2026-12-21T14:39:18-03:00"
+    },
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Dias Toffoli homologa acordo para que CBS seja cobrada a partir de 1º de março",
+     "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/dias-toffoli-homologa-acordo-para-que-cbs-seja-cobrada-a-partir-de-1o-de-marco",
+     "data": "2026-12-21T18:13:32+00:00"
+    },
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Reforma Tributária - STF homologa acordo e adia para março de 2027 nova etapa de cobrança do IBS e da CBS",
+     "url": "https://www.migalhas.com.br/depeso/471143/stf-adia-para-marco-de-2027-nova-etapa-de-cobranca-do-ibs-e-da-cbs",
+     "data": "2026-12-25T11:27:44-03:00"
+    }
+   ],
+   "resumo_ia": "O ministro Dias Toffoli homologou um acordo que adia a implementação da reforma tributária para março de 2027. Na prática, o regime atual de tributação continua valendo até fevereiro, o que atrasa as mudanças antes da decisão final do plenário. Há divergência entre as fontes, pois duas citam a reforma de forma geral, enquanto outra especifica a cobrança da Contribuição sobre Bens e Serviços (CBS)."
+  },
+  {
+   "id": "ed6feec4a2",
+   "tipo": "noticia",
+   "titulo": "OAB pede ao STF que a reforma tributária tenha início em 2028",
+   "resumo": "De acordo com a OAB, o prazo se justifica pelas providências ainda necessárias para o início da reforma, como edição de atos regulamentares e realização de testes",
+   "editoria": "STF",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-24T11:15:38+00:00",
+   "atualizada": "2026-12-25T11:06:54-03:00",
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2026/10/nota-fiscal-reforma-tributaria-150x150.png",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "OAB pede ao STF que a reforma tributária tenha início em 2028",
+     "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/oab-pede-ao-stf-que-a-reforma-tributaria-tenha-inicio-em-2028",
+     "data": "2026-12-24T11:15:38+00:00"
+    },
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "OAB pede em ação no STF adiamento da reforma tributária para 2028",
+     "url": "https://www.migalhas.com.br/quentes/471203/oab-pede-em-acao-no-stf-adiamento-da-reforma-tributaria-para-2028",
+     "data": "2026-12-25T11:06:54-03:00"
     }
    ]
   },
@@ -520,32 +627,6 @@
      "titulo": "Receita Federal abre canal para receber manifestações técnicas de conformidade no âmbito do PNCT 2027",
      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-canal-para-receber-manifestacoes-tecnicas-de-conformidade-no-ambito-do-pnct-2027",
      "data": "2026-12-24T11:40:37-03:00"
-    }
-   ]
-  },
-  {
-   "id": "ed6feec4a2",
-   "tipo": "noticia",
-   "titulo": "OAB pede ao STF que a reforma tributária tenha início em 2028",
-   "resumo": "De acordo com a OAB, o prazo se justifica pelas providências ainda necessárias para o início da reforma, como edição de atos regulamentares e realização de testes",
-   "editoria": "STF",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-24T11:15:38+00:00",
-   "atualizada": "2026-12-24T11:15:38+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2026/10/nota-fiscal-reforma-tributaria-150x150.png",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "OAB pede ao STF que a reforma tributária tenha início em 2028",
-     "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/oab-pede-ao-stf-que-a-reforma-tributaria-tenha-inicio-em-2028",
-     "data": "2026-12-24T11:15:38+00:00"
     }
    ]
   },
@@ -2174,47 +2255,6 @@
      "data": "2026-12-21T19:02:31+00:00"
     }
    ]
-  },
-  {
-   "id": "a1d5e62ff2",
-   "tipo": "noticia",
-   "titulo": "Toffoli homologa acordo que adia implementação da reforma tributária para março",
-   "resumo": "Ministro manteve o atual regime de tributação até fevereiro de 2027; Plenário deve referendar adiamento em sessão que começa nesta segunda",
-   "editoria": "Normas e Fisco",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-21T12:00:00+00:00",
-   "atualizada": "2026-12-21T18:13:32+00:00",
-   "n_fontes": 3,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2025/09/54322484262_393a6ae833_c-300x200-1.jpg",
-    "fonte": "Conjur"
-   },
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Toffoli homologa acordo que adia implementação da reforma tributária para março",
-     "url": "https://conjur.com.br/2026-dez-21/toffoli-homologa-acordo-que-adia-implementacao-da-reforma-tributaria-para-marco/",
-     "data": "2026-12-21T12:00:00+00:00"
-    },
-    {
-     "fonte": "Migalhas",
-     "categoria": "imprensa",
-     "titulo": "Toffoli homologa acordo e adia reforma tributária para março de 2027",
-     "url": "https://www.migalhas.com.br/quentes/471035/toffoli-homologa-acordo-e-adia-reforma-tributaria-para-marco-de-2027",
-     "data": "2026-12-21T14:39:18-03:00"
-    },
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "Dias Toffoli homologa acordo para que CBS seja cobrada a partir de 1º de março",
-     "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/dias-toffoli-homologa-acordo-para-que-cbs-seja-cobrada-a-partir-de-1o-de-marco",
-     "data": "2026-12-21T18:13:32+00:00"
-    }
-   ],
-   "resumo_ia": "O ministro Dias Toffoli homologou um acordo que adia a implementação da reforma tributária para março de 2027. Na prática, o regime atual de tributação continua valendo até fevereiro, o que atrasa as mudanças antes da decisão final do plenário. Há divergência entre as fontes, pois duas citam a reforma de forma geral, enquanto outra especifica a cobrança da Contribuição sobre Bens e Serviços (CBS)."
   },
   {
    "id": "76aa10a3a2",
@@ -38082,6 +38122,36 @@
    ]
   },
   {
+   "id": "1e200d58d1",
+   "tipo": "noticia",
+   "titulo": "Comissão mista debate medida provisória sobre tributação de aplicações financeiras e bets",
+   "resumo": "Audiência pública da comissão mista que discute a MP 1303/25 - Foto: Jefferson Rudy/Agência Senado",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [
+    "MP 1.303/2025"
+   ],
+   "chaves": [
+    "mp 1303"
+   ],
+   "data": "2025-08-20T11:40:00-03:00",
+   "atualizada": "2025-08-20T11:40:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://www.camara.leg.br/midias/image/2025/08/mp-1303-768x512.jpg",
+    "fonte": "Agência Câmara"
+   },
+   "itens": [
+    {
+     "fonte": "Agência Câmara",
+     "categoria": "oficial",
+     "titulo": "Comissão mista debate medida provisória sobre tributação de aplicações financeiras e bets",
+     "url": "https://www.camara.leg.br/noticias/1190762-comissao-mista-debate-medida-provisoria-sobre-tributacao-de-aplicacoes-financeiras-e-bets",
+     "data": "2025-08-20T11:40:00-03:00"
+    }
+   ]
+  },
+  {
    "id": "79914c31f9",
    "tipo": "artigo",
    "titulo": "Drawback concede suspensão, isenção ou restituição de exportações",
@@ -69515,6 +69585,28 @@
    "n_artigos": 7
   },
   {
+   "chave": "mp 1303",
+   "rotulo": "MP 1.303/2025",
+   "pautas": [
+    "231c241237",
+    "da8b8e56a5",
+    "56f3a5aa22",
+    "52aafab338",
+    "1e200d58d1",
+    "f9085ea1aa",
+    "0d261a10fa",
+    "2ed3dc351e",
+    "9634e2e360",
+    "22cda3ad8a",
+    "1f67a989e5",
+    "7af542958b",
+    "01be81d6b4",
+    "d1f8140ae1",
+    "2e1242fc00"
+   ],
+   "n_artigos": 0
+  },
+  {
    "chave": "tema 796",
    "rotulo": "Tema 796",
    "pautas": [
@@ -69587,27 +69679,6 @@
     "discussao": "Contribuintes e municípios debatem se essa proteção tributária vale quando a pessoa jurídica tem como atividade preponderante a compra, venda ou locação de imóveis.",
     "recente": "O Supremo Tribunal Federal (STF) concluiu o julgamento do tema e decidiu que não incide o imposto na transferência de imóveis para integralizar capital social, mesmo quando a empresa possui atividade imobiliária preponderante."
    }
-  },
-  {
-   "chave": "mp 1303",
-   "rotulo": "MP 1.303/2025",
-   "pautas": [
-    "231c241237",
-    "da8b8e56a5",
-    "56f3a5aa22",
-    "52aafab338",
-    "f9085ea1aa",
-    "0d261a10fa",
-    "2ed3dc351e",
-    "9634e2e360",
-    "22cda3ad8a",
-    "1f67a989e5",
-    "7af542958b",
-    "01be81d6b4",
-    "d1f8140ae1",
-    "2e1242fc00"
-   ],
-   "n_artigos": 0
   },
   {
    "chave": "lc 190",
@@ -75151,6 +75222,39 @@
     "discussao": "Os textos debatem as disputas judiciais e os impactos da retomada da tributação de dividendos, além de polêmicas envolvendo cobrança previdenciária e limites ao cálculo do JCP. Também se discute a ocorrência de uso indevido do benefício fiscal de equiparação hospitalar."
    }
   },
+  "mp 1303": {
+   "chave": "mp 1303",
+   "rotulo": "MP 1.303/2025",
+   "sigla": "MP",
+   "tipo": "Medida Provisória",
+   "nome": "Medida Provisória nº 1.303/2025",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/mpv/mpv1303.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "2e1242fc00",
+    "d1f8140ae1",
+    "7af542958b",
+    "1f67a989e5",
+    "01be81d6b4",
+    "22cda3ad8a",
+    "9634e2e360",
+    "2ed3dc351e",
+    "0d261a10fa",
+    "f9085ea1aa",
+    "1e200d58d1",
+    "52aafab338",
+    "56f3a5aa22",
+    "da8b8e56a5",
+    "231c241237"
+   ],
+   "ia": {
+    "simples": "Diante da ausência de ementa oficial, as notícias informam que a Medida Provisória (MP) nº 1.303/2025 altera a tributação de investimentos, unifica a alíquota do Imposto de Renda (IR) em 17,5% e modifica a taxação de ativos virtuais e instituições financeiras. Na prática, a norma revê isenções em aplicações financeiras com o objetivo de arrecadar R$ 20 bilhões para o ajuste fiscal do governo federal.",
+    "discussao": "As matérias destacam a forte resistência enfrentada no Congresso Nacional, o risco de perda de vigência da norma e a apreensão no setor econômico provocada pela falta de previsibilidade tributária. Além disso, debatem-se as alterações nas alíquotas para investimentos e a presença de um vácuo legal na regulação de ativos virtuais em comparação com outros países."
+   }
+  },
   "tema 1348": {
    "chave": "tema 1348",
    "rotulo": "Tema 1.348",
@@ -75213,38 +75317,6 @@
    "ia": {
     "simples": "As notícias informam que o Tema 796 do Supremo Tribunal Federal (STF) fixou a tese de que a imunidade do Imposto sobre Transmissão de Bens Imóveis (ITBI) na integralização de imóveis ao capital social não alcança o valor dos bens destinado à reserva de capital. Na prática, o entendimento estabelece que o excesso voltado para essa reserva não goza da garantia constitucional, não tratando a mera diferença entre valores do imóvel como excesso tributável.",
     "discussao": "Os artigos debatem a insegurança jurídica gerada por interpretações apressadas, equivocadas e extensivas do precedente por tribunais e fiscos, que passaram a usar a decisão como pretexto para exigências fiscais sobre a diferença de valores dos bens. Também são abordados novos esclarecimentos prestados pelo tribunal em recursos posteriores e a diferenciação entre os fundamentos determinantes da tese e os argumentos de passagem contidos no acórdão."
-   }
-  },
-  "mp 1303": {
-   "chave": "mp 1303",
-   "rotulo": "MP 1.303/2025",
-   "sigla": "MP",
-   "tipo": "Medida Provisória",
-   "nome": "Medida Provisória nº 1.303/2025",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/mpv/mpv1303.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "2e1242fc00",
-    "d1f8140ae1",
-    "7af542958b",
-    "1f67a989e5",
-    "01be81d6b4",
-    "22cda3ad8a",
-    "9634e2e360",
-    "2ed3dc351e",
-    "0d261a10fa",
-    "f9085ea1aa",
-    "52aafab338",
-    "56f3a5aa22",
-    "da8b8e56a5",
-    "231c241237"
-   ],
-   "ia": {
-    "simples": "Diante da ausência de ementa oficial, as notícias informam que a Medida Provisória (MP) nº 1.303/2025 altera a tributação de investimentos, unifica a alíquota do Imposto de Renda (IR) em 17,5% e modifica a taxação de ativos virtuais e instituições financeiras. Na prática, a norma revê isenções em aplicações financeiras com o objetivo de arrecadar R$ 20 bilhões para o ajuste fiscal do governo federal.",
-    "discussao": "As matérias destacam a forte resistência enfrentada no Congresso Nacional, o risco de perda de vigência da norma e a apreensão no setor econômico provocada pela falta de previsibilidade tributária. Além disso, debatem-se as alterações nas alíquotas para investimentos e a presença de um vácuo legal na regulação de ativos virtuais em comparação com outros países."
    }
   },
   "mp 1185": {
