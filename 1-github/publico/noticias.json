@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T00:53:52.190484+00:00",
+ "gerado_em": "2026-12-25T02:57:10.802492+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15277,29 +15277,6 @@
      "titulo": "Procedimento judicial não tem início com o pagamento das custas, decide Carf",
      "url": "https://www.jota.info/tributos/procedimento-judicial-nao-tem-inicio-com-o-pagamento-das-custas-decide-carf",
      "data": "2026-11-25T06:30:54-03:00"
-    }
-   ]
-  },
-  {
-   "id": "f12b0caee2",
-   "tipo": "video",
-   "titulo": "📚⚖️ 14º ENCONTRO ORDINÁRIO DO OBSERVATÓRIO DE JURISPRUDÊNCIA TRIBUTÁRIA",
-   "resumo": "📚⚖️ 14º ENCONTRO ORDINÁRIO DO OBSERVATÓRIO DE JURISPRUDÊNCIA TRIBUTÁRIA DA AGET! A Academia Goiana de Estudos Tributários (AGET) convida toda a comunidade jurídica e acadêmica para mais um encontro dedicado ao estudo, à reflexão e ao aprofundamento dos debates sobre a jurisprudência tributária. 🎯 Tema: “A Teoria dos Jogos nos Julgamentos do CARF” Nesta edição, teremos a honra de receber Elisa Sarto, Mestra e Doutora em Direito pela UFMG, graduada em Economia pela PUC Minas, advogada, professora universitária e ex-conselheira do CARF.",
-   "editoria": "Contencioso administrativo",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-25T02:16:59+00:00",
-   "atualizada": "2026-11-25T02:16:59+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "AGET Goiás",
-     "categoria": "video",
-     "titulo": "📚⚖️ 14º ENCONTRO ORDINÁRIO DO OBSERVATÓRIO DE JURISPRUDÊNCIA TRIBUTÁRIA",
-     "url": "https://www.youtube.com/watch?v=QoVwKYn4SrY",
-     "data": "2026-11-25T02:16:59+00:00"
     }
    ]
   }
@@ -37203,6 +37180,33 @@
      "titulo": "Devedor contumaz cria componente para insegurança jurídica",
      "url": "https://conjur.com.br/2025-set-08/devedor-contumaz-cria-componente-para-inseguranca-juridica/",
      "data": "2025-09-08T20:24:45+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2606da6b56",
+   "tipo": "noticia",
+   "titulo": "Motta: Câmara tem o compromisso de votar a isenção do Imposto de Renda",
+   "resumo": "O presidente da Câmara dos Deputados, Hugo Motta, afirmou que a Casa tem o compromisso de votar o projeto que concede isenção de Imposto de Renda para quem ganha até R$ 5 mil (PL 1087/25).",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [
+    "PL 1.087/2025"
+   ],
+   "chaves": [
+    "pl 1087"
+   ],
+   "data": "2025-09-08T12:00:00-03:00",
+   "atualizada": "2025-09-08T12:00:00-03:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Agência Câmara",
+     "categoria": "oficial",
+     "titulo": "Motta: Câmara tem o compromisso de votar a isenção do Imposto de Renda",
+     "url": "https://www.camara.leg.br/noticias/1197637-motta-camara-tem-o-compromisso-de-votar-a-isencao-do-imposto-de-renda",
+     "data": "2025-09-08T12:00:00-03:00"
     }
    ]
   },
@@ -69020,6 +69024,7 @@
     "7b20caa0f8",
     "3cff9a0239",
     "e35ab7dd87",
+    "2606da6b56",
     "4aa0b3e2d4",
     "0cc2e67a61",
     "eaa9f1f653",
@@ -74518,6 +74523,7 @@
     "eaa9f1f653",
     "0cc2e67a61",
     "4aa0b3e2d4",
+    "2606da6b56",
     "e35ab7dd87",
     "3cff9a0239",
     "7b20caa0f8",
@@ -77373,7 +77379,11 @@
     "2cda38b9f0",
     "89136cfb5b",
     "b86374e84b"
-   ]
+   ],
+   "ia": {
+    "simples": "Conforme as notícias, o julgamento dos Embargos de Divergência em Recurso Especial (EREsp) pela 1ª Seção do Superior Tribunal de Justiça (STJ) pacificou o entendimento de não incluir o crédito presumido de Imposto sobre Circulação de Mercadorias e Serviços (ICMS) nas bases de cálculo do Imposto sobre a Renda da Pessoa Jurídica (IRPJ) e da Contribuição Social sobre o Lucro Líquido (CSLL). O efeito prático dessa decisão é impedir a cobrança de tributos federais sobre esse incentivo fiscal estadual.",
+    "discussao": "Os textos debatem a eficácia e a aplicação continuada desse precedente após a promulgação da Lei nº 14."
+   }
   },
   "lei 12546": {
    "chave": "lei 12546",
@@ -77921,7 +77931,11 @@
     "711704db82",
     "7e5f9b297a",
     "7e9855cba5"
-   ]
+   ],
+   "ia": {
+    "simples": "A Lei nº 13.606/2018 inseriu dispositivos na Lei nº 10.522/2002 que estabelecem novas regras de cobrança e fundamentam o Procedimento Administrativo de Reconhecimento de Responsabilidade (Parr). Na prática, essas alterações conferiram à Procuradoria-Geral da Fazenda Nacional (PGFN) a prerrogativa de anotar a indisponibilidade dos bens do devedor em órgãos de registros competentes.",
+    "discussao": "Os textos debatem a inconstitucionalidade da limitação de defesa no procedimento de responsabilidade tributária. Além disso, abordam a oferta antecipada de garantia frente ao desconforto gerado ao contribuinte perante a Fazenda em razão dos atos de indisponibilidade de bens."
+   }
   },
   "tema 1319": {
    "chave": "tema 1319",
@@ -77938,7 +77952,11 @@
     "eee8f5b326",
     "75bff6d900",
     "46cb8d156f"
-   ]
+   ],
+   "ia": {
+    "simples": "O Tema 1.319 dos Recursos Repetitivos do Superior Tribunal de Justiça (STJ) consolidou a possibilidade de dedução dos Juros sobre Capital Próprio (JCP), inclusive dos apurados em exercícios anteriores. Como efeito prático, o entendimento levou a Procuradoria-Geral da Fazenda Nacional (PGFN) a dispensar a apresentação de contestações e recursos sobre essas deduções.",
+    "discussao": "As notícias tratam da pacificação da controvérsia em relação à época da dedução do JCP após anos de decisões administrativas e judiciais divergentes. Além disso, destacam-se as vantagens dessa definição para o planejamento tributário e seus reflexos diante de projetos de lei sobre a tributação de dividendos."
+   }
   },
   "ec 113": {
    "chave": "ec 113",
@@ -77955,7 +77973,11 @@
     "a00514b5d0",
     "fbd1b61bff",
     "bbbdd211cb"
-   ]
+   ],
+   "ia": {
+    "simples": "As notícias informam que a Emenda Constitucional (EC) nº 113/2021 reconheceu expressamente a utilização de créditos de decisões judiciais transitadas em julgado para a extinção de débitos tributários, concedendo tratamento constitucional à sua cessão. Na prática, a norma também impôs uma limitação ao dispêndio anual com precatórios federais, fazendo com que os valores que ultrapassam esse subteto sejam acumulados e pagos nos anos seguintes.",
+    "discussao": "Os textos discutem o efeito bola de neve nos precatórios decorrente desse limite temporário de pagamento e o risco de um ponto de inflexão fiscal a partir de 2027, quando o regime excepcional se encerra e o Estado retoma a obrigação de quitação integral. Também são debatidos os reflexos da cessão de créditos na compensação tributária e os limites da regulamentação do uso de precatórios pela Advocacia-Geral da União (AGU)."
+   }
   },
   "lei 4357": {
    "chave": "lei 4357",
@@ -82852,7 +82874,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PLP+14",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "19515831de"
    ]
@@ -86101,7 +86123,7 @@
    "ementa": "",
    "link": "https://www.lexml.gov.br/busca/search?keyword=1963",
    "fonte_link": "LexML",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "e902b01bd8"
    ]
