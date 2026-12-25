@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T12:58:03.187224+00:00",
+ "gerado_em": "2026-12-25T13:50:16.354960+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,32 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "d7416fa7ce",
+   "tipo": "artigo",
+   "titulo": "Deduções de despesas com inovação tecnológica e os principais conflitos no Carf",
+   "resumo": "Demonstração robusta traz transparência e confiabilidade à substância das despesas decorrentes do incentivo",
+   "editoria": "Contencioso administrativo",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-25T13:00:41+00:00",
+   "atualizada": "2026-12-25T13:00:41+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2026/01/unnamed-2-1-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Deduções de despesas com inovação tecnológica e os principais conflitos no Carf",
+     "url": "https://www.jota.info/opiniao-e-analise/colunas/por-dentro-do-carf/deducoes-de-despesas-com-inovacao-tecnologica-e-os-principais-conflitos-no-carf",
+     "data": "2026-12-25T13:00:41+00:00"
+    }
+   ]
+  },
   {
    "id": "42a209cc34",
    "tipo": "noticia",
@@ -62,6 +88,58 @@
      "titulo": "2026, o ano que só termina depois do Carnaval",
      "url": "https://conjur.com.br/2026-dez-25/2026-o-ano-que-so-termina-depois-do-carnaval/",
      "data": "2026-12-25T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c9c3848f7a",
+   "tipo": "noticia",
+   "titulo": "Empresa do Simples pode restituir ISS sem provar que assumiu encargo",
+   "resumo": "Empresas do Simples Nacional podem restituir o ISS pago indevidamente sem provar que assumiram o encargo financeiro do tributo",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-25T12:00:00+00:00",
+   "atualizada": "2026-12-25T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://conjur.com.br/wp-content/uploads/2026/08/cameras-live-media-conference-1024x683.jpg",
+    "fonte": "Conjur"
+   },
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Empresa do Simples pode restituir ISS sem provar que assumiu encargo",
+     "url": "https://conjur.com.br/2026-dez-25/empresa-do-simples-pode-restituir-iss-sem-provar-que-assumiu-encargo/",
+     "data": "2026-12-25T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7fe4880b85",
+   "tipo": "artigo",
+   "titulo": "Adiantamento de clientes no IBS e na CBS (parte 2 de 3)",
+   "resumo": "Por Adauto Lúcio S. Dutra. A NF-e de débito, as diferenças entre a antecipação e o tributo definitivo e o cancelamento da venda.",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-25T10:20:28-03:00",
+   "atualizada": "2026-12-25T10:20:28-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC471142AT1AP11.jpg?v=20261223092608",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Adiantamento de clientes no IBS e na CBS (parte 2 de 3)",
+     "url": "https://www.migalhas.com.br/depeso/471142/adiantamento-de-clientes-no-ibs-e-na-cbs-parte-2-de-3",
+     "data": "2026-12-25T10:20:28-03:00"
     }
    ]
   },
@@ -15199,12 +15277,14 @@
      "data": "2026-11-25T15:57:09-03:00"
     }
    ]
-  },
+  }
+ ],
+ "historico": [
   {
    "id": "83afb3640c",
    "tipo": "video",
    "titulo": "Compensação tributária e segurança jurídica: os direitos dos contribuintes em debate.",
-   "resumo": "O PLL 299 suscita importantes questionamentos sobre a delegação de competência ao Poder Executivo para limitar, de forma discricionária e temporária, a compensação cruzada de tributos federais.O debate também envolve o Tema 1.428 do STJ e as possíveis restrições ilegais ao direito dos contribuintes à compensação e à restituição de pagamentos indevidos.A ABAT reforça a importância da observância dos princípios da legalidade e da segurança jurídica, bem como da proteção dos direitos dos contribuintes.Confira a análise no vídeo!",
+   "resumo": "O PLL 299 suscita importantes questionamentos sobre a delegação de competência ao Poder Executivo para limitar, de forma discricionária e temporária, a compensação cruzada de tributos federais.O debate também envolve o Tema 1.428 do STJ e as possíveis restrições ilegais ao direito dos contribuintes à compensação e à…",
    "editoria": "STJ",
    "reforma": false,
    "citacoes": [
@@ -15226,9 +15306,7 @@
      "data": "2026-11-25T13:29:13+00:00"
     }
    ]
-  }
- ],
- "historico": [
+  },
   {
    "id": "3eb5fb02ef",
    "tipo": "artigo",
@@ -37916,6 +37994,33 @@
      "titulo": "Simplicidade na reforma tributária e seu antagonismo com modelo punitivista do PLP 108",
      "url": "https://www.jota.info/opiniao-e-analise/artigos/simplicidade-na-reforma-tributaria-e-seu-antagonismo-com-modelo-punitivista-do-plp-108",
      "data": "2025-08-22T11:15:04-03:00"
+    }
+   ]
+  },
+  {
+   "id": "385474688d",
+   "tipo": "noticia",
+   "titulo": "Motta anuncia votação do pedido de urgência para o projeto do Imposto de Renda hoje",
+   "resumo": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), anunciou há pouco pelas redes sociais que vai pautar hoje a urgência do projeto que concede Isenção de Imposto de Renda para quem ganha até R$ 5 mil (PL 1087/25).",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [
+    "PL 1.087/2025"
+   ],
+   "chaves": [
+    "pl 1087"
+   ],
+   "data": "2025-08-21T11:31:00-03:00",
+   "atualizada": "2025-08-21T11:31:00-03:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Agência Câmara",
+     "categoria": "oficial",
+     "titulo": "Motta anuncia votação do pedido de urgência para o projeto do Imposto de Renda hoje",
+     "url": "https://www.camara.leg.br/noticias/1191446-motta-anuncia-votacao-do-pedido-de-urgencia-para-o-projeto-do-imposto-de-renda-hoje",
+     "data": "2025-08-21T11:31:00-03:00"
     }
    ]
   },
@@ -68909,6 +69014,51 @@
    "n_artigos": 0
   },
   {
+   "chave": "pl 1087",
+   "rotulo": "PL 1.087/2025",
+   "pautas": [
+    "e41290ca40",
+    "78a926d8b5",
+    "78c4292a9e",
+    "50060b9bc0",
+    "ae9b7d02be",
+    "f160a24203",
+    "539d1b3528",
+    "c66f52a41a",
+    "13db5d6f1c",
+    "1316d9dba2",
+    "e95bb38cb7",
+    "073d54a0fd",
+    "7b20caa0f8",
+    "385474688d",
+    "3cff9a0239",
+    "e35ab7dd87",
+    "2606da6b56",
+    "4aa0b3e2d4",
+    "0cc2e67a61",
+    "eaa9f1f653",
+    "2e898c2a1f",
+    "0c2ebaa255",
+    "d6c3ebb287",
+    "4bcbd33b68",
+    "01fc5a24bd",
+    "9a15ae9e01",
+    "42d0f7f0e2",
+    "75bff6d900",
+    "9d7a1c94c8",
+    "1bd6cfe0e6",
+    "ff21926af4",
+    "6e8a75ffe3"
+   ],
+   "n_artigos": 2,
+   "ficha": {
+    "nome": "Alterações no Imposto de Renda",
+    "o_que_e": "O Projeto de Lei (PL) nº 1.087/2025 eleva a faixa de isenção do Imposto de Renda das Pessoas Físicas (IRPF) para quem ganha até cinco mil reais mensais. A norma também passa a tributar lucros e dividendos e institui a cobrança mínima sobre altas rendas. Na prática, os trabalhadores de menor renda deixam de pagar o imposto, enquanto empresários e investidores passam a ter seus ganhos de empresas tributados.",
+    "discussao": "Advogados, contadores e investidores questionam a insegurança jurídica nas regras de transição de lucros e os impactos em investidores estrangeiros. A discussão envolve ainda a redação do cálculo da alíquota efetiva e propostas de tributação sobre apostas.",
+    "recente": "O projeto foi aprovado e transformou-se na Lei nº 15.270/2025. Com a instituição da tributação mínima para altas rendas, famílias empresárias reavaliam o uso de estruturas como holdings para reorganizar seus gastos."
+   }
+  },
+  {
    "chave": "lei 14789",
    "rotulo": "Lei 14.789/2023",
    "pautas": [
@@ -68950,50 +69100,6 @@
     "o_que_e": "A Lei nº 14.789/2023 acabou com a isenção sobre subvenções para investimentos e instituiu a tributação com crédito fiscal limitado. O efeito prático é que empresas que recebem incentivos estaduais enfrentam cobrança de tributos federais sobre esses valores.",
     "discussao": "A disputa opõe a União e empresas sobre a inclusão de incentivos do Imposto sobre Circulação de Mercadorias e Serviços (ICMS) na base de cálculo do Imposto de Renda Pessoa Jurídica (IRPJ) e da Contribuição Social sobre o Lucro Líquido (CSLL). Os contribuintes sustentam que a cobrança federal esvazia benefícios dos estados e afronta o pacto federativo.",
     "recente": "O Superior Tribunal de Justiça (STJ) vai fixar uma tese para definir se os créditos de ICMS entram na base do IRPJ e da CSLL após as mudanças da nova lei."
-   }
-  },
-  {
-   "chave": "pl 1087",
-   "rotulo": "PL 1.087/2025",
-   "pautas": [
-    "e41290ca40",
-    "78a926d8b5",
-    "78c4292a9e",
-    "50060b9bc0",
-    "ae9b7d02be",
-    "f160a24203",
-    "539d1b3528",
-    "c66f52a41a",
-    "13db5d6f1c",
-    "1316d9dba2",
-    "e95bb38cb7",
-    "073d54a0fd",
-    "7b20caa0f8",
-    "3cff9a0239",
-    "e35ab7dd87",
-    "2606da6b56",
-    "4aa0b3e2d4",
-    "0cc2e67a61",
-    "eaa9f1f653",
-    "2e898c2a1f",
-    "0c2ebaa255",
-    "d6c3ebb287",
-    "4bcbd33b68",
-    "01fc5a24bd",
-    "9a15ae9e01",
-    "42d0f7f0e2",
-    "75bff6d900",
-    "9d7a1c94c8",
-    "1bd6cfe0e6",
-    "ff21926af4",
-    "6e8a75ffe3"
-   ],
-   "n_artigos": 2,
-   "ficha": {
-    "nome": "Alterações no Imposto de Renda",
-    "o_que_e": "O Projeto de Lei (PL) nº 1.087/2025 eleva a faixa de isenção do Imposto de Renda das Pessoas Físicas (IRPF) para quem ganha até cinco mil reais mensais. A norma também passa a tributar lucros e dividendos e institui a cobrança mínima sobre altas rendas. Na prática, os trabalhadores de menor renda deixam de pagar o imposto, enquanto empresários e investidores passam a ter seus ganhos de empresas tributados.",
-    "discussao": "Advogados, contadores e investidores questionam a insegurança jurídica nas regras de transição de lucros e os impactos em investidores estrangeiros. A discussão envolve ainda a redação do cálculo da alíquota efetiva e propostas de tributação sobre apostas.",
-    "recente": "O projeto foi aprovado e transformou-se na Lei nº 15.270/2025. Com a instituição da tributação mínima para altas rendas, famílias empresárias reavaliam o uso de estruturas como holdings para reorganizar seus gastos."
    }
   },
   {
@@ -70469,10 +70575,9 @@
    ],
    "n_artigos": 0,
    "ficha": {
-    "nome": "Cobrança de tributo sobre tributo",
-    "o_que_e": "O Projeto de Lei Complementar (PLP) nº 16/2025 retira novos tributos da base de cálculo de outros impostos durante o período de transição da reforma tributária. A proposta busca a neutralidade fiscal e previne a tributação em cascata. Na prática, a regra impede que o cidadão pague imposto sobre imposto.",
-    "discussao": "Pernambuco defende que o Imposto sobre Bens e Serviços (IBS) e a Contribuição sobre Bens e Serviços (CBS) entrem no cálculo do Imposto sobre Circulação de Mercadorias e Serviços (ICMS). Especialistas apontam risco de judicialização caso o Congresso não avance com a proposta.",
-    "recente": "Uma comissão da Câmara debate a exclusão do IBS e da CBS da base de cálculo do ICMS."
+    "nome": "Prevenção da tributação em cascata",
+    "o_que_e": "O Projeto de Lei Complementar (PLP) nº 16/2025 exclui o Imposto sobre Bens e Serviços (IBS) e a Contribuição sobre Bens e Serviços (CBS) da base de cálculo do Imposto sobre Circulação de Mercadorias e Serviços (ICMS), Imposto sobre Serviços (ISS) e Imposto sobre Produtos Industrializados (IPI). Na prática, a medida impede a cobrança de tributo sobre tributo durante a transição da reforma tributária.",
+    "discussao": "Pernambuco defende a inclusão do IBS e da CBS na base do ICMS, enquanto especialistas apontam risco de disputas judiciais caso o Congresso Nacional não"
    }
   },
   {
@@ -74348,6 +74453,56 @@
     "discussao": "O Superior Tribunal de Justiça (STJ) analisa se os benefícios da lei se aplicam quando o voto de qualidade decide sobre a decadência da cobrança. Também são debatidas divergências sobre a definição de quais multas são excluídas e a aplicação retroativa da dispensa de garantias."
    }
   },
+  "pl 1087": {
+   "chave": "pl 1087",
+   "rotulo": "PL 1.087/2025",
+   "sigla": "PL",
+   "tipo": "Projeto de Lei",
+   "nome": "Projeto de Lei nº 1.087/2025",
+   "data": "",
+   "ementa": "Altera a legislação do imposto sobre a renda para instituir a redução do imposto devido nas bases de cálculo mensal e anual e a tributação mínima para as pessoas físicas que auferem altas rendas, e dá outras providências.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2487436",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "direto",
+   "pautas": [
+    "6e8a75ffe3",
+    "ff21926af4",
+    "1bd6cfe0e6",
+    "9d7a1c94c8",
+    "75bff6d900",
+    "9a15ae9e01",
+    "42d0f7f0e2",
+    "01fc5a24bd",
+    "4bcbd33b68",
+    "d6c3ebb287",
+    "0c2ebaa255",
+    "2e898c2a1f",
+    "eaa9f1f653",
+    "0cc2e67a61",
+    "4aa0b3e2d4",
+    "2606da6b56",
+    "e35ab7dd87",
+    "3cff9a0239",
+    "385474688d",
+    "7b20caa0f8",
+    "073d54a0fd",
+    "e95bb38cb7",
+    "1316d9dba2",
+    "13db5d6f1c",
+    "c66f52a41a",
+    "539d1b3528",
+    "f160a24203",
+    "ae9b7d02be",
+    "50060b9bc0",
+    "78a926d8b5",
+    "78c4292a9e",
+    "e41290ca40"
+   ],
+   "ia": {
+    "simples": "O Projeto de Lei nº 1.087/2025 altera a legislação do imposto sobre a renda para instituir uma tributação mínima para pessoas físicas que recebem altas rendas. Com efeito prático nas apurações dos contribuintes, a medida também estabelece a redução do tributo devido nas bases de cálculo mensal e anual.",
+    "discussao": "Os textos debatem a instituição da tributação de lucros e dividendos, com foco nas incertezas das regras de transição sobre estoques de lucros e na necessidade de revisar estruturas empresariais. Também abordam como o projeto, aliado a decisões judiciais, torna o pagamento de juros sobre o capital próprio (JCP) um mecanismo mais atrativo para empresas e investidores."
+   }
+  },
   "adc 49": {
    "chave": "adc 49",
    "rotulo": "ADC 49",
@@ -74442,55 +74597,6 @@
    "ia": {
     "simples": "Conhecida como Lei das Subvenções, a norma promoveu alterações na disciplina de incentivos fiscais e na base de cálculo dos Juros sobre Capital Próprio (JCP). Na prática, ela rompeu a sistemática anterior ao instituir tributação com crédito fiscal limitado a 25% e estabelecer novos critérios para que empresas possam excluir esses valores. Com isso, as mudanças geraram impactos na carga tributária e desafios no planejamento das empresas.",
     "discussao": "As publicações tratam do aumento da litigiosidade, da insegurança jurídica e de controvérsias judiciais a respeito da incidência tributária sobre benefícios do Imposto Sobre Circulação de Mercadorias e Serviços de Transporte Intermunicipal (ICMS). Debate-se também se a cobrança federal sobre créditos presumidos fere o pacto federativo ao esvaziar incentivos fiscais concedidos pelos estados."
-   }
-  },
-  "pl 1087": {
-   "chave": "pl 1087",
-   "rotulo": "PL 1.087/2025",
-   "sigla": "PL",
-   "tipo": "Projeto de Lei",
-   "nome": "Projeto de Lei nº 1.087/2025",
-   "data": "",
-   "ementa": "Altera a legislação do imposto sobre a renda para instituir a redução do imposto devido nas bases de cálculo mensal e anual e a tributação mínima para as pessoas físicas que auferem altas rendas, e dá outras providências.",
-   "link": "https://www.camara.leg.br/propostas-legislativas/2487436",
-   "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
-   "pautas": [
-    "6e8a75ffe3",
-    "ff21926af4",
-    "1bd6cfe0e6",
-    "9d7a1c94c8",
-    "75bff6d900",
-    "9a15ae9e01",
-    "42d0f7f0e2",
-    "01fc5a24bd",
-    "4bcbd33b68",
-    "d6c3ebb287",
-    "0c2ebaa255",
-    "2e898c2a1f",
-    "eaa9f1f653",
-    "0cc2e67a61",
-    "4aa0b3e2d4",
-    "2606da6b56",
-    "e35ab7dd87",
-    "3cff9a0239",
-    "7b20caa0f8",
-    "073d54a0fd",
-    "e95bb38cb7",
-    "1316d9dba2",
-    "13db5d6f1c",
-    "c66f52a41a",
-    "539d1b3528",
-    "f160a24203",
-    "ae9b7d02be",
-    "50060b9bc0",
-    "78a926d8b5",
-    "78c4292a9e",
-    "e41290ca40"
-   ],
-   "ia": {
-    "simples": "O Projeto de Lei nº 1.087/2025 altera a legislação do imposto sobre a renda para instituir uma tributação mínima para pessoas físicas que recebem altas rendas. Com efeito prático nas apurações dos contribuintes, a medida também estabelece a redução do tributo devido nas bases de cálculo mensal e anual.",
-    "discussao": "Os textos debatem a instituição da tributação de lucros e dividendos, com foco nas incertezas das regras de transição sobre estoques de lucros e na necessidade de revisar estruturas empresariais. Também abordam como o projeto, aliado a decisões judiciais, torna o pagamento de juros sobre o capital próprio (JCP) um mecanismo mais atrativo para empresas e investidores."
    }
   },
   "tema 69": {
@@ -78110,7 +78216,11 @@
     "c78629a1ed",
     "37b414c9a4",
     "8bf4a91c1d"
-   ]
+   ],
+   "ia": {
+    "simples": "A Lei Complementar (LC) nº 101/2000 é conhecida como Lei de Responsabilidade Fiscal (LRF) e dispõe acerca das normas de finanças públicas voltadas para a responsabilidade na gestão fiscal. Diante da ausência de ementa oficial, as notícias informam que o texto atua como ferramenta jurídica para o controle e desenvolvimento fiscal.",
+    "discussao": "Os textos debatem a renúncia tributária sob a ótica dos tribunais de contas e a incompatibilidade estrutural entre emendas impositivas e a compensação de renúncia de receita prevista no artigo 14. Também é discutido o julgamento do Supremo Tribunal Federal (STF) na Ação Declaratória de Constitucionalidade (ADC) nº 69 quanto aos artigos 18 e 19, além de abordagens sobre o conselho de gestão fiscal."
+   }
   },
   "re 928943": {
    "chave": "re 928943",
@@ -78127,7 +78237,11 @@
     "a96335cd4c",
     "81196225de",
     "4107372816"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que o Recurso Extraordinário (RE) 928.943 analisa a delimitação constitucional da contribuição incidente sobre valores remetidos ao exterior. A medida atinge empresas de vídeo por demanda com o objetivo de equalizar economicamente os agentes do setor audiovisual. Na prática, a decisão busca definir a validade dessa cobrança tributária incidente sobre remunerações no segmento de streaming.",
+    "discussao": "Os artigos discutem a constitucionalidade da cobrança sobre serviços de streaming e o uso da tributação para dirimir desigualdades econômicas no setor audiovisual. Além disso, debatem o destravamento dessa arrecadação e a substituição do relator do processo no Supremo Tribunal Federal"
+   }
   },
   "tema 1350": {
    "chave": "tema 1350",
@@ -78144,7 +78258,11 @@
     "9b3e8eaf9b",
     "8a3d4c11c2",
     "6c63f6ceac"
-   ]
+   ],
+   "ia": {
+    "simples": "As notícias informam que o Tema 1.350 dos Recursos Repetitivos do Superior Tribunal de Justiça (STJ) proíbe a Fazenda Pública de substituir a Certidão de Dívida Ativa (CDA) para alterar, incluir ou complementar o fundamento legal do crédito tributário. O efeito prático é vetar a mudança da base legal da cobrança durante a execução fiscal, garantindo segurança aos contribuintes.",
+    "discussao": "As matérias abordam a decisão unânime da Primeira Seção do STJ que fixou tese vinculante sobre o tema, estabelecendo que o Fisco não pode modificar o fundamento legal da dívida nem mesmo antes da sentença nos embargos à execução fiscal."
+   }
   },
   "tema 1224": {
    "chave": "tema 1224",
@@ -79911,7 +80029,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PLP+164%2F2022",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "cea265c3b5",
     "194e05b699"
@@ -80871,7 +80989,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PLP+342%2F2026",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "42a209cc34"
    ]
