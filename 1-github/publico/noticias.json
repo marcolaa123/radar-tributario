@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T06:04:10.096490+00:00",
+ "gerado_em": "2026-12-25T06:52:13.327435+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15251,32 +15251,6 @@
      "titulo": "Receita Federal participa da Operação Jogo do Ouro",
      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-participa-da-operacao-jogo-do-ouro",
      "data": "2026-11-25T07:49:00-03:00"
-    }
-   ]
-  },
-  {
-   "id": "327004cf92",
-   "tipo": "noticia",
-   "titulo": "Procedimento judicial não tem início com o pagamento das custas, decide Carf",
-   "resumo": "Carf conclui que procedimento judicial não tem início com o pagamento das custas e valida IRPJ e CSS contra a Caixa.",
-   "editoria": "Contencioso administrativo",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-25T06:30:54-03:00",
-   "atualizada": "2026-11-25T06:30:54-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2026/06/joshua-hoehne-1nu-qjxo5-0-unsplash.jpg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "Procedimento judicial não tem início com o pagamento das custas, decide Carf",
-     "url": "https://www.jota.info/tributos/procedimento-judicial-nao-tem-inicio-com-o-pagamento-das-custas-decide-carf",
-     "data": "2026-11-25T06:30:54-03:00"
     }
    ]
   }
@@ -80231,7 +80205,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+2483%2F2022",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "43311102a4",
     "5b475dbff3"
@@ -80279,7 +80253,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+2481%2F2022",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "138d276ce5",
     "5b475dbff3"
@@ -86285,7 +86259,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+2484%2F2022",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "5b475dbff3"
    ]
@@ -86300,7 +86274,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+2485%2F2022",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "5b475dbff3"
    ]
@@ -86315,7 +86289,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+2489%2F2022",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "5b475dbff3"
    ]
@@ -86525,7 +86499,7 @@
    "ementa": "",
    "link": "https://www.lexml.gov.br/busca/search?keyword=960",
    "fonte_link": "LexML",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "08e65b5192"
    ]
@@ -86780,7 +86754,7 @@
    "ementa": "",
    "link": "https://www.lexml.gov.br/busca/search?keyword=1175",
    "fonte_link": "LexML",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "ddda54357e"
    ]
