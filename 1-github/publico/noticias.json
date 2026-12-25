@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T16:52:01.316269+00:00",
+ "gerado_em": "2026-12-25T18:58:09.916963+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -170,6 +170,55 @@
    ]
   },
   {
+   "id": "8e9a4a4dd4",
+   "tipo": "noticia",
+   "titulo": "Súmula 468 do STJ: o que a Fazenda pode revisar e o que deve preservar",
+   "resumo": "A Súmula 468 do STJ e a Súmula Carf nº 15 assentam-se em leitura que atribui ao mês do depósito a função de mês do fato gerador",
+   "editoria": "STJ",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-25T12:00:00+00:00",
+   "atualizada": "2026-12-25T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Súmula 468 do STJ: o que a Fazenda pode revisar e o que deve preservar",
+     "url": "https://conjur.com.br/2026-dez-25/sumula-468-do-stj-o-que-a-fazenda-nacional-pode-revisar-e-o-que-deve-preservar/",
+     "data": "2026-12-25T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fbd82610d5",
+   "tipo": "noticia",
+   "titulo": "Óleo de soja para biodiesel também tem alíquota zero de PIS e Cofins",
+   "resumo": "A lei que reduz a zero a alíquota de PIS e Cofins sobre o óleo de soja não impõe qualquer condicionante à destinação do produto.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-25T12:00:00+00:00",
+   "atualizada": "2026-12-25T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://conjur.com.br/wp-content/uploads/2026/06/combine-harvester-wheat-field-process-loading-grain-harvest-scaled-1-1.jpg",
+    "fonte": "Conjur"
+   },
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Óleo de soja para biodiesel também tem alíquota zero de PIS e Cofins",
+     "url": "https://conjur.com.br/2026-dez-25/aliquota-zero-de-pis-e-cofins-nao-e-condicionada-a-destinacao-do-oleo-de-soja/",
+     "data": "2026-12-25T12:00:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "a1d5e62ff2",
    "tipo": "noticia",
    "titulo": "Toffoli homologa acordo que adia implementação da reforma tributária para março",
@@ -215,7 +264,7 @@
      "data": "2026-12-25T11:27:44-03:00"
     }
    ],
-   "resumo_ia": "O ministro Dias Toffoli homologou um acordo que adia a implementação da reforma tributária para março de 2027. Na prática, o regime atual de tributação continua valendo até fevereiro, o que atrasa as mudanças antes da decisão final do plenário. Há divergência entre as fontes, pois duas citam a reforma de forma geral, enquanto outra especifica a cobrança da Contribuição sobre Bens e Serviços (CBS)."
+   "resumo_ia": "O ministro Dias Toffoli homologou um acordo que adia a reforma tributária para março de 2027, mantendo as regras atuais até fevereiro. Na prática, a medida garante mais tempo para o planejamento e as obrigações fiscais das empresas. As fontes divergem se a decisão adia toda a reforma ou apenas cobranças da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS)."
   },
   {
    "id": "ed6feec4a2",
@@ -15139,75 +15188,6 @@
      "titulo": "Receita Federal realiza live sobre o novo Programa Gerador do Documento de Arrecadação do Simples Nacional (PGDAS) no contexto da Reforma Tributária",
      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-realiza-live-sobre-o-novo-programa-gerador-do-documento-de-arrecadacao-do-simples-nacional-pgdas-no-contexto-da-reforma-tributaria",
      "data": "2026-11-25T19:45:00-03:00"
-    }
-   ]
-  },
-  {
-   "id": "85bacc2214",
-   "tipo": "noticia",
-   "titulo": "PGFN prorroga vencimentos de dívidas e suspende cobranças em Tupanciretã/RS por calamidade pública",
-   "resumo": "Medidas valem para contribuintes domiciliados no município gaúcho e incluem adiamento de parcelas para 2027 e suspensão de protestos por 90 dias",
-   "editoria": "Normas e Fisco",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-25T18:35:14-03:00",
-   "atualizada": "2026-11-25T18:35:14-03:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Ministério da Fazenda",
-     "categoria": "oficial",
-     "titulo": "PGFN prorroga vencimentos de dívidas e suspende cobranças em Tupanciretã/RS por calamidade pública",
-     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/pgfn-prorroga-vencimentos-de-dividas-e-suspende-cobrancas-em-tupancireta-rs-por-calamidade-publica",
-     "data": "2026-11-25T18:35:14-03:00"
-    }
-   ]
-  },
-  {
-   "id": "317b5ffdd6",
-   "tipo": "noticia",
-   "titulo": "Reforma tributária e contratos intragrupo: aderência contratual à realidade operacional",
-   "resumo": "Na prática empresarial é comum que os contratos firmados entre empresas do mesmo grupo não sejam objeto de revisões",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-25T17:19:23+00:00",
-   "atualizada": "2026-11-25T17:19:23+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Reforma tributária e contratos intragrupo: aderência contratual à realidade operacional",
-     "url": "https://conjur.com.br/2026-nov-25/reforma-tributaria-e-contratos-intragrupo-aderencia-contratual-a-realidade-operacional/",
-     "data": "2026-11-25T17:19:23+00:00"
-    }
-   ]
-  },
-  {
-   "id": "fa262383cc",
-   "tipo": "video",
-   "titulo": "Reforma tributária e impacto no regime de caixa do simples nacional",
-   "resumo": "Você vendeu em dezembro, mas só vai receber em fevereiro. E o DAS? A Resolução CGSN nº 196/2026 trouxe uma regra de transição que merece atenção de quem apurou o Simples Nacional pelo regime de caixa em 2026. Os valores de vendas e serviços já realizados que ainda estiverem em aberto em 31 de dezembro entram na apuração de dezembro. Isso vale até para parcelas que ainda não venceram. Quando o cliente pagar, não há nova tributação sobre o mesmo valor. O ponto é o fluxo de caixa. O imposto pode precisar ser pago antes de o dinheiro entrar. E, para 2027, especialmente se você vende para outras em",
-   "editoria": "Normas e Fisco",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-25T16:58:16+00:00",
-   "atualizada": "2026-11-25T16:58:16+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Prof. Gabriel Quintanilha",
-     "categoria": "video",
-     "titulo": "Reforma tributária e impacto no regime de caixa do simples nacional",
-     "url": "https://www.youtube.com/watch?v=_W1Z9OBjgNw",
-     "data": "2026-11-25T16:58:16+00:00"
     }
    ]
   }
@@ -70229,10 +70209,10 @@
    ],
    "n_artigos": 0,
    "ficha": {
-    "nome": "Alterações tributárias e lucro presumido",
-    "o_que_e": "A Lei Complementar (LC) nº 239/2026 eleva de 10% para 20% o acréscimo na presunção sobre receitas anuais que superam 5 milhões de reais e restringe compensações tributárias. Na prática, a medida reduz benefícios fiscais federais e limita o uso de créditos das empresas para abater suas dívidas tributárias.",
-    "discussao": "O mercado e contribuintes questionam o limite do Estado para restringir créditos legítimos e alegam insegurança jurídica gerada por travas sem teto ou prazo definidos em lei. Também se discute se o aumento no lucro presumido exige um novo mandado de segurança ou pode ser analisado em ações já em andamento.",
-    "recente": "A nova lei já foi sancionada e passa a surtir efeitos em 2027 sobre a parcela do faturamento anual que exceder 5 milhões de reais."
+    "nome": "Mudanças no lucro presumido",
+    "o_que_e": "A Lei Complementar (LC) nº 239/2026 eleva de 10% para 20% o acréscimo na presunção sobre a receita anual superior a R$ 5 milhões e restringe a compensação de créditos tributários. Na prática, a norma aumenta os tributos devidos por empresas desse porte e dificulta o uso de créditos próprios para quitar dívidas fiscais.",
+    "discussao": "Contribuintes questionam se o poder público pode limitar o uso de créditos tributários e se a majoração das margens de presunção é legal. O debate aborda a falta de critérios e prazos claros em lei, além da validade de restrições estabelecidas por decreto.",
+    "recente": "Uma juíza concedeu liminar para suspender a cobrança de Imposto de Renda da Pessoa Jurídica (IRPJ) e Contribuição Social sobre o Lucro Líquido (CSLL) decorrente do aumento das margens de lucro presumido da LC nº 239/2026."
    }
   },
   {
