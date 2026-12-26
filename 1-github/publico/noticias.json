@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-26T12:52:10.710631+00:00",
+ "gerado_em": "2026-12-26T13:10:32.933252+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -34,6 +34,29 @@
      "categoria": "imprensa",
      "titulo": "STF invalida regras de Sergipe sobre adicional de ICMS para combate à pobreza",
      "url": "https://conjur.com.br/2026-dez-26/stf-invalida-regras-de-sergipe-sobre-adicional-de-icms-para-combate-a-pobreza/",
+     "data": "2026-12-26T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4eba627173",
+   "tipo": "noticia",
+   "titulo": "Sobreviventes da nova reforma tributária",
+   "resumo": "EC incluiu mandamento de que Sistema Tributário Nacional deve observar, entre outros, princípios da simplicidade e da transparência",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-26T12:00:00+00:00",
+   "atualizada": "2026-12-26T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Sobreviventes da nova reforma tributária",
+     "url": "https://conjur.com.br/2026-dez-26/sobreviventes-da-nova-reforma-tributaria/",
      "data": "2026-12-26T12:00:00+00:00"
     }
    ]
@@ -83926,7 +83949,7 @@
    "ementa": "",
    "link": "https://www.lexml.gov.br/busca/search?keyword=4505",
    "fonte_link": "LexML",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "ed480835fd"
    ]
