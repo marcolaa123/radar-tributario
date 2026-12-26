@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-26T11:02:47.803327+00:00",
+ "gerado_em": "2026-12-26T12:52:10.710631+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,29 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "661b35ae45",
+   "tipo": "noticia",
+   "titulo": "STF invalida regras de Sergipe sobre adicional de ICMS para combate à pobreza",
+   "resumo": "Corte anulou a cobrança de um adicional na alíquota do ICMS destinado ao Fundo Estadual de Combate e Erradicação da Pobreza de Sergipe.",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-26T12:00:00+00:00",
+   "atualizada": "2026-12-26T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "STF invalida regras de Sergipe sobre adicional de ICMS para combate à pobreza",
+     "url": "https://conjur.com.br/2026-dez-26/stf-invalida-regras-de-sergipe-sobre-adicional-de-icms-para-combate-a-pobreza/",
+     "data": "2026-12-26T12:00:00+00:00"
+    }
+   ]
+  },
   {
    "id": "f165214ac5",
    "tipo": "noticia",
@@ -981,8 +1004,8 @@
    "atualizada": "2026-12-23T21:40:07+00:00",
    "n_fontes": 3,
    "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2026/09/55504523943_9f9402002c_o-scaled.jpg",
-    "fonte": "Conjur"
+    "src": "https://images.jota.info/wp-content/uploads/2026/12/flavio-dino-acordo-reforma-tribtuaria-150x150.jpg",
+    "fonte": "JOTA"
    },
    "itens": [
     {
@@ -7625,10 +7648,7 @@
    "data": "2026-12-12T12:00:00+00:00",
    "atualizada": "2026-12-12T12:00:00+00:00",
    "n_fontes": 1,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2026/09/55504523943_9f9402002c_o-scaled.jpg",
-    "fonte": "Conjur"
-   },
+   "imagem": null,
    "itens": [
     {
      "fonte": "Conjur",
@@ -15151,84 +15171,6 @@
      "titulo": "Locação de imóveis no regime do IBS e da CBS e revisão das estruturas",
      "url": "https://www.migalhas.com.br/depeso/469330/locacao-de-imoveis-no-regime-do-ibs-e-da-cbs-e-revisao-das-estruturas",
      "data": "2026-11-26T16:25:18-03:00"
-    }
-   ]
-  },
-  {
-   "id": "75fa6130bb",
-   "tipo": "artigo",
-   "titulo": "Sistemas tributários do Brasil e Paraguai a compatibilização",
-   "resumo": "Por Júlio César Ballerini Silva. Breve análise a respeito da viabilidade jurídica e econômica da migração empresarial entre esses países.",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-26T12:25:13-03:00",
-   "atualizada": "2026-11-26T12:25:13-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC468840AT1AP11.jpg?v=20261126115807",
-    "fonte": "Migalhas de Peso"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas de Peso",
-     "categoria": "analise",
-     "titulo": "Sistemas tributários do Brasil e Paraguai a compatibilização",
-     "url": "https://www.migalhas.com.br/depeso/468840/sistemas-tributarios-do-brasil-e-paraguai-a-compatibilizacao",
-     "data": "2026-11-26T12:25:13-03:00"
-    }
-   ]
-  },
-  {
-   "id": "765676e8ce",
-   "tipo": "artigo",
-   "titulo": "O valor venal de referência do ITBI e a base dos emolumentos",
-   "resumo": "Por Gustavo Vecchietti. Afastado o valor venal de referência no ITBI, os emolumentos devem ser calculados sobre o valor da transação.",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-26T12:20:31-03:00",
-   "atualizada": "2026-11-26T12:20:31-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC468753AT1AP11.jpg?v=20261126115534",
-    "fonte": "Migalhas de Peso"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas de Peso",
-     "categoria": "analise",
-     "titulo": "O valor venal de referência do ITBI e a base dos emolumentos",
-     "url": "https://www.migalhas.com.br/depeso/468753/o-valor-venal-de-referencia-do-itbi-e-a-base-dos-emolumentos",
-     "data": "2026-11-26T12:20:31-03:00"
-    }
-   ]
-  },
-  {
-   "id": "bba45866ac",
-   "tipo": "noticia",
-   "titulo": "Receita Federal e Polícia Militar de Minas Gerais flagram fábrica clandestina de cigarros em Capinópolis/MG",
-   "resumo": "Ação conjunta é realizada na zona rural do município para desarticular a estrutura e interromper a fabricação ilegal de cigarros.",
-   "editoria": "Normas e Fisco",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-26T12:09:37-03:00",
-   "atualizada": "2026-11-26T12:09:37-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-e-policia-militar-de-minas-gerais-flagram-fabrica-clandestina-de-cigarros-em-capinopolis-mg/op-triangulo.jpg/@@images/a067d0b6-ef0e-435f-9890-acf4e87d7175.jpeg",
-    "fonte": "Receita Federal"
-   },
-   "itens": [
-    {
-     "fonte": "Receita Federal",
-     "categoria": "oficial",
-     "titulo": "Receita Federal e Polícia Militar de Minas Gerais flagram fábrica clandestina de cigarros em Capinópolis/MG",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-e-policia-militar-de-minas-gerais-flagram-fabrica-clandestina-de-cigarros-em-capinopolis-mg",
-     "data": "2026-11-26T12:09:37-03:00"
     }
    ]
   }
@@ -83984,7 +83926,7 @@
    "ementa": "",
    "link": "https://www.lexml.gov.br/busca/search?keyword=4505",
    "fonte_link": "LexML",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "ed480835fd"
    ]
