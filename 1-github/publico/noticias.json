@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-26T06:58:15.292200+00:00",
+ "gerado_em": "2026-12-26T08:53:54.389235+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15199,32 +15199,6 @@
      "titulo": "Fornecedor com liminar ou depósito: adquirente de IBS e CBS tem direito a crédito?",
      "url": "https://conjur.com.br/2026-nov-26/fornecedor-com-liminar-ou-deposito-adquirente-de-ibs-e-cbs-tem-direito-a-credito/",
      "data": "2026-11-26T10:02:49+00:00"
-    }
-   ]
-  },
-  {
-   "id": "96302cb6c7",
-   "tipo": "noticia",
-   "titulo": "Alíquota da CBS: Revisão do ‘tax gap’ vira alvo no Senado",
-   "resumo": "Audiências públicas na CAE do Senado tiveram como foco a possibilidade de revisão da alíquota da CBS, calculada em 11,3% pelo TCU.",
-   "editoria": "Legislativo",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-26T07:12:01-03:00",
-   "atualizada": "2026-11-26T07:12:01-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2026/11/aliquota-cbs-tax-gap-senado.jpg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "Alíquota da CBS: Revisão do ‘tax gap’ vira alvo no Senado",
-     "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/aliquota-da-cbs-revisao-do-tax-gap-vira-alvo-no-senado",
-     "data": "2026-11-26T07:12:01-03:00"
     }
    ]
   }
