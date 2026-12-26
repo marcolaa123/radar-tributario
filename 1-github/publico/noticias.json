@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-26T19:09:36.929096+00:00",
+ "gerado_em": "2026-12-26T20:57:23.517978+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,157 +15,6 @@
   "TJMG"
  ],
  "pautas": [
-  {
-   "id": "661b35ae45",
-   "tipo": "noticia",
-   "titulo": "STF invalida regras de Sergipe sobre adicional de ICMS para combate à pobreza",
-   "resumo": "Corte anulou a cobrança de um adicional na alíquota do ICMS destinado ao Fundo Estadual de Combate e Erradicação da Pobreza de Sergipe.",
-   "editoria": "STF",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-26T12:00:00+00:00",
-   "atualizada": "2026-12-26T12:00:00+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "STF invalida regras de Sergipe sobre adicional de ICMS para combate à pobreza",
-     "url": "https://conjur.com.br/2026-dez-26/stf-invalida-regras-de-sergipe-sobre-adicional-de-icms-para-combate-a-pobreza/",
-     "data": "2026-12-26T12:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "4eba627173",
-   "tipo": "noticia",
-   "titulo": "Sobreviventes da nova reforma tributária",
-   "resumo": "EC incluiu mandamento de que Sistema Tributário Nacional deve observar, entre outros, princípios da simplicidade e da transparência",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-26T12:00:00+00:00",
-   "atualizada": "2026-12-26T12:00:00+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Sobreviventes da nova reforma tributária",
-     "url": "https://conjur.com.br/2026-dez-26/sobreviventes-da-nova-reforma-tributaria/",
-     "data": "2026-12-26T12:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "9ab3340f95",
-   "tipo": "noticia",
-   "titulo": "TRF-4: Contribuição ao INSS não basta para negar salário-maternidade Turma de Uniformização entendeu que a continuidade dos recolhimentos previdenciários pela segurada contribuinte individual durante a licença-maternidade não permite presumir que ela permaneceu trabalhando.",
-   "resumo": "Por unanimidade, a Turma Regional de Uniformização Previdenciária do TRF da 4ª região firmou entendimento de que o recolhimento de contribuições previdenciárias pela segurada contribuinte individual durante o período de licença-maternidade não gera presunção de que ela permaneceu trabalhando.",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-26T11:00:10-03:00",
-   "atualizada": "2026-12-26T11:00:10-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__MIGA__SL__imagens__SL__2025__SL__12__SL__16__SL__cropped_br0sd2pz.4n0.jpeg._PROC_CP75CCH31622400.jpeg?v=20261221113803",
-    "fonte": "Migalhas"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas",
-     "categoria": "imprensa",
-     "titulo": "TRF-4: Contribuição ao INSS não basta para negar salário-maternidade Turma de Uniformização entendeu que a continuidade dos recolhimentos previdenciários pela segurada contribuinte individual durante a licença-maternidade não permite presumir que ela permaneceu trabalhando.",
-     "url": "https://www.migalhas.com.br/quentes/470463/trf-4-contribuicao-individual-ao-inss-nao-afasta-salario-maternidade",
-     "data": "2026-12-26T11:00:10-03:00"
-    }
-   ]
-  },
-  {
-   "id": "f165214ac5",
-   "tipo": "noticia",
-   "titulo": "Pessoas jurídicas podem ser autoras de softwares, diz Carf",
-   "resumo": "Conselho derrubou cobranças de IRPJ contra a Microsoft do Brasil por deduções de valores remetidos ao exterior",
-   "editoria": "Contencioso administrativo",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-26T09:12:49+00:00",
-   "atualizada": "2026-12-26T09:12:49+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2026/10/software-magnific-150x150.jpg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "Pessoas jurídicas podem ser autoras de softwares, diz Carf",
-     "url": "https://www.jota.info/tributos/pessoas-juridicas-podem-ser-autoras-de-softwares-diz-carf",
-     "data": "2026-12-26T09:12:49+00:00"
-    }
-   ]
-  },
-  {
-   "id": "15253b272d",
-   "tipo": "video",
-   "titulo": "Imóvel de graça tem preço: Ato Conjunto 25 (CBS e IBS)",
-   "resumo": "Cessão gratuita de imóvel agora tem tabela. O Ato Conjunto RFB/CGIBS nº 25, de 22/12/2026, fixa a base de cálculo da CBS e do IBS quando o contribuinte cede imóvel de graça ou abaixo do mercado. Em resumo: aluguel mensal de 0,35% a 0,80% (residencial), 0,45% a 1% (não residencial) e 0,30% a 0,65% (rural) sobre o valor de referência do imóvel no CIB; usufruto vitalício de 50% (até 40 anos), 40% (41 a 65) e 33% (acima de 65); temporário pelo prazo, com teto de 33%; nua propriedade é 100% menos o usufruto.",
-   "editoria": "Normas e Fisco",
-   "reforma": true,
-   "citacoes": [
-    "Ato Conjunto 25"
-   ],
-   "chaves": [
-    "ato conjunto 25"
-   ],
-   "data": "2026-12-26T09:00:13+00:00",
-   "atualizada": "2026-12-26T09:00:13+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Auditor Jefferson Valentin",
-     "categoria": "video",
-     "titulo": "Imóvel de graça tem preço: Ato Conjunto 25 (CBS e IBS)",
-     "url": "https://www.youtube.com/shorts/bmISVvu3pDA",
-     "data": "2026-12-26T09:00:13+00:00"
-    }
-   ]
-  },
-  {
-   "id": "00bff14d18",
-   "tipo": "noticia",
-   "titulo": "A reforma tributária também é um problema regulatório",
-   "resumo": "O Acórdão 3.290/2026 do TCU mostra como as regras da transição podem mudar o resultado de uma licitação",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-26T05:36:58+00:00",
-   "atualizada": "2026-12-26T05:36:58+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2026/08/3170-150x150.jpg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "A reforma tributária também é um problema regulatório",
-     "url": "https://www.jota.info/tributos/a-reforma-tributaria-tambem-e-um-problema-regulatorio",
-     "data": "2026-12-26T05:36:58+00:00"
-    }
-   ]
-  },
   {
    "id": "a6a9282aa3",
    "tipo": "artigo",
@@ -186,7 +35,7 @@
     "mp 1399"
    ],
    "data": "2026-11-30T10:00:17+00:00",
-   "atualizada": "2026-12-25T20:00:03+00:00",
+   "atualizada": "2026-12-26T20:00:08+00:00",
    "n_fontes": 2,
    "imagem": {
     "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC470212AT1AP11.jpg?v=20261222102318",
@@ -346,6 +195,164 @@
      "titulo": "Imposto Seletivo na importação: quando ocorre o fato gerador",
      "url": "https://www.youtube.com/shorts/doSXUf_iBAI",
      "data": "2026-12-25T20:00:03+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo na importação: alíquotas e base de cálculo",
+     "url": "https://www.youtube.com/shorts/hk8WYdNk0KY",
+     "data": "2026-12-26T20:00:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "661b35ae45",
+   "tipo": "noticia",
+   "titulo": "STF invalida regras de Sergipe sobre adicional de ICMS para combate à pobreza",
+   "resumo": "Corte anulou a cobrança de um adicional na alíquota do ICMS destinado ao Fundo Estadual de Combate e Erradicação da Pobreza de Sergipe.",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-26T12:00:00+00:00",
+   "atualizada": "2026-12-26T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "STF invalida regras de Sergipe sobre adicional de ICMS para combate à pobreza",
+     "url": "https://conjur.com.br/2026-dez-26/stf-invalida-regras-de-sergipe-sobre-adicional-de-icms-para-combate-a-pobreza/",
+     "data": "2026-12-26T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4eba627173",
+   "tipo": "noticia",
+   "titulo": "Sobreviventes da nova reforma tributária",
+   "resumo": "EC incluiu mandamento de que Sistema Tributário Nacional deve observar, entre outros, princípios da simplicidade e da transparência",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-26T12:00:00+00:00",
+   "atualizada": "2026-12-26T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Sobreviventes da nova reforma tributária",
+     "url": "https://conjur.com.br/2026-dez-26/sobreviventes-da-nova-reforma-tributaria/",
+     "data": "2026-12-26T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9ab3340f95",
+   "tipo": "noticia",
+   "titulo": "TRF-4: Contribuição ao INSS não basta para negar salário-maternidade Turma de Uniformização entendeu que a continuidade dos recolhimentos previdenciários pela segurada contribuinte individual durante a licença-maternidade não permite presumir que ela permaneceu trabalhando.",
+   "resumo": "Por unanimidade, a Turma Regional de Uniformização Previdenciária do TRF da 4ª região firmou entendimento de que o recolhimento de contribuições previdenciárias pela segurada contribuinte individual durante o período de licença-maternidade não gera presunção de que ela permaneceu trabalhando.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-26T11:00:10-03:00",
+   "atualizada": "2026-12-26T11:00:10-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__MIGA__SL__imagens__SL__2025__SL__12__SL__16__SL__cropped_br0sd2pz.4n0.jpeg._PROC_CP75CCH31622400.jpeg?v=20261221113803",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "TRF-4: Contribuição ao INSS não basta para negar salário-maternidade Turma de Uniformização entendeu que a continuidade dos recolhimentos previdenciários pela segurada contribuinte individual durante a licença-maternidade não permite presumir que ela permaneceu trabalhando.",
+     "url": "https://www.migalhas.com.br/quentes/470463/trf-4-contribuicao-individual-ao-inss-nao-afasta-salario-maternidade",
+     "data": "2026-12-26T11:00:10-03:00"
+    }
+   ]
+  },
+  {
+   "id": "f165214ac5",
+   "tipo": "noticia",
+   "titulo": "Pessoas jurídicas podem ser autoras de softwares, diz Carf",
+   "resumo": "Conselho derrubou cobranças de IRPJ contra a Microsoft do Brasil por deduções de valores remetidos ao exterior",
+   "editoria": "Contencioso administrativo",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-26T09:12:49+00:00",
+   "atualizada": "2026-12-26T09:12:49+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2026/10/software-magnific-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Pessoas jurídicas podem ser autoras de softwares, diz Carf",
+     "url": "https://www.jota.info/tributos/pessoas-juridicas-podem-ser-autoras-de-softwares-diz-carf",
+     "data": "2026-12-26T09:12:49+00:00"
+    }
+   ]
+  },
+  {
+   "id": "15253b272d",
+   "tipo": "video",
+   "titulo": "Imóvel de graça tem preço: Ato Conjunto 25 (CBS e IBS)",
+   "resumo": "Cessão gratuita de imóvel agora tem tabela. O Ato Conjunto RFB/CGIBS nº 25, de 22/12/2026, fixa a base de cálculo da CBS e do IBS quando o contribuinte cede imóvel de graça ou abaixo do mercado. Em resumo: aluguel mensal de 0,35% a 0,80% (residencial), 0,45% a 1% (não residencial) e 0,30% a 0,65% (rural) sobre o valor de referência do imóvel no CIB; usufruto vitalício de 50% (até 40 anos), 40% (41 a 65) e 33% (acima de 65); temporário pelo prazo, com teto de 33%; nua propriedade é 100% menos o usufruto.",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [
+    "Ato Conjunto 25"
+   ],
+   "chaves": [
+    "ato conjunto 25"
+   ],
+   "data": "2026-12-26T09:00:13+00:00",
+   "atualizada": "2026-12-26T09:00:13+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Auditor Jefferson Valentin",
+     "categoria": "video",
+     "titulo": "Imóvel de graça tem preço: Ato Conjunto 25 (CBS e IBS)",
+     "url": "https://www.youtube.com/shorts/bmISVvu3pDA",
+     "data": "2026-12-26T09:00:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "00bff14d18",
+   "tipo": "noticia",
+   "titulo": "A reforma tributária também é um problema regulatório",
+   "resumo": "O Acórdão 3.290/2026 do TCU mostra como as regras da transição podem mudar o resultado de uma licitação",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-26T05:36:58+00:00",
+   "atualizada": "2026-12-26T05:36:58+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2026/08/3170-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "A reforma tributária também é um problema regulatório",
+     "url": "https://www.jota.info/tributos/a-reforma-tributaria-tambem-e-um-problema-regulatorio",
+     "data": "2026-12-26T05:36:58+00:00"
     }
    ]
   },
@@ -15104,66 +15111,6 @@
      "titulo": "Limitação à compensação tributária, o devedor contumaz e a recuperação judicial",
      "url": "https://conjur.com.br/2026-nov-26/limitacao-a-compensacao-tributaria-o-devedor-contumaz-e-a-recuperacao-judicial/",
      "data": "2026-11-26T21:25:29+00:00"
-    }
-   ]
-  },
-  {
-   "id": "0d1e9b09e6",
-   "tipo": "noticia",
-   "titulo": "Reforma Tributária: Confederações vão ao STF para adiar início da CBS e do IBS",
-   "resumo": "Entidades querem que cobrança da CBS seja adiada para até 90 dias depois de publicada a regulamentação pendente",
-   "editoria": "STF",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-26T10:10:12-03:00",
-   "atualizada": "2026-11-26T20:51:20+00:00",
-   "n_fontes": 2,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2026/11/confederacoes-stf-adiar-reforma-tributaria-ibs-cbs.jpg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "Reforma Tributária: Confederações vão ao STF para adiar início da CBS e do IBS",
-     "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/reforma-tributaria-confederacoes-vao-ao-stf-para-adiar-inicio-da-cbs-e-do-ibs",
-     "data": "2026-11-26T10:10:12-03:00"
-    },
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Entidades recorrem ao STF para adiar cobrança de tributos da reforma tributária",
-     "url": "https://conjur.com.br/2026-nov-26/confederacoes-recorrem-ao-stf-para-adiar-cobranca-de-tributos-previstos-na-tributaria/",
-     "data": "2026-11-26T20:51:20+00:00"
-    }
-   ],
-   "resumo_ia": "Confederações empresariais acionaram o Supremo Tribunal Federal para tentar adiar o início da cobrança de novos tributos criados pela reforma tributária, como o Imposto sobre Bens e Serviços (IBS), a Contribuição sobre Bens e Serviços (CBS) e o Imposto Seletivo. As fontes divergem sobre quais tributos devem ter o prazo postergado e o tempo exato do adiamento pretendido. Na prática, a medida busca impedir que empresas comecem a pagar os novos impostos antes que o governo aprove todas as regras detalhadas de funcionamento, evitando confusão financeira e cobranças indevidas."
-  },
-  {
-   "id": "45471c4bcb",
-   "tipo": "noticia",
-   "titulo": "Planejamento exige previsibilidade: efeito suspensivo na exclusão do Programa OEA",
-   "resumo": "Fruição dos benefícios concedidos ao interveniente certificado fica interrompida durante o procedimento de exclusão",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-26T19:24:14+00:00",
-   "atualizada": "2026-11-26T19:24:14+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2024/07/vista-aerea-do-navio-de-carga-e-conteiner-de-carga-no-porto-300x200-1.jpg",
-    "fonte": "Conjur"
-   },
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Planejamento exige previsibilidade: efeito suspensivo na exclusão do Programa OEA",
-     "url": "https://conjur.com.br/2026-nov-26/efeito-suspensivo-no-procedimento-de-exclusao-do-programa-oea/",
-     "data": "2026-11-26T19:24:14+00:00"
     }
    ]
   }
@@ -57837,10 +57784,10 @@
    ]
   },
   {
-   "id": "38d20c60f4",
+   "id": "081de0bc4f",
    "tipo": "noticia",
-   "titulo": "A reforma da tributação do consumo e o contencioso tributário",
-   "resumo": "Em julho de 2023, a Câmara dos Deputados aprovou a Proposta de Emenda à Constituição (PEC) nº 45/2019, que altera o sistema tributário nacional. Encaminhado ao Senado, em outubro de 2023 o relator, senador Eduardo Braga, apresentou texto substitutivo, que aguarda apreciação da Comissão de Constituição e Justiça para…",
+   "titulo": "Relatório da reforma tributária é aprovado na CCJ do Senado e segue para plenário",
+   "resumo": "Entre as alterações no texto está a inclusão de empreendimentos sobre hidrogênio verde na lista dos que terão regime diferenciado",
    "editoria": "Legislativo",
    "reforma": true,
    "citacoes": [
@@ -57849,7 +57796,7 @@
    "chaves": [
     "pec 45"
    ],
-   "data": "2023-11-05T11:00:00+00:00",
+   "data": "2023-11-07T16:08:26-03:00",
    "atualizada": "2023-11-08T22:20:00+00:00",
    "n_fontes": 3,
    "imagem": {
@@ -57857,13 +57804,6 @@
     "fonte": "JOTA"
    },
    "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "A reforma da tributação do consumo e o contencioso tributário",
-     "url": "https://conjur.com.br/2023-nov-05/processo-tributario-reforma-tributacao-consumo-contencioso-tributario/",
-     "data": "2023-11-05T11:00:00+00:00"
-    },
     {
      "fonte": "JOTA",
      "categoria": "imprensa",
@@ -68366,8 +68306,8 @@
     "6ef30f4d5e",
     "9d5f1e2de3",
     "2f748d927a",
-    "38d20c60f4",
     "09e8c6df76",
+    "081de0bc4f",
     "52b910d774",
     "965460840e",
     "5ef381f65d",
@@ -70616,9 +70556,9 @@
    ],
    "n_artigos": 0,
    "ficha": {
-    "nome": "Ajuste fiscal da reforma do consumo",
-    "o_que_e": "A Emenda Constitucional (EC) nº 143/2026 promove uma ampla reforma fiscal e constitucionaliza o mecanismo pay as you go. A norma condiciona a compensação de tributos, adia o Imposto Seletivo e institui a contribuição de intervenção sobre serviços digitais (Cide-Digital). O efeito prático atinge quem depende de compensações tributárias e empresas que atuam com serviços digitais.",
-    "discussao": "O debate questiona se a Cide-Digital funciona como um imposto com outro nome. Além disso, discute-se o fato de princípios da Emenda Constitucional (EC) nº 132 terem fic"
+    "nome": "Ajuste fiscal da Emenda 143",
+    "o_que_e": "A Emenda Constitucional (EC) nº 143/2026 promove uma reforma fiscal que condiciona a compensação, adia o Imposto Seletivo e institui tributação sobre serviços digitais. A norma também modifica o pagamento de benefícios previdenciários e precatórios federais. Na prática, o credor de quantia elevada que recusar o acordo com deságio mínimo terá de esperar mais um ano para receber os valores.",
+    "discussao": "Críticos e especialistas debatem a segurança jurídica e os reflexos das novas regras sobre o crédito alimentar dos segurados, além de questionarem a natureza da cobrança sobre serviços digitais frente aos princípios da"
    }
   },
   {
@@ -73803,7 +73743,7 @@
     "850109d9d3",
     "965460840e",
     "52b910d774",
-    "38d20c60f4",
+    "081de0bc4f",
     "09e8c6df76",
     "2f748d927a",
     "6ef30f4d5e",
