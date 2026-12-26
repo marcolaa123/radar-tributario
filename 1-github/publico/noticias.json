@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-26T20:57:23.517978+00:00",
+ "gerado_em": "2026-12-26T22:53:53.137727+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15036,81 +15036,6 @@
      "titulo": "A tese do STJ sobre o patrimônio do sócio não vale para a dívida tributária",
      "url": "https://www.jota.info/opiniao-e-analise/artigos/a-tese-do-stj-sobre-o-patrimonio-do-socio-nao-vale-para-a-divida-tributaria",
      "data": "2026-11-27T02:45:54-03:00"
-    }
-   ]
-  },
-  {
-   "id": "426fa69c7d",
-   "tipo": "video",
-   "titulo": "Stable coin, IOF e o posicionamento da Receita Federal.",
-   "resumo": "",
-   "editoria": "Normas e Fisco",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-26T21:57:42+00:00",
-   "atualizada": "2026-11-26T21:57:42+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Prof. Gabriel Quintanilha",
-     "categoria": "video",
-     "titulo": "Stable coin, IOF e o posicionamento da Receita Federal.",
-     "url": "https://www.youtube.com/shorts/4qbe6RtShwM",
-     "data": "2026-11-26T21:57:42+00:00"
-    }
-   ]
-  },
-  {
-   "id": "1cfb0b19e8",
-   "tipo": "noticia",
-   "titulo": "STJ julga IRRF sobre hora repouso alimentação após reforma trabalhista",
-   "resumo": "STJ vai decidir se, após a reforma trabalhista de 2017, incide IRRF sobre os valores recebidos a título de hora repouso alimentação (HRA).",
-   "editoria": "STJ",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-26T21:38:33+00:00",
-   "atualizada": "2026-11-26T21:38:33+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2024/05/stj-sede-predio-5-300x200-1.jpg",
-    "fonte": "Conjur"
-   },
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "STJ julga IRRF sobre hora repouso alimentação após reforma trabalhista",
-     "url": "https://conjur.com.br/2026-nov-26/stj-julga-irrf-sobre-hora-repouso-alimentacao-apos-reforma-trabalhista/",
-     "data": "2026-11-26T21:38:33+00:00"
-    }
-   ]
-  },
-  {
-   "id": "b6f5663441",
-   "tipo": "noticia",
-   "titulo": "Limitação à compensação tributária, o devedor contumaz e a recuperação judicial",
-   "resumo": "Discute-se, aqui, se a empresa em crise pode ser impedida de requerer recuperação judicial por um inadimplemento causado",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-26T21:25:29+00:00",
-   "atualizada": "2026-11-26T21:25:29+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2026/06/stock-coins-symbols-financial-graph-investment-concept-3d-rendering-scaled-1.jpg",
-    "fonte": "Conjur"
-   },
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Limitação à compensação tributária, o devedor contumaz e a recuperação judicial",
-     "url": "https://conjur.com.br/2026-nov-26/limitacao-a-compensacao-tributaria-o-devedor-contumaz-e-a-recuperacao-judicial/",
-     "data": "2026-11-26T21:25:29+00:00"
     }
    ]
   }
