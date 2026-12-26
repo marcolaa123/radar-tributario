@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-26T22:53:53.137727+00:00",
+ "gerado_em": "2026-12-26T23:45:41.846981+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -69375,9 +69375,10 @@
    ],
    "n_artigos": 1,
    "ficha": {
-    "nome": "Imposto sobre imóveis de empresas",
-    "o_que_e": "O Supremo Tribunal Federal (STF) fixou que a imunidade do Imposto sobre a Transmissão de Bens Imóveis (ITBI) não alcança o valor dos bens que exceder o limite do capital da pessoa jurídica. Na prática, quem transfere imóveis para integralizar o patrimônio de uma empresa fica livre desse tributo municipal, exceto sobre a quantia que ultrapassar a cota social. A medida visa proteger a formação das empresas, mas autoriza a tributação sobre montantes excedentes.",
-    "discussao": "Contribuintes e prefeituras municipais disputam a tributação de valores excedentes e de diferenças de valor de imóveis entregues ao patrimônio empresarial. As discuss"
+    "nome": "Imposto na transferência de imóveis",
+    "o_que_e": "O Supremo Tribunal Federal (STF) definiu que a imunidade do Imposto sobre a Transmissão de Bens Imóveis (ITBI) não alcança o valor que exceder o limite do capital social da empresa. Na prática, quem transfere bens para uma sociedade não paga o imposto referente ao valor incorporado ao capital, mas precisa pagar sobre a quantia excedente.",
+    "discussao": "A controvérsia envolve contribuintes e prefeituras municipais sobre a correta aplicação do precedente. O ponto em disputa é saber se a cobrança incide sobre qualquer diferença de valor do imóvel ou apenas sobre o excedente destinado à reserva de capital.",
+    "recente": "O STF prestou"
    }
   },
   {
@@ -70381,10 +70382,10 @@
    ],
    "n_artigos": 0,
    "ficha": {
-    "nome": "Imposto sobre planos de previdência",
-    "o_que_e": "O caso trata da cobrança do Imposto sobre Transmissão Causa Mortis e Doação (ITCMD) sobre valores recebidos por beneficiários do Plano Gerador de Benefício Livre (PGBL) e do Vida Gerador de Benefício Livre (VGBL). Na prática, a decisão impede que os Estados cobrem esse tributo na transferência dos recursos aos herdeiros e beneficiários após a morte do titular.",
-    "discussao": "O Supremo Tribunal Federal (STF) julgou a constitucionalidade da exigência tributária feita por governos estaduais sobre os planos de previdência privada. A controvérsia também abrange a obrigação de bancos devolverem quantias indevidamente descontadas.",
-    "recente": "As instituições financeiras e entidades administradoras continuam retendo parte do saldo acumulado dos planos para recolher o imposto ao Estado, condicionando a liberação total do dinheiro à quitação do tributo."
+    "nome": "Imposto de herança em previdência privada",
+    "o_que_e": "A questão envolve a incidência do Imposto sobre Transmissão Causa Mortis e Doação (ITCMD) sobre os valores recebidos por beneficiários de previdência privada. Na prática, quem recebe valores desses planos após a morte de um familiar não precisa pagar o tributo e pode pedir a restituição se já tiver pago.",
+    "discussao": "O Supremo Tribunal Federal (STF) e os Estados discutem a tributação sobre os repasses dos planos Vida Gerador de Benefício Livre (VGBL) e Plano Gerador de Benefício Livre (PGBL).",
+    "recente": "As instituições financeiras continuam retendo parte do saldo para recolher o tributo ao Estado, condicionando a liberação integral dos recursos à sua quitação."
    }
   },
   {
