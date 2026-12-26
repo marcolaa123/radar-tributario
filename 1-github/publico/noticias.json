@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-26T04:52:13.104621+00:00",
+ "gerado_em": "2026-12-26T06:01:12.551382+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,32 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "00bff14d18",
+   "tipo": "noticia",
+   "titulo": "A reforma tributária também é um problema regulatório",
+   "resumo": "O Acórdão 3.290/2026 do TCU mostra como as regras da transição podem mudar o resultado de uma licitação",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-26T05:36:58+00:00",
+   "atualizada": "2026-12-26T05:36:58+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2026/08/3170-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "A reforma tributária também é um problema regulatório",
+     "url": "https://www.jota.info/tributos/a-reforma-tributaria-tambem-e-um-problema-regulatorio",
+     "data": "2026-12-26T05:36:58+00:00"
+    }
+   ]
+  },
   {
    "id": "a6a9282aa3",
    "tipo": "artigo",
@@ -68315,10 +68341,10 @@
    ],
    "n_artigos": 2,
    "ficha": {
-    "nome": "Redução de incentivos tributários federais",
-    "o_que_e": "A Lei Complementar (LC) nº 224/2025 reduz incentivos fiscais federais e reonera operações antes submetidas à alíquota zero. Na prática, a medida aumenta a carga tributária de empresas do lucro presumido, do agronegócio e de clínicas médicas.",
-    "discussao": "Contribuintes e advogados discutem na Justiça se o lucro presumido é benefício fiscal ou regime de apuração, além de questionarem a vedação aos créditos do Programa de Integração Social (PIS) e da Contribuição para o Financiamento da Seguridade Social (Cofins).",
-    "recente": "A Justiça afastou o acréscimo do Imposto de Renda da Pessoa Jurídica (IRPJ) e da Contribuição Social sobre o Lucro Líquido (CSLL) para uma clínica médica. Os tribunais continuam a julgar a legalidade da reoneração das alíquotas e do aproveitamento de créditos das empresas."
+    "nome": "Redução de benefícios tributários federais",
+    "o_que_e": "A Lei Complementar (LC) nº 224/2025 promoveu a redução linear de incentivos e benefícios tributários federais. A norma altera regras de créditos de impostos e eleva a tributação no regime do lucro presumido. Na prática, a medida aumenta a quantidade de tributos pagos pelas empresas atingidas.",
+    "discussao": "Empresas e tribunais discutem se o lucro presumido é benefício fiscal ou método de apuração. Também há disputas sobre os limites do direito ao crédito e a reoneração de operações.",
+    "recente": "Uma lei foi sancionada para retirar incentivos fiscais à cultura, ao audiovisual e ao esporte da redução prevista na LC 224/2025. A nova regra também livra esses projetos do Imposto de Renda da Pessoa Jurídica (IRPJ) e da Contribuição Social sobre o Lucro Líquido (CSLL) a partir de 2027."
    }
   },
   {
@@ -78538,7 +78564,11 @@
     "3ce6901cd9",
     "80f996157f",
     "31ffe72d9d"
-   ]
+   ],
+   "ia": {
+    "simples": "O Tema 247 de Repercussão Geral do Supremo Tribunal Federal (STF) estabeleceu que o artigo 9º, parágrafo 2º, do Decreto-Lei (DL) nº 406/1968 foi recepcionado pela Constituição de 1988. Com isso, a decisão reconheceu a possibilidade de dedução do valor dos materiais utilizados em serviços de construção civil da base de cálculo do Imposto sobre Serviços (ISS).",
+    "discussao": "As notícias apontam que as discussões sobre o alcance da tese fixada pelo STF não se esgotaram, criticando sua aplicação indiscriminada. Além disso, é debatida a posição do Superior Tribunal de Justiça (STJ) de manter o afastamento do imposto sobre combustíveis na construção por considerar o mérito uma questão constitucional já tratada na norma."
+   }
   },
   "tema 1191": {
    "chave": "tema 1191",
