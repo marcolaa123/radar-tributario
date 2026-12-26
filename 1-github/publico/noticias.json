@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-26T08:53:54.389235+00:00",
+ "gerado_em": "2026-12-26T11:02:47.803327+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,59 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "f165214ac5",
+   "tipo": "noticia",
+   "titulo": "Pessoas jurídicas podem ser autoras de softwares, diz Carf",
+   "resumo": "Conselho derrubou cobranças de IRPJ contra a Microsoft do Brasil por deduções de valores remetidos ao exterior",
+   "editoria": "Contencioso administrativo",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-26T09:12:49+00:00",
+   "atualizada": "2026-12-26T09:12:49+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2026/10/software-magnific-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Pessoas jurídicas podem ser autoras de softwares, diz Carf",
+     "url": "https://www.jota.info/tributos/pessoas-juridicas-podem-ser-autoras-de-softwares-diz-carf",
+     "data": "2026-12-26T09:12:49+00:00"
+    }
+   ]
+  },
+  {
+   "id": "15253b272d",
+   "tipo": "video",
+   "titulo": "Imóvel de graça tem preço: Ato Conjunto 25 (CBS e IBS)",
+   "resumo": "Cessão gratuita de imóvel agora tem tabela. O Ato Conjunto RFB/CGIBS nº 25, de 22/12/2026, fixa a base de cálculo da CBS e do IBS quando o contribuinte cede imóvel de graça ou abaixo do mercado. Em resumo: aluguel mensal de 0,35% a 0,80% (residencial), 0,45% a 1% (não residencial) e 0,30% a 0,65% (rural) sobre o valor de referência do imóvel no CIB; usufruto vitalício de 50% (até 40 anos), 40% (41 a 65) e 33% (acima de 65); temporário pelo prazo, com teto de 33%; nua propriedade é 100% menos o usufruto.",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [
+    "Ato Conjunto 25"
+   ],
+   "chaves": [
+    "ato conjunto 25"
+   ],
+   "data": "2026-12-26T09:00:13+00:00",
+   "atualizada": "2026-12-26T09:00:13+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Auditor Jefferson Valentin",
+     "categoria": "video",
+     "titulo": "Imóvel de graça tem preço: Ato Conjunto 25 (CBS e IBS)",
+     "url": "https://www.youtube.com/shorts/bmISVvu3pDA",
+     "data": "2026-12-26T09:00:13+00:00"
+    }
+   ]
+  },
   {
    "id": "00bff14d18",
    "tipo": "noticia",
@@ -15176,29 +15229,6 @@
      "titulo": "Receita Federal e Polícia Militar de Minas Gerais flagram fábrica clandestina de cigarros em Capinópolis/MG",
      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-e-policia-militar-de-minas-gerais-flagram-fabrica-clandestina-de-cigarros-em-capinopolis-mg",
      "data": "2026-11-26T12:09:37-03:00"
-    }
-   ]
-  },
-  {
-   "id": "e07d97f311",
-   "tipo": "noticia",
-   "titulo": "Fornecedor com liminar ou depósito: adquirente de IBS e CBS tem direito a crédito?",
-   "resumo": "O que acontece com o crédito do adquirente quando o débito do fornecedor não está pago, mas também não está em atraso",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-26T10:02:49+00:00",
-   "atualizada": "2026-11-26T10:02:49+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Fornecedor com liminar ou depósito: adquirente de IBS e CBS tem direito a crédito?",
-     "url": "https://conjur.com.br/2026-nov-26/fornecedor-com-liminar-ou-deposito-adquirente-de-ibs-e-cbs-tem-direito-a-credito/",
-     "data": "2026-11-26T10:02:49+00:00"
     }
    ]
   }
@@ -81014,6 +81044,21 @@
    "pautas": [
     "ed0e09bf33",
     "63e38eeaea"
+   ]
+  },
+  "ato conjunto 25": {
+   "chave": "ato conjunto 25",
+   "rotulo": "Ato Conjunto 25",
+   "sigla": "Ato Conjunto",
+   "tipo": "Ato Conjunto",
+   "nome": "Ato Conjunto nº 25",
+   "data": "",
+   "ementa": "",
+   "link": "http://normas.receita.fazenda.gov.br/sijut2consulta/consulta.action",
+   "fonte_link": "Receita Federal (Sijut)",
+   "tipo_link": "busca",
+   "pautas": [
+    "15253b272d"
    ]
   },
   "plp 342": {
