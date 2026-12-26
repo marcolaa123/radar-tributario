@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-26T06:01:12.551382+00:00",
+ "gerado_em": "2026-12-26T06:58:15.292200+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -78602,7 +78602,11 @@
     "dfcdc50f15",
     "1b3efc41bc",
     "473655f5e5"
-   ]
+   ],
+   "ia": {
+    "simples": "Publicada em 24 de julho de 2024, a Lei nº 14.932 altera a Lei nº 12.651, de 25 de maio de 2012, para permitir o uso do Cadastro Ambiental Rural (CAR) na apuração da área tributável do imóvel rural na declaração do Imposto Territorial Rural (ITR). Com isso, os proprietários deixam de precisar do Ato Declaratório Ambiental (ADA) para pagar o imposto reduzido.",
+    "discussao": "Os textos discutem a retroatividade tributária da norma para a apuração da base de cálculo do ITR. Analisa-se também o potencial da lei de encerrar disputas no contencioso tributário sobre a exigência do ADA e a averbação de área de preservação permanente no registro."
+   }
   },
   "lei 10833": {
    "chave": "lei 10833",
@@ -78619,7 +78623,11 @@
     "d78a6e7fe2",
     "e45943897f",
     "0a15ebed1b"
-   ]
+   ],
+   "ia": {
+    "simples": "De acordo com as notícias, a Lei nº 10.833/2003 estabelece a sistemática de creditamento e a não cumulatividade da Contribuição para o Financiamento da Seguridade Social (Cofins) e do Programa de Integração Social (PIS). Na prática, a legislação disciplina a forma de apuração dessas contribuições, definindo elementos de sua base de cálculo e as hipóteses de aproveitamento de créditos.",
+    "discussao": "As notícias debatem a interpretação dos créditos para empresas comerciais exportadoras no agronegócio e as divergências judiciais acerca da aplicação do conceito de insumo para creditamento. Discute-se também a inconstitucionalidade decorrente da revogação de dispositivo da norma por legislação posterior, que levou à inclusão de subvenções na base de cálculo das contribuições."
+   }
   },
   "mp 2158": {
    "chave": "mp 2158",
@@ -78636,7 +78644,11 @@
     "f266b49e12",
     "c5cbad7ca0",
     "a6b819dbe2"
-   ]
+   ],
+   "ia": {
+    "simples": "A Medida Provisória (MP) nº 2.158-35/2001 dispõe sobre a tributação de lucros auferidos no exterior e a isenção sobre determinadas receitas financeiras. Na prática, a norma assegura a isenção tributária sobre rendimentos de aplicações financeiras vinculados às atividades de arrecadação e distribuição de direitos autorais.",
+    "discussao": "Os textos discutem se o artigo 74 da medida é compatível com os tratados internacionais para evitar a dupla tributação de lucros no exterior. Além disso, aborda-se o reconhecimento da isenção sobre receitas de aplicações financeiras associadas à arrecadação de direitos autorais."
+   }
   },
   "in 243": {
    "chave": "in 243",
