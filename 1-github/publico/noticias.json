@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T22:54:52.366046+00:00",
+ "gerado_em": "2026-12-26T00:05:01.909549+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -68776,9 +68776,9 @@
    "n_artigos": 4,
    "ficha": {
     "nome": "Tributação de altas rendas e dividendos",
-    "o_que_e": "A norma isenta do Imposto de Renda da Pessoa Física (IRPF) quem ganha até R$ 5 mil por mês e reduz o tributo para ganhos de até R$ 7.350. Em contrapartida, institui um imposto mínimo para rendas anuais superiores a R$ 600 mil e a retenção de 10% sobre lucros e dividendos acima de R$ 50 mil no mês. Na prática, trabalhadores de menor renda pagam menos imposto, enquanto sócios com lucros maiores têm imposto descontado diretamente na fonte.",
-    "discussao": "Contribuintes e especialistas debatem a constitucionalidade da regra para o produtor rural pessoa física e a validade de aplicar a cobrança a empresas do Simples Nacional.",
-    "recente": "O Judiciário proferiu a primeira sentença sobre a norma para aplicar a progressividade na retenção sobre quantias acima de R$ 50 mil. Ao mesmo tempo, a cobrança integral de 10% sobre lucros mensais superiores a R$ 50 mil alterou a rotina de distribuição de holdings familiares."
+    "o_que_e": "A Lei nº 15.270/2025 isenta do Imposto sobre a Renda da Pessoa Física (IRPF) quem recebe até R$ 5 mil por mês e institui o Imposto sobre a Renda da Pessoa Física Mínimo (IRPF-M) para ganhos anuais acima de R$ 600 mil. Na prática, trabalhadores de menor renda pagam menos imposto, enquanto sócios que recebem mais de R$ 50 mil mensais em dividendos têm 10% retidos na fonte.",
+    "discussao": "Advogados e contribuintes questionam no Judiciário e em ações de inconstitucionalidade a aplicação da retenção ao Simples Nacional, os impactos em holdings familiares e a situação de sócios casados. A principal disputa é se a lei ordinária pode sobrepor isenções de lei complementar.",
+    "recente": "Um juiz proferiu a primeira sentença sobre o assunto ao aplicar a progressividade na retenção sobre dividendos, enquanto a Receita Federal enfrenta contestação por cobrar o imposto de optantes do Simples Nacional."
    }
   },
   {
@@ -69346,7 +69346,12 @@
     "f2d3318109"
    ],
    "n_artigos": 4,
-   "ficha": {}
+   "ficha": {
+    "nome": "Regras do regime tributário simplificado",
+    "o_que_e": "A Lei Complementar (LC) nº 123/2006 institui a arrecadação simplificada de tributos para Microempresas (ME) e Empresas de Pequeno Porte (EPP). Na prática, a norma reduz a burocracia, orienta fiscalizações e garante benefícios operacionais para pequenos negócios.",
+    "discussao": "Contribuintes questionam conflitos entre a retenção de imposto sobre dividendos e a isenção de lucros, além da cobrança em separado de tributos estaduais.",
+    "recente": "O Supremo Tribunal Federal (STF) homologou acordo que manteve pendentes as datas de opção do regime, enquanto se analisa a limitação legal para assessores de investimentos."
+   }
   },
   {
    "chave": "lei 11101",
