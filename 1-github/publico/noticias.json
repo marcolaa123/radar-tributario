@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-26T13:10:32.933252+00:00",
+ "gerado_em": "2026-12-26T14:52:12.382651+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -58,6 +58,32 @@
      "titulo": "Sobreviventes da nova reforma tributária",
      "url": "https://conjur.com.br/2026-dez-26/sobreviventes-da-nova-reforma-tributaria/",
      "data": "2026-12-26T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9ab3340f95",
+   "tipo": "noticia",
+   "titulo": "TRF-4: Contribuição ao INSS não basta para negar salário-maternidade Turma de Uniformização entendeu que a continuidade dos recolhimentos previdenciários pela segurada contribuinte individual durante a licença-maternidade não permite presumir que ela permaneceu trabalhando.",
+   "resumo": "Por unanimidade, a Turma Regional de Uniformização Previdenciária do TRF da 4ª região firmou entendimento de que o recolhimento de contribuições previdenciárias pela segurada contribuinte individual durante o período de licença-maternidade não gera presunção de que ela permaneceu trabalhando.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-26T11:00:10-03:00",
+   "atualizada": "2026-12-26T11:00:10-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__MIGA__SL__imagens__SL__2025__SL__12__SL__16__SL__cropped_br0sd2pz.4n0.jpeg._PROC_CP75CCH31622400.jpeg?v=20261221113803",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "TRF-4: Contribuição ao INSS não basta para negar salário-maternidade Turma de Uniformização entendeu que a continuidade dos recolhimentos previdenciários pela segurada contribuinte individual durante a licença-maternidade não permite presumir que ela permaneceu trabalhando.",
+     "url": "https://www.migalhas.com.br/quentes/470463/trf-4-contribuicao-individual-ao-inss-nao-afasta-salario-maternidade",
+     "data": "2026-12-26T11:00:10-03:00"
     }
    ]
   },
@@ -39377,6 +39403,36 @@
    ]
   },
   {
+   "id": "3837742862",
+   "tipo": "noticia",
+   "titulo": "Cancelado debate sobre dificuldades técnicas para a implementação da reforma tributária",
+   "resumo": "Foi cancelada a audiência pública da Comissão de Finanças e Tributação prevista para terça-feira (1º) para discutir a previsão de cobrança pela utilização dos sistemas operacionais indispensáveis à implantação da reforma tributária (PEC 132/23). Ainda não há nova data para o debate.",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "PEC 132/2023"
+   ],
+   "chaves": [
+    "pec 132"
+   ],
+   "data": "2025-06-30T14:25:00-03:00",
+   "atualizada": "2025-06-30T14:25:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://www.camara.leg.br/midias/image/2025/06/img20240625103125234-768x473.jpg",
+    "fonte": "Agência Câmara"
+   },
+   "itens": [
+    {
+     "fonte": "Agência Câmara",
+     "categoria": "oficial",
+     "titulo": "Cancelado debate sobre dificuldades técnicas para a implementação da reforma tributária",
+     "url": "https://www.camara.leg.br/noticias/1173414-cancelado-debate-sobre-dificuldades-tecnicas-para-a-implementacao-da-reforma-tributaria",
+     "data": "2025-06-30T14:25:00-03:00"
+    }
+   ]
+  },
+  {
    "id": "56f3a5aa22",
    "tipo": "artigo",
    "titulo": "IOF em foco: Recuo político e recalibragem com a MP 1.303/25",
@@ -71256,6 +71312,16 @@
    "n_artigos": 0
   },
   {
+   "chave": "pec 132",
+   "rotulo": "PEC 132/2023",
+   "pautas": [
+    "4f81ff6c91",
+    "f1fc3c115c",
+    "3837742862"
+   ],
+   "n_artigos": 0
+  },
+  {
    "chave": "tema 1263",
    "rotulo": "Tema 1.263",
    "pautas": [
@@ -72220,15 +72286,6 @@
     "81ea21b03b"
    ],
    "n_artigos": 1
-  },
-  {
-   "chave": "pec 132",
-   "rotulo": "PEC 132/2023",
-   "pautas": [
-    "4f81ff6c91",
-    "f1fc3c115c"
-   ],
-   "n_artigos": 0
   },
   {
    "chave": "tema 1237",
@@ -78455,6 +78512,23 @@
     "discussao": "As notícias discutem a (in)constitucionalidade da multa isolada, da multa por falsidade e da multa agravada em pedidos de compensação não homologada analisados pela Receita Federal. Além disso, debatem a retomada do julgamento sobre a matéria no STF em sessão virtual e a consequente anulação de cobranças pelo Carf."
    }
   },
+  "pec 132": {
+   "chave": "pec 132",
+   "rotulo": "PEC 132/2023",
+   "sigla": "PEC",
+   "tipo": "Proposta de Emenda à Constituição",
+   "nome": "Proposta de Emenda à Constituição nº 132/2023",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PEC+132%2F2023",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "direto",
+   "pautas": [
+    "3837742862",
+    "f1fc3c115c",
+    "4f81ff6c91"
+   ]
+  },
   "tema 1263": {
    "chave": "tema 1263",
    "rotulo": "Tema 1.263",
@@ -80417,22 +80491,6 @@
    "pautas": [
     "530cc55f08",
     "a286a4ec7e"
-   ]
-  },
-  "pec 132": {
-   "chave": "pec 132",
-   "rotulo": "PEC 132/2023",
-   "sigla": "PEC",
-   "tipo": "Proposta de Emenda à Constituição",
-   "nome": "Proposta de Emenda à Constituição nº 132/2023",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PEC+132%2F2023",
-   "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
-   "pautas": [
-    "f1fc3c115c",
-    "4f81ff6c91"
    ]
   },
   "lei 6950": {
