@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T10:54:27.131988+00:00",
+ "gerado_em": "2026-12-27T13:01:24.392079+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,62 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "fbc3d425e0",
+   "tipo": "video",
+   "titulo": "Tributologia # 337 - O que muda no Direito Tributário em 2027?",
+   "resumo": "Se a cobrança da CBS começa em março, por que ela já aparece na nota fiscal de janeiro? E como um sócio pode receber dividendos o ano inteiro sem retenção na fonte e, ainda assim, ter imposto a pagar na declaração de 2027? No último Tributologia de 2026, escolhi alguns pontos que devem chegar à mesa de empresários, contadores e advogados no próximo ano. Para quem já está revendo contratos, deixo uma pergunta bem concreta. Se o fornecedor propõe acrescentar a CBS ao preço a partir de março, o que aconteceu com o PIS e a Cofins que já estavam naquele preço?",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-27T12:15:21+00:00",
+   "atualizada": "2026-12-27T12:15:21+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Prof. Gabriel Quintanilha",
+     "categoria": "video",
+     "titulo": "Tributologia # 337 - O que muda no Direito Tributário em 2027?",
+     "url": "https://www.youtube.com/watch?v=dAYC000JbbY",
+     "data": "2026-12-27T12:15:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "661b35ae45",
+   "tipo": "noticia",
+   "titulo": "STF invalida regras de Sergipe sobre adicional de ICMS para combate à pobreza",
+   "resumo": "Corte anulou a cobrança de um adicional na alíquota do ICMS destinado ao Fundo Estadual de Combate e Erradicação da Pobreza de Sergipe.",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-26T12:00:00+00:00",
+   "atualizada": "2026-12-27T09:35:35-03:00",
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__MIGA__SL__imagens__SL__2026__SL__12__SL__15__SL__cropped_0rjl32tm.341.png._PROC_CP75CCH31622400.png?v=20261227094201",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "STF invalida regras de Sergipe sobre adicional de ICMS para combate à pobreza",
+     "url": "https://conjur.com.br/2026-dez-26/stf-invalida-regras-de-sergipe-sobre-adicional-de-icms-para-combate-a-pobreza/",
+     "data": "2026-12-26T12:00:00+00:00"
+    },
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "STF invalida regras sobre adicional de ICMS para combate à pobreza",
+     "url": "https://www.migalhas.com.br/quentes/471210/stf-invalida-regras-sobre-adicional-de-icms-para-combate-a-pobreza",
+     "data": "2026-12-27T09:35:35-03:00"
+    }
+   ]
+  },
   {
    "id": "66bfdd6fb7",
    "tipo": "noticia",
@@ -303,29 +359,6 @@
      "titulo": "Imposto Seletivo na importação: alíquotas e base de cálculo",
      "url": "https://www.youtube.com/shorts/hk8WYdNk0KY",
      "data": "2026-12-26T20:00:08+00:00"
-    }
-   ]
-  },
-  {
-   "id": "661b35ae45",
-   "tipo": "noticia",
-   "titulo": "STF invalida regras de Sergipe sobre adicional de ICMS para combate à pobreza",
-   "resumo": "Corte anulou a cobrança de um adicional na alíquota do ICMS destinado ao Fundo Estadual de Combate e Erradicação da Pobreza de Sergipe.",
-   "editoria": "STF",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-26T12:00:00+00:00",
-   "atualizada": "2026-12-26T12:00:00+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "STF invalida regras de Sergipe sobre adicional de ICMS para combate à pobreza",
-     "url": "https://conjur.com.br/2026-dez-26/stf-invalida-regras-de-sergipe-sobre-adicional-de-icms-para-combate-a-pobreza/",
-     "data": "2026-12-26T12:00:00+00:00"
     }
    ]
   },
@@ -14895,29 +14928,6 @@
      "titulo": "Presidente da Zetta defende automatização dos fluxos de escrituração do consignado CLT",
      "url": "https://www.jota.info/tributos-e-empresas/mercado/presidente-da-zetta-defende-automatizacao-dos-fluxos-de-escrituracao-do-consignado-clt",
      "data": "2026-11-27T14:00:28-03:00"
-    }
-   ]
-  },
-  {
-   "id": "6a302b12f7",
-   "tipo": "noticia",
-   "titulo": "Safra que atravessa reforma: contratos de 2026, entregas de 2027 e CBS do produtor rural",
-   "resumo": "Produtor rural, pessoa física ou jurídica, com receita anual igual ou superior a R$ 3,6 mi torna-se contribuinte do regime regular do IBS/CBS",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-27T11:00:19+00:00",
-   "atualizada": "2026-11-27T11:00:19+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Safra que atravessa reforma: contratos de 2026, entregas de 2027 e CBS do produtor rural",
-     "url": "https://conjur.com.br/2026-nov-27/safra-que-atravessa-reforma/",
-     "data": "2026-11-27T11:00:19+00:00"
     }
    ]
   }
@@ -73859,10 +73869,7 @@
     "1212091d68",
     "59e6b39742"
    ],
-   "ia": {
-    "simples": "Como a ementa oficial não está disponível, as notícias indicam que a Lei Complementar nº 227/2026 alterou o Código Tributário Nacional (CTN) quanto aos critérios da base de cálculo do Imposto sobre Transmissão de Bens Imóveis (ITBI) e tratou do dever de plataformas informarem operações. Na prática, a norma também regulamenta a cobrança judicial do Imposto sobre Bens e Serviços (IBS) pelas procuradorias e altera a avaliação de participações societárias para a incidência do Imposto sobre Transmissão Causa Mortis e Doação (ITCMD).",
-    "discussao": "As notícias debatem a tese municipal de que as mudanças no ITBI teriam superado as decisões do Superior Tribunal de Justiça (STJ) no Tema 1.113 e a consequente necessidade de revisão de estratégias patrimoniais e sucessórias. Além disso, questionam-se a cobrança do estoque do Imposto Sobre Serviços (ISS) pelas procuradorias após 2033 e as hipóteses de responsabilidade conjunta de plataformas como o Airbnb perante a Receita."
-   }
+   "ia": {}
   },
   "plp 108": {
    "chave": "plp 108",
@@ -74757,8 +74764,8 @@
     "57f03a4052"
    ],
    "ia": {
-    "simples": "Conforme as notícias, a Lei Complementar (LC) nº 123/2006 disciplina o regime do Simples Nacional e prevê o Microempreendedor Individual (MEI). Além do modelo tributário, a norma assegura às microempresas e empresas de pequeno porte proteção jurídica, menos burocracia, fiscalização orientadora e acesso favorecido a mercados. O texto legal também estabelece critérios para a apuração mensal de receitas e concede isenção na distribuição de lucros aos sócios.",
-    "discussao": "Os textos debatem a insegurança jurídica e possíveis conflitos sobre a manutenção da isenção de lucros do artigo 14 frente a exigências de retenção do Imposto de Renda (IR). Discute"
+    "simples": "As notícias informam que a Lei Complementar (LC) nº 123/2006 disciplina o regime do Simples Nacional e prevê o enquadramento dos microempreendedores individuais (MEI). Na prática, o texto legal estabelece regras e vedações de tributação simplificada, além de assegurar proteção jurídica, menos burocracia, fiscalização orientadora e acesso favorecido a mercados.",
+    "discussao": "Os textos debatem vedações a atividades financeiras, a incidência do Imposto Seletivo e controvérsias da Receita Federal sobre a retenção de Imposto de Renda (IR) na distribuição de lucros. Também são discutidas a cobrança fora do Documento de Arrecadação do Simples Nacional (DAS-SN) do diferencial de alíquota (DIFAL), as datas de opção frente à reforma tributária e a mudança na apuração mensal por receita auferida a partir de 2027."
    }
   },
   "lei 10522": {
@@ -78289,7 +78296,11 @@
     "3837742862",
     "f1fc3c115c",
     "4f81ff6c91"
-   ]
+   ],
+   "ia": {
+    "simples": "As notícias informam que a Proposta de Emenda à Constituição (PEC) nº 132/2023 trata da reforma tributária e proíbe a concessão de incentivos fiscais em seu artigo 156. O efeito prático dessa vedação é evitar a distorção da competitividade entre os contribuintes. Sua implementação também depende do funcionamento de sistemas operacionais indispensáveis e da atuação de um comitê gestor.",
+    "discussao": "As publicações debatem as controvérsias sobre a proibição de incentivos fiscais e questões administrativas em aberto a respeito do comitê gestor. Discute-se ainda a previsão de cobrança pelo uso dos sistemas operacionais essenciais para a reforma, tema cuja audiência pública foi cancelada."
+   }
   },
   "tema 1263": {
    "chave": "tema 1263",
@@ -78390,7 +78401,11 @@
     "610b2c95a7",
     "b2276512e5",
     "b0e4279b2a"
-   ]
+   ],
+   "ia": {
+    "simples": "O Tema 1.191 do Superior Tribunal de Justiça (STJ), julgado em recurso especial repetitivo, trata da restituição de valores pagos a maior a título de Imposto sobre Circulação de Mercadorias e Serviços (ICMS) na sistemática da substituição tributária para frente. A decisão reconheceu a desnecessidade de observância nas situações em que se pleiteia essa devolução. Como efeito prático, tribunais de todo o Brasil deverão aplicar esse entendimento no julgamento de casos idênticos.",
+    "discussao": "O debate gira em torno de definir se o valor pago a maior em base presumida gera repetição de indébito ou mero ressarcimento, sendo a decisão classificada como uma vitória dos contribuintes na restituição de diferenças do tributo."
+   }
   },
   "lei 14932": {
    "chave": "lei 14932",
@@ -78470,7 +78485,11 @@
     "ceacdeb931",
     "23454f6a4f",
     "2c3a492b2d"
-   ]
+   ],
+   "ia": {
+    "simples": "A Instrução Normativa (IN) nº 243/2002, editada pela Fazenda Nacional e pela Secretaria da Receita Federal, regulamenta a forma de cálculo dos preços de transferência com base no artigo 18 da Lei nº 9.430/1996. Em termos práticos, a medida determina a metodologia a ser aplicada pelas empresas para a apuração desses valores.",
+    "discussao": "O Superior Tribunal de Justiça (STJ) diverge sobre a legalidade da norma, analisando se ela extrapolou limites e aumentou a onerosidade tributária das empresas de forma indevida. Enquanto a 1ª Turma já adotou entendimento favorável aos contribuintes, outros julgamentos validaram o cálculo da administração tributária como a interpretação correta da lei."
+   }
   },
   "decreto 11374": {
    "chave": "decreto 11374",
