@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T19:06:24.421225+00:00",
+ "gerado_em": "2026-12-27T20:54:47.442629+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,33 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "3e21bbef80",
+   "tipo": "video",
+   "titulo": "Imposto Seletivo na importação: quando se paga e as três suspensões",
+   "resumo": "Na importação, o Imposto Seletivo é pago no registro da declaração de importação. O pagamento fica suspenso nos regimes aduaneiros especiais e nas zonas de processamento de exportação, inclusive nas lojas francas. Na admissão temporária para utilização econômica, a suspensão é parcial (Lei Complementar 214/2025, art. 434, §§ 3º a 6º).",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [
+    "LC 214/2025"
+   ],
+   "chaves": [
+    "lc 214"
+   ],
+   "data": "2026-12-27T20:00:01+00:00",
+   "atualizada": "2026-12-27T20:00:01+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo na importação: quando se paga e as três suspensões",
+     "url": "https://www.youtube.com/shorts/VNZaFhBNdgw",
+     "data": "2026-12-27T20:00:01+00:00"
+    }
+   ]
+  },
   {
    "id": "fbc3d425e0",
    "tipo": "video",
@@ -138,7 +165,8 @@
      "url": "https://www.migalhas.com.br/quentes/471210/stf-invalida-regras-sobre-adicional-de-icms-para-combate-a-pobreza",
      "data": "2026-12-27T09:35:35-03:00"
     }
-   ]
+   ],
+   "resumo_ia": "O Supremo Tribunal Federal (STF) anulou, por unanimidade, a cobrança de um adicional no Imposto sobre Circulação de Mercadorias e Serviços (ICMS) destinado ao Fundo Estadual de Combate e Erradicação da Pobreza de Sergipe. Na prática, a decisão impede essa taxa extra e exige que os produtos e serviços afetados sejam definidos em lei estadual."
   },
   {
    "id": "66bfdd6fb7",
@@ -14761,32 +14789,6 @@
      "titulo": "IBS: restrições à restituição de créditos ameaçam a não cumulatividade plena",
      "url": "https://www.youtube.com/shorts/uXWtZEvR-Lw",
      "data": "2026-11-27T23:38:11+00:00"
-    }
-   ]
-  },
-  {
-   "id": "19dbbc7b18",
-   "tipo": "noticia",
-   "titulo": "Cálculo de ITBI deve considerar valor pago pelo contribuinte na compra",
-   "resumo": "Juiz de Campinas condenou o município a restituir um contribuinte em R$ 4.589,93, referente a diferenças no cálculo da cobrança do ITBI",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-27T19:52:29+00:00",
-   "atualizada": "2026-11-27T19:52:29+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2026/11/close-up-coins-saved-energy-crisis-expenses-scaled.jpg",
-    "fonte": "Conjur"
-   },
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Cálculo de ITBI deve considerar valor pago pelo contribuinte na compra",
-     "url": "https://conjur.com.br/2026-nov-27/calculo-de-itbi-deve-considerar-valor-pago-pelo-contribuinte-na-compra/",
-     "data": "2026-11-27T19:52:29+00:00"
     }
    ]
   }
@@ -73052,8 +73054,8 @@
     "1b0d9cec01"
    ],
    "ia": {
-    "simples": "A Emenda Constitucional (EC) nº 132/2023 promoveu uma reforma tributária voltada à simplificação da tributação sobre o consumo e à não cumulatividade. Na prática, a norma cria o Imposto Seletivo, prevê a substituição de tributos antigos sem elevar a carga tributária e submete regimes diferenciados a avaliações quinquenais de custo-benefício.",
-    "discussao": "As publicações discutem termos propostos para adiar a cobrança de novos tributos de janeiro para março de 2027, preservando temporariamente as regras anteriores. Além disso, debatem os impactos no contencioso administrativo, no setor da saúde e as críticas quanto a um possível aumento da carga sobre os contribuintes."
+    "simples": "As notícias informam que a Emenda Constitucional (EC) nº 132/2023 promoveu uma profunda transformação no sistema tributário brasileiro, focando na tributação sobre o consumo. Seu efeito prático engloba a simplificação tributária, a busca pela não cumulatividade e a submissão de regimes diferenciados a avaliações quinquenais de custo-benefício.",
+    "discussao": "Os textos debatem os impactos da reforma no setor da saúde e no contencioso administrativo, além das críticas quanto ao aumento da carga tributária. Também são discutidas propostas submetidas ao Supremo Tribunal Federal (STF) para adiar novos tributos e a perda de alcance dos princípios da emenda perante recentes ajustes fiscais."
    }
   },
   "lc 214": {
@@ -73068,6 +73070,7 @@
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
+    "3e21bbef80",
     "a6a9282aa3",
     "132e829e82",
     "8c11fa5c00",
@@ -73485,8 +73488,8 @@
     "feeaffefc3"
    ],
    "ia": {
-    "simples": "A Lei Complementar (LC) nº 224/2025 dispõe sobre a redução e critérios de incentivos, promovendo uma redução linear de benefícios tributários. Como efeito prático, as notícias relatam a reoneração de operações e a previsão de acréscimos na tributação aplicada ao regime do lucro presumido.",
-    "discussao": "As notícias debatem se o lucro presumido constitui benefício fiscal ou método de apuração, além de discutirem a reoneração frente ao direito ao crédito e à não cumulatividade. Também são analisadas disputas judiciais envolvendo a tributação de clínicas e a exclusão dos incentivos à cultura, ao audiovisual e ao esporte dessa redução de benefícios."
+    "simples": "Publicada em 26 de dezembro de 2025, a Lei Complementar (LC) nº 224/2025 promoveu uma redução linear de incentivos e benefícios tributários, além de reonerar operações e elevar a tributação sobre o lucro presumido. Na prática, a norma preserva da redução de incentivos os projetos voltados à cultura, ao audiovisual e ao esporte.",
+    "discussao": "As notícias debatem se o lucro presumido é um benefício fiscal ou um método de apuração, o que motivou ações na Justiça sobre o aumento da tributação de clínicas. Além disso, questionam-se os impactos da reoneração de operações sobre o direito ao crédito e os limites da não cumulatividade."
    }
   },
   "pec 45": {
@@ -74866,8 +74869,8 @@
     "231c241237"
    ],
    "ia": {
-    "simples": "A Medida Provisória (MP) nº 1.303/2025 estabelece novas regras para a tributação de investimentos com foco no ajuste fiscal do governo federal. Na prática, a proposta retira isenções e unifica a cobrança em 17,5% para gerar arrecadação.",
-    "discussao": "Os textos debatem a apreensão quanto à falta de previsibilidade tributária e a resistência enfrentada no Congresso, onde a matéria recebeu mais de 600 emendas e corre o risco de caducar. Também se discutem as negociações políticas diante da preocupação do governo com uma perda de arrecadação entre 20 bilhões e 35 bilhões de reais se a medida perder a vigência."
+    "simples": "Diante da ausência de ementa oficial, as notícias informam que a Medida Provisória (MP) nº 1.303/2025 altera a tributação de investimentos, unifica a alíquota do Imposto de Renda (IR) em 17,5% e modifica a taxação de ativos virtuais e instituições financeiras. Na prática, a norma revê isenções em aplicações financeiras com o objetivo de arrecadar R$ 20 bilhões para o ajuste fiscal do governo federal.",
+    "discussao": "As matérias destacam a forte resistência enfrentada no Congresso Nacional, o risco de perda de vigência da norma e a apreensão no setor econômico provocada pela falta de previsibilidade tributária. Além disso, debatem-se as alterações nas alíquotas para investimentos e a presença de um vácuo legal na regulação de ativos virtuais em comparação com outros países."
    }
   },
   "tema 1348": {
@@ -75051,8 +75054,8 @@
     "d11fc34503"
    ],
    "ia": {
-    "simples": "As notícias informam que o Decreto nº 12.955/2026 funciona como o regulamento da Contribuição sobre Bens e Serviços (CBS). Na prática, a norma estabelece a estrutura operacional do tributo, disciplinando o pagamento fracionado (split payment), o valor de mercado entre partes relacionadas e regras específicas para setores como imóveis e combustíveis.",
-    "discussao": "Os artigos analisam os impactos da norma na arrematação judicial de imóveis, no tratamento tributário de perdas técnicas e na não inclusão da CBS e do Imposto sobre Bens e Serviços (IBS) na base de outros impostos no lucro presumido. Além disso, debatem-se a operacionalização da cessão de recebíveis e os critérios para aplicação do valor de mercado nas operações imobiliárias."
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que o Decreto nº 12.955/2026 institui o regulamento da Contribuição sobre Bens e Serviços (CBS). Na prática, a norma operacionaliza o mecanismo de pagamento fracionado (split payment), a apropriação de créditos tributários e as regras aplicáveis às operações imobiliárias.",
+    "discussao": "As publicações analisam a legalidade e os riscos do rateio de créditos da CBS, os critérios de valor de mercado para imóveis e o tratamento das perdas técnicas. Debate-se também a não inclusão da CBS e do Imposto sobre Bens e Serviços (IBS) na base do Imposto sobre a Renda da Pessoa"
    }
   },
   "lei 7713": {
@@ -78407,11 +78410,7 @@
     "1df38e6dc4",
     "d127c59833",
     "096d9b08f1"
-   ],
-   "ia": {
-    "simples": "Conforme informam as notícias, o Decreto nº 11.374/2023 revogou descontos e restabeleceu as alíquotas do PIS, da Cofins e do Adicional ao Frete para Renovação da Marinha Mercante (AFRMM). Na prática, a norma buscou reverter a redução de 50% nessas alíquotas que havia sido concedida pelos Decretos nº 11.321/2022 e 11.322/2022.",
-    "discussao": "As matérias debatem a aplicação das regras de anterioridade nonagesimal e anual ao Decreto nº 11.374/2023. Além disso, destacam a formação de maioria no Plenário do Supremo Tribunal Federal (STF) para manter a decisão liminar que validou o decreto de restabelecimento das alíquotas."
-   }
+   ]
   },
   "tema 633": {
    "chave": "tema 633",
@@ -78428,11 +78427,7 @@
     "15a25df5df",
     "90bdf8c2ca",
     "0556efd5e2"
-   ],
-   "ia": {
-    "simples": "Como a ementa oficial não está disponível, as notícias informam que o Supremo Tribunal Federal (STF) vedou o aproveitamento de crédito do Imposto sobre Circulação de Mercadorias e Serviços (ICMS) sobre aquisições de materiais de uso e consumo por estabelecimentos industriais que exportam com imunidade no Recurso Extraordinário (RE) 704.815. Na prática, definiu-se que a não cumulatividade do imposto segue o critério do crédito físico e que a imunidade tributária no processo de exportação depende de lei complementar (LC).",
-    "discussao": "As notícias discutem a pretensão dos contribuintes de creditar o imposto pago em bens e materiais de uso e consumo empregados na produção voltada à exportação com imunidade. Além disso, abordam as implicações da decisão que exigiu legislação complementar e manteve a restrição com base na regra do crédito físico."
-   }
+   ]
   },
   "re 704815": {
    "chave": "re 704815",
