@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T13:01:24.392079+00:00",
+ "gerado_em": "2026-12-27T13:21:40.857317+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -48218,8 +48218,8 @@
     "plp 108"
    ],
    "data": "2024-08-12T15:10:42-03:00",
-   "atualizada": "2024-08-14T07:28:00-03:00",
-   "n_fontes": 2,
+   "atualizada": "2024-08-13T20:47:40-03:00",
+   "n_fontes": 1,
    "imagem": {
     "src": "https://images.jota.info/wp-content/uploads/2024/08/img20240703114113803med.jpg",
     "fonte": "JOTA"
@@ -48238,13 +48238,6 @@
      "titulo": "Reforma tributária: Câmara aprova projeto com mudanças no ITBI e no ITCMD",
      "url": "https://www.jota.info/tributos/reforma-tributaria-camara-aprova-projeto-com-mudancas-no-itbi-e-no-itcmd",
      "data": "2024-08-13T20:47:40-03:00"
-    },
-    {
-     "fonte": "Migalhas",
-     "categoria": "imprensa",
-     "titulo": "Câmara aprova texto-base do 2º projeto da reforma tributária",
-     "url": "https://www.migalhas.com.br/quentes/413226/camara-aprova-texto-base-do-2-projeto-da-reforma-tributaria",
-     "data": "2024-08-14T07:28:00-03:00"
     }
    ]
   },
@@ -62100,6 +62093,33 @@
    ]
   },
   {
+   "id": "3c45d13692",
+   "tipo": "noticia",
+   "titulo": "Reforma, administração tributária e os direitos do contribuinte",
+   "resumo": "A recente aprovação da Proposta de Emenda Constitucional nº 45 de 2019 pela Câmara dos Deputados gerou uma onda de otimismo nos diversos setores econômicos da sociedade brasileira e em investidores internacionais, dando ao governo federal um merecido bônus de credibilidade e capacidade política.",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "PEC 45"
+   ],
+   "chaves": [
+    "pec 45"
+   ],
+   "data": "2023-07-17T21:58:00+00:00",
+   "atualizada": "2023-07-17T21:58:00+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Reforma, administração tributária e os direitos do contribuinte",
+     "url": "https://conjur.com.br/2023-jul-17/publico-privado-reforma-administracao-tributaria-direitos-contribuinte/",
+     "data": "2023-07-17T21:58:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "44e95323ce",
    "tipo": "noticia",
    "titulo": "A reforma tributária criará contencioso administrativo e judicial?",
@@ -62113,7 +62133,7 @@
     "pec 45"
    ],
    "data": "2023-07-17T12:16:00+00:00",
-   "atualizada": "2023-07-17T21:58:00+00:00",
+   "atualizada": "2023-07-17T12:16:00+00:00",
    "n_fontes": 1,
    "imagem": null,
    "itens": [
@@ -62123,13 +62143,6 @@
      "titulo": "A reforma tributária criará contencioso administrativo e judicial?",
      "url": "https://conjur.com.br/2023-jul-17/justica-tributaria-reforma-tributaria-criara-contencioso-administrativo-judicial/",
      "data": "2023-07-17T12:16:00+00:00"
-    },
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Reforma, administração tributária e os direitos do contribuinte",
-     "url": "https://conjur.com.br/2023-jul-17/publico-privado-reforma-administracao-tributaria-direitos-contribuinte/",
-     "data": "2023-07-17T21:58:00+00:00"
     }
    ]
   },
@@ -68159,6 +68172,7 @@
     "047aa5036c",
     "a524572e5e",
     "44e95323ce",
+    "3c45d13692",
     "3f90a02fdd",
     "e42f2f7ed1",
     "4c9a1815e8",
@@ -73666,6 +73680,7 @@
     "4c9a1815e8",
     "e42f2f7ed1",
     "3f90a02fdd",
+    "3c45d13692",
     "44e95323ce",
     "a524572e5e",
     "047aa5036c",
