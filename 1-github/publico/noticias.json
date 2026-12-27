@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T00:51:58.627281+00:00",
+ "gerado_em": "2026-12-27T02:57:38.084175+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15008,7 +15008,9 @@
      "data": "2026-11-27T03:45:35+00:00"
     }
    ]
-  },
+  }
+ ],
+ "historico": [
   {
    "id": "59cd9c5a3d",
    "tipo": "artigo",
@@ -15038,9 +15040,7 @@
      "data": "2026-11-27T02:45:54-03:00"
     }
    ]
-  }
- ],
- "historico": [
+  },
   {
    "id": "83afb3640c",
    "tipo": "video",
@@ -68950,10 +68950,10 @@
    ],
    "n_artigos": 0,
    "ficha": {
-    "nome": "Exclusão do ICMS de tributos federais",
-    "o_que_e": "O Supremo Tribunal Federal (STF) decidiu que o Imposto sobre Circulação de Mercadorias e Serviços (ICMS) não integra a base de cálculo do Programa de Integração Social (PIS) e da Contribuição para o Financiamento da Seguridade Social (COFINS). Na prática, a regra reduz a tributação cobrada sobre as empresas e permite a recuperação de valores pagos indevidamente no passado.",
-    "discussao": "A União e os contribuintes disputam a validade de ações rescisórias e a extensão do entendimento para outros impostos, como o Imposto Sobre Serviços (ISS), além da obrigatoriedade do repasse de créditos entre empresas.",
-    "recente": "A Fazenda pede a suspensão nacional dos processos relativos à exclusão do ISS da base do PIS e da COFINS. O Conselho Administrativo de Recursos Fiscais (CARF) admite os créditos decorrentes da decisão do STF, mas nega pedidos de compensação que não foram homologados."
+    "nome": "Exclusão do ICMS do PIS e Cofins",
+    "o_que_e": "O Supremo Tribunal Federal (STF) definiu que o Imposto sobre Circulação de Mercadorias e Serviços (ICMS) não entra no cálculo do PIS e da Cofins. Na prática, a medida reduz o valor final desses tributos cobrados das empresas e possibilita a recuperação de valores pagos a mais.",
+    "discussao": "Contribuintes e a União discutem o alcance dessa decisão em outros tributos, como o ISS e o adicional do ICMS, além da aplicação de ações rescisórias pelo STF para modular sentenças antigas.",
+    "recente": "A Fazenda busca a suspensão nacional de processos relacionados à exclusão de outros impostos das contrib"
    }
   },
   {
@@ -80825,7 +80825,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PEC+110%2F2019",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "3f524dffb8",
     "6b2650d03e"
