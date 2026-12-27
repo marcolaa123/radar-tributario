@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T02:57:38.084175+00:00",
+ "gerado_em": "2026-12-27T04:51:59.825126+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -14983,29 +14983,6 @@
      "titulo": "Carf permite dedutibilidade de PLR paga a diretores celetistas",
      "url": "https://www.jota.info/tributos/carf-permite-dedutibilidade-de-plr-paga-a-diretores-celetistas",
      "data": "2026-11-27T06:42:16-03:00"
-    }
-   ]
-  },
-  {
-   "id": "3487348e5d",
-   "tipo": "video",
-   "titulo": "Webinar | A Tributação dos Ricos no Brasil",
-   "resumo": "O Núcleo de Pesquisas do Mestrado Profissional em Direito Tributário Internacional e Comparado (NUPEM) do IBDT realizará o webinar “A Tributação dos Ricos no Brasil”. O evento híbrido promove o debate aprofundado sobre o tema e integra as atividades do grupo de pesquisa coordenado por Luís Eduardo Schoueri, Luís Flávio Neto, Isabel Garcia Calich da Fonseca e Thais de Laurentiis. 📅 26 de novembro de 2026, (quinta-feira) ⏰ Das 10h30 às 12h30 💻 Evento híbrido: Presencial, Zoom e YouTube. Local: Auditório IBDT – Rua Padre João, Manuel, 755 – 4º andar – Cerqueira César. Inscrições na modalidade pre",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-27T03:45:35+00:00",
-   "atualizada": "2026-11-27T03:45:35+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "IBDT",
-     "categoria": "video",
-     "titulo": "Webinar | A Tributação dos Ricos no Brasil",
-     "url": "https://www.youtube.com/watch?v=P8Y28w-NRzE",
-     "data": "2026-11-27T03:45:35+00:00"
     }
    ]
   }
@@ -80825,7 +80802,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PEC+110%2F2019",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "3f524dffb8",
     "6b2650d03e"
