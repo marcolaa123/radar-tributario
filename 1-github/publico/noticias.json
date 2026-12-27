@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T16:55:50.334824+00:00",
+ "gerado_em": "2026-12-27T18:57:14.943608+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -80,6 +80,29 @@
      "categoria": "imprensa",
      "titulo": "OAB aciona STF para adiar implementação da reforma tributária para 2028",
      "url": "https://conjur.com.br/2026-dez-27/oab-aciona-stf-para-adiar-implementacao-da-reforma-tributaria-para-2028/",
+     "data": "2026-12-27T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d9de038ac1",
+   "tipo": "noticia",
+   "titulo": "Tardio, mas bem-vindo: o acordo da reforma tributária como fato superveniente no STF",
+   "resumo": "União pediu a homologação de um acordo para postergar, de 1º de janeiro para 1º de março de 2027, o início da cobrança da CBS/IBS/IS",
+   "editoria": "STF",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-27T12:00:00+00:00",
+   "atualizada": "2026-12-27T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Tardio, mas bem-vindo: o acordo da reforma tributária como fato superveniente no STF",
+     "url": "https://conjur.com.br/2026-dez-27/tardio-mas-bem-vindo-o-acordo-da-reforma-tributaria-como-fato-superveniente-no-supremo/",
      "data": "2026-12-27T12:00:00+00:00"
     }
    ]
@@ -14766,40 +14789,6 @@
      "data": "2026-11-27T19:52:29+00:00"
     }
    ]
-  },
-  {
-   "id": "a084ef05e7",
-   "tipo": "noticia",
-   "titulo": "COMUNICADO - [RETIFICADO] Receita Federal divulga versões provisórias dos conteúdos programáticos do concurso público",
-   "resumo": "Documentos apresentam a atualização dos conteúdos programáticos para os cargos de auditor-fiscal e analista-tributário e têm caráter exclusivamente informativo, podendo sofrer alterações até a publicação do edital de abertura do concurso público.",
-   "editoria": "Normas e Fisco",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-27T11:11:00-03:00",
-   "atualizada": "2026-11-27T17:12:00-03:00",
-   "n_fontes": 2,
-   "imagem": {
-    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comunicado-receita-federal-divulga-versoes-provisorias-dos-conteudos-programaticos-do-concurso-publico/cartao-resposta-da-receita-federal-com-caneta.jpg/@@images/efbc231f-3bc9-42b7-811b-4a2451539c81.jpeg",
-    "fonte": "Receita Federal"
-   },
-   "itens": [
-    {
-     "fonte": "Receita Federal",
-     "categoria": "oficial",
-     "titulo": "COMUNICADO - [RETIFICADO] Receita Federal divulga versões provisórias dos conteúdos programáticos do concurso público",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comunicado-receita-federal-divulga-versoes-provisorias-dos-conteudos-programaticos-do-concurso-publico",
-     "data": "2026-11-27T11:11:00-03:00"
-    },
-    {
-     "fonte": "Ministério da Fazenda",
-     "categoria": "oficial",
-     "titulo": "Receita Federal divulga versões provisórias dos conteúdos programáticos do concurso para auditor fiscal e analista tributário",
-     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-divulga-versoes-provisorias-dos-conteudos-programaticos-do-concurso-para-auditor-fiscal-e-analista-tributario",
-     "data": "2026-11-27T17:12:00-03:00"
-    }
-   ],
-   "resumo_ia": "A Receita Federal e o Ministério da Fazenda divulgaram em 27 de novembro de 2026 as versões provisórias dos conteúdos programáticos para os cargos de auditor-fiscal e analista-tributário. Os documentos têm caráter informativo e podem sofrer alterações até o lançamento do edital oficial. Na prática, a medida adianta quais temas serão exigidos nos estudos dos candidatos que desejam participar da seleção pública."
   }
  ],
  "historico": [
@@ -73496,8 +73485,8 @@
     "feeaffefc3"
    ],
    "ia": {
-    "simples": "A Lei Complementar (LC) nº 224/2025 foi publicada em 26 de dezembro de 2025 e promoveu a redução linear de incentivos e benefícios tributários. Segundo as notícias, a norma altera a tributação no regime do lucro presumido e a equiparação hospitalar, modificando a apuração do Imposto de Renda Pessoa Jurídica (IRPJ) e da Contribuição Social sobre o Lucro Líquido (CSLL). O texto também estabelece a reoneração de operações que afetam o Programa de Integração Social (PIS) e a Contribuição para o Financiamento da Seguridade Social (Cofins).",
-    "discussao": "As notícias discutem a contro"
+    "simples": "A Lei Complementar (LC) nº 224/2025 dispõe sobre a redução e critérios de incentivos, promovendo uma redução linear de benefícios tributários. Como efeito prático, as notícias relatam a reoneração de operações e a previsão de acréscimos na tributação aplicada ao regime do lucro presumido.",
+    "discussao": "As notícias debatem se o lucro presumido constitui benefício fiscal ou método de apuração, além de discutirem a reoneração frente ao direito ao crédito e à não cumulatividade. Também são analisadas disputas judiciais envolvendo a tributação de clínicas e a exclusão dos incentivos à cultura, ao audiovisual e ao esporte dessa redução de benefícios."
    }
   },
   "pec 45": {
@@ -74877,8 +74866,8 @@
     "231c241237"
    ],
    "ia": {
-    "simples": "Diante da ausência de ementa oficial, as notícias informam que a Medida Provisória (MP) nº 1.303/2025 altera a tributação de investimentos, unifica a alíquota do Imposto de Renda (IR) em 17,5% e modifica a taxação de ativos virtuais e instituições financeiras. Na prática, a norma revê isenções em aplicações financeiras com o objetivo de arrecadar R$ 20 bilhões para o ajuste fiscal do governo federal.",
-    "discussao": "As matérias destacam a forte resistência enfrentada no Congresso Nacional, o risco de perda de vigência da norma e a apreensão no setor econômico provocada pela falta de previsibilidade tributária. Além disso, debatem-se as alterações nas alíquotas para investimentos e a presença de um vácuo legal na regulação de ativos virtuais em comparação com outros países."
+    "simples": "A Medida Provisória (MP) nº 1.303/2025 estabelece novas regras para a tributação de investimentos com foco no ajuste fiscal do governo federal. Na prática, a proposta retira isenções e unifica a cobrança em 17,5% para gerar arrecadação.",
+    "discussao": "Os textos debatem a apreensão quanto à falta de previsibilidade tributária e a resistência enfrentada no Congresso, onde a matéria recebeu mais de 600 emendas e corre o risco de caducar. Também se discutem as negociações políticas diante da preocupação do governo com uma perda de arrecadação entre 20 bilhões e 35 bilhões de reais se a medida perder a vigência."
    }
   },
   "tema 1348": {
@@ -78418,7 +78407,11 @@
     "1df38e6dc4",
     "d127c59833",
     "096d9b08f1"
-   ]
+   ],
+   "ia": {
+    "simples": "Conforme informam as notícias, o Decreto nº 11.374/2023 revogou descontos e restabeleceu as alíquotas do PIS, da Cofins e do Adicional ao Frete para Renovação da Marinha Mercante (AFRMM). Na prática, a norma buscou reverter a redução de 50% nessas alíquotas que havia sido concedida pelos Decretos nº 11.321/2022 e 11.322/2022.",
+    "discussao": "As matérias debatem a aplicação das regras de anterioridade nonagesimal e anual ao Decreto nº 11.374/2023. Além disso, destacam a formação de maioria no Plenário do Supremo Tribunal Federal (STF) para manter a decisão liminar que validou o decreto de restabelecimento das alíquotas."
+   }
   },
   "tema 633": {
    "chave": "tema 633",
@@ -78435,7 +78428,11 @@
     "15a25df5df",
     "90bdf8c2ca",
     "0556efd5e2"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que o Supremo Tribunal Federal (STF) vedou o aproveitamento de crédito do Imposto sobre Circulação de Mercadorias e Serviços (ICMS) sobre aquisições de materiais de uso e consumo por estabelecimentos industriais que exportam com imunidade no Recurso Extraordinário (RE) 704.815. Na prática, definiu-se que a não cumulatividade do imposto segue o critério do crédito físico e que a imunidade tributária no processo de exportação depende de lei complementar (LC).",
+    "discussao": "As notícias discutem a pretensão dos contribuintes de creditar o imposto pago em bens e materiais de uso e consumo empregados na produção voltada à exportação com imunidade. Além disso, abordam as implicações da decisão que exigiu legislação complementar e manteve a restrição com base na regra do crédito físico."
+   }
   },
   "re 704815": {
    "chave": "re 704815",
