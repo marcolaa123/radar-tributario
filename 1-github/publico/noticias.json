@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T06:57:11.552933+00:00",
+ "gerado_em": "2026-12-27T08:59:00.557150+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,32 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "cadadb4082",
+   "tipo": "artigo",
+   "titulo": "A relação direta entre tributação, gênero e raça",
+   "resumo": "A análise da tributação brasileira como instrumento de redução de desigualdades deve levar em consideração gênero e raça",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-27T07:05:34+00:00",
+   "atualizada": "2026-12-27T07:05:34+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2026/12/mulher-trabalhando-escritorio-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "A relação direta entre tributação, gênero e raça",
+     "url": "https://www.jota.info/opiniao-e-analise/colunas/women-in-tax-brazil/a-relacao-direta-entre-tributacao-genero-e-raca",
+     "data": "2026-12-27T07:05:34+00:00"
+    }
+   ]
+  },
   {
    "id": "a6a9282aa3",
    "tipo": "artigo",
@@ -14897,7 +14923,9 @@
      "data": "2026-11-27T09:30:57-03:00"
     }
    ]
-  },
+  }
+ ],
+ "historico": [
   {
    "id": "ddc910b2c1",
    "tipo": "artigo",
@@ -14937,31 +14965,6 @@
     }
    ]
   },
-  {
-   "id": "7f8097160f",
-   "tipo": "artigo",
-   "titulo": "CBS de 11,3% não pode virar piso",
-   "resumo": "Cálculo do TCU herda distorções do sistema atual; Senado precisa debater antes de fixar alíquota",
-   "editoria": "Legislativo",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-27T07:00:40-03:00",
-   "atualizada": "2026-11-27T07:00:40-03:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "analise",
-     "titulo": "CBS de 11,3% não pode virar piso",
-     "url": "https://www.jota.info/opiniao-e-analise/artigos/cbs-de-113-nao-pode-virar-piso",
-     "data": "2026-11-27T07:00:40-03:00"
-    }
-   ]
-  }
- ],
- "historico": [
   {
    "id": "59cd9c5a3d",
    "tipo": "artigo",
