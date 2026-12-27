@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T08:59:00.557150+00:00",
+ "gerado_em": "2026-12-27T10:54:27.131988+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,81 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "66bfdd6fb7",
+   "tipo": "noticia",
+   "titulo": "Carf permite enquadrar hotel flutuante no Repetro-Sped e derruba cobrança contra Petrobras",
+   "resumo": "A PGFN argumentou que o Repetro é um regime excepcional e, por isso, deveria ser interpretado de forma restritiva",
+   "editoria": "Contencioso administrativo",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-27T09:16:23+00:00",
+   "atualizada": "2026-12-27T09:16:23+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2026/02/petrobras-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Carf permite enquadrar hotel flutuante no Repetro-Sped e derruba cobrança contra Petrobras",
+     "url": "https://www.jota.info/tributos/carf-permite-enquadrar-hotel-flutuante-no-repetro-sped-e-derruba-cobranca-contra-petrobras",
+     "data": "2026-12-27T09:16:23+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0cc97fcfeb",
+   "tipo": "video",
+   "titulo": "Quem protege a passagem cara? STJ, Buser e Adam Smith",
+   "resumo": "O STJ decidiu em 15/12/2026, por unanimidade, que a Buser não pode vender passagem individual no fretamento em circuito aberto. No vídeo, Adam Smith (A Riqueza das Nações, Livro I, cap. X) sobre corporações de ofício e restrição à concorrência, a captura regulatória de George Stigler (1971) e o ganho concentrado x custo difuso de Mancur Olson (1965). Fontes: STJ, 2ª Turma, 15/12/2026 (notícia oficial de 18/12/2026); Adam Smith, A Riqueza das Nações, 1776; G. Stigler, The Theory of Economic Regulation, 1971; M. Olson, The Logic of Collective Action, 1965.",
+   "editoria": "STJ",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-27T09:00:28+00:00",
+   "atualizada": "2026-12-27T09:00:28+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Auditor Jefferson Valentin",
+     "categoria": "video",
+     "titulo": "Quem protege a passagem cara? STJ, Buser e Adam Smith",
+     "url": "https://www.youtube.com/shorts/1tH2nwlpQ10",
+     "data": "2026-12-27T09:00:28+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c8d6959344",
+   "tipo": "noticia",
+   "titulo": "STJ decidirá se rateio do Fundeb terá contribuição previdenciária",
+   "resumo": "1ª seção reconheceu relevância da controvérsia e determinou suspensão nacional dos processos sobre o tema.",
+   "editoria": "STJ",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-27T07:08:21-03:00",
+   "atualizada": "2026-12-27T07:08:21-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__MIGA__SL__imagens__SL__2026__SL__12__SL__15__SL__cropped_5kopyona.w4d.jpg._PROC_CP75CCH31622400.jpg?v=20261216181523",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "STJ decidirá se rateio do Fundeb terá contribuição previdenciária",
+     "url": "https://www.migalhas.com.br/quentes/470549/stj-decidira-se-rateio-do-fundeb-tera-contribuicao-previdenciaria",
+     "data": "2026-12-27T07:08:21-03:00"
+    }
+   ]
+  },
   {
    "id": "cadadb4082",
    "tipo": "artigo",
@@ -14843,84 +14918,6 @@
      "titulo": "Safra que atravessa reforma: contratos de 2026, entregas de 2027 e CBS do produtor rural",
      "url": "https://conjur.com.br/2026-nov-27/safra-que-atravessa-reforma/",
      "data": "2026-11-27T11:00:19+00:00"
-    }
-   ]
-  },
-  {
-   "id": "8c5e30417b",
-   "tipo": "noticia",
-   "titulo": "STJ veda desistência parcial de mandado de segurança para evitar sucumbência",
-   "resumo": "Para o tribunal, não se deve admitir que o autor do mandado de segurança desista parcialmente do pedido, apenas da parte em que foi derrotado",
-   "editoria": "STJ",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-27T10:31:23+00:00",
-   "atualizada": "2026-11-27T10:31:23+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2017/07/fachada-superior-tribunal-justica7.jpeg",
-    "fonte": "Conjur"
-   },
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "STJ veda desistência parcial de mandado de segurança para evitar sucumbência",
-     "url": "https://conjur.com.br/2026-nov-27/stj-veda-desistencia-parcial-de-ms-para-evitar-sucumbencia/",
-     "data": "2026-11-27T10:31:23+00:00"
-    }
-   ]
-  },
-  {
-   "id": "1240997af2",
-   "tipo": "artigo",
-   "titulo": "Transporte rodoviário e reforma tributária: Novos riscos do compliance",
-   "resumo": "Por Ronaldo Paschoaloni. A integração entre frete, CIOT, seguros, documentos fiscais e reforma tributária exige revisão contratual, rastreabilidade e governança preventiva.",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-27T09:50:28-03:00",
-   "atualizada": "2026-11-27T09:50:28-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC468751AT1AP11.jpg?v=20261126121107",
-    "fonte": "Migalhas de Peso"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas de Peso",
-     "categoria": "analise",
-     "titulo": "Transporte rodoviário e reforma tributária: Novos riscos do compliance",
-     "url": "https://www.migalhas.com.br/depeso/468751/transporte-rodoviario-e-reforma-tributaria-novos-riscos-do-compliance",
-     "data": "2026-11-27T09:50:28-03:00"
-    }
-   ]
-  },
-  {
-   "id": "2ed546f3e1",
-   "tipo": "artigo",
-   "titulo": "Reforma tributária: Onde será devido o IBS nas operações com serviços?",
-   "resumo": "Por Aurélio Longo Guerzoni. A reforma tributária alterará o local de recolhimento do imposto sobre serviços, com a adoção do princípio do destino pelo IBS.",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-27T09:30:57-03:00",
-   "atualizada": "2026-11-27T09:30:57-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC468430AT1AP11.jpg?v=20261118133707",
-    "fonte": "Migalhas de Peso"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas de Peso",
-     "categoria": "analise",
-     "titulo": "Reforma tributária: Onde será devido o IBS nas operações com serviços?",
-     "url": "https://www.migalhas.com.br/depeso/468430/reforma-tributaria-onde-sera-devido-o-ibs-nas-operacoes-com-servicos",
-     "data": "2026-11-27T09:30:57-03:00"
     }
    ]
   }
