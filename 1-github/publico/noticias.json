@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T14:54:28.300933+00:00",
+ "gerado_em": "2026-12-27T16:55:50.334824+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -35,6 +35,52 @@
      "titulo": "Tributologia # 337 - O que muda no Direito Tributário em 2027?",
      "url": "https://www.youtube.com/watch?v=dAYC000JbbY",
      "data": "2026-12-27T12:15:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c78b74ddec",
+   "tipo": "noticia",
+   "titulo": "Reforma tributária é uma oportunidade histórica aos juízes brasileiros",
+   "resumo": "Interpretar o novo sistema será decisivo para que a promessa constitucional de simplicidade se converta em realidade para o contribuinte",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-27T12:00:00+00:00",
+   "atualizada": "2026-12-27T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Reforma tributária é uma oportunidade histórica aos juízes brasileiros",
+     "url": "https://conjur.com.br/2026-dez-27/reforma-tributaria-e-uma-oportunidade-historica-aos-juizes-brasileiros/",
+     "data": "2026-12-27T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7a4439233e",
+   "tipo": "noticia",
+   "titulo": "OAB aciona STF para adiar implementação da reforma tributária para 2028",
+   "resumo": "Entidade aponta risco de decisões judiciais conflitantes sobre os novos tributos, além de indefinição sobre como serão julgados os litígios",
+   "editoria": "STF",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-27T12:00:00+00:00",
+   "atualizada": "2026-12-27T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "OAB aciona STF para adiar implementação da reforma tributária para 2028",
+     "url": "https://conjur.com.br/2026-dez-27/oab-aciona-stf-para-adiar-implementacao-da-reforma-tributaria-para-2028/",
+     "data": "2026-12-27T12:00:00+00:00"
     }
    ]
   },
@@ -4261,10 +4307,7 @@
    "data": "2026-12-18T12:00:00+00:00",
    "atualizada": "2026-12-18T12:00:00+00:00",
    "n_fontes": 1,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2025/05/imposto-tributo-reforma-tributaria-300x200-1.jpg",
-    "fonte": "Conjur"
-   },
+   "imagem": null,
    "itens": [
     {
      "fonte": "Conjur",
@@ -4657,8 +4700,8 @@
    "atualizada": "2026-12-17T16:23:00-03:00",
    "n_fontes": 2,
    "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2025/05/imposto-tributo-reforma-tributaria-300x200-1.jpg",
-    "fonte": "Conjur"
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__12__SL__17__SL__cropped_erkagno3.ib3.jpg._PROC_CP75CCH31622400.jpg?v=20261217162923",
+    "fonte": "Migalhas"
    },
    "itens": [
     {
@@ -14757,7 +14800,9 @@
     }
    ],
    "resumo_ia": "A Receita Federal e o Ministério da Fazenda divulgaram em 27 de novembro de 2026 as versões provisórias dos conteúdos programáticos para os cargos de auditor-fiscal e analista-tributário. Os documentos têm caráter informativo e podem sofrer alterações até o lançamento do edital oficial. Na prática, a medida adianta quais temas serão exigidos nos estudos dos candidatos que desejam participar da seleção pública."
-  },
+  }
+ ],
+ "historico": [
   {
    "id": "8d03dbcd9e",
    "tipo": "noticia",
@@ -14785,128 +14830,6 @@
     }
    ]
   },
-  {
-   "id": "845134db9a",
-   "tipo": "artigo",
-   "titulo": "Às vésperas da reforma, a voz única no IBS ameaça a Federação",
-   "resumo": "Em 1º de janeiro, a reforma da tributação do consumo entra em nova etapa, com a cobrança da CBS no lugar do PIS e da Cofins. A poucas semanas da data, ainda há muitas perguntas sem resposta. A reforma, porém, não muda apenas os tributos. Muda também a forma como o Estado brasileiro se organiza para administrá-los e, cedo ou tarde, para discuti-los em juízo. Muito já se escreveu sobre o CGIBS - Comitê Gestor do IBS, seu regulamento único e seu contencioso administrativo.",
-   "editoria": "Normas e Fisco",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-27T16:10:32-03:00",
-   "atualizada": "2026-11-27T16:10:32-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC469384AT1AP11.jpg?v=20261127155417",
-    "fonte": "Migalhas de Peso"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas de Peso",
-     "categoria": "analise",
-     "titulo": "Às vésperas da reforma, a voz única no IBS ameaça a Federação",
-     "url": "https://www.migalhas.com.br/depeso/469384/as-vesperas-da-reforma-a-voz-unica-no-ibs-ameaca-a-federacao",
-     "data": "2026-11-27T16:10:32-03:00"
-    }
-   ]
-  },
-  {
-   "id": "31fb66f16e",
-   "tipo": "artigo",
-   "titulo": "A (excessiva) limitação do direito à repetição do indébito tributário",
-   "resumo": "Por Leonel Pittzer. A reforma tributária restringe a recuperação de valores pagos indevidamente e reacende o debate sobre as garantias do contribuinte diante das novas regras.",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-27T15:28:40-03:00",
-   "atualizada": "2026-11-27T15:28:40-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC469418AT1AP11.jpg?v=20261127153244",
-    "fonte": "Migalhas de Peso"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas de Peso",
-     "categoria": "analise",
-     "titulo": "A (excessiva) limitação do direito à repetição do indébito tributário",
-     "url": "https://www.migalhas.com.br/depeso/469418/a-excessiva-limitacao-do-direito-a-repeticao-do-indebito-tributario",
-     "data": "2026-11-27T15:28:40-03:00"
-    }
-   ]
-  },
-  {
-   "id": "3eea5fd783",
-   "tipo": "noticia",
-   "titulo": "Receita Federal e CGIBS esclarecem emissão de documento fiscal por condomínios",
-   "resumo": "A emissão de documento fiscal será exigida apenas em situações específicas previstas em lei e será realizada por meio de um processo simplificado, desenvolvido em diálogo com as entidades representativas do setor.",
-   "editoria": "Normas e Fisco",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-27T13:39:28-03:00",
-   "atualizada": "2026-11-27T15:13:24-03:00",
-   "n_fontes": 2,
-   "imagem": {
-    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-e-cgibs-esclarecem-emissao-de-documento-fiscal-por-condominios/rtv-banner-site.png/@@images/f83abb4b-b0b4-4ffc-92d5-42112c7143f3.png",
-    "fonte": "Receita Federal"
-   },
-   "itens": [
-    {
-     "fonte": "Receita Federal",
-     "categoria": "oficial",
-     "titulo": "Receita Federal e CGIBS esclarecem emissão de documento fiscal por condomínios",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-e-cgibs-esclarecem-emissao-de-documento-fiscal-por-condominios",
-     "data": "2026-11-27T13:39:28-03:00"
-    },
-    {
-     "fonte": "Ministério da Fazenda",
-     "categoria": "oficial",
-     "titulo": "Receita Federal e CGIBS esclarecem sobre emissão de documento fiscal por condomínios",
-     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-e-cgibs-esclarecem-sobre-emissao-de-documento-fiscal-por-condominios",
-     "data": "2026-11-27T15:13:24-03:00"
-    }
-   ],
-   "resumo_ia": "A Receita Federal do Brasil (RFB) e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) informaram que a emissão de nota fiscal por condomínios será obrigatória somente em casos específicos definidos em lei. Na prática, isso significa que os condomínios não precisarão emitir esse documento na rotina do dia a dia, mas apenas em situações muito particulares. O procedimento para esses casos será simplificado e definido junto com representantes do próprio setor."
-  },
-  {
-   "id": "f5578938a2",
-   "tipo": "noticia",
-   "titulo": "Sem surpresas na alfândega: Receita Federal publica quadro inédito de bagagem e esclarece limites de compras na chegada ao Brasil",
-   "resumo": "Nova versão do Guia do Viajante traz passo a passo para todas as situações com bagagens, consolida regras para equipamentos de mobilidade e embarcações recreativas, renova a versão em inglês (Traveller's Guide) e anuncia futura Inteligência Artificial.",
-   "editoria": "Normas e Fisco",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-26T17:19:00-03:00",
-   "atualizada": "2026-11-27T15:00:38-03:00",
-   "n_fontes": 2,
-   "imagem": {
-    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/sem-surpresas-na-alfandega-receita-federal-publica-quadro-inedito-de-bagagem-e-esclarece-limites-de-compras-na-chegada-ao-brasil/guia-de-bagagem-na-alfandega-brasileira-1.jpg/@@images/02e9c9e9-3255-4a86-9ac4-40f9fc2db7bb.jpeg",
-    "fonte": "Receita Federal"
-   },
-   "itens": [
-    {
-     "fonte": "Receita Federal",
-     "categoria": "oficial",
-     "titulo": "Sem surpresas na alfândega: Receita Federal publica quadro inédito de bagagem e esclarece limites de compras na chegada ao Brasil",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/sem-surpresas-na-alfandega-receita-federal-publica-quadro-inedito-de-bagagem-e-esclarece-limites-de-compras-na-chegada-ao-brasil",
-     "data": "2026-11-26T17:19:00-03:00"
-    },
-    {
-     "fonte": "Ministério da Fazenda",
-     "categoria": "oficial",
-     "titulo": "Receita Federal publica quadro de bagagem e de limite de compras para o Guia do Viajante",
-     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-quadro-de-bagagem-e-de-limite-de-compras-para-o-guia-do-viajante",
-     "data": "2026-11-27T15:00:38-03:00"
-    }
-   ],
-   "resumo_ia": "A Secretaria Especial da Receita Federal do Brasil (RFB) publicou uma atualização do Guia do Viajante contendo um quadro inédito de bagagem e os limites de compras para quem chega ao país. Na prática, a medida serve para orientar o passageiro de forma simples sobre o que pode trazer e quais são as regras alfandegárias permitidas. O material traz passo a passo para diferentes situações, consolida regras para embarcações e equipamentos de mobilidade, atualiza a versão em inglês e prevê a adoção futura de inteligência artificial."
-  }
- ],
- "historico": [
   {
    "id": "ddc910b2c1",
    "tipo": "artigo",
