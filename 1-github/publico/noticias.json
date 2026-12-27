@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T20:54:47.442629+00:00",
+ "gerado_em": "2026-12-27T22:54:00.774051+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -130,6 +130,29 @@
      "categoria": "imprensa",
      "titulo": "Tardio, mas bem-vindo: o acordo da reforma tributária como fato superveniente no STF",
      "url": "https://conjur.com.br/2026-dez-27/tardio-mas-bem-vindo-o-acordo-da-reforma-tributaria-como-fato-superveniente-no-supremo/",
+     "data": "2026-12-27T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "aceb98d35e",
+   "tipo": "noticia",
+   "titulo": "As janelas quebradas do direito tributário brasileiro",
+   "resumo": "As medidas exigem que a palavra volte a valer, que a lei volte a significar o que diz e que a arrecadação volte a ter limites",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-27T12:00:00+00:00",
+   "atualizada": "2026-12-27T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "As janelas quebradas do direito tributário brasileiro",
+     "url": "https://conjur.com.br/2026-dez-27/as-janelas-quebradas-do-direito-tributario-brasileiro/",
      "data": "2026-12-27T12:00:00+00:00"
     }
    ]
