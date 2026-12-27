@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T04:51:59.825126+00:00",
+ "gerado_em": "2026-12-27T05:51:03.630622+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -68758,10 +68758,10 @@
    ],
    "n_artigos": 2,
    "ficha": {
-    "nome": "Retorno do voto de qualidade",
-    "o_que_e": "A Lei 14.689/2023 restabeleceu o voto de qualidade para desempatar disputas no Conselho Administrativo de Recursos Fiscais (Carf). Na prática, o mecanismo define empates a favor do governo na cobrança de tributos. Como contrapartida, a regra oferece vantagens para os contribuintes derrotados, como a exclusão de penalidades financeiras.",
-    "discussao": "Contribuintes e o próprio poder público divergem sobre quais multas podem ser canceladas e discutem a extensão de garantias nos processos fiscais.",
-    "recente": "A 1ª Turma do Superior Tribunal de Justiça (STJ) vai julgar se os benefícios da legislação são aplicáveis quando o voto de qualidade no Carf é utilizado unicamente para avaliar o fim do prazo de cobrança do tributo."
+    "nome": "Voto de desempate no Carf",
+    "o_que_e": "A Lei nº 14.689/2023 restabelece o voto de qualidade para desempate de julgamentos no Conselho Administrativo de Recursos Fiscais (Carf). Na prática, a norma dá o voto decisivo ao presidente em caso de empate, mas garante contrapartidas ao contribuinte derrotado, como a exclusão de multas.",
+    "discussao": "Tributaristas e o próprio governo discutem quais multas devem ser excluídas e como aplicar as regras do benefício fiscal.",
+    "recente": "A 1ª Turma do Superior Tribunal de Justiça (STJ) vai decidir se os benefícios da lei são aplicáveis quando o voto de qualidade no Carf é usado apenas para definir a decadência."
    }
   },
   {
@@ -69281,10 +69281,10 @@
    ],
    "n_artigos": 1,
    "ficha": {
-    "nome": "Regras do ICMS para itens essenciais",
-    "o_que_e": "A Lei Complementar (LC) nº 194/2022 classifica energia elétrica, combustíveis e telefonia como essenciais, limitando a alíquota do Imposto sobre Circulação de Mercadorias e Serviços (ICMS). Na prática, a norma retira cobranças extras aplicadas a produtos supérfluos e reduz o imposto cobrado do consumidor final.",
-    "discussao": "Os estados contestam no Supremo Tribunal Federal (STF) o teto da alíquota, regras de compensação e a retirada da Tarifa de Uso do Sistema de Transmissão de Energia Elétrica (TUST) e da Tarifa de Uso do Sistema de Distribuição de Energia Elétrica (TUSD) da base de cálculo. Discute-se também a restituição do adicional do Fundo de Combate e Erradicação da Pobreza (FECP).",
-    "recente": "O STF proibiu a cobrança do adicional do fundo em Sergipe a partir de 2027 na Ação Direta de In"
+    "nome": "Impostos sobre serviços essenciais de energia",
+    "o_que_e": "A Lei Complementar (LC) nº 194/2022 classificou serviços como energia elétrica e telefonia como essenciais. Com isso, a população deixa de pagar taxas adicionais de impostos que incidem apenas sobre itens considerados supérfluos.",
+    "discussao": "Estados e contribuintes discutem no Supremo Tribunal Federal (STF) a cobrança do adicional relativo ao Fundo Estadual de Combate à Pobreza (FECP) e a inclusão de tarifas de transmissão e distribuição de energia na base de cálculo do imposto.",
+    "recente": "O STF proibiu a cobrança do adicional do fundo de combate à pobreza sobre a telefonia em Sergipe"
    }
   },
   {
@@ -69678,9 +69678,10 @@
    ],
    "n_artigos": 0,
    "ficha": {
-    "nome": "Exclusão do imposto sobre serviços",
-    "o_que_e": "A medida afeta a definição de cobrança tributária ao debater se o Imposto sobre Serviços (ISS) deve fazer parte do cálculo do Programa de Integração Social (PIS) e da Contribuição para o Financiamento da Seguridade Social (Cofins). Na prática, a retirada desse imposto municipal reduz a base de cobrança das contribuições federais e pode garantir a recuperação tributária de valores pagos pelas empresas.",
-    "discussao": "O Supremo Tribunal Federal (STF) analisa se o tributo municipal pode compor a base das contribuições federais, em debate que envolve os contribuintes e a Fazenda Nacional. A controvérsia inclui também a modulação dos efeitos para"
+    "nome": "Imposto municipal no PIS e Cofins",
+    "o_que_e": "O caso trata da inclusão do Imposto sobre Serviços (ISS) na base de cálculo do PIS e da Cofins. Na prática, retirar o imposto diminui a cobrança tributária sobre os negócios e permite que as empresas recuperem valores pagos.",
+    "discussao": "O Supremo Tribunal Federal (STF) debateu a constitucionalidade da cobrança, reunindo questionamentos de empresas e pedidos de suspensão de processos por parte da Fazenda.",
+    "recente": "O STF concluiu o julgamento por 6 votos a 5 e afastou a cobrança do tributo da base das contribuições, de modo que o alcance final da vitória depende da modulação de efeitos."
    }
   },
   {
