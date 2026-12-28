@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-28T12:52:26.775828+00:00",
+ "gerado_em": "2026-12-28T14:51:40.038317+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,55 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "2e297d12d1",
+   "tipo": "video",
+   "titulo": "NOVAS DATAS PARA EMITIR NF: simples nacional, condomínios e locação de imóveis",
+   "resumo": "",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-28T14:35:18+00:00",
+   "atualizada": "2026-12-28T14:35:18+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Flávia Holanda Gaeta",
+     "categoria": "video",
+     "titulo": "NOVAS DATAS PARA EMITIR NF: simples nacional, condomínios e locação de imóveis",
+     "url": "https://www.youtube.com/shorts/rESJooUPEwk",
+     "data": "2026-12-28T14:35:18+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8b1845525e",
+   "tipo": "noticia",
+   "titulo": "BC bate recorde de liquidações desde 2002 ainda sem reformulação de regimes de resolução",
+   "resumo": "Lei que rege liquidações extrajudiciais é de 1974; projeto que atualiza regras está parado na Câmara desde rejeição do relatório, em outubro",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-28T13:00:20+00:00",
+   "atualizada": "2026-12-28T13:00:20+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2026/06/18739180033-bdd882664a-k-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "BC bate recorde de liquidações desde 2002 ainda sem reformulação de regimes de resolução",
+     "url": "https://www.jota.info/tributos-e-empresas/mercado/bc-bate-recorde-de-liquidacoes-desde-2002-ainda-sem-reformulacao-de-regimes-de-resolucao",
+     "data": "2026-12-28T13:00:20+00:00"
+    }
+   ]
+  },
   {
    "id": "821bb813e3",
    "tipo": "video",
@@ -79654,7 +79703,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+4486%2F2025",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "c8a706f6cc",
     "9a4f455515"
