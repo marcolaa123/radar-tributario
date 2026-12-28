@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-28T14:51:40.038317+00:00",
+ "gerado_em": "2026-12-28T16:52:12.801513+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,29 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "92dd1f8af7",
+   "tipo": "video",
+   "titulo": "PELO FIM DO CNPJ TÉCNICO",
+   "resumo": "",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-28T16:45:00+00:00",
+   "atualizada": "2026-12-28T16:45:00+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Flávia Holanda Gaeta",
+     "categoria": "video",
+     "titulo": "PELO FIM DO CNPJ TÉCNICO",
+     "url": "https://www.youtube.com/shorts/L4_wXB4TvkM",
+     "data": "2026-12-28T16:45:00+00:00"
+    }
+   ]
+  },
   {
    "id": "2e297d12d1",
    "tipo": "video",
@@ -141,6 +164,29 @@
      "categoria": "imprensa",
      "titulo": "Levando a renúncia de receitas a sério: LC 224, EC 143, STF e Congresso",
      "url": "https://conjur.com.br/2026-dez-28/levando-a-renuncia-de-receitas-a-serio-lc-224-ec-143-stf-e-congresso/",
+     "data": "2026-12-28T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "949ef07194",
+   "tipo": "noticia",
+   "titulo": "‘Minerador Fiscal’ da SEF/MG identifica potencial sonegação de R$ 338 milhões Mon Dec 28 11:00:00 BRT 2026",
+   "resumo": "Secretaria de Estado da Fazenda - Site oficial da Secretaria de Estado da Fazenda de Minas Gerais",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-28T12:00:00+00:00",
+   "atualizada": "2026-12-28T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "SEF/MG",
+     "categoria": "oficial",
+     "titulo": "‘Minerador Fiscal’ da SEF/MG identifica potencial sonegação de R$ 338 milhões Mon Dec 28 11:00:00 BRT 2026",
+     "url": "https://www.fazenda.mg.gov.br/noticias/2026/2026.12.28_MineradorFiscal/index.html",
      "data": "2026-12-28T12:00:00+00:00"
     }
    ]
@@ -19673,10 +19719,10 @@
    ]
   },
   {
-   "id": "8c745999f0",
+   "id": "50dfd2d946",
    "tipo": "noticia",
-   "titulo": "Justiça Federal do DF dá liminar para suspender imposto sobre exportação de petróleo",
-   "resumo": "A decisão derruba a resolução do Comitê Executivo de Gestão da Câmara de Comércio Exterior (Gecex), que manteve o imposto de 12%",
+   "titulo": "Justiça Federal suspende imposto de exportação de 12% sobre petróleo",
+   "resumo": "A 17ª Vara Federal de Brasília suspendeu, nesta quinta-feira (27/8), em decisão liminar, a cobrança de alíquota de 12% do imposto de exportação incidente sobre a venda de óleos brutos de petróleo e de minerais betuminosos (rochas e substâncias ricas em hidrocarbonetos).",
    "editoria": "Normas e Fisco",
    "reforma": false,
    "citacoes": [
@@ -19685,21 +19731,11 @@
    "chaves": [
     "mp 1340"
    ],
-   "data": "2026-08-27T17:34:47-03:00",
+   "data": "2026-08-28T19:45:38+00:00",
    "atualizada": "2026-09-01T16:02:38+00:00",
-   "n_fontes": 2,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2023/03/john-cameron-tm9rt6btmys-unsplash-e1678376417712.jpg",
-    "fonte": "JOTA"
-   },
+   "n_fontes": 1,
+   "imagem": null,
    "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "Justiça Federal do DF dá liminar para suspender imposto sobre exportação de petróleo",
-     "url": "https://www.jota.info/tributos/justica-federal-do-df-da-liminar-para-suspender-imposto-sobre-exportacao-de-petroleo",
-     "data": "2026-08-27T17:34:47-03:00"
-    },
     {
      "fonte": "Conjur",
      "categoria": "imprensa",
@@ -70530,7 +70566,7 @@
     "643ef0576c",
     "1911d4a9b9",
     "f9237854ee",
-    "8c745999f0"
+    "50dfd2d946"
    ],
    "n_artigos": 0
   },
@@ -76626,7 +76662,7 @@
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
-    "8c745999f0",
+    "50dfd2d946",
     "f9237854ee",
     "1911d4a9b9",
     "643ef0576c",
