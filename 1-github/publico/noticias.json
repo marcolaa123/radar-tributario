@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-28T00:00:34.557943+00:00",
+ "gerado_em": "2026-12-28T00:55:53.962096+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -41620,6 +41620,40 @@
    ]
   },
   {
+   "id": "173dfb217e",
+   "tipo": "noticia",
+   "titulo": "Hugo Motta cria comissões para discutir PNE, isenção do Imposto de Renda e inteligência artificial",
+   "resumo": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), criou nesta sexta-feira (4) três comissões especiais para tratar do novo Plano Nacional de Educação ( PL 2614/24 ), da isenção do Imposto de Renda para quem ganha até R$ 5 mil ( PL 1087/25 ) e sobre o uso da inteligência artificial (PL 2338/23).",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [
+    "PL 1.087/2025",
+    "PL 2.338/2023",
+    "PL 2.614/2024"
+   ],
+   "chaves": [
+    "pl 1087",
+    "pl 2338",
+    "pl 2614"
+   ],
+   "data": "2025-04-04T16:20:00-03:00",
+   "atualizada": "2025-04-04T16:20:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://www.camara.leg.br/midias/image/2025/04/img20250403101028241-768x473.jpg",
+    "fonte": "Agência Câmara"
+   },
+   "itens": [
+    {
+     "fonte": "Agência Câmara",
+     "categoria": "oficial",
+     "titulo": "Hugo Motta cria comissões para discutir PNE, isenção do Imposto de Renda e inteligência artificial",
+     "url": "https://www.camara.leg.br/noticias/1147592-hugo-motta-cria-comissoes-para-discutir-pne-isencao-do-imposto-de-renda-e-inteligencia-artificial",
+     "data": "2025-04-04T16:20:00-03:00"
+    }
+   ]
+  },
+  {
    "id": "2b4457b409",
    "tipo": "artigo",
    "titulo": "Tributação de dividendo PLP 1.087: Desafio para investimento no Brasil",
@@ -68651,6 +68685,52 @@
    }
   },
   {
+   "chave": "pl 1087",
+   "rotulo": "PL 1.087/2025",
+   "pautas": [
+    "e41290ca40",
+    "78a926d8b5",
+    "78c4292a9e",
+    "50060b9bc0",
+    "173dfb217e",
+    "ae9b7d02be",
+    "f160a24203",
+    "539d1b3528",
+    "c66f52a41a",
+    "13db5d6f1c",
+    "1316d9dba2",
+    "e95bb38cb7",
+    "073d54a0fd",
+    "7b20caa0f8",
+    "385474688d",
+    "3cff9a0239",
+    "e35ab7dd87",
+    "2606da6b56",
+    "4aa0b3e2d4",
+    "0cc2e67a61",
+    "eaa9f1f653",
+    "2e898c2a1f",
+    "0c2ebaa255",
+    "d6c3ebb287",
+    "4bcbd33b68",
+    "01fc5a24bd",
+    "9a15ae9e01",
+    "42d0f7f0e2",
+    "75bff6d900",
+    "9d7a1c94c8",
+    "1bd6cfe0e6",
+    "ff21926af4",
+    "6e8a75ffe3"
+   ],
+   "n_artigos": 2,
+   "ficha": {
+    "nome": "Alterações no Imposto de Renda",
+    "o_que_e": "O Projeto de Lei (PL) nº 1.087/2025 eleva a faixa de isenção do Imposto de Renda das Pessoas Físicas (IRPF) para quem ganha até cinco mil reais mensais. A norma também passa a tributar lucros e dividendos e institui a cobrança mínima sobre altas rendas. Na prática, os trabalhadores de menor renda deixam de pagar o imposto, enquanto empresários e investidores passam a ter seus ganhos de empresas tributados.",
+    "discussao": "Advogados, contadores e investidores questionam a insegurança jurídica nas regras de transição de lucros e os impactos em investidores estrangeiros. A discussão envolve ainda a redação do cálculo da alíquota efetiva e propostas de tributação sobre apostas.",
+    "recente": "O projeto foi aprovado e transformou-se na Lei nº 15.270/2025. Com a instituição da tributação mínima para altas rendas, famílias empresárias reavaliam o uso de estruturas como holdings para reorganizar seus gastos."
+   }
+  },
+  {
    "chave": "adc 49",
    "rotulo": "ADC 49",
    "pautas": [
@@ -68688,51 +68768,6 @@
     "9ba324d2f3"
    ],
    "n_artigos": 0
-  },
-  {
-   "chave": "pl 1087",
-   "rotulo": "PL 1.087/2025",
-   "pautas": [
-    "e41290ca40",
-    "78a926d8b5",
-    "78c4292a9e",
-    "50060b9bc0",
-    "ae9b7d02be",
-    "f160a24203",
-    "539d1b3528",
-    "c66f52a41a",
-    "13db5d6f1c",
-    "1316d9dba2",
-    "e95bb38cb7",
-    "073d54a0fd",
-    "7b20caa0f8",
-    "385474688d",
-    "3cff9a0239",
-    "e35ab7dd87",
-    "2606da6b56",
-    "4aa0b3e2d4",
-    "0cc2e67a61",
-    "eaa9f1f653",
-    "2e898c2a1f",
-    "0c2ebaa255",
-    "d6c3ebb287",
-    "4bcbd33b68",
-    "01fc5a24bd",
-    "9a15ae9e01",
-    "42d0f7f0e2",
-    "75bff6d900",
-    "9d7a1c94c8",
-    "1bd6cfe0e6",
-    "ff21926af4",
-    "6e8a75ffe3"
-   ],
-   "n_artigos": 2,
-   "ficha": {
-    "nome": "Alterações no Imposto de Renda",
-    "o_que_e": "O Projeto de Lei (PL) nº 1.087/2025 eleva a faixa de isenção do Imposto de Renda das Pessoas Físicas (IRPF) para quem ganha até cinco mil reais mensais. A norma também passa a tributar lucros e dividendos e institui a cobrança mínima sobre altas rendas. Na prática, os trabalhadores de menor renda deixam de pagar o imposto, enquanto empresários e investidores passam a ter seus ganhos de empresas tributados.",
-    "discussao": "Advogados, contadores e investidores questionam a insegurança jurídica nas regras de transição de lucros e os impactos em investidores estrangeiros. A discussão envolve ainda a redação do cálculo da alíquota efetiva e propostas de tributação sobre apostas.",
-    "recente": "O projeto foi aprovado e transformou-se na Lei nº 15.270/2025. Com a instituição da tributação mínima para altas rendas, famílias empresárias reavaliam o uso de estruturas como holdings para reorganizar seus gastos."
-   }
   },
   {
    "chave": "lei 14789",
@@ -71026,6 +71061,22 @@
    "n_artigos": 0
   },
   {
+   "chave": "pl 2338",
+   "rotulo": "PL 2.338/2023",
+   "pautas": [
+    "5ec406b68c",
+    "173dfb217e",
+    "12f259dae9"
+   ],
+   "n_artigos": 0,
+   "ficha": {
+    "nome": "Regulação da inteligência artificial",
+    "o_que_e": "O Projeto de Lei (PL) nº 2.338/2023 estabelece regras para o uso da inteligência artificial (IA) no Brasil. Na prática, a proposta cria diretrizes para a tecnologia e define a inclusão de grandes empresas do setor em enquadramentos de alto risco.",
+    "discussao": "O impasse ocorre entre o governo federal e as empresas de tecnologia, que pressionam pela retirada do dispositivo sobre a classificação em alto risco. O tema é analisado por parlamentares em uma comissão especial criada na Câmara dos Deputados (CD).",
+    "recente": "A Câmara dos Deputados deve votar a proposta apenas no ano que vem, segundo avaliação de parlamentares que integram a comissão especial responsável pela matéria."
+   }
+  },
+  {
    "chave": "tema 1282",
    "rotulo": "Tema 1.282",
    "pautas": [
@@ -72048,15 +72099,6 @@
    "pautas": [
     "fd378d0f81",
     "48567fcf0c"
-   ],
-   "n_artigos": 0
-  },
-  {
-   "chave": "pl 2338",
-   "rotulo": "PL 2.338/2023",
-   "pautas": [
-    "5ec406b68c",
-    "12f259dae9"
    ],
    "n_artigos": 0
   },
@@ -74182,6 +74224,7 @@
     "539d1b3528",
     "f160a24203",
     "ae9b7d02be",
+    "173dfb217e",
     "50060b9bc0",
     "78a926d8b5",
     "78c4292a9e",
@@ -77324,6 +77367,27 @@
     "discussao": "As notícias questionam a legalidade de enquadrar instituições de pagamento na LC 105/2001 para exigências sobre movimentações do Pix. Além disso, abordam a anulação de auto de infração pelo Tribunal de Justiça do Piauí (TJ-PI) decorrente do uso de dados bancários obtidos sem um processo prévio instaurado."
    }
   },
+  "pl 2338": {
+   "chave": "pl 2338",
+   "rotulo": "PL 2.338/2023",
+   "sigla": "PL",
+   "tipo": "Projeto de Lei",
+   "nome": "Projeto de Lei nº 2.338/2023",
+   "data": "",
+   "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2487262",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "direto",
+   "pautas": [
+    "12f259dae9",
+    "173dfb217e",
+    "5ec406b68c"
+   ],
+   "ia": {
+    "simples": "O Projeto de Lei (PL) nº 2.338/2023 estabelece diretrizes para o desenvolvimento, o fomento e o uso ético e responsável da Inteligência Artificial (IA). A proposta busca assegurar como efeito prático que a aplicação dessas tecnologias seja voltada para a centralidade da pessoa humana.",
+    "discussao": "As matérias abordam a disputa entre empresas de tecnologia e o governo federal quanto à permanência de big techs em alto risco, além de mencionarem a avaliação de que a votação da proposta deve ficar para o ano seguinte."
+   }
+  },
   "tema 816": {
    "chave": "tema 816",
    "rotulo": "Tema 816",
@@ -78489,7 +78553,11 @@
    "pautas": [
     "1336f6d149",
     "52b7a63cf3"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que a norma implementou o Regime Especial de Tributação (RET), um regime opcional voltado para incorporadoras imobiliárias. O efeito prático é permitir que as empresas paguem um percentual fixo de 4% sobre as receitas mensais recebidas para a quitação unificada de seus tributos.",
+    "discussao": "As notícias discutem que as incorporadoras integrantes do RET não precisam requerer nova habilitação a partir de 1º de janeiro de 2027 em razão da troca de tributos. Esclarece-se que os atos de habilitação já expedidos permanecem eficazes, desde que continuem válidos e preencham os requisitos prev"
+   }
   },
   "lei 14597": {
    "chave": "lei 14597",
@@ -78551,26 +78619,6 @@
     "discussao": "As notícias destacam que o texto seguiu para a sanção presidencial prevendo a taxação de grandes empresas de tecnologia e o aumento de tributos sobre instituições bancárias. Além disso, discute-se que o projeto passa a tributar investimentos que atualmente possuem isenção do Imposto de Renda (IR)."
    }
   },
-  "pl 2338": {
-   "chave": "pl 2338",
-   "rotulo": "PL 2.338/2023",
-   "sigla": "PL",
-   "tipo": "Projeto de Lei",
-   "nome": "Projeto de Lei nº 2.338/2023",
-   "data": "",
-   "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
-   "link": "https://www.camara.leg.br/propostas-legislativas/2487262",
-   "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
-   "pautas": [
-    "12f259dae9",
-    "5ec406b68c"
-   ],
-   "ia": {
-    "simples": "O Projeto de Lei (PL) nº 2.338/2023 estabelece diretrizes para o desenvolvimento, o fomento e o uso ético e responsável da Inteligência Artificial (IA). A proposta busca assegurar como efeito prático que a aplicação dessas tecnologias seja voltada para a centralidade da pessoa humana.",
-    "discussao": "As matérias abordam a disputa entre empresas de tecnologia e o governo federal quanto à permanência de big techs em alto risco, além de mencionarem a avaliação de que a votação da proposta deve ficar para o ano seguinte."
-   }
-  },
   "tema 1130": {
    "chave": "tema 1130",
    "rotulo": "Tema 1.130",
@@ -78585,7 +78633,11 @@
    "pautas": [
     "dba1893844",
     "4cf1588f28"
-   ]
+   ],
+   "ia": {
+    "simples": "Segundo as notícias, o Tema 1.130 do Supremo Tribunal Federal (STF) pacificou que pertence aos municípios, aos estados e ao Distrito Federal a titularidade das receitas arrecadadas a título de Imposto de Renda Retido na Fonte (IRRF) incidente sobre valores por eles pagos. Na prática, a decisão define quais entes federativos são os titulares da arrecadação desse tributo.",
+    "discussao": "Os textos discutem a retenção do imposto na fonte e a imunidade das estatais, ressaltando que ainda persiste uma controvérsia jurídica quanto ao alcance da restituição do IRRF devida aos municípios após a fixação da tese vinculante."
+   }
   },
   "lc 238": {
    "chave": "lc 238",
@@ -84446,6 +84498,21 @@
    "tipo_link": "busca",
    "pautas": [
     "6b7aef86de"
+   ]
+  },
+  "pl 2614": {
+   "chave": "pl 2614",
+   "rotulo": "PL 2.614/2024",
+   "sigla": "PL",
+   "tipo": "Projeto de Lei",
+   "nome": "Projeto de Lei nº 2.614/2024",
+   "data": "",
+   "ementa": "Aprova o Plano Nacional de Educação para o decênio 2024-2034.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2443764",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "direto",
+   "pautas": [
+    "173dfb217e"
    ]
   },
   "re 1326559": {
