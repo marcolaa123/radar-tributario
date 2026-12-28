@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-28T16:52:12.801513+00:00",
+ "gerado_em": "2026-12-28T18:57:41.558398+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -35,6 +35,89 @@
      "titulo": "PELO FIM DO CNPJ TÉCNICO",
      "url": "https://www.youtube.com/shorts/L4_wXB4TvkM",
      "data": "2026-12-28T16:45:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ca27869925",
+   "tipo": "artigo",
+   "titulo": "O diferimento tributário e o futuro do agronegócio brasileiro",
+   "resumo": "Por Jerônimo Goergen. A antecipação tributária pode comprometer o capital de giro do setor, pressionar a renda dos produtores rurais e reduzir a competitividade do agronegócio.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-28T15:35:46-03:00",
+   "atualizada": "2026-12-28T15:35:46-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC471231AT1AP11.jpg?v=20261228150527",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "O diferimento tributário e o futuro do agronegócio brasileiro",
+     "url": "https://www.migalhas.com.br/depeso/471231/o-diferimento-tributario-e-o-futuro-do-agronegocio-brasileiro",
+     "data": "2026-12-28T15:35:46-03:00"
+    }
+   ]
+  },
+  {
+   "id": "245113da6a",
+   "tipo": "artigo",
+   "titulo": "Reforma tributária: Os limites do conceito de segurança cibernética",
+   "resumo": "Por Matheus Fellipe Pereira. O alcance dos códigos da NBS previstos no anexo XI da LC 214/25, podem limitar os serviços de segurança cibernética sujeitos à redução das alíquotas de IBS e CBS.",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [
+    "LC 214/2025"
+   ],
+   "chaves": [
+    "lc 214"
+   ],
+   "data": "2026-12-28T15:20:04-03:00",
+   "atualizada": "2026-12-28T15:20:04-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC471222AT1AP11.jpg?v=20261228150402",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Reforma tributária: Os limites do conceito de segurança cibernética",
+     "url": "https://www.migalhas.com.br/depeso/471222/reforma-tributaria-os-limites-do-conceito-de-seguranca-cibernetica",
+     "data": "2026-12-28T15:20:04-03:00"
+    }
+   ]
+  },
+  {
+   "id": "1c8fe18e14",
+   "tipo": "noticia",
+   "titulo": "Relatório coordenado pela SPE subsidia processo de governança de gastos tributários",
+   "resumo": "Governo deverá publicar decreto para regulamentar dispositivo da Lei Complementar nº 224/2025, que criou critérios para concessão, monitoramento e avaliação de benefícios tributários federais",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [
+    "LC 224/2025"
+   ],
+   "chaves": [
+    "lc 224"
+   ],
+   "data": "2026-12-28T14:59:40-03:00",
+   "atualizada": "2026-12-28T14:59:40-03:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Relatório coordenado pela SPE subsidia processo de governança de gastos tributários",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/relatorio-coordenado-pela-spe-subsidia-processo-de-governanca-de-gastos-tributarios",
+     "data": "2026-12-28T14:59:40-03:00"
     }
    ]
   },
@@ -68278,7 +68361,8 @@
     "9cce0af4df",
     "4fad824094",
     "c6fae1e122",
-    "da8b52c2f5"
+    "da8b52c2f5",
+    "1c8fe18e14"
    ],
    "n_artigos": 2,
    "ficha": {
@@ -71537,7 +71621,13 @@
     "40f7de3cf8",
     "a562b67bc6"
    ],
-   "n_artigos": 0
+   "n_artigos": 0,
+   "ficha": {
+    "nome": "Nova lei do microempreendedor individual",
+    "o_que_e": "A Lei Complementar (LC) nº 238/2026 amplia o limite de receita e perdoa dívidas previdenciárias atrasadas de quem atua como Microempreendedor Individual (MEI). Na prática, o perdão das dívidas ocorre automaticamente a partir de 2027, desde que as guias mensais do primeiro semestre sejam pagas em dia.",
+    "discussao": "O debate envolve os alertas a microempreendedores sobre as regras para não perder o perdão das dívidas e as consequências para quem ultrapassou o faturamento em 2026.",
+    "recente": "O teto anual sobe para 110 mil reais em"
+   }
   },
   {
    "chave": "mp 1399",
@@ -73326,6 +73416,7 @@
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
+    "245113da6a",
     "821bb813e3",
     "a6a9282aa3",
     "3e21bbef80",
@@ -73659,6 +73750,7 @@
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
+    "1c8fe18e14",
     "da8b52c2f5",
     "c6fae1e122",
     "4fad824094",
