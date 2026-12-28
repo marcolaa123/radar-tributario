@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-28T00:55:53.962096+00:00",
+ "gerado_em": "2026-12-28T02:54:42.302719+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -41620,10 +41620,10 @@
    ]
   },
   {
-   "id": "173dfb217e",
+   "id": "0710822e2d",
    "tipo": "noticia",
-   "titulo": "Hugo Motta cria comissões para discutir PNE, isenção do Imposto de Renda e inteligência artificial",
-   "resumo": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), criou nesta sexta-feira (4) três comissões especiais para tratar do novo Plano Nacional de Educação ( PL 2614/24 ), da isenção do Imposto de Renda para quem ganha até R$ 5 mil ( PL 1087/25 ) e sobre o uso da inteligência artificial (PL 2338/23).",
+   "titulo": "Motta anuncia comissão especial para analisar isenção do IR para quem ganha até R$ 5 mil",
+   "resumo": "Hugo Motta recebe de Lula o projeto da isenção de IR para quem ganha até R$ 5 mil - Foto: Marina Ramos / Câmara dos Deputados",
    "editoria": "Legislativo",
    "reforma": false,
    "citacoes": [
@@ -41636,14 +41636,21 @@
     "pl 2338",
     "pl 2614"
    ],
-   "data": "2025-04-04T16:20:00-03:00",
+   "data": "2025-04-03T08:30:00-03:00",
    "atualizada": "2025-04-04T16:20:00-03:00",
    "n_fontes": 1,
    "imagem": {
-    "src": "https://www.camara.leg.br/midias/image/2025/04/img20250403101028241-768x473.jpg",
+    "src": "https://www.camara.leg.br/midias/image/2025/04/img20250318131043317-768x473.jpg",
     "fonte": "Agência Câmara"
    },
    "itens": [
+    {
+     "fonte": "Agência Câmara",
+     "categoria": "oficial",
+     "titulo": "Motta anuncia comissão especial para analisar isenção do IR para quem ganha até R$ 5 mil",
+     "url": "https://www.camara.leg.br/noticias/1146751-motta-anuncia-comissao-especial-para-analisar-isencao-do-ir-para-quem-ganha-ate-r-5-mil",
+     "data": "2025-04-03T08:30:00-03:00"
+    },
     {
      "fonte": "Agência Câmara",
      "categoria": "oficial",
@@ -68692,7 +68699,7 @@
     "78a926d8b5",
     "78c4292a9e",
     "50060b9bc0",
-    "173dfb217e",
+    "0710822e2d",
     "ae9b7d02be",
     "f160a24203",
     "539d1b3528",
@@ -71065,7 +71072,7 @@
    "rotulo": "PL 2.338/2023",
    "pautas": [
     "5ec406b68c",
-    "173dfb217e",
+    "0710822e2d",
     "12f259dae9"
    ],
    "n_artigos": 0,
@@ -74224,7 +74231,7 @@
     "539d1b3528",
     "f160a24203",
     "ae9b7d02be",
-    "173dfb217e",
+    "0710822e2d",
     "50060b9bc0",
     "78a926d8b5",
     "78c4292a9e",
@@ -77380,7 +77387,7 @@
    "tipo_link": "direto",
    "pautas": [
     "12f259dae9",
-    "173dfb217e",
+    "0710822e2d",
     "5ec406b68c"
    ],
    "ia": {
@@ -78495,7 +78502,11 @@
     "15a25df5df",
     "90bdf8c2ca",
     "0556efd5e2"
-   ]
+   ],
+   "ia": {
+    "simples": "As notícias informam que o Supremo Tribunal Federal (STF) vedou o crédito de Imposto sobre Circulação de Mercadorias e Serviços (ICMS) na compra de bens e materiais de uso e consumo empregados na produção voltada à exportação. Como efeito prático, definiu-se que a não cumulatividade desse imposto segue o critério do crédito físico para o estabelecimento industrial exportador.",
+    "discussao": "Os textos debatem a pretensão dos contribuintes de aproveitar créditos sobre materiais de uso e consumo utilizados na produção com imunidade tributária. Discute-se também que a aplicação da imunidade tributária no processo de exportação depende de Lei Complementar (LC)."
+   }
   },
   "re 704815": {
    "chave": "re 704815",
@@ -78653,7 +78664,11 @@
    "pautas": [
     "40f7de3cf8",
     "332308523b"
-   ]
+   ],
+   "ia": {
+    "simples": "Diante da ausência de ementa oficial, as notícias informam que a Lei Complementar nº 238/2026 atualiza as regras do microempreendedor individual (MEI), ampliando o limite de receita e prevendo a remissão de dívidas previdenciárias. Como efeito prático, os débitos atrasados são perdoados a partir de 1º de janeiro de 2027 sem necessidade de requerimento, sob a condição de pagamento em dia dos valores de janeiro a junho de 2027.",
+    "discussao": "As notícias analisam o alcance da norma frente à saída de mais de 570 mil MEIs do regime em 2024, apontando-a como uma das alterações mais"
+   }
   },
   "tema 1210": {
    "chave": "tema 1210",
@@ -78669,7 +78684,11 @@
    "pautas": [
     "59cd9c5a3d",
     "5c9adcad75"
-   ]
+   ],
+   "ia": {
+    "simples": "Conforme informam as notícias, o Tema 1.210 dos Recursos Repetitivos do Superior Tribunal de Justiça (STJ) restringe a desconsideração da personalidade jurídica nas relações civis e empresariais. Como efeito prático, essa decisão reforçou a proteção à autonomia patrimonial das empresas e ao patrimônio do sócio.",
+    "discussao": "As notícias discutem que esse entendimento sobre o patrimônio do sócio não se aplica ao Fisco e não vale para a dívida tributária. Ressalta-se também que, no âmbito da execução fiscal, o administrador da empresa continua sujeito a regras próprias."
+   }
   },
   "tema 1428": {
    "chave": "tema 1428",
@@ -84512,7 +84531,7 @@
    "fonte_link": "Câmara dos Deputados",
    "tipo_link": "direto",
    "pautas": [
-    "173dfb217e"
+    "0710822e2d"
    ]
   },
   "re 1326559": {
