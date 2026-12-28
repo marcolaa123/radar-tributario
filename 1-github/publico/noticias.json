@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-28T10:51:38.228208+00:00",
+ "gerado_em": "2026-12-28T12:52:26.775828+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,35 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "821bb813e3",
+   "tipo": "video",
+   "titulo": "IMÓVEL PJ EM USO POR SÓCIO OU FAMILIAR? Base de cálculo definida para IBS e CBS",
+   "resumo": "IMÓVEL DA EMPRESA CEDIDO DE GRAÇA OU ABAIXO DO MERCADO: COMO FICA A BASE DE CBS E IBS A REGRACBS e IBS incidem sobre o fornecimento não oneroso, ou a valor inferior ao de mercado, feito pelo contribuinte a sócios, acionistas, administradores, conselheiros, empregados e cônjuges e parentes até o 3º grau dessas pessoas, e também a parte relacionada (LC 214/2025, art. 5º, I e IV; Decreto 12.955/2026, arts. 5º e 360, § 1º). A BASE DE CÁLCULOÉ o valor de mercado, e não o valor do contrato (LC 214, art. 5º, § 9º, e art. 12, § 4º; Decreto, art. 364, § 7º).",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [
+    "Decreto 12.955/2026",
+    "LC 214/2025"
+   ],
+   "chaves": [
+    "decreto 12955",
+    "lc 214"
+   ],
+   "data": "2026-12-28T12:16:12+00:00",
+   "atualizada": "2026-12-28T12:16:12+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Flávia Holanda Gaeta",
+     "categoria": "video",
+     "titulo": "IMÓVEL PJ EM USO POR SÓCIO OU FAMILIAR? Base de cálculo definida para IBS e CBS",
+     "url": "https://www.youtube.com/shorts/lxOVjszfrPo",
+     "data": "2026-12-28T12:16:12+00:00"
+    }
+   ]
+  },
   {
    "id": "753ef32df6",
    "tipo": "noticia",
@@ -34,6 +63,35 @@
      "categoria": "imprensa",
      "titulo": "Mito dos 120 dias do Afac e o parecer de 1984 que ainda aparece no Carf",
      "url": "https://conjur.com.br/2026-dez-28/o-mito-dos-120-dias-do-afac-e-o-parecer-de-1984-que-ainda-aparece-no-carf/",
+     "data": "2026-12-28T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "da8b52c2f5",
+   "tipo": "noticia",
+   "titulo": "Levando a renúncia de receitas a sério: LC 224, EC 143, STF e Congresso",
+   "resumo": "A LC 224, a EC 143 e a súmula vinculante aprovada pelo STF representam um avanço em relação ao regime anterior",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "EC 143",
+    "LC 224"
+   ],
+   "chaves": [
+    "ec 143",
+    "lc 224"
+   ],
+   "data": "2026-12-28T12:00:00+00:00",
+   "atualizada": "2026-12-28T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Levando a renúncia de receitas a sério: LC 224, EC 143, STF e Congresso",
+     "url": "https://conjur.com.br/2026-dez-28/levando-a-renuncia-de-receitas-a-serio-lc-224-ec-143-stf-e-congresso/",
      "data": "2026-12-28T12:00:00+00:00"
     }
    ]
@@ -68134,7 +68192,8 @@
     "ddc910b2c1",
     "9cce0af4df",
     "4fad824094",
-    "c6fae1e122"
+    "c6fae1e122",
+    "da8b52c2f5"
    ],
    "n_artigos": 2,
    "ficha": {
@@ -69438,6 +69497,31 @@
    }
   },
   {
+   "chave": "decreto 12955",
+   "rotulo": "Decreto 12.955/2026",
+   "pautas": [
+    "d11fc34503",
+    "f73de18837",
+    "87f5347e69",
+    "fb6b00fb90",
+    "d15b207e10",
+    "3901cc717a",
+    "bb2fddd064",
+    "0d96b30b4e",
+    "a7c07709f0",
+    "3e4c0cfc33",
+    "5932a8f3da",
+    "821bb813e3"
+   ],
+   "n_artigos": 0,
+   "ficha": {
+    "nome": "Regulamento da CBS",
+    "o_que_e": "O Decreto nº 12.955/2026 estabelece o regulamento da Contribuição sobre Bens e Serviços (CBS) para estruturar a cobrança do novo tributo federal sobre o consumo. O texto define procedimentos de pagamento imediato, normas para combustíveis e critérios para operações imobiliárias. Na prática, a norma transforma essas regras em rotinas operacionais para as empresas.",
+    "discussao": "Contribuintes apontam dúvidas sobre temas não esclarecidos na norma, como o tratamento de perdas técnicas e a tributação na arrematação de imóveis. Também há questionamentos sobre o bloqueio de ressarcimentos a quem responde a autos de infração ainda sem julgamento definitivo.",
+    "recente": "O Decreto nº 13.194/2026 alterou o regulamento para estabelecer regras de apropriação e rateio de créditos em operações de crédito e antecipação de recebíveis. A nova exigência afeta diretamente os tomadores enquadrados no regime regular."
+   }
+  },
+  {
    "chave": "lei 7713",
    "rotulo": "Lei 7.713/1988",
    "pautas": [
@@ -69458,30 +69542,6 @@
     "nome": "Isenção de Imposto de Renda",
     "o_que_e": "A Lei nº 7.713/1988 disciplina regras de tributação e prevê a isenção do Imposto de Renda (IR) sobre proventos de aposentadoria para pessoas com doenças graves ou moléstias profissionais. O efeito prático é impedir a cobrança do tributo sobre a renda de quem enfrenta enfermidades como câncer ou cegueira, aliviando os custos do próprio adoecimento.",
     "discussao": "A Fazenda Nacional e os contribuintes divergem sobre o alcance do benefício, debatendo se a regra exige aposentadoria por invalidez e se contempla doenças do trabalho ou quadros como alienação mental."
-   }
-  },
-  {
-   "chave": "decreto 12955",
-   "rotulo": "Decreto 12.955/2026",
-   "pautas": [
-    "d11fc34503",
-    "f73de18837",
-    "87f5347e69",
-    "fb6b00fb90",
-    "d15b207e10",
-    "3901cc717a",
-    "bb2fddd064",
-    "0d96b30b4e",
-    "a7c07709f0",
-    "3e4c0cfc33",
-    "5932a8f3da"
-   ],
-   "n_artigos": 0,
-   "ficha": {
-    "nome": "Regulamento da CBS",
-    "o_que_e": "O Decreto nº 12.955/2026 estabelece o regulamento da Contribuição sobre Bens e Serviços (CBS) para estruturar a cobrança do novo tributo federal sobre o consumo. O texto define procedimentos de pagamento imediato, normas para combustíveis e critérios para operações imobiliárias. Na prática, a norma transforma essas regras em rotinas operacionais para as empresas.",
-    "discussao": "Contribuintes apontam dúvidas sobre temas não esclarecidos na norma, como o tratamento de perdas técnicas e a tributação na arrematação de imóveis. Também há questionamentos sobre o bloqueio de ressarcimentos a quem responde a autos de infração ainda sem julgamento definitivo.",
-    "recente": "O Decreto nº 13.194/2026 alterou o regulamento para estabelecer regras de apropriação e rateio de créditos em operações de crédito e antecipação de recebíveis. A nova exigência afeta diretamente os tomadores enquadrados no regime regular."
    }
   },
   {
@@ -70193,6 +70253,24 @@
    "n_artigos": 0
   },
   {
+   "chave": "ec 143",
+   "rotulo": "EC 143/2026",
+   "pautas": [
+    "e9cb9daecc",
+    "ca49a16821",
+    "cbc9463add",
+    "517e79e0c3",
+    "2e271d0388",
+    "da8b52c2f5"
+   ],
+   "n_artigos": 0,
+   "ficha": {
+    "nome": "Ajuste fiscal da Emenda 143",
+    "o_que_e": "A Emenda Constitucional (EC) nº 143/2026 promove uma reforma fiscal que condiciona a compensação, adia o Imposto Seletivo e institui tributação sobre serviços digitais. A norma também modifica o pagamento de benefícios previdenciários e precatórios federais. Na prática, o credor de quantia elevada que recusar o acordo com deságio mínimo terá de esperar mais um ano para receber os valores.",
+    "discussao": "Críticos e especialistas debatem a segurança jurídica e os reflexos das novas regras sobre o crédito alimentar dos segurados, além de questionarem a natureza da cobrança sobre serviços digitais frente aos princípios da"
+   }
+  },
+  {
    "chave": "lei 10865",
    "rotulo": "Lei 10.865/2004",
    "pautas": [
@@ -70434,23 +70512,6 @@
     "nome": "Tributação de descontos e bonificações",
     "o_que_e": "O assunto trata da exigência de tributos sobre bonificações e descontos dados por fornecedores a compradores de mercadorias. Na prática, a definição estabelece se as reduções obtidas no preço devem pagar tributos como receita ou ser tratadas apenas como diminuição do custo de aquisição para quem compra.",
     "discussao": "O debate ocorre no Superior Tribunal de Justiça (STJ) a respeito da inclusão dessas reduções comerciais na base de cálculo do Programa de Integração Social (PIS) e da Contribuição para o Financiamento da Seguridade Social (Cofins). A disputa envolve critérios para distinguir receita de abatimento de preço em favor dos contribuintes"
-   }
-  },
-  {
-   "chave": "ec 143",
-   "rotulo": "EC 143/2026",
-   "pautas": [
-    "e9cb9daecc",
-    "ca49a16821",
-    "cbc9463add",
-    "517e79e0c3",
-    "2e271d0388"
-   ],
-   "n_artigos": 0,
-   "ficha": {
-    "nome": "Ajuste fiscal da Emenda 143",
-    "o_que_e": "A Emenda Constitucional (EC) nº 143/2026 promove uma reforma fiscal que condiciona a compensação, adia o Imposto Seletivo e institui tributação sobre serviços digitais. A norma também modifica o pagamento de benefícios previdenciários e precatórios federais. Na prática, o credor de quantia elevada que recusar o acordo com deságio mínimo terá de esperar mais um ano para receber os valores.",
-    "discussao": "Críticos e especialistas debatem a segurança jurídica e os reflexos das novas regras sobre o crédito alimentar dos segurados, além de questionarem a natureza da cobrança sobre serviços digitais frente aos princípios da"
    }
   },
   {
@@ -73180,6 +73241,7 @@
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
+    "821bb813e3",
     "a6a9282aa3",
     "3e21bbef80",
     "132e829e82",
@@ -73512,6 +73574,7 @@
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
+    "da8b52c2f5",
     "c6fae1e122",
     "4fad824094",
     "9cce0af4df",
@@ -75080,6 +75143,36 @@
     "discussao": "As notícias abordam controvérsias sobre a inconstitucionalidade das mudanças, destacando questionamentos sobre a violação ao pacto federativo e a inclusão das subvenções na base de cálculo tributária. Também são debatidos a intenção governamental de aumentar a arrecadação para atingir a meta de déficit fiscal zero, os impactos nos Juros sobre o Capital Próprio (JCP) e a continuidade da eficácia de entendimentos judiciais anteriores."
    }
   },
+  "decreto 12955": {
+   "chave": "decreto 12955",
+   "rotulo": "Decreto 12.955/2026",
+   "sigla": "Decreto",
+   "tipo": "Decreto",
+   "nome": "Decreto nº 12.955/2026",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "821bb813e3",
+    "5932a8f3da",
+    "3e4c0cfc33",
+    "a7c07709f0",
+    "0d96b30b4e",
+    "bb2fddd064",
+    "3901cc717a",
+    "d15b207e10",
+    "fb6b00fb90",
+    "87f5347e69",
+    "f73de18837",
+    "d11fc34503"
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que o Decreto nº 12.955/2026 institui o regulamento da Contribuição sobre Bens e Serviços (CBS). Na prática, a norma operacionaliza o mecanismo de pagamento fracionado (split payment), a apropriação de créditos tributários e as regras aplicáveis às operações imobiliárias.",
+    "discussao": "As publicações analisam a legalidade e os riscos do rateio de créditos da CBS, os critérios de valor de mercado para imóveis e o tratamento das perdas técnicas. Debate-se também a não inclusão da CBS e do Imposto sobre Bens e Serviços (IBS) na base do Imposto sobre a Renda da Pessoa"
+   }
+  },
   "tema 487": {
    "chave": "tema 487",
    "rotulo": "Tema 487",
@@ -75138,35 +75231,6 @@
    "ia": {
     "simples": "As notícias informam que a Lei Complementar 190 de 2022 (LC 190/2022) disciplina a cobrança do diferencial de alíquota (Difal) em operações interestaduais destinadas a consumidores finais. Na prática, a norma estabelece regras para a exigência do tributo entre os estados, gerando disputas judiciais sobre o momento em que a cobrança pode ser realizada.",
     "discussao": "Os textos tratam da decisão do Superior Tribunal de Justiça (STJ) de permitir a cobrança antes da norma com base na Lei Kandir e do entendimento do Supremo Tribunal Federal (STF) sobre a anterioridade nonagesimal. Discute-se também a necessidade de os estados e o Distrito Federal editarem leis locais após a promulgação da lei complementar para validar a exigência."
-   }
-  },
-  "decreto 12955": {
-   "chave": "decreto 12955",
-   "rotulo": "Decreto 12.955/2026",
-   "sigla": "Decreto",
-   "tipo": "Decreto",
-   "nome": "Decreto nº 12.955/2026",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "5932a8f3da",
-    "3e4c0cfc33",
-    "a7c07709f0",
-    "0d96b30b4e",
-    "bb2fddd064",
-    "3901cc717a",
-    "d15b207e10",
-    "fb6b00fb90",
-    "87f5347e69",
-    "f73de18837",
-    "d11fc34503"
-   ],
-   "ia": {
-    "simples": "Como a ementa oficial não está disponível, as notícias informam que o Decreto nº 12.955/2026 institui o regulamento da Contribuição sobre Bens e Serviços (CBS). Na prática, a norma operacionaliza o mecanismo de pagamento fracionado (split payment), a apropriação de créditos tributários e as regras aplicáveis às operações imobiliárias.",
-    "discussao": "As publicações analisam a legalidade e os riscos do rateio de créditos da CBS, os critérios de valor de mercado para imóveis e o tratamento das perdas técnicas. Debate-se também a não inclusão da CBS e do Imposto sobre Bens e Serviços (IBS) na base do Imposto sobre a Renda da Pessoa"
    }
   },
   "lei 7713": {
@@ -76123,6 +76187,30 @@
     "discussao": "As notícias tratam das divergências entre especialistas sobre os termos relativos ao devedor contumaz e da tramitação da proposta no Congresso Nacional. Destaca-se ainda que a falta de validação do projeto limita a redução de multas, o que pode impactar a adesão aos programas de conformidade."
    }
   },
+  "ec 143": {
+   "chave": "ec 143",
+   "rotulo": "EC 143/2026",
+   "sigla": "EC",
+   "tipo": "Emenda Constitucional",
+   "nome": "Emenda Constitucional nº 143/2026",
+   "data": "",
+   "ementa": "Constituição Federal para dispor sobre a transparência remuneratória, o",
+   "link": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "da8b52c2f5",
+    "2e271d0388",
+    "517e79e0c3",
+    "cbc9463add",
+    "ca49a16821",
+    "e9cb9daecc"
+   ],
+   "ia": {
+    "simples": "A Emenda Constitucional (EC) nº 143/2026 altera a Constituição Federal para dispor sobre transparência remuneratória e promover ampla reforma fiscal. A norma modifica regras de precatórios e benefícios previdenciários, condiciona a compensação, adia o Imposto Seletivo e prevê uma contribuição de intervenção sobre serviços digitais. Na prática, impõe deságio mínimo para precatórios federais e faz com que credores de elevado valor que recusarem o acordo esperem mais um ano.",
+    "discussao": "As notícias questionam os impactos do ajuste fiscal sobre a segurança jurídica e os créditos alimentares dos segurados, debatendo se a regra fará pagar menos ou pagar depois. Também se discutem a"
+   }
+  },
   "ec 136": {
    "chave": "ec 136",
    "rotulo": "EC 136/2025",
@@ -76361,29 +76449,6 @@
    "ia": {
     "simples": "A Medida Provisória (MP) nº 1.152/2022 altera a legislação do Imposto de Renda das Pessoas Jurídicas (IRPJ) e da Contribuição Social sobre o Lucro Líquido (CSLL) para introduzir um novo regime de preços de transferência no país. O texto revoga normas anteriores da Lei nº 9.430/1996 e modifica substancialmente a metodologia aplicada a essa apuração fiscal. Posteriormente, a medida teve seu processo legislativo concluído com a conversão na Lei nº 14.596/2023.",
     "discussao": "Os textos debatem a atuação da Receita Federal do Brasil (RFB) na implantação do novo sistema, tratando também de reflexos sobre a valoração aduaneira e sobre o limite à dedutibilidade de royalties. Também é discutida a receptividade positiva de setores econômicos ao alinhamento internacional das regras, visto como uma resposta a demandas históricas na legislação tributária."
-   }
-  },
-  "ec 143": {
-   "chave": "ec 143",
-   "rotulo": "EC 143/2026",
-   "sigla": "EC",
-   "tipo": "Emenda Constitucional",
-   "nome": "Emenda Constitucional nº 143/2026",
-   "data": "",
-   "ementa": "Constituição Federal para dispor sobre a transparência remuneratória, o",
-   "link": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "2e271d0388",
-    "517e79e0c3",
-    "cbc9463add",
-    "ca49a16821",
-    "e9cb9daecc"
-   ],
-   "ia": {
-    "simples": "A Emenda Constitucional (EC) nº 143/2026 altera a Constituição Federal para dispor sobre transparência remuneratória e promover ampla reforma fiscal. A norma modifica regras de precatórios e benefícios previdenciários, condiciona a compensação, adia o Imposto Seletivo e prevê uma contribuição de intervenção sobre serviços digitais. Na prática, impõe deságio mínimo para precatórios federais e faz com que credores de elevado valor que recusarem o acordo esperem mais um ano.",
-    "discussao": "As notícias questionam os impactos do ajuste fiscal sobre a segurança jurídica e os créditos alimentares dos segurados, debatendo se a regra fará pagar menos ou pagar depois. Também se discutem a"
    }
   },
   "plp 16": {
@@ -79589,7 +79654,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+4486%2F2025",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "c8a706f6cc",
     "9a4f455515"
