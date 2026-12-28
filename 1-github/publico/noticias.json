@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-28T19:09:29.431559+00:00",
+ "gerado_em": "2026-12-28T21:00:41.674753+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,32 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "e3c1fb8348",
+   "tipo": "noticia",
+   "titulo": "CIDE-Digital pode tratar rivais de forma desigual e gerar disputas judiciais, avaliam especialistas",
+   "resumo": "Conceitos deixados para regulamentação, como uso intensivo de mão de obra e grupo econômico, estão entre os pontos de preocupação",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-28T20:21:19+00:00",
+   "atualizada": "2026-12-28T20:21:19+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://portal.jota.info/wp-content/uploads/2026/12/pexels-shkrabaanthony-5583972-edited-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "CIDE-Digital pode tratar rivais de forma desigual e gerar disputas judiciais, avaliam especialistas",
+     "url": "https://www.jota.info/tributos/cide-digital-pode-tratar-rivais-de-forma-desigual-e-gerar-disputas-judiciais-avaliam-especialistas",
+     "data": "2026-12-28T20:21:19+00:00"
+    }
+   ]
+  },
   {
    "id": "92dd1f8af7",
    "tipo": "video",
@@ -35,6 +61,29 @@
      "titulo": "PELO FIM DO CNPJ TÉCNICO",
      "url": "https://www.youtube.com/shorts/L4_wXB4TvkM",
      "data": "2026-12-28T16:45:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "83dcd933fe",
+   "tipo": "noticia",
+   "titulo": "Tesouro Nacional divulga 9ª edição do Relatório de Projeções Fiscais",
+   "resumo": "Publicação apresenta cenários fiscais para o período de 2026 a 2036, incorpora os efeitos da Reforma Tributária e comenta os impactos das recentes medidas de consolidação fiscal sobre as perspectivas das contas públicas",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-28T16:19:36-03:00",
+   "atualizada": "2026-12-28T16:19:36-03:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Tesouro Nacional divulga 9ª edição do Relatório de Projeções Fiscais",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-nacional-divulga-9a-edicao-do-relatorio-de-projecoes-fiscais",
+     "data": "2026-12-28T16:19:36-03:00"
     }
    ]
   },
@@ -79227,7 +79276,11 @@
    "pautas": [
     "4b1ee8af1d",
     "35d312b3b8"
-   ]
+   ],
+   "ia": {
+    "simples": "O Tema 745 da repercussão geral, julgado no final de 2021 pelo Supremo Tribunal Federal (STF), pacificou o entendimento de que a energia elétrica não pode ser considerada bem supérfluo. Diante disso, foi declarada inconstitucional a alíquota majorada do Imposto sobre Circulação de Mercadorias e Serviços (ICMS) sobre energia elétrica e telecomunicações por incompatibilidade com a essencialidade. O tribunal também estabeleceu uma modulação de efeitos para ressalvar as ações ajuizadas até 5 de fevereiro de 2021.",
+    "discussao": "Os textos debatem os obstáculos criados após o trânsito em julgado para a recuperação do ICMS cobrado sobre energia elétrica. Além disso, discute-se a utilização do aumento da alíquota do imposto estadual como forma de compensação."
+   }
   },
   "solução de consulta 28": {
    "chave": "solução de consulta 28",
@@ -79243,7 +79296,11 @@
    "pautas": [
     "baf96e87af",
     "2c42e59587"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que a Solução de Consulta nº 28/2026 aborda a tributação do Vida Gerador de Benefício Livre (VGBL). O efeito prático trata da definição sobre a incidência tributária aplicável a esse produto financeiro após a morte do segurado.",
+    "discussao": "Os textos apresentam uma análise crítica sobre a existência ou não de incidência fiscal após o falecimento do titular. Além disso, debatem a tributação do VGBL frente ao princípio da não-surpresa e às premissas contratuais de apelo patrimonial e sucessório."
+   }
   },
   "lei 13043": {
    "chave": "lei 13043",
@@ -79259,7 +79316,11 @@
    "pautas": [
     "1be27d8a8b",
     "65777346ff"
-   ]
+   ],
+   "ia": {
+    "simples": "Diante da ausência de ementa oficial, as notícias informam que a Lei nº 13.043/2014 reconhece determinadas operações de beneficiamento de grãos como industrialização. Além disso, os textos apontam que a legislação promoveu alterações relativas à possibilidade de assegurar a execução fiscal por meio de apólice de seguro garantia.",
+    "discussao": "Os artigos discutem a necessidade de regular a lista de produtos com subvenção fiscal que devolve ao exportador tributos retidos na cadeia produtiva. Também é debatida a garantia do débito fiscal na cobrança judicial da dívida ativa e seus reflexos na ação penal tributária."
+   }
   },
   "ec 137": {
    "chave": "ec 137",
@@ -85269,6 +85330,21 @@
    "tipo_link": "direto",
    "pautas": [
     "30b6d751aa"
+   ]
+  },
+  "plp 167": {
+   "chave": "plp 167",
+   "rotulo": "PLP 167/2024",
+   "sigla": "PLP",
+   "tipo": "Projeto de Lei Complementar",
+   "nome": "Projeto de Lei Complementar nº 167/2024",
+   "data": "",
+   "ementa": "Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, para permitir apuração de crédito a microempresas e empresas de pequeno porte optantes pelo Simples Nacional, na hipótese de devolução total ou parcial de resíduo tributário remanescente na cadeia de produção de bens exportados.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2463712",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "direto",
+   "pautas": [
+    "a76ca5734a"
    ]
   },
   "in 2219": {
