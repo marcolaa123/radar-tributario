@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-28T04:57:18.387031+00:00",
+ "gerado_em": "2026-12-28T06:30:21.806763+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -78704,7 +78704,11 @@
    "pautas": [
     "83afb3640c",
     "f43e0b826a"
-   ]
+   ],
+   "ia": {
+    "simples": "Diante da ausência de ementa oficial, as notícias informam que o Tema 1.428 dos Recursos Repetitivos do Superior Tribunal de Justiça (STJ) envolve questões sobre a compensação de tributos federais e a aplicação do prazo prescricional do artigo 168 do Código Tributário Nacional (CTN). Em termos práticos, o tema está relacionado à análise de possíveis restrições ilegais aos direitos dos contribuintes.",
+    "discussao": "Os textos debatem questionamentos sobre a delegação de competência ao Poder Executivo para limitar, de forma discricionária e temporária, a compensação cruzada de tributos federais, com reflexos na segurança jurídica. Discute-se ainda como um julgamento favorável aos contribuintes no Conselho Administrativo de Recursos Fiscais (Carf), referente à prescrição de cinco anos, antecipa a discussão do tema no tribunal."
+   }
   },
   "lei 13467": {
    "chave": "lei 13467",
