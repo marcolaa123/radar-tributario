@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-28T02:54:42.302719+00:00",
+ "gerado_em": "2026-12-28T04:57:18.387031+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -78720,7 +78720,11 @@
    "pautas": [
     "fbae958809",
     "73b9314c5b"
-   ]
+   ],
+   "ia": {
+    "simples": "As notícias informam que a lei tratou da reforma trabalhista de 2017 e da regulamentação do trabalho em regime de home office ou teletrabalho. Na prática, a regra alterou as diretrizes para atividades desenvolvidas fora da sede do empregador.",
+    "discussao": "O Superior Tribunal de Justiça (STJ) vai decidir se há tributação sobre valores recebidos a título de hora repouso alimentação (HRA) pelo trabalhador após a norma. Noticia-se também o debate sobre a incidência de contribuições referentes às despesas no regime de teletrabalho."
+   }
   },
   "tema 1462": {
    "chave": "tema 1462",
@@ -78736,7 +78740,11 @@
    "pautas": [
     "e7a50c8119",
     "f1d5716651"
-   ]
+   ],
+   "ia": {
+    "simples": "Na ausência de ementa oficial, as notícias explicam que o Tema 1.462 do Superior Tribunal de Justiça (STJ) aborda a isenção do Imposto de Renda (IR) para militar da reserva remunerada com doença grave. O efeito prático é a decisão final sobre se esse benefício alcança a reserva remunerada ou se aplica apenas aos casos de reforma.",
+    "discussao": "As matérias questionam se a inclusão da reserva remunerada nessa isenção tributária constitui forma de interpretar ou de ampliar a lei. Também se discute o retorno do assunto ao rito dos repetitivos após ter sido reconhecido há mais de 15 anos por julgados das duas turmas de Direito Público, em parecer da Procuradoria-Geral da Fazenda Nacional e pela administração tributária federal."
+   }
   },
   "adi 4376": {
    "chave": "adi 4376",
@@ -78752,7 +78760,11 @@
    "pautas": [
     "c0edf3a713",
     "27b9299040"
-   ]
+   ],
+   "ia": {
+    "simples": "Como não há ementa disponível, as notícias informam que o Supremo Tribunal Federal (STF) concluiu o julgamento da Ação Direta de Inconstitucionalidade (ADI) 4.376 e afastou dispositivos da legislação paulista que ampliavam a cobrança do Imposto sobre a Propriedade de Veículos Automotores (IPVA) sobre veículos de empresas locadoras. Na prática, a decisão permite contestar cobranças que desconsiderem o domicílio tributário do arrendatário e os limites da competência estadual.",
+    "discussao": "As matérias discutem a vitória obtida pelas empresas locadoras de veículos e os impactos do julgamento sobre a cobrança do IPVA, as operações de leasing e a competência tributária dos estados."
+   }
   },
   "adi 4395": {
    "chave": "adi 4395",
@@ -78768,7 +78780,11 @@
    "pautas": [
     "7cf742379a",
     "9521bf925f"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias relatam que a Ação Direta de Inconstitucionalidade (ADI) nº 4.395 foi proposta em 2010 pela Associação Brasileira de Frigoríficos (Abrafrigo). O Supremo Tribunal Federal (STF) proclamou o resultado do julgamento em 15 de outubro de 2026, com base no voto médio do ministro Dias Toffoli, após mais de 16 anos de tramitação.",
+    "discussao": "As publicações discutem os desdobramentos do Funrural, tratando especificamente da sub-rogação, da legitimidade para repetir o indébito e das reviravoltas jurisprudenciais sobre a matéria ao longo das décadas."
+   }
   },
   "lei 13496": {
    "chave": "lei 13496",
@@ -78784,7 +78800,11 @@
    "pautas": [
     "accf12ac2b",
     "92bc1ef61d"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias indicam que a lei criou o Programa Especial de Regularização Tributária (PERT). Seu efeito prático é prever uma modalidade de parcelamento para a regularização dos débitos dos contribuintes.",
+    "discussao": "As notícias discutem a decisão da 2ª Turma do Superior Tribunal de Justiça (STJ), que definiu que a norma não autoriza o uso do prejuízo fiscal da pessoa jurídica para quitar dívidas pessoais do sócio controlador."
+   }
   },
   "ec 123": {
    "chave": "ec 123",
