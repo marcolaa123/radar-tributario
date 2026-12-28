@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T22:54:00.774051+00:00",
+ "gerado_em": "2026-12-28T00:00:34.557943+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -14789,29 +14789,6 @@
      "titulo": "Acordos internacionais da OMC não impedem Cide sobre direitos autorais, decide Carf",
      "url": "https://www.jota.info/tributos/acordos-internacionais-da-omc-nao-impedem-cide-sobre-direitos-autorais-decide-carf",
      "data": "2026-11-28T07:11:52-03:00"
-    }
-   ]
-  },
-  {
-   "id": "d6726d6f02",
-   "tipo": "video",
-   "titulo": "IBS: restrições à restituição de créditos ameaçam a não cumulatividade plena",
-   "resumo": "IBS: restrições à restituição de créditos ameaçam a não cumulatividade plena Halley Henares, presidente da ABAT, analisa os impactos do artigo 486 da Resolução nº 6 do Comitê Gestor do IBS, que estabelece restrições à restituição de saldos credores diante da lavratura de auto de infração. A medida coloca em xeque a não cumulatividade plena e o princípio da neutralidade tributária, pilares fundamentais da Reforma Tributária. O bloqueio da restituição de créditos, mesmo quando a exigibilidade do débito está suspensa e ainda não há decisão definitiva, compromete a segurança jurídica e o exercício",
-   "editoria": "Normas e Fisco",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-27T23:38:11+00:00",
-   "atualizada": "2026-11-27T23:38:11+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "ABAT",
-     "categoria": "video",
-     "titulo": "IBS: restrições à restituição de créditos ameaçam a não cumulatividade plena",
-     "url": "https://www.youtube.com/shorts/uXWtZEvR-Lw",
-     "data": "2026-11-27T23:38:11+00:00"
     }
    ]
   }
@@ -74892,8 +74869,8 @@
     "231c241237"
    ],
    "ia": {
-    "simples": "Diante da ausência de ementa oficial, as notícias informam que a Medida Provisória (MP) nº 1.303/2025 altera a tributação de investimentos, unifica a alíquota do Imposto de Renda (IR) em 17,5% e modifica a taxação de ativos virtuais e instituições financeiras. Na prática, a norma revê isenções em aplicações financeiras com o objetivo de arrecadar R$ 20 bilhões para o ajuste fiscal do governo federal.",
-    "discussao": "As matérias destacam a forte resistência enfrentada no Congresso Nacional, o risco de perda de vigência da norma e a apreensão no setor econômico provocada pela falta de previsibilidade tributária. Além disso, debatem-se as alterações nas alíquotas para investimentos e a presença de um vácuo legal na regulação de ativos virtuais em comparação com outros países."
+    "simples": "A Medida Provisória (MP) nº 1.303/2025 estabelece novas regras de tributação de investimentos, unificando a alíquota em 17,5%, retirando isenções e tratando do mercado de ativos virtuais. Na prática, a norma é vista como uma ferramenta de ajuste fiscal com potencial de arrecadação entre 20 bilhões e 35 bilhões de reais.",
+    "discussao": "As notícias destacam a apreensão nos meios jurídico e econômico devido à falta de previsibilidade tributária e ao acúmulo de mais de 600 emendas no Congresso Nacional. Além disso, debatem-se a resistência à aprovação da matéria, o risco de o texto caducar e o impacto da perda de arrecadação caso não haja acordo."
    }
   },
   "tema 1348": {
@@ -78433,7 +78410,11 @@
     "1df38e6dc4",
     "d127c59833",
     "096d9b08f1"
-   ]
+   ],
+   "ia": {
+    "simples": "O Decreto nº 11.374/2023 revogou os descontos concedidos por normas anteriores e restabeleceu as alíquotas das contribuições para o Adicional ao Frete para Renovação da Marinha Mercante (AFRMM), PIS/Pasep e Cofins. Na prática, a medida teve como efeito reverter a redução de 50% que havia sido concedida sobre essas alíquotas.",
+    "discussao": "As notícias discutem a aplicação das regras da anterioridade nonagesimal e anual ao Decreto nº 11.374/2023. Além disso, tratam da decisão do Plenário do Supremo Tribunal Federal (STF), que formou maioria para validar a norma e manter o restabelecimento das alíquotas."
+   }
   },
   "tema 633": {
    "chave": "tema 633",
@@ -78467,7 +78448,11 @@
     "15a25df5df",
     "90bdf8c2ca",
     "0556efd5e2"
-   ]
+   ],
+   "ia": {
+    "simples": "Diante da ausência de ementa oficial, as notícias informam que a decisão do Recurso Extraordinário (RE) 704.815 no Supremo Tribunal Federal (STF) estabeleceu que a não cumulatividade do Imposto sobre Circulação de Mercadorias e Serviços (ICMS) segue o critério do crédito físico. Como efeito prático, o tribunal vedou o aproveitamento de créditos do imposto sobre materiais de uso e consumo adquiridos por estabelecimentos industriais que exportam com imunidade tributária. O entendimento fixou ainda que a imunidade tributária no processo de exportação depende de Lei Complementar (LC).",
+    "discussao": "As notícias discutem a pretensão dos contribuintes de obter o creditamento do imposto relativo a materiais e insumos de uso e consumo empregados na produção destinada à exportação. Elas também abordam a aplicação do critério do crédito físico e a necessidade de lei complementar para a imunidade no processo exportador."
+   }
   },
   "ec 95": {
    "chave": "ec 95",
@@ -78484,7 +78469,11 @@
     "344c0b2a91",
     "747071449e",
     "ac85561e25"
-   ]
+   ],
+   "ia": {
+    "simples": "A Emenda Constitucional (EC) nº 95/2016 altera o Ato das Disposições Constitucionais Transitórias (ADCT) para instituir o teto de despesas primárias. Na prática, a norma exige que proposições legislativas que criem ou alterem despesa obrigatória ou renúncia de receita sejam acompanhadas da estimativa do seu impacto orçamentário e financeiro.",
+    "discussao": "As notícias discutem que o equilíbrio das contas públicas deve ir além do ajuste adstrito às despesas primárias, enfrentando a ineficiência e a iniquidade na gestão das receitas. Também se debate a inconstitucionalidade de leis municipais por descumprimento da exigência de impacto financeiro e a intensificação de regras no direito financeiro a partir dessa norma."
+   }
   },
   "lei 10931": {
    "chave": "lei 10931",
@@ -78516,7 +78505,11 @@
    "pautas": [
     "a335f54257",
     "e7b2a0a6f7"
-   ]
+   ],
+   "ia": {
+    "simples": "A Lei nº 14.597/2023 é conhecida como Lei Geral do Esporte e tem como objetivo principal regulamentar o desporto no país, promovendo pontos como a paz nas praças de prática esportiva. Na prática, a medida exige que torcedores de futebol profissional se inscrevam no Cadastro Nacional de Torcedores para frequentar estádios com capacidade superior a 20 mil pessoas.",
+    "discussao": "As notícias tratam da tributação da imagem do atleta e das mudanças na legislação resultantes da derrubada de vetos."
+   }
   },
   "pec 26": {
    "chave": "pec 26",
@@ -78532,7 +78525,11 @@
    "pautas": [
     "6ffdb25b38",
     "afb3fd5c1a"
-   ]
+   ],
+   "ia": {
+    "simples": "A Proposta de Emenda à Constituição (PEC) nº 26/2026 altera a Constituição Federal para tratar de transparência remuneratória, instituição de contribuição sobre serviços digitais de grandes agentes econômicos e criação do Fundo de Investimentos Estruturantes. A medida prevê câmara de conciliação prévia para precatórios de elevado valor, a criação do Conselho Federal de Governança Fiscal e mecanismos de contenção de despesas acionados pelo aumento da dívida pública. Além disso, o texto orienta a gestão de benefícios da seguridade social e o incidente de conformidade no âmbito do Conselho Nacional de Justiça (CNJ).",
+    "discussao": "As notícias tratam da proposição apresentada pelo senador Jaques Wagner como a segunda etapa do ajuste fiscal do governo federal e registram a aprovação da matéria no Senado. Os textos também discutem a relação da norma com os privilégios do Estado devedor e com a democracia fragilizada."
+   }
   },
   "pl 6155": {
    "chave": "pl 6155",
@@ -78548,7 +78545,11 @@
    "pautas": [
     "481a646aed",
     "aa4506a44c"
-   ]
+   ],
+   "ia": {
+    "simples": "O Projeto de Lei (PL) nº 6.155/2026 institui a Contribuição de Intervenção no Domínio Econômico (CIDE-Digital) cobrada de agentes de grande porte da economia digital que exploram a atenção, intermediam bens, serviços ou conteúdos ou exploram dados. A proposta também estabelece regras para o tratamento de diferenças temporárias relativas a créditos inadimplidos e altera a legislação tributária.",
+    "discussao": "As notícias destacam que o texto seguiu para a sanção presidencial prevendo a taxação de grandes empresas de tecnologia e o aumento de tributos sobre instituições bancárias. Além disso, discute-se que o projeto passa a tributar investimentos que atualmente possuem isenção do Imposto de Renda (IR)."
+   }
   },
   "pl 2338": {
    "chave": "pl 2338",
@@ -78564,7 +78565,11 @@
    "pautas": [
     "12f259dae9",
     "5ec406b68c"
-   ]
+   ],
+   "ia": {
+    "simples": "O Projeto de Lei (PL) nº 2.338/2023 estabelece diretrizes para o desenvolvimento, o fomento e o uso ético e responsável da Inteligência Artificial (IA). A proposta busca assegurar como efeito prático que a aplicação dessas tecnologias seja voltada para a centralidade da pessoa humana.",
+    "discussao": "As matérias abordam a disputa entre empresas de tecnologia e o governo federal quanto à permanência de big techs em alto risco, além de mencionarem a avaliação de que a votação da proposta deve ficar para o ano seguinte."
+   }
   },
   "tema 1130": {
    "chave": "tema 1130",
