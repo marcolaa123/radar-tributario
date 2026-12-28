@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-28T18:57:41.558398+00:00",
+ "gerado_em": "2026-12-28T19:09:29.431559+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -79128,7 +79128,11 @@
    "pautas": [
     "ad84359cd1",
     "95e5e02220"
-   ]
+   ],
+   "ia": {
+    "simples": "A Emenda Constitucional (EC) nº 123/2022 altera o artigo 225 da Constituição Federal para estabelecer um diferencial. A norma introduziu novidades no ordenamento jurídico brasileiro voltadas à atuação econômica promovida pelo Estado. Essa medida teve origem na Proposta de Emenda à Constituição (PEC) nº 15/2022, que buscava alterar o referido artigo constitucional ligado ao meio ambiente.",
+    "discussao": "Os textos debatem o diferencial competitivo do etanol na tributação federal para conferir efetividade ao direito a um meio ambiente ecologicamente equilibrado. Também se analisa a ausência de incentivo ao biocombustível no contexto das mudanças de atuação econômica estatal trazidas pela norma."
+   }
   },
   "tema 310": {
    "chave": "tema 310",
@@ -79147,7 +79151,11 @@
    ],
    "link2": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
    "fonte_link2": "STF",
-   "tipo_link2": "busca"
+   "tipo_link2": "busca",
+   "ia": {
+    "simples": "O Tema 310, do Tribunal Superior do Trabalho (TST), trata dos impactos tributários na homologação de acordos judiciais sem o reconhecimento de vínculo empregatício. Conforme as notícias, a tese firmada gera a presunção absoluta de que esses acordos tratam-se apenas de salário e ou prestação de serviço.",
+    "discussao": "As publicações debatem a legalidade tributária e os limites constitucionais em torno do tema. Discute-se também que a aplicação autômata desse entendimento tem produzido graves distorções tributárias nas homologações de acordos."
+   }
   },
   "lc 128": {
    "chave": "lc 128",
@@ -79163,7 +79171,11 @@
    "pautas": [
     "843cd151db",
     "6df90998ba"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias indicam que a Lei Complementar (LC) nº 128/2025 altera o cenário tributário empresarial ao restringir benefícios fiscais. O efeito prático dessa medida é o impacto direto no planejamento tributário das empresas. Os textos também vinculam a norma ao contrato de mútuo conversível, utilizado como instrumento para captar recursos financeiros em sociedades em estruturação.",
+    "discussao": "As notícias debatem os efeitos da restrição a incentivos fiscais nas decisões de planejamento tributário dos negócios. Além disso, discute-se o contrato de mútuo conversível como modalidade de investimento prevista superficialmente no Marco Legal das Startups para captação de recursos."
+   }
   },
   "ec 125": {
    "chave": "ec 125",
@@ -79179,7 +79191,11 @@
    "pautas": [
     "e95e8ee86c",
     "30ebf2ca7b"
-   ]
+   ],
+   "ia": {
+    "simples": "A Emenda Constitucional nº 125/2022 altera o artigo 105 da Constituição Federal ao exigir do recorrente a demonstração da relevância das questões de direito federal infraconstitucional. O efeito prático é que os recursos especiais interpostos devem conter um tópico específico e fundamentado sobre essa relevância.",
+    "discussao": "As notícias abordam que o contencioso tributário será o terreno de maior dificuldade para o filtro e que a reforma tributária testará a exigência no Superior Tribunal de Justiça (STJ). Também se destaca que o dispositivo foi criado com eficácia contida."
+   }
   },
   "tema 1339": {
    "chave": "tema 1339",
