@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-28T21:00:41.674753+00:00",
+ "gerado_em": "2026-12-28T22:56:08.235710+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,36 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "92dd1f8af7",
+   "tipo": "video",
+   "titulo": "PELO FIM DO CNPJ TÉCNICO",
+   "resumo": "",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-28T16:45:00+00:00",
+   "atualizada": "2026-12-28T21:24:11+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Flávia Holanda Gaeta",
+     "categoria": "video",
+     "titulo": "PELO FIM DO CNPJ TÉCNICO",
+     "url": "https://www.youtube.com/shorts/L4_wXB4TvkM",
+     "data": "2026-12-28T16:45:00+00:00"
+    },
+    {
+     "fonte": "Flávia Holanda Gaeta",
+     "categoria": "video",
+     "titulo": "CNPJ TÉCNICO: Os municípios não estão aptos para esse vínculo ao cadastro municipal",
+     "url": "https://www.youtube.com/shorts/dQ2aRmnH7dM",
+     "data": "2026-12-28T21:24:11+00:00"
+    }
+   ]
+  },
   {
    "id": "e3c1fb8348",
    "tipo": "noticia",
@@ -42,25 +72,77 @@
    ]
   },
   {
-   "id": "92dd1f8af7",
-   "tipo": "video",
-   "titulo": "PELO FIM DO CNPJ TÉCNICO",
-   "resumo": "",
+   "id": "8cf578d137",
+   "tipo": "noticia",
+   "titulo": "Ministério da Fazenda divulga primeira avaliação dos efeitos econômicos da tributação de remessas internacionais",
+   "resumo": "Relatório apresenta dados sobre comércio eletrônico, arrecadação e emprego e será debatido com entidades representativas em fevereiro",
    "editoria": "Mercado e setores",
    "reforma": false,
    "citacoes": [],
    "chaves": [],
-   "data": "2026-12-28T16:45:00+00:00",
-   "atualizada": "2026-12-28T16:45:00+00:00",
+   "data": "2026-12-28T19:05:00-03:00",
+   "atualizada": "2026-12-28T19:05:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-divulga-primeira-avaliacao-dos-efeitos-economicos-da-tributacao-de-remessas-internacionais/relatorio.jpg/@@images/78970ae5-8012-4869-8d97-d7502f659e84.jpeg",
+    "fonte": "Receita Federal"
+   },
+   "itens": [
+    {
+     "fonte": "Receita Federal",
+     "categoria": "oficial",
+     "titulo": "Ministério da Fazenda divulga primeira avaliação dos efeitos econômicos da tributação de remessas internacionais",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-divulga-primeira-avaliacao-dos-efeitos-economicos-da-tributacao-de-remessas-internacionais",
+     "data": "2026-12-28T19:05:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "57ac972dfd",
+   "tipo": "noticia",
+   "titulo": "Lei preserva incentivos fiscais à cultura, ao audiovisual e ao esporte",
+   "resumo": "Norma também trata da tributação de projetos culturais, passagens aéreas, saúde e reciclagem",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-28T19:01:00-03:00",
+   "atualizada": "2026-12-28T19:01:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://www.camara.leg.br/midias/image/2025/01/img20180201152707965-768x510.jpg",
+    "fonte": "Agência Câmara"
+   },
+   "itens": [
+    {
+     "fonte": "Agência Câmara",
+     "categoria": "oficial",
+     "titulo": "Lei preserva incentivos fiscais à cultura, ao audiovisual e ao esporte",
+     "url": "https://www.camara.leg.br/noticias/1332629-lei-preserva-incentivos-fiscais-a-cultura-ao-audiovisual-e-ao-esporte",
+     "data": "2026-12-28T19:01:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "85bcd88053",
+   "tipo": "noticia",
+   "titulo": "PGFN alerta para prazo de pagamento de boletos de arrecadação na última semana do ano",
+   "resumo": "Vencimento dos documentos de arrecadação será na quarta-feira (30/12), último dia de atendimento ao público nas agências e realização das operações bancárias",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-28T18:02:49-03:00",
+   "atualizada": "2026-12-28T18:02:49-03:00",
    "n_fontes": 1,
    "imagem": null,
    "itens": [
     {
-     "fonte": "Flávia Holanda Gaeta",
-     "categoria": "video",
-     "titulo": "PELO FIM DO CNPJ TÉCNICO",
-     "url": "https://www.youtube.com/shorts/L4_wXB4TvkM",
-     "data": "2026-12-28T16:45:00+00:00"
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "PGFN alerta para prazo de pagamento de boletos de arrecadação na última semana do ano",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/pgfn-alerta-para-prazo-de-pagamento-de-boletos-de-arrecadacao-na-ultima-semana-do-ano",
+     "data": "2026-12-28T18:02:49-03:00"
     }
    ]
   },
@@ -73783,8 +73865,8 @@
     "eabd53b3d4"
    ],
    "ia": {
-    "simples": "De acordo com as notícias, a Lei Complementar (LC) nº 214, de 16 de janeiro de 2025, disciplina a incidência de tributos sobre operações com bens e serviços e prevê ressarcimento automático por meio do Cadastro Único. Na prática, a norma estabelece que as informações prestadas pelos contribuintes em documentos fiscais eletrônicos possuem caráter declaratório e constituem confissão do valor devido. Além disso, as publicações esclarecem que as regras não preveem incidência sobre o salário de empregados.",
-    "discussao": "Os textos debatem decisões judiciais sobre a exclusão das novas cobranças da base do tributo municipal e acordos apresentados ao Supremo Tribunal Federal (STF) para postergar"
+    "simples": "A Lei Complementar (LC) nº 214/2025 integra a reforma tributária e estabelece que as informações em documentos fiscais eletrônicos possuem caráter declaratório e confessam o valor devido. Na prática, a norma também disciplina hipóteses de suspensão do Imposto Seletivo na importação e regras de tributação sobre o uso de imóveis da empresa por sócios ou familiares.",
+    "discussao": "As notícias debatem restrições à redução de alíquotas para segurança cibernética, a ausência de créditos de depreciação na transição do lucro presumido e disputas judiciais sobre bases de cálculo. Além disso, apontam indefinições sobre datas e prazos de transição que permaneceram em aberto após a"
    }
   },
   "lc 224": {
@@ -79260,7 +79342,11 @@
    "pautas": [
     "de3ccfc6c0",
     "5fd510e10c"
-   ]
+   ],
+   "ia": {
+    "simples": "Diante da ausência de ementa oficial, as notícias informam que a 1ª seção do Superior Tribunal de Justiça (STJ) negou créditos de Programa de Integração Social (PIS) e Contribuição para o Financiamento da Seguridade Social (Cofins) a postos de combustíveis. O entendimento concluiu que leis editadas em 2022 não criaram o direito ao creditamento para comerciantes submetidos ao regime monofásico. Como efeito prático, esses comerciantes não possuem direito a esse creditamento tributário.",
+    "discussao": "Os textos debatem quem deve suportar o custo da incerteza criada pelo Estado e a importância de o contribuinte poder organizar sua conduta a partir da lei vigente. Questiona-se também a complexidade legislativa e o papel dos tribunais em estabelecer legitimamente o alcance das normas."
+   }
   },
   "tema 745": {
    "chave": "tema 745",
@@ -79336,7 +79422,11 @@
    "pautas": [
     "60afd2c9ad",
     "cb73908354"
-   ]
+   ],
+   "ia": {
+    "simples": "A Emenda Constitucional (EC) nº 137/2025 altera a Constituição Federal para conceder imunidade do imposto sobre a propriedade. Conforme as notícias, a medida estabelece a imunidade do Imposto sobre a Propriedade de Veículos Automotores (IPVA) para veículos com mais de 20 anos de fabricação. Na prática, a norma desobriga a incidência desse tributo sobre esses veículos.",
+    "discussao": "O Tribunal de Justiça de São Paulo (TJ/SP) afastou a exigência da Fazenda paulista de comprovar mês e dia, reconhecendo que a imunidade considera o ano de fabricação para veículo de 2006. Além disso, debate-se que a imunidade para veículos com mais de 20 anos contradiz a defesa do meio ambiente como princípio tributário e distancia o Brasil das melhores práticas internacionais."
+   }
   },
   "tema 1465": {
    "chave": "tema 1465",
