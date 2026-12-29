@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29T00:56:04.253044+00:00",
+ "gerado_em": "2026-12-29T02:59:00.298285+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15170,29 +15170,6 @@
      "titulo": "Sustentabilidade tem preço: esse custo pode gerar créditos de PIS/Cofins?",
      "url": "https://www.jota.info/opiniao-e-analise/artigos/sustentabilidade-tem-preco-esse-custo-pode-gerar-creditos-de-pis-cofins",
      "data": "2026-11-29T03:04:39-03:00"
-    }
-   ]
-  },
-  {
-   "id": "05e39f2953",
-   "tipo": "video",
-   "titulo": "ABAT manifesta apoio à indicação da ministra Regina Helena Costa ao Supremo Tribunal Federal",
-   "resumo": "A Associação Brasileira de Advocacia Tributária (ABAT), em conjunto com outras entidades, subscreveu carta de apoio à indicação da ministra Regina Helena Costa para uma cadeira no Supremo Tribunal Federal (STF). Em vídeo, Halley Henares, presidente da ABAT, destaca a trajetória da ministra, sua experiência na magistratura e seu profundo conhecimento do Direito Tributário, Constitucional e Público, além da importância da ampliação da representatividade feminina na Suprema Corte. A manifestação reafirma o compromisso institucional da ABAT com a excelência técnica das decisões judiciais, o fortal",
-   "editoria": "STF",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-29T01:10:41+00:00",
-   "atualizada": "2026-11-29T01:10:41+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "ABAT",
-     "categoria": "video",
-     "titulo": "ABAT manifesta apoio à indicação da ministra Regina Helena Costa ao Supremo Tribunal Federal",
-     "url": "https://www.youtube.com/shorts/43tZZ9DlnqQ",
-     "data": "2026-11-29T01:10:41+00:00"
     }
    ]
   }
@@ -43993,7 +43970,7 @@
    ],
    "data": "2025-01-15T11:38:28-03:00",
    "atualizada": "2025-01-21T05:39:54-03:00",
-   "n_fontes": 3,
+   "n_fontes": 4,
    "imagem": {
     "src": "https://images.jota.info/wp-content/uploads/2025/01/presidente-lula.jpg",
     "fonte": "JOTA"
@@ -44026,6 +44003,13 @@
      "titulo": "Lula sanciona regulamentação da reforma tributária",
      "url": "https://www.migalhas.com.br/quentes/423087/lula-sanciona-regulamentacao-da-reforma-tributaria",
      "data": "2025-01-16T16:41:11-03:00"
+    },
+    {
+     "fonte": "Agência Câmara",
+     "categoria": "oficial",
+     "titulo": "Regulamentação da reforma tributária é sancionada; conheça a nova lei",
+     "url": "https://www.camara.leg.br/noticias/1127237-regulamentacao-da-reforma-tributaria-e-sancionada-conheca-a-nova-lei",
+     "data": "2025-01-17T17:02:00-03:00"
     },
     {
      "fonte": "JOTA",
@@ -79515,7 +79499,11 @@
    "pautas": [
     "3908c5a1d0",
     "7c68079316"
-   ]
+   ],
+   "ia": {
+    "simples": "A Ação Direta de Inconstitucionalidade (ADI) nº 7.633 discute no Supremo Tribunal Federal (STF) a validade de artigos da Lei nº 14.784/2023, que prorrogavam benefícios fiscais de contribuição previdenciária. Essas regras desoneravam a folha de pagamento de 17 setores econômicos e reduziam a alíquota sobre a folha dos municípios. Em termos práticos, uma decisão liminar proferida pelo ministro Cristiano Zanin em 25 de abril de 2024 suspendeu a eficácia da referida lei.",
+    "discussao": "Os textos debatem o controle de constitucionalidade da norma de desoneração da folha pelo tribunal. Discute-se ainda se a decisão cautelar gerou uma mudança abrupta no sistema tributário-previdenciário e uma possível ofensa à segurança jurídica."
+   }
   },
   "tema 769": {
    "chave": "tema 769",
