@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29T02:59:00.298285+00:00",
+ "gerado_em": "2026-12-29T03:06:55.251850+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15144,32 +15144,6 @@
      "titulo": "Transação tributária para grandes contribuintes: qual deve ser o próximo passo?",
      "url": "https://www.jota.info/opiniao-e-analise/colunas/pauta-fiscal/transacao-tributaria-para-grandes-contribuintes-qual-deve-ser-o-proximo-passo",
      "data": "2026-11-29T05:00:12-03:00"
-    }
-   ]
-  },
-  {
-   "id": "e5c19fc9a8",
-   "tipo": "artigo",
-   "titulo": "Sustentabilidade tem preço: esse custo pode gerar créditos de PIS/Cofins?",
-   "resumo": "Transição tributária representa uma oportunidade de rever interpretações, jurisprudência, aprimorar a gestão fiscal e identificar créditos legítimos.",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-29T03:04:39-03:00",
-   "atualizada": "2026-11-29T03:04:39-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2026/11/vista-superior-de-um-rio-que-flui-proximo-a-uma-floresta-magnific-1-1.jpg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "analise",
-     "titulo": "Sustentabilidade tem preço: esse custo pode gerar créditos de PIS/Cofins?",
-     "url": "https://www.jota.info/opiniao-e-analise/artigos/sustentabilidade-tem-preco-esse-custo-pode-gerar-creditos-de-pis-cofins",
-     "data": "2026-11-29T03:04:39-03:00"
     }
    ]
   }
@@ -79463,7 +79437,11 @@
    "pautas": [
     "9bbfda7961",
     "b54c0bdd5d"
-   ]
+   ],
+   "ia": {
+    "simples": "O Tema 1.415 é um julgamento do Superior Tribunal de Justiça (STJ) que analisa a possibilidade de tributar uma empresa concessionária, como as de energia elétrica, como construtora quando a execução do serviço público exige obras. O efeito prático pretendido é definir como deve ocorrer a apuração tributária dessas companhias nessas condições.",
+    "discussao": "As notícias informam que o caso envolve os recursos especiais 2.238.885 e 2.238.889, relatados pela ministra Maria Thereza de Assis Moura na 1ª Seção, e destacam que a análise foi interrompida por um pedido de vista do ministro Paulo Sérgio Domingues."
+   }
   },
   "in 2305": {
    "chave": "in 2305",
