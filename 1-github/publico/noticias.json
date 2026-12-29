@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29T09:01:13.904110+00:00",
+ "gerado_em": "2026-12-29T10:53:24.924480+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,87 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "1fa3d438bf",
+   "tipo": "noticia",
+   "titulo": "STJ permite dedução de bônus e remuneração variável de administradores do IRPJ",
+   "resumo": "Decisão é para os casos em que os pagamentos estejam previstos em instrumentos contratuais e sejam escriturados",
+   "editoria": "STJ",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-29T10:30:11+00:00",
+   "atualizada": "2026-12-29T10:30:11+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2026/12/marco-aurelio-belizze-ministro-do-superior-trbinual-de-justica-stj-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "STJ permite dedução de bônus e remuneração variável de administradores do IRPJ",
+     "url": "https://www.jota.info/tributos/stj-permite-deducao-de-bonus-e-remuneracao-variavel-de-administradores-do-irpj",
+     "data": "2026-12-29T10:30:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ddccf09e82",
+   "tipo": "noticia",
+   "titulo": "Adiamento da reforma tributária e segurança jurídica",
+   "resumo": "Paralisação de julgamento do STF sobre início da Reforma gera insegurança sobre tributos devidos em janeiro e fevereiro de 2027",
+   "editoria": "STF",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-29T10:00:40+00:00",
+   "atualizada": "2026-12-29T10:00:40+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2025/05/thumb-stf-jurisprudente-ca-aulucci-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Adiamento da reforma tributária e segurança jurídica",
+     "url": "https://www.jota.info/coberturas-especiais/jurisprudente/adiamento-da-reforma-tributaria-e-seguranca-juridica",
+     "data": "2026-12-29T10:00:40+00:00"
+    }
+   ]
+  },
+  {
+   "id": "294c45a657",
+   "tipo": "video",
+   "titulo": "Reforma Tributária nos imóveis: o resumo depois do adiamento (CBS e IBS)",
+   "resumo": "Como ficou a Reforma Tributária para o setor imobiliário depois do adiamento, em 6 pontos: calendário (CBS e IBS a partir de 1º/03/2027), venda (redução de 50%, redutores de ajuste e social), contratos, aluguel (redução de 70%, redutor social de R$ 600 por mês), corretagem e administração, e notas fiscais (Ato Conjunto 27 e NF-e ABI). No fim, o que ainda está em aberto: a data de referência do redutor de ajuste e o referendo do Plenário do STF. Fontes: Lei Complementar 214/2025; Ato Conjunto RFB/CGIBS 27/2026. #shorts #reformatributaria #cbs #ibs #imoveis #aluguel",
+   "editoria": "STF",
+   "reforma": true,
+   "citacoes": [
+    "Ato Conjunto 27",
+    "LC 214/2025"
+   ],
+   "chaves": [
+    "ato conjunto 27",
+    "lc 214"
+   ],
+   "data": "2026-12-29T09:00:03+00:00",
+   "atualizada": "2026-12-29T09:00:03+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Auditor Jefferson Valentin",
+     "categoria": "video",
+     "titulo": "Reforma Tributária nos imóveis: o resumo depois do adiamento (CBS e IBS)",
+     "url": "https://www.youtube.com/shorts/JlnA10uLPPs",
+     "data": "2026-12-29T09:00:03+00:00"
+    }
+   ]
+  },
   {
    "id": "75ba80c44d",
    "tipo": "artigo",
@@ -69,17 +150,20 @@
   },
   {
    "id": "92dd1f8af7",
-   "tipo": "video",
-   "titulo": "PELO FIM DO CNPJ TÉCNICO",
-   "resumo": "",
+   "tipo": "noticia",
+   "titulo": "Receita amplia prazo para regularização do CNPJ técnico até fevereiro",
+   "resumo": "Com adiamento da cobrança dos novos tributos para março de 2027, contribuintes terão mais dois meses para regularizar cadastro e adequar sistemas.",
    "editoria": "Mercado e setores",
    "reforma": false,
    "citacoes": [],
    "chaves": [],
    "data": "2026-12-28T16:45:00+00:00",
-   "atualizada": "2026-12-28T21:24:11+00:00",
-   "n_fontes": 1,
-   "imagem": null,
+   "atualizada": "2026-12-29T07:14:15-03:00",
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__MIGA__SL__imagens__SL__2026__SL__11__SL__12__SL__cropped_oszbhpbd.kpb.jpg._PROC_CP75CCH31622400.jpg?v=20261229072024",
+    "fonte": "Migalhas"
+   },
    "itens": [
     {
      "fonte": "Flávia Holanda Gaeta",
@@ -94,6 +178,13 @@
      "titulo": "CNPJ TÉCNICO: Os municípios não estão aptos para esse vínculo ao cadastro municipal",
      "url": "https://www.youtube.com/shorts/dQ2aRmnH7dM",
      "data": "2026-12-28T21:24:11+00:00"
+    },
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Receita amplia prazo para regularização do CNPJ técnico até fevereiro",
+     "url": "https://www.migalhas.com.br/quentes/471268/receita-amplia-prazo-para-regularizacao-do-cnpj-tecnico-ate-fevereiro",
+     "data": "2026-12-29T07:14:15-03:00"
     }
    ]
   },
@@ -15083,66 +15174,6 @@
      "titulo": "Tributologia # 333 - IBS e CBS na Justiça: o valor da causa deve definir quem julga?",
      "url": "https://www.youtube.com/watch?v=Y8L3x7tUw2o",
      "data": "2026-11-29T12:15:38+00:00"
-    }
-   ]
-  },
-  {
-   "id": "e333b2683d",
-   "tipo": "noticia",
-   "titulo": "STJ cria observatório para monitorar efeitos da reforma tributária",
-   "resumo": "Comissão acompanhará os efeitos dos novos tributos instituídos pela reforma na economia e na Justiça.",
-   "editoria": "STJ",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-27T15:01:00-03:00",
-   "atualizada": "2026-11-29T10:25:49-03:00",
-   "n_fontes": 2,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__11__SL__27__SL__cropped_tutatrfr.amf.png._PROC_CP75CCH31622400.png?v=20261127150745",
-    "fonte": "Migalhas"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas",
-     "categoria": "imprensa",
-     "titulo": "STJ cria observatório para monitorar efeitos da reforma tributária",
-     "url": "https://www.migalhas.com.br/quentes/469421/stj-cria-observatorio-para-monitorar-efeitos-da-reforma-tributaria",
-     "data": "2026-11-27T15:01:00-03:00"
-    },
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "STJ cria observatório para monitorar impactos da reforma tributária",
-     "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/stj-cria-observatorio-para-monitorar-impactos-da-reforma-tributaria-no-judiciario",
-     "data": "2026-11-29T10:25:49-03:00"
-    }
-   ],
-   "resumo_ia": "O Superior Tribunal de Justiça (STJ) criou um observatório para acompanhar os efeitos da reforma tributária na economia e na Justiça, com foco na produção de novas regras sobre os tributos criados. Na prática, esse grupo vai monitorar como as mudanças nos impostos vão funcionar no dia a dia e gerar novos processos judiciais. As fontes divergem sobre a natureza exata da comissão, sendo descrita ora como para monitorar efeitos gerais e ora como consultiva para acompanhar novas normas."
-  },
-  {
-   "id": "d3a38f862d",
-   "tipo": "noticia",
-   "titulo": "Pejotização: precisamos falar urgentemente de seus impactos tributários",
-   "resumo": "Do ponto de vista tributário, portanto, a matéria segue em aberto, constatação compartilhada por vozes ainda isoladas na doutrina",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-29T10:04:46+00:00",
-   "atualizada": "2026-11-29T10:04:46+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2025/10/caixas-de-papel-e-cartao-de-credito-em-um-teclado-de-laptop-300x200-1.jpg",
-    "fonte": "Conjur"
-   },
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Pejotização: precisamos falar urgentemente de seus impactos tributários",
-     "url": "https://conjur.com.br/2026-nov-29/pejotizacao-precisamos-falar-urgentemente-de-seus-impactos-tributarios/",
-     "data": "2026-11-29T10:04:46+00:00"
     }
    ]
   }
@@ -73511,6 +73542,7 @@
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
+    "294c45a657",
     "245113da6a",
     "821bb813e3",
     "a6a9282aa3",
@@ -81362,6 +81394,21 @@
    "pautas": [
     "ed0e09bf33",
     "63e38eeaea"
+   ]
+  },
+  "ato conjunto 27": {
+   "chave": "ato conjunto 27",
+   "rotulo": "Ato Conjunto 27",
+   "sigla": "Ato Conjunto",
+   "tipo": "Ato Conjunto",
+   "nome": "Ato Conjunto nº 27",
+   "data": "",
+   "ementa": "",
+   "link": "http://normas.receita.fazenda.gov.br/sijut2consulta/consulta.action",
+   "fonte_link": "Receita Federal (Sijut)",
+   "tipo_link": "busca",
+   "pautas": [
+    "294c45a657"
    ]
   },
   "ato conjunto 25": {
