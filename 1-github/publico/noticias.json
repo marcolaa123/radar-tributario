@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29T12:54:11.442233+00:00",
+ "gerado_em": "2026-12-29T14:56:28.718333+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,32 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "e1befede9a",
+   "tipo": "noticia",
+   "titulo": "Como a CBS vai impactar o cidadão em 2027?",
+   "resumo": "Em 2027, o consumidor poderá notar que alguns itens encareceram, outros baratearam. Já certas mudanças nos preços ainda poderão passar despercebidas. Acontecimentos passageiros costumam interferir nos preços: uma guerra no exterior ou um ano de pouca chuva no campo, por exemplo. Contudo, a partir de 1º de março, a reorganização da economia será permanente e tem nome e sobrenome: reforma tributária.",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-29T12:00:00+00:00",
+   "atualizada": "2026-12-29T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://www12.senado.leg.br/noticias/materias/2026/12/29/como-a-cbs-vai-impactar-o-cidadao-em-2027/impostos_reforma_tributaria_01.jpg",
+    "fonte": "Agência Senado"
+   },
+   "itens": [
+    {
+     "fonte": "Agência Senado",
+     "categoria": "oficial",
+     "titulo": "Como a CBS vai impactar o cidadão em 2027?",
+     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/29/como-a-cbs-vai-impactar-o-cidadao-em-2027",
+     "data": "2026-12-29T12:00:00+00:00"
+    }
+   ]
+  },
   {
    "id": "1fa3d438bf",
    "tipo": "noticia",
@@ -79595,7 +79621,11 @@
    "pautas": [
     "919c2ddc9c",
     "4b5c61c1d8"
-   ]
+   ],
+   "ia": {
+    "simples": "O Projeto de Lei (PL) nº 2.881/2024 é uma proposição que altera a Lei nº 8.171, de 17 de janeiro de 1991, e dá outras providências. Seu efeito prático consiste em modificar as regras vigentes estabelecidas pela legislação mencionada.",
+    "discussao": "Noticia-se que o plenário da Assembleia Legislativa de Minas Gerais recebeu emendas à matéria, a qual trata do Imposto sobre Transmissão Causa Mortis e Doação (ITCD). O debate aborda a iniciativa do governador para ampliar a isenção referente a esse tributo sobre heranças e doações."
+   }
   },
   "solução de consulta 220": {
    "chave": "solução de consulta 220",
@@ -79691,7 +79721,11 @@
    "pautas": [
     "b9ba81b212",
     "576ae78693"
-   ]
+   ],
+   "ia": {
+    "simples": "Conforme as notícias, o Recurso Especial (REsp) nº 2.178.201/RJ refere-se a um julgamento da 2ª Turma do Superior Tribunal de Justiça (STJ), ocorrido em 13 de maio de 2025, que alterou o entendimento sobre a prescrição da compensação tributária. Na prática, a decisão analisou a contagem desse prazo e a conversão do artigo 168 do Código Tributário Nacional (CTN) em prazo de exaurimento da compensação.",
+    "discussao": "Os textos debatem a ocorrência de erro de premissa e de interpretação equivocada no julgamento a respeito da contagem do prazo prescricional para compens"
+   }
   },
   "tema 1373": {
    "chave": "tema 1373",
@@ -79723,7 +79757,11 @@
    "pautas": [
     "d55b70f0e4",
     "2f85fee0e5"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que a lei trata das parcerias entre escritórios de advocacia e sua tributação. A norma reflete a transformação da advocacia brasileira, que passa a exigir formas mais flexíveis de cooperação na prestação de serviços jurídicos multidisciplinares.",
+    "discussao": "As notícias discutem o alcance da lei perante a Solução de Consulta Cosit (SC Cosit) nº 161/2025 da Receita Federal. O debate aborda a validação da segregação de receitas em arranjos de parceria para apuração de tributos federais e a segurança jurídica gerada para as sociedades de advogados."
+   }
   },
   "tema 372": {
    "chave": "tema 372",
@@ -79755,7 +79793,11 @@
    "pautas": [
     "b069104923",
     "d4e252f400"
-   ]
+   ],
+   "ia": {
+    "simples": "Conforme as notícias, a norma impede que entidades parafiscais fiscalizem e arrecadem diretamente suas contribuições ou figurem no polo passivo de processos de contribuintes. O texto legal também estabelece em seu artigo 24 que a correção monetária no ressarcimento de créditos só começa 360 dias após a petição inicial.",
+    "discussao": "O Superior Tribunal de Justiça (STJ) debate a proibição de arrecadação direta por entidades parafiscais e a fixação do prazo de 360 dias para o início da correção monetária sobre o ressarcimento de créditos."
+   }
   },
   "lei 9363": {
    "chave": "lei 9363",
@@ -79771,7 +79813,11 @@
    "pautas": [
     "565025dddb",
     "74ae635079"
-   ]
+   ],
+   "ia": {
+    "simples": "A norma prevê o benefício fiscal de crédito presumido do Imposto sobre Produtos Industrializados (IPI). Na prática, as notícias informam que a exportação de produtos não tributados não gera direito a esse incentivo. Com isso, a venda externa de itens como o tabaco fica sem o crédito fiscal previsto na lei.",
+    "discussao": "O Superior Tribunal de Justiça (STJ) debate a aplicação do crédito na exportação de produtos não tributados e decidiu que o benefício integra a base de cálculo do Imposto de Renda Pessoa Jurídica (IRPJ) e da Contribuição Social sobre o Lucro Líquido (CSLL). Essa decisão do STJ sobre a base de cálculo se diferencia do posicionamento adotado pelo Supremo Tribunal Federal (STF)."
+   }
   },
   "lei 11638": {
    "chave": "lei 11638",
