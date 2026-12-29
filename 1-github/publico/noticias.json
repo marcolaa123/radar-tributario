@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-28T22:56:08.235710+00:00",
+ "gerado_em": "2026-12-29T00:56:04.253044+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15193,29 +15193,6 @@
      "titulo": "ABAT manifesta apoio à indicação da ministra Regina Helena Costa ao Supremo Tribunal Federal",
      "url": "https://www.youtube.com/shorts/43tZZ9DlnqQ",
      "data": "2026-11-29T01:10:41+00:00"
-    }
-   ]
-  },
-  {
-   "id": "638bb6a345",
-   "tipo": "video",
-   "titulo": "Tributação de dividendos como salários nas sociedades médicas.",
-   "resumo": "Quem resolve a troca de um plantão pode ajudar a explicar a natureza tributária do pagamento feito ao médico. Foi o que aconteceu no julgamento de uma sociedade de profissionais de saúde de Manaus. Ao examinar os repasses de 2016 e 2017, a maioria do CARF deu peso ao próprio regulamento da sociedade. O profissional acertava com o hospital tanto a troca de plantão quanto eventuais diferenças de pagamento. Para o colegiado, essa dinâmica indicava que a sociedade intermediava os serviços e que os valores distribuídos remuneravam o trabalho. A multa de R$ 2,35 milhões pela falta de retenção do IR",
-   "editoria": "Contencioso administrativo",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-29T00:06:59+00:00",
-   "atualizada": "2026-11-29T00:06:59+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Prof. Gabriel Quintanilha",
-     "categoria": "video",
-     "titulo": "Tributação de dividendos como salários nas sociedades médicas.",
-     "url": "https://www.youtube.com/shorts/LS0bgWU6uEc",
-     "data": "2026-11-29T00:06:59+00:00"
     }
    ]
   }
@@ -79442,7 +79419,11 @@
    "pautas": [
     "f1b560d453",
     "60a02c7a21"
-   ]
+   ],
+   "ia": {
+    "simples": "Diante da ausência de ementa oficial, as notícias informam que o Supremo Tribunal Federal (STF) julgará se o creditamento do Imposto sobre Circulação de Mercadorias e Serviços (ICMS) na aquisição de produtos intermediários depende da comprovação de uso direto no processo produtivo e de integração física no produto final. A matéria é apreciada em recurso extraordinário sob o rito da repercussão geral.",
+    "discussao": "As matérias debatem a afetação do tema pelo Plenário sob a sistemática da repercussão geral e apontam uma contradição institucional no julgamento dos créditos desse imposto."
+   }
   },
   "lei 8112": {
    "chave": "lei 8112",
@@ -79458,7 +79439,11 @@
    "pautas": [
     "6a6c25614e",
     "c6260f97d8"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que a lei dispõe sobre o regime jurídico dos servidores públicos. A norma proíbe o servidor público federal de administrar sociedade privada ou exercer o comércio, salvo como acionista, cotista ou comanditário, e prevê a sistemática de desconto em folha.",
+    "discussao": "Os textos discutem a aplicação da proibição de gerência privada para servidores em atividade docente e sua inscrição como microempreendedor individual (MEI). Além disso, debate-se que a cobrança de contribuição previdenciária atrasada tem natureza tributária e não se sujeita ao desconto em folha previsto no artigo 46."
+   }
   },
   "pl 2665": {
    "chave": "pl 2665",
@@ -79474,7 +79459,11 @@
    "pautas": [
     "c1b48713a8",
     "08082f5006"
-   ]
+   ],
+   "ia": {
+    "simples": "O Projeto de Lei (PL) nº 2.665/2026 extingue o Conselho Administrativo de Recursos Fiscais (CARF), órgão colegiado do Ministério da Fazenda. A medida dispõe sobre a transferência das competências desse conselho para a Justiça Federal. Na prática, a proposta encerra o órgão administrativo e repassa suas atribuições para o âmbito judicial.",
+    "discussao": "As notícias discutem os impactos da proposta de autoria do deputado Beto Preto, composta por nove artigos e em tramitação na Câmara dos Deputados, alertando para o grave risco do desconhecimento sobre o tema. Além disso, destaca-se a preocupação de transferir um acervo bilionário de processos do conselho para uma Justiça Federal que já se encontra sobrecarregada."
+   }
   },
   "tema 1415": {
    "chave": "tema 1415",
@@ -79506,7 +79495,11 @@
    "pautas": [
     "1a1759fa50",
     "492e8ac8f4"
-   ]
+   ],
+   "ia": {
+    "simples": "As notícias informam que a Instrução Normativa (IN) nº 2.305/2025 altera a apuração do Imposto de Renda Pessoa Jurídica (IRPJ) e da Contribuição Social sobre o Lucro Líquido (CSLL) no lucro presumido. Como efeito prático, a norma estabelece regras de proporcionalidade trimestral que podem antecipar tributos, elevar a carga fiscal e impactar o caixa das empresas.",
+    "discussao": "As publicações discutem que a elevação da presunção de lucro aliada às regras de proporcionalidade trimestral pode gerar aumento real de impostos para as empresas, mesmo sem atingir o teto anual. Além disso, debate-se como a antecipação da tributação e a elevação da carga tributária afetam a saúde financeira dos negócios."
+   }
   },
   "adi 7633": {
    "chave": "adi 7633",
@@ -79538,7 +79531,11 @@
    "pautas": [
     "83d298dcc8",
     "f7231b58f4"
-   ]
+   ],
+   "ia": {
+    "simples": "Diante da ausência de ementa oficial, as notícias informam que a 1ª Seção do Superior Tribunal de Justiça (STJ) fixou quatro teses no Tema 769 sobre a penhora do faturamento de empresas em execuções fiscais. A medida enfrenta uma questão recorrente na prática forense ao definir regras para essa cobrança. Na prática, estabeleceu-se a necessidade do esgotamento de diligências como requisito para que ocorra a penhora do faturamento.",
+    "discussao": "Os textos abordam o debate a respeito do Tema 769 no programa Rádio Decidendi do STJ e o julgamento que fixou orientações sobre a penhora de faturamento em execuções fiscais. Destaca-se a discussão sobre a exigência de prévio esgotamento das diligências para a concessão da medida."
+   }
   },
   "adc 98": {
    "chave": "adc 98",
