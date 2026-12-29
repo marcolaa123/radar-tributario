@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29T17:01:02.697042+00:00",
+ "gerado_em": "2026-12-29T19:01:59.438796+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,200 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "b8c9b5bcf1",
+   "tipo": "noticia",
+   "titulo": "Receita Federal em Foz do Iguaçu encontra 5,8 mil ampolas de medicamentos escondidas em ônibus de linha regular",
+   "resumo": "Produtos, no total de mais de R$ 685 mil estavam ocultos em fundo falso e acima das poltronas de veículo que fazia o itinerário Foz do Iguaçu/PR–São Paulo/SP.",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-29T15:26:47-03:00",
+   "atualizada": "2026-12-29T15:26:47-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-em-foz-do-iguacu-encontra-5-8-mil-ampolas-de-medicamentos-escondidas-em-onibus-de-linha-regular/apreensao-nova-site.jpg/@@images/7637a61b-9c28-42af-8c29-463d481ec1e7.jpeg",
+    "fonte": "Receita Federal"
+   },
+   "itens": [
+    {
+     "fonte": "Receita Federal",
+     "categoria": "oficial",
+     "titulo": "Receita Federal em Foz do Iguaçu encontra 5,8 mil ampolas de medicamentos escondidas em ônibus de linha regular",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-em-foz-do-iguacu-encontra-5-8-mil-ampolas-de-medicamentos-escondidas-em-onibus-de-linha-regular",
+     "data": "2026-12-29T15:26:47-03:00"
+    }
+   ]
+  },
+  {
+   "id": "1987ab02d1",
+   "tipo": "artigo",
+   "titulo": "Você saiu do Brasil. A Receita Federal sabe disso?",
+   "resumo": "Por Maiara Dias. A mudança para o exterior exige formalização da saída fiscal para evitar multas, cobranças indevidas e conflitos de residência tributária entre países.",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-29T15:24:02-03:00",
+   "atualizada": "2026-12-29T15:24:02-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC471278AT1AP11.jpg?v=20261229133604",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Você saiu do Brasil. A Receita Federal sabe disso?",
+     "url": "https://www.migalhas.com.br/depeso/471278/voce-saiu-do-brasil-a-receita-federal-sabe-disso",
+     "data": "2026-12-29T15:24:02-03:00"
+    }
+   ]
+  },
+  {
+   "id": "bcc0a5f957",
+   "tipo": "noticia",
+   "titulo": "Receita Federal encontra 80 kg de cabelos humanos escondidos em pneus de táxi com placas paraguaias",
+   "resumo": "Mercadoria avaliada em aproximadamente R$ 200 mil foi localizada durante fiscalização em uma borracharia na Vila Portes, em Foz do Iguaçu.",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-29T15:08:17-03:00",
+   "atualizada": "2026-12-29T15:08:17-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-encontra-80-kg-de-cabelos-humanos-escondidos-em-pneus-de-taxi-com-placas-paraguaias/apreensao-nova-site.jpg/@@images/3b887612-6f19-41c5-bafd-4f25c697125b.jpeg",
+    "fonte": "Receita Federal"
+   },
+   "itens": [
+    {
+     "fonte": "Receita Federal",
+     "categoria": "oficial",
+     "titulo": "Receita Federal encontra 80 kg de cabelos humanos escondidos em pneus de táxi com placas paraguaias",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-encontra-80-kg-de-cabelos-humanos-escondidos-em-pneus-de-taxi-com-placas-paraguaias",
+     "data": "2026-12-29T15:08:17-03:00"
+    }
+   ]
+  },
+  {
+   "id": "8cf578d137",
+   "tipo": "noticia",
+   "titulo": "Ministério da Fazenda divulga primeira avaliação dos efeitos econômicos da tributação de remessas internacionais",
+   "resumo": "Relatório apresenta dados sobre comércio eletrônico, arrecadação e emprego e será debatido com entidades representativas em fevereiro",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-28T19:05:00-03:00",
+   "atualizada": "2026-12-29T15:03:00-03:00",
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-divulga-primeira-avaliacao-dos-efeitos-economicos-da-tributacao-de-remessas-internacionais/relatorio.jpg/@@images/78970ae5-8012-4869-8d97-d7502f659e84.jpeg",
+    "fonte": "Receita Federal"
+   },
+   "itens": [
+    {
+     "fonte": "Receita Federal",
+     "categoria": "oficial",
+     "titulo": "Ministério da Fazenda divulga primeira avaliação dos efeitos econômicos da tributação de remessas internacionais",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-divulga-primeira-avaliacao-dos-efeitos-economicos-da-tributacao-de-remessas-internacionais",
+     "data": "2026-12-28T19:05:00-03:00"
+    },
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Ministério da Fazenda divulga primeira avaliação dos efeitos econômicos da tributação de remessas internacionais",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-divulga-primeira-avaliacao-dos-efeitos-economicos-da-tributacao-de-remessas-internacionais",
+     "data": "2026-12-29T15:03:00-03:00"
+    }
+   ],
+   "resumo_ia": "O Ministério da Fazenda divulgou a primeira avaliação sobre os efeitos econômicos da tributação de remessas internacionais. O relatório apresenta dados sobre como essa cobrança impacta o comércio eletrônico, a arrecadação e o emprego no país. O documento será debatido com entidades representativas em fevereiro."
+  },
+  {
+   "id": "be4be62e58",
+   "tipo": "noticia",
+   "titulo": "Receita Federal orienta empresas exportadoras sobre habilitação para suspensão do IBS e da CBS",
+   "resumo": "Empresas certificadas no programa OEA, com patrimônio líquido igual ou superior a R$ 1 milhão, serão consideradas habilitadas automaticamente até 31 de março de 2027.",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-29T14:45:40-03:00",
+   "atualizada": "2026-12-29T14:45:40-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs/reforma-tributaria-site-nova.jpg/@@images/6f979a08-f6de-4e63-b986-82d64f636c60.jpeg",
+    "fonte": "Receita Federal"
+   },
+   "itens": [
+    {
+     "fonte": "Receita Federal",
+     "categoria": "oficial",
+     "titulo": "Receita Federal orienta empresas exportadoras sobre habilitação para suspensão do IBS e da CBS",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs",
+     "data": "2026-12-29T14:45:40-03:00"
+    }
+   ]
+  },
+  {
+   "id": "b388774b95",
+   "tipo": "artigo",
+   "titulo": "Tributação do setor imobiliário e impactos da reforma tributária",
+   "resumo": "Por Iuri Vilas Boas, Daniel Scarabeli. IVA dual, regime específico imobiliário, contratos, créditos, transição e adaptação operacional.",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-29T14:40:20-03:00",
+   "atualizada": "2026-12-29T14:40:20-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC471280AT1AP11.jpg?v=20261229140541",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Tributação do setor imobiliário e impactos da reforma tributária",
+     "url": "https://www.migalhas.com.br/depeso/471280/tributacao-do-setor-imobiliario-e-impactos-da-reforma-tributaria",
+     "data": "2026-12-29T14:40:20-03:00"
+    }
+   ]
+  },
+  {
+   "id": "b8fdbdfcf4",
+   "tipo": "artigo",
+   "titulo": "O laudo é da quota, não da holding: O piso do ITCMD da LC 227",
+   "resumo": "Por Bata Simões. O novo valor mínimo para quotas sem cotação depende de lei estadual, admite prova em contrário e não dispensa a avaliação da participação que efetivamente muda de mãos.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "LC 227"
+   ],
+   "chaves": [
+    "lc 227"
+   ],
+   "data": "2026-12-29T14:20:24-03:00",
+   "atualizada": "2026-12-29T14:20:24-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC470223AT1AP11.jpg?v=20261229133712",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "O laudo é da quota, não da holding: O piso do ITCMD da LC 227",
+     "url": "https://www.migalhas.com.br/depeso/470223/o-laudo-e-da-quota-nao-da-holding-o-piso-do-itcmd-da-lc-227",
+     "data": "2026-12-29T14:20:24-03:00"
+    }
+   ]
+  },
   {
    "id": "e1befede9a",
    "tipo": "noticia",
@@ -37,6 +231,84 @@
      "categoria": "oficial",
      "titulo": "Como a CBS vai impactar o cidadão em 2027?",
      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/29/como-a-cbs-vai-impactar-o-cidadao-em-2027",
+     "data": "2026-12-29T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8cea2699c1",
+   "tipo": "noticia",
+   "titulo": "Exames bastam para garantir isenção de IR por câncer",
+   "resumo": "TJ-SP garantiu isenção do Imposto de Renda sobre os proventos de aposentadoria de uma servidora pública estadual inativa",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-29T12:00:00+00:00",
+   "atualizada": "2026-12-29T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://conjur.com.br/wp-content/uploads/2026/01/close-up-doctor-writing-clipboard-300x200-1.jpg",
+    "fonte": "Conjur"
+   },
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Exames bastam para garantir isenção de IR por câncer",
+     "url": "https://conjur.com.br/2026-dez-29/exames-bastam-para-garantir-isencao-de-ir-por-cancer/",
+     "data": "2026-12-29T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "454a290088",
+   "tipo": "noticia",
+   "titulo": "Prorrogada até 2031 isenção de taxa de navegação de carga no Norte e Nordeste",
+   "resumo": "Foi publicada nesta terça-feira (29) a lei que prorroga para até 31 de dezembro de 2031 a isenção da taxa de navegação para cargas transportadas nas Regiões Norte e Nordeste. A isenção reduz os custos logísticos e estimula a competitividade da navegação fluvial e de longo curso, especialmente em áreas com infraestrutura precária e que enfrentam desafios ambientais, como a Amazônia.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-29T12:00:00+00:00",
+   "atualizada": "2026-12-29T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://www12.senado.leg.br/noticias/materias/2026/12/29/prorrogada-ate-2031-isencao-de-taxa-de-navegacao-de-carga-no-norte-e-nordeste/porto_03___20180213_03575.jpg",
+    "fonte": "Agência Senado"
+   },
+   "itens": [
+    {
+     "fonte": "Agência Senado",
+     "categoria": "oficial",
+     "titulo": "Prorrogada até 2031 isenção de taxa de navegação de carga no Norte e Nordeste",
+     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/29/prorrogada-ate-2031-isencao-de-taxa-de-navegacao-de-carga-no-norte-e-nordeste",
+     "data": "2026-12-29T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e80c9ff0f7",
+   "tipo": "noticia",
+   "titulo": "Promulgada lei que institui contrato de primeiro emprego",
+   "resumo": "O presidente do Senado, Davi Alcolumbre, promulgou a lei que cria uma modalidade de contrato de trabalho voltada a jovens de 18 a 29 anos sem experiência profissional formal. A medida busca facilitar a entrada desses trabalhadores no mercado de trabalho por meio de incentivos às empresas, como a redução das alíquotas do Fundo de Garantia do Tempo de Serviço (FGTS) e da contribuição previdenciária patronal.",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-29T12:00:00+00:00",
+   "atualizada": "2026-12-29T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://www12.senado.leg.br/noticias/materias/2026/12/29/promulgada-lei-que-institui-contrato-de-primeiro-emprego/trabalho_jovem_05___20180427_00037.jpg",
+    "fonte": "Agência Senado"
+   },
+   "itens": [
+    {
+     "fonte": "Agência Senado",
+     "categoria": "oficial",
+     "titulo": "Promulgada lei que institui contrato de primeiro emprego",
+     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/29/promulgada-lei-que-institui-contrato-de-primeiro-emprego",
      "data": "2026-12-29T12:00:00+00:00"
     }
    ]
@@ -237,32 +509,6 @@
      "titulo": "CIDE-Digital pode tratar rivais de forma desigual e gerar disputas judiciais, avaliam especialistas",
      "url": "https://www.jota.info/tributos/cide-digital-pode-tratar-rivais-de-forma-desigual-e-gerar-disputas-judiciais-avaliam-especialistas",
      "data": "2026-12-28T20:21:19+00:00"
-    }
-   ]
-  },
-  {
-   "id": "8cf578d137",
-   "tipo": "noticia",
-   "titulo": "Ministério da Fazenda divulga primeira avaliação dos efeitos econômicos da tributação de remessas internacionais",
-   "resumo": "Relatório apresenta dados sobre comércio eletrônico, arrecadação e emprego e será debatido com entidades representativas em fevereiro",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-28T19:05:00-03:00",
-   "atualizada": "2026-12-28T19:05:00-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-divulga-primeira-avaliacao-dos-efeitos-economicos-da-tributacao-de-remessas-internacionais/relatorio.jpg/@@images/78970ae5-8012-4869-8d97-d7502f659e84.jpeg",
-    "fonte": "Receita Federal"
-   },
-   "itens": [
-    {
-     "fonte": "Receita Federal",
-     "categoria": "oficial",
-     "titulo": "Ministério da Fazenda divulga primeira avaliação dos efeitos econômicos da tributação de remessas internacionais",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-divulga-primeira-avaliacao-dos-efeitos-economicos-da-tributacao-de-remessas-internacionais",
-     "data": "2026-12-28T19:05:00-03:00"
     }
    ]
   },
@@ -64479,43 +64725,6 @@
    ]
   },
   {
-   "id": "6e2a8bfefb",
-   "tipo": "noticia",
-   "titulo": "ADC 84: maioria mantém suspensas decisões de PIS/Cofins sobre receitas financeiras",
-   "resumo": "Segundo a AGU, o decreto do governo anterior significaria um corte de R$ 5,8 bilhões na receita federal",
-   "editoria": "STF",
-   "reforma": false,
-   "citacoes": [
-    "ADC 84"
-   ],
-   "chaves": [
-    "adc 84"
-   ],
-   "data": "2023-05-08T18:39:03-03:00",
-   "atualizada": "2023-05-09T07:39:50-03:00",
-   "n_fontes": 2,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2023/05/46826464635-b1b1c137fb-k.jpg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "ADC 84: maioria mantém suspensas decisões de PIS/Cofins sobre receitas financeiras",
-     "url": "https://www.jota.info/tributos/adc-84-maioria-mantem-suspensas-decisoes-de-pis-cofins-sobre-receitas-financeiras",
-     "data": "2023-05-08T18:39:03-03:00"
-    },
-    {
-     "fonte": "Migalhas",
-     "categoria": "imprensa",
-     "titulo": "STF: Maioria valida decreto que vetou redução de PIS e Cofins",
-     "url": "https://www.migalhas.com.br/quentes/386127/stf-maioria-valida-decreto-que-vetou-reducao-de-pis-e-cofins",
-     "data": "2023-05-09T07:39:50-03:00"
-    }
-   ]
-  },
-  {
    "id": "3e0808696f",
    "tipo": "artigo",
    "titulo": "O indeterminado conceito de serviço para tributação",
@@ -64596,6 +64805,36 @@
      "titulo": "STJ vai disciplinar benefício para quitação de débito fiscal",
      "url": "https://conjur.com.br/2023-mai-08/stj-disciplinar-beneficio-quitacao-debito-fiscal/",
      "data": "2023-05-08T22:53:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6e2a8bfefb",
+   "tipo": "noticia",
+   "titulo": "ADC 84: maioria mantém suspensas decisões de PIS/Cofins sobre receitas financeiras",
+   "resumo": "Segundo a AGU, o decreto do governo anterior significaria um corte de R$ 5,8 bilhões na receita federal",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [
+    "ADC 84"
+   ],
+   "chaves": [
+    "adc 84"
+   ],
+   "data": "2023-05-08T18:39:03-03:00",
+   "atualizada": "2023-05-08T18:39:03-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2023/05/46826464635-b1b1c137fb-k.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "ADC 84: maioria mantém suspensas decisões de PIS/Cofins sobre receitas financeiras",
+     "url": "https://www.jota.info/tributos/adc-84-maioria-mantem-suspensas-decisoes-de-pis-cofins-sobre-receitas-financeiras",
+     "data": "2023-05-08T18:39:03-03:00"
     }
    ]
   },
@@ -68762,14 +69001,15 @@
     "577b413071",
     "a6a9282aa3",
     "9176e9448e",
-    "f38ece3ab3"
+    "f38ece3ab3",
+    "b8fdbdfcf4"
    ],
    "n_artigos": 8,
    "ficha": {
     "nome": "Regulamentação da reforma tributária",
-    "o_que_e": "A Lei Complementar (LC) nº 227/2026 regulamenta medidas da reforma tributária e altera regras de tributos municipais e estaduais. Na prática, a norma estabelece procedimentos para a cobrança do Imposto sobre Bens e Serviços (IBS) e modifica o cálculo de impostos sobre imóveis e doações.",
-    "discussao": "Os municípios sustentam que as alterações superaram entendimentos do Superior Tribunal de Justiça (STJ) sobre a base do Imposto sobre a Transmissão de Bens Imóveis (ITBI), enquanto tribunais divergem sobre o tributo em incorporações imobiliárias.",
-    "recente": "As plataformas digitais passam a informar suas operações fiscais e respondem de forma conjunta com anfitriões apenas em hipóteses específicas previstas na legislação."
+    "o_que_e": "A Lei Complementar (LC) nº 227/2026 disciplina regras de controle, processos administrativos e critérios de cálculo para diversos tributos decorrentes da reforma tributária. Na prática, a norma modifica a avaliação de bens para a cobrança do Imposto sobre a Transmissão de Bens Imóveis (ITBI) e de impostos sobre doações, além de determinar o envio de dados de usuários por plataformas digitais à fiscalização.",
+    "discussao": "Os municípios e os contribuintes divergem na Justiça sobre a definição da base do ITBI e a validade de decisões anteriores do Superior Tribunal de Justiça (STJ). Além disso, existem incertezas sobre a atuação das procuradorias municipais nas cobranças e sobre a avaliação de empresas transferidas em doações.",
+    "recente": "Os estados dependem da aprovação de leis locais para fixar o valor mínimo de tributação na doação de quotas sem cotação, regra que admite prova em contrário pelo contribuinte."
    }
   },
   {
@@ -74069,6 +74309,98 @@
     "discussao": "As notícias debatem a perda de competências de estados e municípios, a incidência do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS) na base do Imposto sobre Circulação de Mercadorias e Serviços (ICMS) e sobre locações por pessoas físicas. Também são abordados a isenção de alimentos, os impactos nas entidades do terceiro setor e a aplicação dos precedentes do Supremo Tribunal Federal (STF)."
    }
   },
+  "lc 227": {
+   "chave": "lc 227",
+   "rotulo": "LC 227/2026",
+   "sigla": "LC",
+   "tipo": "Lei Complementar",
+   "nome": "Lei Complementar nº 227/2026",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "b8fdbdfcf4",
+    "a6a9282aa3",
+    "f38ece3ab3",
+    "9176e9448e",
+    "577b413071",
+    "cf04e26fed",
+    "a59022e30e",
+    "8c2196f361",
+    "3616f0e087",
+    "7062338360",
+    "bbb9a896b3",
+    "60da4bdbcb",
+    "339e859aa0",
+    "65a0d7014d",
+    "2d45cf6ba0",
+    "105e178fe9",
+    "0e612e2545",
+    "ba1eaf8851",
+    "d5606e15a5",
+    "8069c255ee",
+    "74496a7555",
+    "d7c450e302",
+    "e1e743afa3",
+    "1ee8171d99",
+    "bb2fddd064",
+    "3be6c8508b",
+    "b407eef5dd",
+    "9658b8a7e7",
+    "5012a53640",
+    "bed484fc8c",
+    "70e55224e1",
+    "35c3d24229",
+    "904fe46d7a",
+    "ec34ebb684",
+    "8341ff0ed0",
+    "18410cb8c2",
+    "76fd7040c1",
+    "197d124896",
+    "0fda21b07b",
+    "a38eb14315",
+    "50bfb49645",
+    "2640a660fc",
+    "ad11aa4775",
+    "d11fc34503",
+    "3b4c5537c7",
+    "9614343222",
+    "1d0f980a51",
+    "ac4b13fd9d",
+    "65cc6896d3",
+    "523c098525",
+    "128b5b8c19",
+    "d8aa8fdd06",
+    "49c43ba46b",
+    "492b705e40",
+    "18f9be2afe",
+    "ff3e486b0f",
+    "301e9443f3",
+    "bde0e6b1ff",
+    "e874a1b75a",
+    "1a529e51d8",
+    "63de7f7596",
+    "d6af071774",
+    "9ca3ba06ce",
+    "a14f553eeb",
+    "52ce578f1d",
+    "0a9b6497bc",
+    "8a6c195002",
+    "d76b242373",
+    "9234ff03a5",
+    "6504773bab",
+    "16b41002c6",
+    "61adfd55a8",
+    "0b9c8a0c72",
+    "439cafb787",
+    "d8ce04d3d5",
+    "1212091d68",
+    "59e6b39742"
+   ],
+   "ia": {}
+  },
   "plp 68": {
    "chave": "plp 68",
    "rotulo": "PLP 68/2024",
@@ -74163,97 +74495,6 @@
     "simples": "O Projeto de Lei Complementar (PLP) nº 68/2024 institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), além de dar outras providências. A norma visa regulamentar a criação e a cobrança desses novos tributos no sistema fiscal brasileiro. Na prática, ela estabelece os regramentos necessários para a implementação das novas exações sobre o consumo.",
     "discussao": "Os textos debatem o impacto das regras em bares, restaurantes e fundos de investimento, além de analisarem se a trava da alíquota de referência gera segurança jurídica ou risco de instabilidade. Também são discutidos os desafios do contencioso administrativo tributário, o reequilíbrio de contratos administrativos e os reflexos na avaliação de ativos empresariais."
    }
-  },
-  "lc 227": {
-   "chave": "lc 227",
-   "rotulo": "LC 227/2026",
-   "sigla": "LC",
-   "tipo": "Lei Complementar",
-   "nome": "Lei Complementar nº 227/2026",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "a6a9282aa3",
-    "f38ece3ab3",
-    "9176e9448e",
-    "577b413071",
-    "cf04e26fed",
-    "a59022e30e",
-    "8c2196f361",
-    "3616f0e087",
-    "7062338360",
-    "bbb9a896b3",
-    "60da4bdbcb",
-    "339e859aa0",
-    "65a0d7014d",
-    "2d45cf6ba0",
-    "105e178fe9",
-    "0e612e2545",
-    "ba1eaf8851",
-    "d5606e15a5",
-    "8069c255ee",
-    "74496a7555",
-    "d7c450e302",
-    "e1e743afa3",
-    "1ee8171d99",
-    "bb2fddd064",
-    "3be6c8508b",
-    "b407eef5dd",
-    "9658b8a7e7",
-    "5012a53640",
-    "bed484fc8c",
-    "70e55224e1",
-    "35c3d24229",
-    "904fe46d7a",
-    "ec34ebb684",
-    "8341ff0ed0",
-    "18410cb8c2",
-    "76fd7040c1",
-    "197d124896",
-    "0fda21b07b",
-    "a38eb14315",
-    "50bfb49645",
-    "2640a660fc",
-    "ad11aa4775",
-    "d11fc34503",
-    "3b4c5537c7",
-    "9614343222",
-    "1d0f980a51",
-    "ac4b13fd9d",
-    "65cc6896d3",
-    "523c098525",
-    "128b5b8c19",
-    "d8aa8fdd06",
-    "49c43ba46b",
-    "492b705e40",
-    "18f9be2afe",
-    "ff3e486b0f",
-    "301e9443f3",
-    "bde0e6b1ff",
-    "e874a1b75a",
-    "1a529e51d8",
-    "63de7f7596",
-    "d6af071774",
-    "9ca3ba06ce",
-    "a14f553eeb",
-    "52ce578f1d",
-    "0a9b6497bc",
-    "8a6c195002",
-    "d76b242373",
-    "9234ff03a5",
-    "6504773bab",
-    "16b41002c6",
-    "61adfd55a8",
-    "0b9c8a0c72",
-    "439cafb787",
-    "d8ce04d3d5",
-    "1212091d68",
-    "59e6b39742"
-   ],
-   "ia": {}
   },
   "plp 108": {
    "chave": "plp 108",
@@ -79741,7 +79982,11 @@
    "pautas": [
     "47ad4a08df",
     "aacd3e2ee8"
-   ]
+   ],
+   "ia": {
+    "simples": "O Tema 1.373 do Superior Tribunal de Justiça (STJ) afasta o crédito de Programa de Integração Social (PIS) e de Contribuição para o Financiamento da Seguridade Social (Cofins) sobre o Imposto sobre Produtos Industrializados (IPI) não recuperável incidente na compra. Em termos práticos, o entendimento estabelecido pela 1ª Seção determina que o regime de não cumulatividade limita o crédito estritamente às hipóteses previstas em lei.",
+    "discussao": "Os textos relatam o julgamento no STJ sobre se o IPI não recuperável, incidente sobre a operação de compra de mercadoria para revenda, deve ou não integrar a base de cálculo dos créditos de PIS"
+   }
   },
   "lei 14365": {
    "chave": "lei 14365",
@@ -79857,7 +80102,11 @@
    "pautas": [
     "acf9e4386d",
     "b0e020102b"
-   ]
+   ],
+   "ia": {
+    "simples": "Como não há ementa oficial disponível, as notícias informam que a norma reitera o entendimento do Supremo Tribunal Federal (STF) ao permitir o creditamento a recuperar somente sobre o valor destacado. Com isso, o efeito prático é que a Receita afasta o crédito adicional na exclusão do Imposto sobre Circulação de Mercadorias e Serviços (ICMS) da base do Programa de Integração Social (PIS) e da Contribuição para o Financiamento da Seguridade Social (Cofins).",
+    "discussao": "O debate apresentado trata do afastamento de créditos adicionais pela Receita e da restrição do creditamento unicamente ao montante do imposto que foi destacado."
+   }
   },
   "portaria 96": {
    "chave": "portaria 96",
@@ -79973,7 +80222,11 @@
    "pautas": [
     "61df0dcda9",
     "6b90fe2d17"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa não está disponível, as notícias informam que a Instrução Normativa (IN) nº 2.288/2025 da Receita Federal alterou as regras para a habilitação administrativa de créditos tributários decorrentes de ações coletivas. O efeito prático da norma é restringir a utilização de decisões em mandado de segurança coletivo para a recuperação desses valores.",
+    "discussao": "As matérias discutem a constante tentativa do Fisco de restringir a atuação de associações e o aproveitamento de créditos por meio de ações coletivas. A medida reacendeu o debate jurídico, dividindo avaliações entre a análise de que o Fisco acertou na restrição e o questionamento sobre a limitação imposta."
+   }
   },
   "pl 6034": {
    "chave": "pl 6034",
@@ -80005,7 +80258,11 @@
    "pautas": [
     "651d80b110",
     "bfdfcecf98"
-   ]
+   ],
+   "ia": {
+    "simples": "Diante da ausência de ementa oficial, as notícias informam que a Lei nº 13.137/2015 inseriu o artigo 9º-A na Lei nº 10.925/2004. Na prática, a medida autorizou laticínios a converterem até 50% de contribuições, dando um impulso tributário ao setor produtivo. Suas modificações também serviram de base para a instituição do Programa Mais Leite Saudável.",
+    "discussao": "Os textos debatem se a exigência de regularidade fiscal para a habilitação definitiva no programa representa um benefício ou uma armadilha tributária que viola princípios constitucionais. Além disso, discutem-se a competência tributária e os limites regulamentares relacionados aos incentivos concedidos à cadeia láctea."
+   }
   },
   "lei 4502": {
    "chave": "lei 4502",
@@ -80021,7 +80278,11 @@
    "pautas": [
     "ff961bf7c1",
     "0b19df4099"
-   ]
+   ],
+   "ia": {
+    "simples": "As notícias informam que a lei estabelece o conceito de valor da operação e regras para a determinação do valor tributável do Imposto sobre Produtos Industrializados (IPI). Na prática, a norma serve para definir os parâmetros de cálculo desse imposto e prevê termos específicos, como a definição de \"praça\" em seu artigo 15.",
+    "discussao": "O Superior Tribunal de Justiça (STJ) fixou tese vinculante confirmando que o Imposto sobre Circulação de Mercadorias e Serviços (ICMS), o Programa de Integração Social (PIS) e a Contribuição para o Financiamento da Seguridade Social (Cofins) compõem a base de cálculo do IPI. Além disso, abord"
+   }
   },
   "pl 2490": {
    "chave": "pl 2490",
@@ -80037,7 +80298,11 @@
    "pautas": [
     "cc98240907",
     "5b475dbff3"
-   ]
+   ],
+   "ia": {
+    "simples": "O Projeto de Lei (PL) nº 2.490/2022 altera o Decreto-Lei nº 401, de 30 de dezembro de 1968. A proposta dispõe sobre a responsabilidade pela retenção e pelo recolhimento do Imposto sobre a Renda na fonte incidente sobre os juros remetidos para o exterior devidos em razão da compra de bens a prazo.",
+    "discussao": "As notícias destacam que o texto busca encerrar um erro de técnica legislativa do Decreto-Lei nº 401/1968. Informa-se também que a proposta segue para sanção presidencial após ter a fase deliberativa concluída no Congresso."
+   }
   },
   "adi 2446": {
    "chave": "adi 2446",
@@ -80053,7 +80318,11 @@
    "pautas": [
     "45df015d0c",
     "e7b20b04ae"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que a Ação Direta de Inconstitucionalidade (ADI) nº 2.446 traz segurança jurídica ao planejamento tributário. O efeito prático é garantir que a holding familiar permaneça como uma ferramenta segura e lícita para organizar e proteger o patrimônio, atuando como um escudo contra abusos do fisco.",
+    "discussao": "As notícias discutem os limites da atuação do contribuinte para obter uma carga tributária menor em contraposição aos limites da autoridade fiscal para contestar esses atos. Também é debatida a segurança jurídica estabelecida no âmbito da 3ª Seção do Conselho Administrativo de Recursos Fiscais (CARF)."
+   }
   },
   "lei 13874": {
    "chave": "lei 13874",
@@ -80085,7 +80354,11 @@
    "pautas": [
     "0dc33dae93",
     "08c12bc1d1"
-   ]
+   ],
+   "ia": {
+    "simples": "A Lei nº 4.504/1964 é o Estatuto da Terra, norma que define contratos agrários como o de parceria agrícola. Segundo a legislação, a parceria rural é o acordo pelo qual o proprietário cede a outra pessoa o uso total ou parcial de imóvel rural. Com isso, o texto legal disciplina modelos de contratos plenamente conhecidos e muito utilizados no agronegócio.",
+    "discussao": "As notícias tratam dos relevantes reflexos e riscos tributários provocados pela diferenciação entre os contratos de parceria agrícola e arrendamento rural. A matéria exige constante análise em razão das divergências em matéria tributária entre os contribuintes e o Fisco Federal."
+   }
   },
   "pl 4486": {
    "chave": "pl 4486",
