@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29T04:52:34.148915+00:00",
+ "gerado_em": "2026-12-29T06:51:41.083434+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15093,7 +15093,9 @@
      "data": "2026-11-29T10:04:46+00:00"
     }
    ]
-  },
+  }
+ ],
+ "historico": [
   {
    "id": "f905a4dd89",
    "tipo": "noticia",
@@ -15124,31 +15126,6 @@
     }
    ]
   },
-  {
-   "id": "8fbfe4f434",
-   "tipo": "artigo",
-   "titulo": "Transação tributária para grandes contribuintes: qual deve ser o próximo passo?",
-   "resumo": "Experiência com risco fiscal das demandas tributárias mostra avanços do modelo e desafios de sua próxima etapa",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-29T05:00:12-03:00",
-   "atualizada": "2026-11-29T05:00:12-03:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "analise",
-     "titulo": "Transação tributária para grandes contribuintes: qual deve ser o próximo passo?",
-     "url": "https://www.jota.info/opiniao-e-analise/colunas/pauta-fiscal/transacao-tributaria-para-grandes-contribuintes-qual-deve-ser-o-proximo-passo",
-     "data": "2026-11-29T05:00:12-03:00"
-    }
-   ]
-  }
- ],
- "historico": [
   {
    "id": "8d03dbcd9e",
    "tipo": "noticia",
