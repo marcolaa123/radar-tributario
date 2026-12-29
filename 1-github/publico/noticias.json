@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29T06:51:41.083434+00:00",
+ "gerado_em": "2026-12-29T09:01:13.904110+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,58 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "75ba80c44d",
+   "tipo": "artigo",
+   "titulo": "A interpretação da Receita Federal que fabrica litígios desnecessários",
+   "resumo": "Enquanto o Estado busca reduzir litígios, o Fisco condiciona a dedução de perdas a ações judiciais inviáveis",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-29T08:30:13+00:00",
+   "atualizada": "2026-12-29T08:30:13+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2026/05/35492010245-8eb1f66038-k-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "A interpretação da Receita Federal que fabrica litígios desnecessários",
+     "url": "https://www.jota.info/opiniao-e-analise/colunas/macrolitigancia-fiscal/a-interpretacao-da-receita-federal-que-fabrica-litigios-desnecessarios",
+     "data": "2026-12-29T08:30:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "999ee8a87b",
+   "tipo": "artigo",
+   "titulo": "Dinheiro em caixa no fim do ano: a mudança na LRF que começa a valer em 2027",
+   "resumo": "Falta de caixa no fim do ano trava benefícios fiscais e pode atingir a folha de pessoal a partir do ano que vem",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-29T08:30:08+00:00",
+   "atualizada": "2026-12-29T08:30:08+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2025/11/real-moedadinheiro-jfcrz-abr-1701220049-1-150x150.webp",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "Dinheiro em caixa no fim do ano: a mudança na LRF que começa a valer em 2027",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/dinheiro-em-caixa-no-fim-do-ano-a-mudanca-na-lrf-que-comeca-a-valer-em-2027",
+     "data": "2026-12-29T08:30:08+00:00"
+    }
+   ]
+  },
   {
    "id": "92dd1f8af7",
    "tipo": "video",
@@ -79454,7 +79506,11 @@
    "pautas": [
     "3908c5a1d0",
     "7c68079316"
-   ]
+   ],
+   "ia": {
+    "simples": "Conforme informam as notícias, a Ação Direta de Inconstitucionalidade (ADI) nº 7.633 questiona artigos da Lei nº 14.784/2023, que prorrogam benefícios fiscais de contribuição previdenciária. Na prática, a lei tratava da desoneração da folha de pagamento de 17 setores econômicos e da redução de alíquota incidente sobre a folha dos municípios. O processo resultou em uma decisão que suspendeu os efeitos dessa prorrogação legal.",
+    "discussao": "Os textos debatem o controle de constitucionalidade da referida lei pelo Supremo Tribunal Federal (STF) a partir de decisão cautelar proferida pelo ministro Cristiano Zanin em 25 de abril de 2024. Questiona-se se essa suspensão provocou uma mudança abrupta no sistema tributário-previdenciário e se causou ofensa à segurança jurídica."
+   }
   },
   "tema 769": {
    "chave": "tema 769",
@@ -79490,7 +79546,11 @@
    "pautas": [
     "ba3d97a3c8",
     "cb6669c9fe"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que a Ação Declaratória de Constitucionalidade (ADC) 98 buscava conter o avanço de teses filhotes decorrentes da exclusão do Imposto sobre Circulação de Mercadorias e Serviços (ICMS) do Programa de Integração Social (PIS) e da Contribuição para o Financiamento da Seguridade Social (Cofins). Em termos práticos, Nunes Marques, do Supremo Tribunal Federal (STF), negou seguimento ao processo e rejeitou a ação.",
+    "discussao": "Os textos debatem que a argumentação da Advocacia-Geral da União (AGU) na ação comete grave confusão entre técnica arrecadatória e natureza jurídica do tributo. Além disso, discute-se a iniciativa como uma tentativa do governo de tributar riqueza inexistente para conter repercussões da chamada Tese do Século."
+   }
   },
   "solução de consulta 61": {
    "chave": "solução de consulta 61",
@@ -79506,7 +79566,11 @@
    "pautas": [
     "236d099325",
     "5525957005"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, a notícia informa que a norma é direcionada a empresas que exercem a atividade de locação de imóveis próprios. O ato trata dos valores quitados pelo locatário à locadora, por ocasião da rescisão contratual, devido à não devolução do imóvel no estado em que foi originalmente recebido.",
+    "discussao": "O debate trazido pela notícia gira em torno da definição de como esses pagamentos por rescisão devem ser tratados e se configuram indenização e receita tributável para a locadora."
+   }
   },
   "pl 2881": {
    "chave": "pl 2881",
@@ -79538,7 +79602,11 @@
    "pautas": [
     "668ead723d",
     "9b604ffb8b"
-   ]
+   ],
+   "ia": {
+    "simples": "Na ausência de ementa oficial, a notícia relata que a Solução de Consulta da Coordenação-Geral de Tributação (Cosit) nº 220/2025 trata da incidência fiscal sobre a restituição de capital aos sócios ou ao titular. Conforme o entendimento da Receita Federal, essa devolução sofre a cobrança do Imposto sobre a Renda das Pessoas Jurídicas (IRPJ) e da Contribuição Social sobre o Lucro Líquido (CSLL) quando o capital social for formado por subvenções para investimento capitalizadas, nos termos do artigo 30 da Lei nº 12.973/2014. Como efeito prático, a incidência desses tributos ocorre no próprio período da operação.",
+    "discussao": "A notícia discute o tema sob a ótica de uma tributação eterna da subvenção capitalizada gerada a partir dessa determinação da autoridade fiscal."
+   }
   },
   "tema 1229": {
    "chave": "tema 1229",
@@ -79554,7 +79622,11 @@
    "pautas": [
     "1e8b2f8e87",
     "10b9001aca"
-   ]
+   ],
+   "ia": {
+    "simples": "Segundo informado nas notícias, o Superior Tribunal de Justiça (STJ) julgou em 2024 o Tema Repetitivo 1.229 e definiu que não cabe a fixação de honorários advocatícios quando a exceção de pré-executividade é acolhida para extinguir a execução fiscal por prescrição intercorrente. Com isso, o efeito prático é impedir a cobrança dessa verba nessas decisões de extinção da execução fiscal.",
+    "discussao": "Os textos debatem a necessidade de realização de distinguishing no tema e discutem quando a Fazenda deve pagar honorários na execução fiscal. Além disso, apontam que advogados e contribuintes devem prestar atenção à possibilidade de aplicação equivocada desse entendimento."
+   }
   },
   "tema 201": {
    "chave": "tema 201",
@@ -79570,7 +79642,11 @@
    "pautas": [
     "f72825a683",
     "ce31153525"
-   ]
+   ],
+   "ia": {
+    "simples": "Diante da ausência de ementa oficial, as notícias informam que o tema do Supremo Tribunal Federal (STF) está relacionado à substituição tributária do Imposto sobre Circulação de Mercadorias e Serviços (ICMS-ST). Essa sistemática consiste em um mecanismo constitucional de antecipação e eficiência arrecadatória que concentra a cobrança em um único contribuinte da cadeia produtiva. Na prática, a cobrança desse modelo opera mediante a adoção de uma base de cálculo presumida.",
+    "discussao": "Os textos discutem o direito ao ressarcimento tributário e os desafios associados a esse tema. Também debatem a responsabilização imposta ao contribuinte substituto e os limites aplicáveis na norma paulista."
+   }
   },
   "lei 9393": {
    "chave": "lei 9393",
@@ -79586,7 +79662,11 @@
    "pautas": [
     "fa5cdff274",
     "17b22c5b23"
-   ]
+   ],
+   "ia": {
+    "simples": "(2 a 3 frases sobre o que a norma é ou faz e o efeito prático, a partir da ementa; se não houver ementa, diga o que as notícias informam sobre ela)",
+    "discussao": "(1 a"
+   }
   },
   "resp 2178201": {
    "chave": "resp 2178201",
