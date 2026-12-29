@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29T14:56:28.718333+00:00",
+ "gerado_em": "2026-12-29T17:01:02.697042+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -79777,7 +79777,11 @@
    "pautas": [
     "6c70ff4667",
     "acf9e3a46d"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa não está disponível, as notícias indicam que o Tema 372 da Repercussão Geral do Supremo Tribunal Federal (STF) aborda a incidência do Programa de Integração Social (PIS) e da Contribuição para o Financiamento da Seguridade Social (Cofins) sobre receitas financeiras. O efeito prático é a definição de que as receitas financeiras são operacionais e integram a base de cálculo dessas contribuições, entendimento que vem sendo aplicado por unanimidade pelo Conselho Administrativo de Recursos Fiscais (CARF).",
+    "discussao": "As notícias discutem as perspectivas para a tributação das instituições financeiras e a aplicação desse entendimento pelo CARF após o julgamento do Tema 372 do STF. O debate abrange um histórico de trinta anos de controvérsias doutrinárias e jurisprudenciais acerca do conceito de faturamento e de suas repercussões no setor."
+   }
   },
   "lei 11457": {
    "chave": "lei 11457",
@@ -79833,7 +79837,11 @@
    "pautas": [
     "191ffbf4a3",
     "a2db8a132e"
-   ]
+   ],
+   "ia": {
+    "simples": "A Lei nº 11.638/2007 iniciou o processo de convergência das normas contábeis brasileiras para o padrão internacional. Na prática, a legislação alterou os critérios contábeis aplicáveis no Brasil e provocou impactos no registro de investimentos em empresas controladas e coligadas no exterior.",
+    "discussao": "As notícias debatem os impactos da norma sobre a variação cambial e os ajustes de conversão no registro de investimentos pelo Método da Equivalência Patrimonial (MEP). Também são discutidos os efeitos dessas mudanças contábeis no uso das amortizações de ativos intangíveis gerados internamente."
+   }
   },
   "solução de consulta 21": {
    "chave": "solução de consulta 21",
@@ -79865,7 +79873,11 @@
    "pautas": [
     "b9a491242e",
     "37a72e68e5"
-   ]
+   ],
+   "ia": {
+    "simples": "Sem ementa oficial disponível, as notícias informam que a norma instituiu o grupo de trabalho responsável por elaborar a reforma processual tributária no Conselho Nacional de Justiça (CNJ). Oficializada pelo presidente do órgão, ministro Luís Roberto Barroso, a medida visa repensar o contencioso tributário diante do novo ambiente de tributação sobre o consumo.",
+    "discussao": "As publicações discutem a necessidade de repensar o contencioso tributário no ambiente reformado de tributação sobre o consumo, citando desafios relativos à restituição de tributos. Além disso, abordam a criação e a instalação oficial do grupo de trabalho pelo CNJ para conduzir a reforma processual."
+   }
   },
   "decreto 67853": {
    "chave": "decreto 67853",
@@ -79881,7 +79893,11 @@
    "pautas": [
     "3825b52773",
     "ae1074aa6f"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que o Decreto nº 67.853/2023 foi editado para regulamentar a melhora da relação entre o Fisco e os contribuintes no estado de São Paulo. Na prática, a norma concedeu benefícios operacionais a contribuintes no âmbito do Programa Nos Conformes.",
+    "discussao": "Os textos discutem a sinalização inicial de avanço na relação fiscal paulista e os impactos da alteração de dispositivos da norma pelo Decreto nº 69.808/2025. Essa mudança eliminou contrapartidas operacionais do programa e gerou efeitos sobre créditos do Imposto sobre Circulação de Mercadorias e Serviços (ICMS)."
+   }
   },
   "lei 11051": {
    "chave": "lei 11051",
@@ -79897,7 +79913,11 @@
    "pautas": [
     "8cff0c52b4",
     "c870bb675d"
-   ]
+   ],
+   "ia": {
+    "simples": "Conforme as notícias, a Lei nº 11.051/2004 alterou a legislação para proibir que pessoas jurídicas com débito tributário não garantido perante a União distribuam lucros, bonificações ou participações a acionistas, sócios e diretores. Além disso, a lei encerrou a dúvida sobre a possibilidade de extinção do executivo fiscal por prescrição intercorrente no processo tributário.",
+    "discussao": "As matérias discutem a inconstitucionalidade da vedação à distribuição de lucros por devedores tributários. Também é debatida a penhora de valor irrisório como meio de interrupção do prazo da prescrição intercorrente na execução fiscal."
+   }
   },
   "lei 401": {
    "chave": "lei 401",
@@ -79913,7 +79933,11 @@
    "pautas": [
     "717ba6e4eb",
     "cc98240907"
-   ]
+   ],
+   "ia": {
+    "simples": "Diante da ausência de ementa oficial, as notícias informam que o Decreto-Lei 401/1968 dispõe sobre a responsabilidade pela retenção e pelo recolhimento do Imposto sobre a Renda na fonte incidente sobre juros remetidos ao exterior. A norma regulamenta a dinâmica de operações internacionais no sistema tributário brasileiro.",
+    "discussao": "As notícias abordam o avanço para sanção do Projeto de Lei (PL) 2.490/2022, que visa corrigir um erro de técnica legislativa no Decreto-Lei 401/1968. Também é discutida a Lei nº 15.329, de 7 de janeiro de 2026, que altera o decreto-lei com a promessa de conferir maior clareza à tributação desses juros."
+   }
   },
   "are 1525254": {
    "chave": "are 1525254",
@@ -79929,7 +79953,11 @@
    "pautas": [
     "8bf75dc979",
     "1b48324ff8"
-   ]
+   ],
+   "ia": {
+    "simples": "Sem ementa oficial disponível, as notícias informam que o Recurso Extraordinário com Agravo (ARE) 1.525.254 trata dos limites da compensação administrativa de indébito tributário reconhecida em sede de mandado de segurança. O processo aborda um tema sensível do Direito Tributário que foi enfrentado em julgamento pela 2ª Turma do Supremo Tribunal Federal (STF).",
+    "discussao": "As notícias apontam um vácuo analítico no julgamento e controvérsias quanto à coerência da jurisprudência ao longo dos anos. Discute-se também que a leitura consolidada sobre o tema tende a diluir distinções essenciais, o que amplia os efeitos do precedente para além do seu objeto."
+   }
   },
   "in 2288": {
    "chave": "in 2288",
