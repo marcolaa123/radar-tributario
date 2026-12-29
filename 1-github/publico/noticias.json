@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29T21:16:26.872654+00:00",
+ "gerado_em": "2026-12-29T22:52:31.116920+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -75939,8 +75939,8 @@
     "c4cd714cc8"
    ],
    "ia": {
-    "simples": "Diante da ausência de ementa oficial, as notícias informam que o Decreto nº 70.235/1972 regula o processo administrativo fiscal e o rito do contencioso tributário. A norma define procedimentos para o julgamento de disputas fiscais, regendo a tramitação de recursos e estabelecendo critérios para a solução de empates nas decisões.",
-    "discussao": "As notícias discutem a aplicação e as mudanças no voto de qualidade para desempates de julgamentos no Conselho Administrativo de Recursos Fiscais (CARF), além da exclusão de multas e alterações nos limites de alçada. Também estão em debate a uniformização de prazos processuais em dias úteis, a prescrição intercorrente e o afastamento de decretos no contencioso sob fundamento de ilegalidade."
+    "simples": "O Decreto nº 70.235/1972 disciplina e estabelece o rito procedimental do processo administrativo fiscal. O texto prevê critérios para o julgamento de disputas tributárias, incluindo o voto de desempate pelo presidente colegiado para definir resultados em caso de empate. Seu efeito prático é regular a condução do contencioso administrativo e orientar a proclamação das decisões fiscais.",
+    "discussao": "As notícias debatem as frequentes alterações normativas e controvérsias em torno do voto de qualidade em empates de julgamentos tributários. Também são abordadas as mudanças e uniformizações de prazos no rito processual, a prescrição intercorrente e o afastamento da aplicação de decretos por ilegalidade."
    }
   },
   "tema 118": {
@@ -80444,7 +80444,11 @@
    "pautas": [
     "ac5b152172",
     "f583d0036d"
-   ]
+   ],
+   "ia": {
+    "simples": "A Lei nº 13.874/2019, conhecida como Lei de Liberdade Econômica, é oriunda da conversão de uma Medida Provisória (MP). Como efeito prático, a norma incorporou a sociedade limitada unipessoal ao ordenamento jurídico nacional, resolvendo um problema antigo ao permitir a existência de sociedade limitada com apenas um sócio.",
+    "discussao": "As notícias abordam os impactos da sociedade limitada de apenas um sócio e o posicionamento da Segunda Turma do Superior Tribunal de Justiça (STJ) sobre a norma. O tribunal entendeu que a legislação não afasta o poder de fiscalização municipal, sendo legítima a cobrança da Taxa de Licença para Localização e Funcionamento (TLL) para escritórios de advocacia."
+   }
   },
   "lei 4504": {
    "chave": "lei 4504",
