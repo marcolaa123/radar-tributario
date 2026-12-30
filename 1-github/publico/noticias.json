@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29T22:52:31.116920+00:00",
+ "gerado_em": "2026-12-30T00:53:23.469024+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -76861,8 +76861,8 @@
     "e9cb9daecc"
    ],
    "ia": {
-    "simples": "A Emenda Constitucional (EC) nº 143/2026 altera a Constituição Federal para dispor sobre transparência remuneratória e promover ampla reforma fiscal. A norma modifica regras de precatórios e benefícios previdenciários, condiciona a compensação, adia o Imposto Seletivo e prevê uma contribuição de intervenção sobre serviços digitais. Na prática, impõe deságio mínimo para precatórios federais e faz com que credores de elevado valor que recusarem o acordo esperem mais um ano.",
-    "discussao": "As notícias questionam os impactos do ajuste fiscal sobre a segurança jurídica e os créditos alimentares dos segurados, debatendo se a regra fará pagar menos ou pagar depois. Também se discutem a"
+    "simples": "A Emenda Constitucional (EC) nº 143 de 2026 altera a Constituição Federal para dispor sobre a transparência remuneratória e promover ampla reforma em matéria fiscal. Na prática, a norma condiciona a compensação, adia o Imposto Seletivo e altera regras relativas a benefícios previdenciários e precatórios federais. Além disso, ela institui uma contribuição sobre serviços digitais e define que quem recusar acordo com deságio mínimo em créditos de elevado valor deve esperar mais um ano.",
+    "discussao": "As notícias debatem se a contribuição sobre serviços digitais representa um imposto com outro nome e avaliam os avanços no regime de renúncia de receitas. Também são discutidos os impactos do ajuste fiscal na segurança jurídica, os efeitos sobre o crédito alimentar dos segurados e as escolhas de pagamento impostas aos precatórios federais."
    }
   },
   "ec 136": {
@@ -77238,8 +77238,8 @@
     "fc23ca6c5d"
    ],
    "ia": {
-    "simples": "A Medida Provisória (MP) nº 1.340/2026 institui a cobrança do Imposto de Exportação (IE) com alíquotas de 12% sobre o petróleo bruto e de 50% sobre o óleo diesel. Na prática, a norma restabelece a tributação sobre a venda desses combustíveis para o exterior.",
-    "discussao": "As notícias tratam de decisões judiciais da Justiça Federal e do Tribunal Regional Federal da 2ª Região (TRF-2) que alternam a suspensão e a manutenção da cobrança do imposto. Também são debatidos o princípio da anterioridade, a natureza arrecadatória ou de contribuição disfarçada e o aumento da incerteza regulatória apontado pela Ordem dos Advogados do Brasil (OAB-RJ)."
+    "simples": "Conforme informam as notícias, a Medida Provisória (MP) nº 1.340/2026 institui a cobrança do Imposto de Exportação (IE) com alíquotas de 12% sobre o petróleo bruto e de 50% sobre o óleo diesel. O efeito prático da norma é a incidência de tributação na venda dessas substâncias para o exterior, reintroduzindo a cobrança sobre as exportações do setor.",
+    "discussao": "Os textos discutem a aplicabilidade do princípio da anterioridade, os limites da extrafiscalidade e se a medida possui finalidade arrecadatória disfarçada. Além disso, abordam-se as divergências na Justiça Federal com decisões liminares que ora suspendem, ora restabelecem a cobrança, gerando incerteza regulatória."
    }
   },
   "lei 9868": {
@@ -80348,7 +80348,11 @@
    "pautas": [
     "576fc05808",
     "e02179cb33"
-   ]
+   ],
+   "ia": {
+    "simples": "O Projeto de Lei nº 6.034/2025 institui o Fundo Nacional de Empregos Verdes (FNEV) com o objetivo de promover o desenvolvimento de atividades econômicas sustentáveis. A proposta busca fomentar a geração de postos de trabalho de baixo impacto ambiental. O efeito prático da norma é contribuir para uma transição ecológica justa e inclusiva no Brasil.",
+    "discussao": "As notícias tratam do aumento da alíquota do Fundo Orçamentário Temporário (FOT) para reduzir benefícios fiscais do Imposto sobre Circulação de Mercadorias e Serviços (ICMS) no Estado do Rio de Janeiro. Segundo as reportagens, a aprovação pela Assembleia Legislativa do Rio de Janeiro (Alerj) contraria princípios da Reforma Tributária e gera incerteza no planejamento financeiro das empresas."
+   }
   },
   "lei 13137": {
    "chave": "lei 13137",
