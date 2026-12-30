@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T14:54:56.644471+00:00",
+ "gerado_em": "2026-12-30T16:55:01.367064+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,143 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "9de342cd9c",
+   "tipo": "noticia",
+   "titulo": "Cade vê risco de favorecimento da CazéTV na venda do Brasileirão e recomenda arranjo único",
+   "resumo": "Parecer recomenda arranjo único a partir de 2030, com abertura da porta de saída para clubes e afastamento da LiveMode da comercialização",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T16:41:10+00:00",
+   "atualizada": "2026-12-30T16:41:10+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://portal.jota.info/wp-content/uploads/2026/12/santos-x-remo-02-04-2026-16-1-e1798646591906-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Cade vê risco de favorecimento da CazéTV na venda do Brasileirão e recomenda arranjo único",
+     "url": "https://www.jota.info/tributos-e-empresas/mercado/cade-ve-risco-de-favorecimento-da-cazetv-na-venda-do-brasileirao-e-recomenda-arranjo-unico",
+     "data": "2026-12-30T16:41:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d2a8d7c5d0",
+   "tipo": "artigo",
+   "titulo": "O fim do regime de caixa fez do prazo de pagamento um custo tributário da pequena empresa",
+   "resumo": "Por Giani Cezimbra. Com o fim do regime de caixa no Simples, o prazo de pagamento dado ao cliente vira custo tributário da pequena empresa. A transição de dezembro mostra quem financia essa conta.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T13:45:56-03:00",
+   "atualizada": "2026-12-30T13:45:56-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC470233AT1AP11.jpg?v=20261230132930",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "O fim do regime de caixa fez do prazo de pagamento um custo tributário da pequena empresa",
+     "url": "https://www.migalhas.com.br/depeso/470233/o-fim-do-regime-de-caixa-fez-do-prazo-de-pagamento-um-custo-tributario",
+     "data": "2026-12-30T13:45:56-03:00"
+    }
+   ]
+  },
+  {
+   "id": "d9149dd831",
+   "tipo": "artigo",
+   "titulo": "Quem paga a conta da Cide Digital?",
+   "resumo": "Por Rafael Belisário. A Cide Digital propõe tributar receitas de grandes plataformas. O artigo examina quando esse custo pode chegar à margem do lojista e ao preço pago pelo consumidor.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T13:40:35-03:00",
+   "atualizada": "2026-12-30T13:40:35-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC470232AT1AP11.jpg?v=20261230132758",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Quem paga a conta da Cide Digital?",
+     "url": "https://www.migalhas.com.br/depeso/470232/quem-paga-a-conta-da-cide-digital",
+     "data": "2026-12-30T13:40:35-03:00"
+    }
+   ]
+  },
+  {
+   "id": "9369936f5e",
+   "tipo": "artigo",
+   "titulo": "Split payment sem o ato que a lei pede: O crédito da CBS em 2027",
+   "resumo": "Em janeiro de 2027, a reforma tributária do consumo chega ao caixa das empresas. O ano de 2026 foi de teste, com alíquotas pequenas e compensáveis com o PIS e a Cofins (art. 125 do Ato das Disposições Constitucionais Transitórias, o ADCT). A partir de janeiro, a CBS, a nova contribuição federal sobre bens e serviços, é cobrada para valer, e uma pergunta vai aparecer na contabilidade de toda empresa que compra insumos: quando posso descontar o tributo que veio na nota de compra?",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T13:35:29-03:00",
+   "atualizada": "2026-12-30T13:35:29-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC470230AT1AP11.jpg?v=20261230132532",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Split payment sem o ato que a lei pede: O crédito da CBS em 2027",
+     "url": "https://www.migalhas.com.br/depeso/470230/split-payment-sem-o-ato-que-a-lei-pede-o-credito-da-cbs-em-2027",
+     "data": "2026-12-30T13:35:29-03:00"
+    }
+   ]
+  },
+  {
+   "id": "e80c9ff0f7",
+   "tipo": "noticia",
+   "titulo": "Lei cria contrato de primeiro emprego para jovens de 18 a 29 anos",
+   "resumo": "Norma prevê contratação de trabalhadores de 18 a 29 anos com redução das alíquotas do FGTS e da contribuição previdenciária patronal.",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-29T12:00:00+00:00",
+   "atualizada": "2026-12-30T13:02:00-03:00",
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__12__SL__30__SL__cropped_jjexenre.3ka.png._PROC_CP75CCH31622400.png?v=20261230132647",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Agência Senado",
+     "categoria": "oficial",
+     "titulo": "Promulgada lei que institui contrato de primeiro emprego",
+     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/29/promulgada-lei-que-institui-contrato-de-primeiro-emprego",
+     "data": "2026-12-29T12:00:00+00:00"
+    },
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Lei cria contrato de primeiro emprego para jovens de 18 a 29 anos",
+     "url": "https://www.migalhas.com.br/quentes/471347/lei-cria-contrato-de-primeiro-emprego-para-jovens-de-18-a-29-anos",
+     "data": "2026-12-30T13:02:00-03:00"
+    }
+   ]
+  },
   {
    "id": "67410df29a",
    "tipo": "noticia",
@@ -114,6 +251,32 @@
    ]
   },
   {
+   "id": "bd47f072a6",
+   "tipo": "noticia",
+   "titulo": "STF limita efeitos de decisão que afastou ICMS sobre subsídio de luz",
+   "resumo": "Corte fixou publicação da ata do julgamento de mérito como marco temporal e vedou restituição retroativa de valores.",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T12:00:05-03:00",
+   "atualizada": "2026-12-30T12:00:05-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__12__SL__30__SL__cropped_tqfyrqqs.o0g.jpg._PROC_CP75CCH31622400.jpg?v=20261230083049",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "STF limita efeitos de decisão que afastou ICMS sobre subsídio de luz",
+     "url": "https://www.migalhas.com.br/quentes/471325/stf-limita-efeitos-de-decisao-que-afastou-icms-sobre-subsidio-de-luz",
+     "data": "2026-12-30T12:00:05-03:00"
+    }
+   ]
+  },
+  {
    "id": "02e40090d8",
    "tipo": "noticia",
    "titulo": "O tributo que sobreviveu à própria extinção",
@@ -155,6 +318,55 @@
      "categoria": "imprensa",
      "titulo": "Judiciário precisa correr para organizar o contencioso da reforma tributária",
      "url": "https://conjur.com.br/2026-dez-30/judiciario-precisa-correr-para-organizar-o-contencioso-da-reforma-tributaria/",
+     "data": "2026-12-30T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "22ae860643",
+   "tipo": "noticia",
+   "titulo": "Venda de participação societária gera presunção de 32% para IRPJ e CSLL",
+   "resumo": "A alienação de participação societária pela empresa no regime do lucro presumido atrai percentual de presunção de 32% para IRPJ e CSLL.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T12:00:00+00:00",
+   "atualizada": "2026-12-30T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://conjur.com.br/wp-content/uploads/2026/08/socios-empresa-negocios-acordo-aperto-300x206-1.jpeg",
+    "fonte": "Conjur"
+   },
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Venda de participação societária gera presunção de 32% para IRPJ e CSLL",
+     "url": "https://conjur.com.br/2026-dez-30/venda-de-participacao-societaria-gera-presuncao-de-32-para-irpj-e-csll/",
+     "data": "2026-12-30T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "144b4c932b",
+   "tipo": "noticia",
+   "titulo": "Nota Fiscal Mineira vai distribuir quase R$ 700 mil em prêmios em janeiro de 2027 Wed Dec 30 11:00:00 BRT 2026",
+   "resumo": "Secretaria de Estado da Fazenda - Site oficial da Secretaria de Estado da Fazenda de Minas Gerais",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T12:00:00+00:00",
+   "atualizada": "2026-12-30T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "SEF/MG",
+     "categoria": "oficial",
+     "titulo": "Nota Fiscal Mineira vai distribuir quase R$ 700 mil em prêmios em janeiro de 2027 Wed Dec 30 11:00:00 BRT 2026",
+     "url": "https://www.fazenda.mg.gov.br/noticias/2026/2026.12.30_NFM_janeiro/index.html",
      "data": "2026-12-30T12:00:00+00:00"
     }
    ]
@@ -946,32 +1158,6 @@
      "categoria": "oficial",
      "titulo": "Prorrogada até 2031 isenção de taxa de navegação de carga no Norte e Nordeste",
      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/29/prorrogada-ate-2031-isencao-de-taxa-de-navegacao-de-carga-no-norte-e-nordeste",
-     "data": "2026-12-29T12:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "e80c9ff0f7",
-   "tipo": "noticia",
-   "titulo": "Promulgada lei que institui contrato de primeiro emprego",
-   "resumo": "O presidente do Senado, Davi Alcolumbre, promulgou a lei que cria uma modalidade de contrato de trabalho voltada a jovens de 18 a 29 anos sem experiência profissional formal. A medida busca facilitar a entrada desses trabalhadores no mercado de trabalho por meio de incentivos às empresas, como a redução das alíquotas do Fundo de Garantia do Tempo de Serviço (FGTS) e da contribuição previdenciária patronal.",
-   "editoria": "Legislativo",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-29T12:00:00+00:00",
-   "atualizada": "2026-12-29T12:00:00+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://www12.senado.leg.br/noticias/materias/2026/12/29/promulgada-lei-que-institui-contrato-de-primeiro-emprego/trabalho_jovem_05___20180427_00037.jpg",
-    "fonte": "Agência Senado"
-   },
-   "itens": [
-    {
-     "fonte": "Agência Senado",
-     "categoria": "oficial",
-     "titulo": "Promulgada lei que institui contrato de primeiro emprego",
-     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/29/promulgada-lei-que-institui-contrato-de-primeiro-emprego",
      "data": "2026-12-29T12:00:00+00:00"
     }
    ]
@@ -15573,90 +15759,9 @@
     }
    ],
    "resumo_ia": "A Cidadania Fiscal da Receita Federal participou de um painel em evento do Grupo de Trabalho 66 (GT66) do Conselho Nacional de Política Fazendária (Confaz). O encontro celebrou os trinta anos do Programa Nacional de Educação Fiscal (PNEF). Na prática, o evento serviu para reforçar o compromisso com o fortalecimento da educação fiscal e da cidadania no Brasil, ensinando a população sobre a importância dos tributos."
-  },
-  {
-   "id": "ade8630e13",
-   "tipo": "noticia",
-   "titulo": "Receita Federal contribui para a construção de estratégias internacionais de Cidadania Fiscal em encontro do CIAT",
-   "resumo": "Metodologias ativas e integração entre a extensão universitária e a educação básica foram destaques da contribuição brasileira durante o encontro.",
-   "editoria": "Normas e Fisco",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-30T09:10:57-03:00",
-   "atualizada": "2026-11-30T16:10:47-03:00",
-   "n_fontes": 2,
-   "imagem": {
-    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-contribui-para-a-construcao-de-estrategias-internacionais-de-cidadania-fiscal-em-encontro-do-ciat/cidadania_fiscal_banner_1500x540.jpg/@@images/c6d08368-e9ae-461d-9a08-adb9d6555034.jpeg",
-    "fonte": "Receita Federal"
-   },
-   "itens": [
-    {
-     "fonte": "Receita Federal",
-     "categoria": "oficial",
-     "titulo": "Receita Federal contribui para a construção de estratégias internacionais de Cidadania Fiscal em encontro do CIAT",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-contribui-para-a-construcao-de-estrategias-internacionais-de-cidadania-fiscal-em-encontro-do-ciat",
-     "data": "2026-11-30T09:10:57-03:00"
-    },
-    {
-     "fonte": "Ministério da Fazenda",
-     "categoria": "oficial",
-     "titulo": "Receita Federal participa do Encontro Regional de Cidadania Fiscal 2026 em Bogotá, na Colômbia",
-     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-participa-do-encontro-regional-de-cidadania-fiscal-2026-em-bogota-na-colombia",
-     "data": "2026-11-30T16:10:47-03:00"
-    }
-   ],
-   "resumo_ia": "A Receita Federal do Brasil participou do Encontro Regional de Cidadania Fiscal 2026, realizado em Bogotá, na Colômbia, pelo Centro Interamericano de Administrações Tributárias (CIAT). O evento destacou a contribuição brasileira na construção de estratégias internacionais sobre o tema, com foco em metodologias ativas e na integração entre extensão universitária e educação básica. Na prática, o encontro serviu para que diferentes países compartilhassem métodos educacionais voltados a conscientizar os cidadãos sobre a importância dos tributos. As fontes concordam integralmente sobre os fatos apresentados."
-  },
-  {
-   "id": "24aeaeec79",
-   "tipo": "noticia",
-   "titulo": "Receita prepara programa para afastar punições a empresas de boa-fé na transição da Reforma Tributária",
-   "resumo": "Secretário Robinson Barreirinhas diz que empresas com sistemas atrasados terão alternativas, como corrigir a declaração pré-preenchida",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-30T15:54:00-03:00",
-   "atualizada": "2026-11-30T15:54:00-03:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Ministério da Fazenda",
-     "categoria": "oficial",
-     "titulo": "Receita prepara programa para afastar punições a empresas de boa-fé na transição da Reforma Tributária",
-     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-prepara-programa-para-afastar-punicoes-a-empresas-de-boa-fe-na-transicao-da-reforma-tributaria-1",
-     "data": "2026-11-30T15:54:00-03:00"
-    }
-   ]
-  },
-  {
-   "id": "9a59d3f51d",
-   "tipo": "artigo",
-   "titulo": "A evolução do regime das multas tributárias na jurisprudência do STF",
-   "resumo": "A legislação tributária estabelece obrigações relacionadas ao recolhimento dos tributos e ao cumprimento de deveres instrumentais necessários à fiscalização e ao controle das operações. Para assegurar sua observância, o ordenamento prevê diferentes modalidades de multas, cuja aplicação varia conforme a natureza e a gravidade da infração praticada.",
-   "editoria": "STF",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-30T15:50:51-03:00",
-   "atualizada": "2026-11-30T15:50:51-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC469481AT1AP11.jpg?v=20261130152915",
-    "fonte": "Migalhas de Peso"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas de Peso",
-     "categoria": "analise",
-     "titulo": "A evolução do regime das multas tributárias na jurisprudência do STF",
-     "url": "https://www.migalhas.com.br/depeso/469481/a-evolucao-do-regime-das-multas-tributarias-na-jurisprudencia-do-stf",
-     "data": "2026-11-30T15:50:51-03:00"
-    }
-   ]
-  },
+  }
+ ],
+ "historico": [
   {
    "id": "953eb01c3c",
    "tipo": "artigo",
@@ -15686,9 +15791,7 @@
      "data": "2026-11-30T15:40:34-03:00"
     }
    ]
-  }
- ],
- "historico": [
+  },
   {
    "id": "ec69cc2e95",
    "tipo": "artigo",
@@ -80681,7 +80784,11 @@
    "pautas": [
     "c8a706f6cc",
     "9a4f455515"
-   ]
+   ],
+   "ia": {
+    "simples": "O Projeto de Lei (PL) nº 4.486/2025, de autoria do deputado Adalclever Lopes, estabelece que o imposto sobre doação e herança incidente sobre valores indenizados não seja cobrado. Com isso, a medida gera o efeito prático de conceder isenção tributária aos herdeiros das vítimas de Brumadinho em relação às quantias recebidas.",
+    "discussao": "As notícias tratam do andamento da proposta na Assembleia Legislativa de Minas Gerais, informando que a matéria ficou pronta para votação e foi aprovada em primeiro turno pelos parlamentares no Plenário."
+   }
   },
   "lc 68": {
    "chave": "lc 68",
@@ -80757,7 +80864,11 @@
    "pautas": [
     "7f030908d9",
     "f5b60f3588"
-   ]
+   ],
+   "ia": {
+    "simples": "A Emenda Constitucional (EC) nº 87/2015 trata do artigo 155 da Constituição Federal e inclui o artigo 99 no Ato das Disposições. Segundo os textos, seu efeito prático foi inserir a exigência do Diferencial de Alíquotas (Difal) nas operações interestaduais destinadas a consumidores finais não contribuintes do imposto.",
+    "discussao": "As notícias tratam essa cobrança como um dos capítulos mais controversos e instáveis da jurisprudência tributária recente. Além disso, discute-se o início de um novo contencioso sobre a matéria a partir da edição da Lei Complementar (LC) 190, em 5/1/2022."
+   }
   },
   "lc 124": {
    "chave": "lc 124",
