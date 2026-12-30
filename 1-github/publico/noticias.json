@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T16:55:01.367064+00:00",
+ "gerado_em": "2026-12-30T18:55:38.709554+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,32 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "53db742a46",
+   "tipo": "noticia",
+   "titulo": "Interesse da classe C por ações e fundos cresce três vezes em dez anos",
+   "resumo": "Fatia dos brasileiros desse grupo que buscam realizar investimentos passou de 17% para 51%, diz estudo",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T16:50:23+00:00",
+   "atualizada": "2026-12-30T16:50:23+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2025/06/crowdfunding-de-investimentos-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Interesse da classe C por ações e fundos cresce três vezes em dez anos",
+     "url": "https://www.jota.info/tributos-e-empresas/mercado/interesse-da-classe-c-por-acoes-e-fundos-cresce-tres-vezes-em-dez-anos",
+     "data": "2026-12-30T16:50:23+00:00"
+    }
+   ]
+  },
   {
    "id": "9de342cd9c",
    "tipo": "noticia",
@@ -38,6 +64,352 @@
      "titulo": "Cade vê risco de favorecimento da CazéTV na venda do Brasileirão e recomenda arranjo único",
      "url": "https://www.jota.info/tributos-e-empresas/mercado/cade-ve-risco-de-favorecimento-da-cazetv-na-venda-do-brasileirao-e-recomenda-arranjo-unico",
      "data": "2026-12-30T16:41:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "35ce019622",
+   "tipo": "artigo",
+   "titulo": "Reforma tributária em 2027: O que muda para quem possui, aluga ou vende imóveis?",
+   "resumo": "Por Beatriz Giansante Moquiute. Entenda quem terá novos impostos, o papel do CIB e quando a nota fiscal será obrigatória.",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T15:35:18-03:00",
+   "atualizada": "2026-12-30T15:35:18-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC471342AT1AP11.jpg?v=20261230135631",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Reforma tributária em 2027: O que muda para quem possui, aluga ou vende imóveis?",
+     "url": "https://www.migalhas.com.br/depeso/471342/reforma-tributaria-em-2027-o-que-muda-para-quem-possui-imoveis",
+     "data": "2026-12-30T15:35:18-03:00"
+    }
+   ]
+  },
+  {
+   "id": "7dcffb9a73",
+   "tipo": "noticia",
+   "titulo": "Receita Federal e Comitê Gestor do IBS prorrogam programa que protege e orienta contribuintes na adaptação à Reforma Tributária",
+   "resumo": "Programa Nacional de Conformidade Tributária segue até 28 de fevereiro de 2027, assegurando oportunidades de correção de inconsistências, preservação de garantias legais e acompanhamento dos contribuintes durante a transição para o novo sistema tributário.",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T15:34:03-03:00",
+   "atualizada": "2026-12-30T15:34:03-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-programa-que-protege-e-orienta-contribuintes-na-adaptacao-a-reforma-tributaria/reforma-tributaria-do-consumo-site.jpg/@@images/c175ad19-e640-4d66-b7e8-b5dda595b22a.jpeg",
+    "fonte": "Receita Federal"
+   },
+   "itens": [
+    {
+     "fonte": "Receita Federal",
+     "categoria": "oficial",
+     "titulo": "Receita Federal e Comitê Gestor do IBS prorrogam programa que protege e orienta contribuintes na adaptação à Reforma Tributária",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-programa-que-protege-e-orienta-contribuintes-na-adaptacao-a-reforma-tributaria",
+     "data": "2026-12-30T15:34:03-03:00"
+    }
+   ]
+  },
+  {
+   "id": "ddbd28dec5",
+   "tipo": "artigo",
+   "titulo": "Adiamento da próxima fase da reforma tributária: Alívio operacional e insegurança jurídica",
+   "resumo": "Por André Luiz Andrade dos Santos. A mudança no calendário de implementação exige atenção das empresas e reacende o debate sobre os limites da flexibilização de prazos constitucionais.",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T15:30:23-03:00",
+   "atualizada": "2026-12-30T15:30:23-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC471338AT1AP11.jpg?v=20261230135508",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Adiamento da próxima fase da reforma tributária: Alívio operacional e insegurança jurídica",
+     "url": "https://www.migalhas.com.br/depeso/471338/adiamento-da-proxima-fase-da-reforma-tributaria-alivio-operacional",
+     "data": "2026-12-30T15:30:23-03:00"
+    }
+   ]
+  },
+  {
+   "id": "454a290088",
+   "tipo": "noticia",
+   "titulo": "Prorrogada até 2031 isenção de taxa de navegação de carga no Norte e Nordeste",
+   "resumo": "Foi publicada nesta terça-feira (29) a lei que prorroga para até 31 de dezembro de 2031 a isenção da taxa de navegação para cargas transportadas nas Regiões Norte e Nordeste. A isenção reduz os custos logísticos e estimula a competitividade da navegação fluvial e de longo curso, especialmente em áreas com infraestrutura precária e que enfrentam desafios ambientais, como a Amazônia.",
+   "editoria": "Legislativo",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-29T12:00:00+00:00",
+   "atualizada": "2026-12-30T15:19:00-03:00",
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://www12.senado.leg.br/noticias/materias/2026/12/29/prorrogada-ate-2031-isencao-de-taxa-de-navegacao-de-carga-no-norte-e-nordeste/porto_03___20180213_03575.jpg",
+    "fonte": "Agência Senado"
+   },
+   "itens": [
+    {
+     "fonte": "Agência Senado",
+     "categoria": "oficial",
+     "titulo": "Prorrogada até 2031 isenção de taxa de navegação de carga no Norte e Nordeste",
+     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/29/prorrogada-ate-2031-isencao-de-taxa-de-navegacao-de-carga-no-norte-e-nordeste",
+     "data": "2026-12-29T12:00:00+00:00"
+    },
+    {
+     "fonte": "Agência Câmara",
+     "categoria": "oficial",
+     "titulo": "Prorrogada isenção de taxa de navegação de carga no Norte e Nordeste",
+     "url": "https://www.camara.leg.br/noticias/1333303-prorrogada-isencao-de-taxa-de-navegacao-de-carga-no-norte-e-nordeste",
+     "data": "2026-12-30T15:19:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "5b60d1a593",
+   "tipo": "noticia",
+   "titulo": "Receita amplia prazo do Programa Nacional de Conformidade Tributária",
+   "resumo": "Norma estende até 28 de fevereiro de 2027 o período para contribuintes corrigirem inconsistências fiscais relacionadas ao IBS e à CBS.",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T15:01:00-03:00",
+   "atualizada": "2026-12-30T15:01:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__12__SL__30__SL__cropped_xjwqdtao.3o5.jpg._PROC_CP75CCH31622400.jpg?v=20261230124535",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Receita amplia prazo do Programa Nacional de Conformidade Tributária",
+     "url": "https://www.migalhas.com.br/quentes/471357/receita-amplia-prazo-do-programa-nacional-de-conformidade-tributaria",
+     "data": "2026-12-30T15:01:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "0492c9de25",
+   "tipo": "artigo",
+   "titulo": "Recolhimento pelo adquirente: Contribuinte a serviço do Fisco",
+   "resumo": "A poucas semanas da primeira cobrança efetiva da CBS, marcada para 1º de janeiro de 2027 1 , o RAD - recolhimento pelo adquirente deixou de ser um mecanismo lateral da reforma tributária do consumo e passou a ocupar o centro do debate sobre como os créditos serão, de fato, aproveitados pelas empresas. Previsto no art. 36 da LC 214/25 2 , o RAD permite que o adquirente do regime regular recolha o IBS e a CBS incidentes na operação quando o pagamento ao fornecedor ocorrer por instrumento que não admita a segregação pelo split payment.",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [
+    "LC 214/2025"
+   ],
+   "chaves": [
+    "lc 214"
+   ],
+   "data": "2026-12-30T15:00:02-03:00",
+   "atualizada": "2026-12-30T15:00:02-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC470334AT1AP11.jpg?v=20261230134730",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Recolhimento pelo adquirente: Contribuinte a serviço do Fisco",
+     "url": "https://www.migalhas.com.br/depeso/470334/recolhimento-pelo-adquirente-contribuinte-a-servico-do-fisco",
+     "data": "2026-12-30T15:00:02-03:00"
+    }
+   ]
+  },
+  {
+   "id": "19d8019f7d",
+   "tipo": "noticia",
+   "titulo": "Receita Federal anuncia parada programada do Sistema Receitanet para manutenção",
+   "resumo": "Transmissão de arquivos será suspensa entre a meia-noite do dia 1º de janeiro e às 8h do dia 4 de janeiro de 2027",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T14:53:47-03:00",
+   "atualizada": "2026-12-30T14:53:47-03:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Receita Federal anuncia parada programada do Sistema Receitanet para manutenção",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-anuncia-parada-programada-do-sistema-receitanet-para-manutencao",
+     "data": "2026-12-30T14:53:47-03:00"
+    }
+   ]
+  },
+  {
+   "id": "450664afd7",
+   "tipo": "artigo",
+   "titulo": "Adiantamento de clientes no IBS e na CBS (parte 3 de 3)",
+   "resumo": "Por Adauto Lúcio S. Dutra. Pagamento em dezembro de 2026 e entrega em março de 2027: tributação e registro contábil.",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T14:45:03-03:00",
+   "atualizada": "2026-12-30T14:45:03-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC471332AT1AP11.jpg?v=20261230135100",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Adiantamento de clientes no IBS e na CBS (parte 3 de 3)",
+     "url": "https://www.migalhas.com.br/depeso/471332/adiantamento-de-clientes-no-ibs-e-na-cbs-parte-3-de-3",
+     "data": "2026-12-30T14:45:03-03:00"
+    }
+   ]
+  },
+  {
+   "id": "18394e918b",
+   "tipo": "artigo",
+   "titulo": "O ajuste fiscal pede atenção do mercado imobiliário e dos cartórios",
+   "resumo": "Por Ian Samitrius Lima Cavalcante. O artigo analisa como a tributação de títulos imobiliários pode encarecer o crédito, impactar negociações de imóveis e refletir nos serviços notariais e registrais.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T14:40:08-03:00",
+   "atualizada": "2026-12-30T14:40:08-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC470397AT1AP11.jpg?v=20261230134835",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "O ajuste fiscal pede atenção do mercado imobiliário e dos cartórios",
+     "url": "https://www.migalhas.com.br/depeso/470397/o-ajuste-fiscal-pede-atencao-do-mercado-imobiliario-e-dos-cartorios",
+     "data": "2026-12-30T14:40:08-03:00"
+    }
+   ]
+  },
+  {
+   "id": "e698a05a9a",
+   "tipo": "artigo",
+   "titulo": "IFRS 18 e reforma tributária: Dois sistemas de tributação na mesma DRE",
+   "resumo": "Duas mudanças começam juntas. Em 1º de janeiro de 2027 passa a valer a IFRS 18 (NBC TG 51), que reorganiza a DRE - Demonstração do Resultado do Exercício. Na mesma data, o PIS e a Cofins deixam de existir e a CBS passa a ser cobrada de fato.",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T14:38:06-03:00",
+   "atualizada": "2026-12-30T14:38:06-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC470333AT1AP11.jpg?v=20261230134625",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "IFRS 18 e reforma tributária: Dois sistemas de tributação na mesma DRE",
+     "url": "https://www.migalhas.com.br/depeso/470333/ifrs-18-e-reforma-tributaria-dois-sistemas-de-tributacao-na-mesma-dre",
+     "data": "2026-12-30T14:38:06-03:00"
+    }
+   ]
+  },
+  {
+   "id": "b88c395835",
+   "tipo": "noticia",
+   "titulo": "Justiça anula IPTU calculado sobre área seis vezes maior que terreno",
+   "resumo": "Magistrado reconheceu que contribuinte não poderia responder por metragem superior à área efetivamente ocupada e fixou indenização por protesto indevido.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T14:02:59-03:00",
+   "atualizada": "2026-12-30T14:02:59-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__12__SL__30__SL__cropped_yk3toucn.on4.jpg._PROC_CP75CCH31622400.jpg?v=20261230131148",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Justiça anula IPTU calculado sobre área seis vezes maior que terreno",
+     "url": "https://www.migalhas.com.br/quentes/471320/justica-anula-iptu-calculado-sobre-area-seis-vezes-maior-que-terreno",
+     "data": "2026-12-30T14:02:59-03:00"
+    }
+   ]
+  },
+  {
+   "id": "d5fcbebe21",
+   "tipo": "noticia",
+   "titulo": "Lei que institui contrato de primeiro emprego já está em vigor",
+   "resumo": "Nessas contratações, a alíquota do FGTS paga pelo empregador será reduzida e a contribuição à Seguridade Social passará de 20% para 10% do salário",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T13:54:00-03:00",
+   "atualizada": "2026-12-30T13:54:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://www.camara.leg.br/midias/image/2026/12/gettyimages-1210182430-768x512.jpg",
+    "fonte": "Agência Câmara"
+   },
+   "itens": [
+    {
+     "fonte": "Agência Câmara",
+     "categoria": "oficial",
+     "titulo": "Lei que institui contrato de primeiro emprego já está em vigor",
+     "url": "https://www.camara.leg.br/noticias/1333211-lei-que-institui-contrato-de-primeiro-emprego-ja-esta-em-vigor",
+     "data": "2026-12-30T13:54:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "f058a94e9a",
+   "tipo": "noticia",
+   "titulo": "Ajuste fiscal deve dominar o debate econômico em 2027",
+   "resumo": "Outro desafio do ano será a entrada em vigor da reforma tributária com a nova Contribuição sobre Bens e Serviços federal, que vai substituir PIS, Cofins e parte do IPI",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T13:52:00-03:00",
+   "atualizada": "2026-12-30T13:52:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://www.camara.leg.br/midias/image/2026/12/gettyimages-2294388954-768x512.jpg",
+    "fonte": "Agência Câmara"
+   },
+   "itens": [
+    {
+     "fonte": "Agência Câmara",
+     "categoria": "oficial",
+     "titulo": "Ajuste fiscal deve dominar o debate econômico em 2027",
+     "url": "https://www.camara.leg.br/noticias/1332328-ajuste-fiscal-deve-dominar-o-debate-economico-em-2027",
+     "data": "2026-12-30T13:52:00-03:00"
     }
    ]
   },
@@ -1132,32 +1504,6 @@
      "categoria": "imprensa",
      "titulo": "Exames bastam para garantir isenção de IR por câncer",
      "url": "https://conjur.com.br/2026-dez-29/exames-bastam-para-garantir-isencao-de-ir-por-cancer/",
-     "data": "2026-12-29T12:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "454a290088",
-   "tipo": "noticia",
-   "titulo": "Prorrogada até 2031 isenção de taxa de navegação de carga no Norte e Nordeste",
-   "resumo": "Foi publicada nesta terça-feira (29) a lei que prorroga para até 31 de dezembro de 2031 a isenção da taxa de navegação para cargas transportadas nas Regiões Norte e Nordeste. A isenção reduz os custos logísticos e estimula a competitividade da navegação fluvial e de longo curso, especialmente em áreas com infraestrutura precária e que enfrentam desafios ambientais, como a Amazônia.",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-29T12:00:00+00:00",
-   "atualizada": "2026-12-29T12:00:00+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://www12.senado.leg.br/noticias/materias/2026/12/29/prorrogada-ate-2031-isencao-de-taxa-de-navegacao-de-carga-no-norte-e-nordeste/porto_03___20180213_03575.jpg",
-    "fonte": "Agência Senado"
-   },
-   "itens": [
-    {
-     "fonte": "Agência Senado",
-     "categoria": "oficial",
-     "titulo": "Prorrogada até 2031 isenção de taxa de navegação de carga no Norte e Nordeste",
-     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/29/prorrogada-ate-2031-isencao-de-taxa-de-navegacao-de-carga-no-norte-e-nordeste",
      "data": "2026-12-29T12:00:00+00:00"
     }
    ]
@@ -15597,87 +15943,14 @@
      "data": "2026-11-30T20:22:41+00:00"
     }
    ]
-  },
-  {
-   "id": "9732fbf60a",
-   "tipo": "noticia",
-   "titulo": "Serur anuncia Ricardo Alegransi como novo sócio da área Tributária",
-   "resumo": "Especialista em tributos nacionais e internacionais, regulatório e reforma tributária, o advogado reforça o plano de crescimento do escritório, que completa 30 anos em 2027.",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-30T18:12:19-03:00",
-   "atualizada": "2026-11-30T18:12:19-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__11__SL__30__SL__cropped_5ldrw5u5.bmi.jpeg._PROC_CP75CCH31622400.jpeg?v=20261130181656",
-    "fonte": "Migalhas"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas",
-     "categoria": "imprensa",
-     "titulo": "Serur anuncia Ricardo Alegransi como novo sócio da área Tributária",
-     "url": "https://www.migalhas.com.br/quentes/469562/serur-anuncia-ricardo-alegransi-como-novo-socio-da-area-tributaria",
-     "data": "2026-11-30T18:12:19-03:00"
-    }
-   ]
-  },
-  {
-   "id": "8bd8efe810",
-   "tipo": "noticia",
-   "titulo": "Comissão aprova critérios para isentar de Imposto de Renda gratificações de professores",
-   "resumo": "Proposta segue em análise na Câmara dos Deputados",
-   "editoria": "Legislativo",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-30T17:41:00-03:00",
-   "atualizada": "2026-11-30T17:41:00-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://www.camara.leg.br/midias/image/2026/11/img20260901183824344-768x473.jpg",
-    "fonte": "Agência Câmara"
-   },
-   "itens": [
-    {
-     "fonte": "Agência Câmara",
-     "categoria": "oficial",
-     "titulo": "Comissão aprova critérios para isentar de Imposto de Renda gratificações de professores",
-     "url": "https://www.camara.leg.br/noticias/1324254-comissao-aprova-criterios-para-isentar-de-imposto-de-renda-gratificacoes-de-professores",
-     "data": "2026-11-30T17:41:00-03:00"
-    }
-   ]
-  },
-  {
-   "id": "c017e6d4e6",
-   "tipo": "noticia",
-   "titulo": "PGFN retoma atendimento em unidade de Maceió (AL)",
-   "resumo": "Prédio estava fechado após incêndio ocorrido no domingo (22/11)",
-   "editoria": "Normas e Fisco",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-30T17:40:42-03:00",
-   "atualizada": "2026-11-30T17:40:42-03:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Ministério da Fazenda",
-     "categoria": "oficial",
-     "titulo": "PGFN retoma atendimento em unidade de Maceió (AL)",
-     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/pgfn-retoma-atendimento-em-unidade-de-maceio-al-1",
-     "data": "2026-11-30T17:40:42-03:00"
-    }
-   ]
-  },
+  }
+ ],
+ "historico": [
   {
    "id": "5e1d532f3a",
    "tipo": "artigo",
    "titulo": "Tema 1.412 - STJ afasta Pis/Cofins sobre descontos e bonificações",
-   "resumo": "O STJ concluiu, em 11 de novembro de 2026, o julgamento do Tema Repetitivo 1.412, decidindo, por unanimidade, que os descontos e as bonificações concedidos por fornecedores aos varejistas, quando vinculados às operações de compra e venda, não integram a base de cálculo do PIS e da Cofins devidos pelo adquirente. O entendimento representa uma vitória para os contribuintes, ao reconhecer que essas vantagens comerciais reduzem o custo de aquisição, ressalvadas as bonificações em dinheiro que representem efetivo ingresso patrimonial.",
+   "resumo": "O STJ concluiu, em 11 de novembro de 2026, o julgamento do Tema Repetitivo 1.412, decidindo, por unanimidade, que os descontos e as bonificações concedidos por fornecedores aos varejistas, quando vinculados às operações de compra e venda, não integram a base de cálculo do PIS e da Cofins devidos pelo adquirente.",
    "editoria": "STJ",
    "reforma": false,
    "citacoes": [
@@ -15703,65 +15976,6 @@
     }
    ]
   },
-  {
-   "id": "eba9bc7be7",
-   "tipo": "video",
-   "titulo": "RJ propõe mudança no ITD",
-   "resumo": "",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-30T17:10:31+00:00",
-   "atualizada": "2026-11-30T17:10:31+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Auditor Jefferson Valentin",
-     "categoria": "video",
-     "titulo": "RJ propõe mudança no ITD",
-     "url": "https://www.youtube.com/shorts/gE0k70akYYc",
-     "data": "2026-11-30T17:10:31+00:00"
-    }
-   ]
-  },
-  {
-   "id": "91993facd2",
-   "tipo": "noticia",
-   "titulo": "Cidadania Fiscal da Receita Federal participa de painel em evento do Grupo de Trabalho 66 (GT66) do Conselho Nacional de Política Fazendária (Confaz)",
-   "resumo": "Participação em painel comemorativo dos 30 anos do PNEF reforçou o compromisso da Receita Federal com o fortalecimento da educação fiscal e da cidadania no Brasil.",
-   "editoria": "Normas e Fisco",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-30T14:31:35-03:00",
-   "atualizada": "2026-11-30T16:53:12-03:00",
-   "n_fontes": 2,
-   "imagem": {
-    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/cidadania-fiscal-da-receita-federal-participa-de-painel-em-evento-do-grupo-de-trabalho-66-gt66-do-conselho-nacional-de-politica-fazendaria-confaz/cidadania-fiscal-site-nova.jpg/@@images/5009c9ca-d960-447a-a6a8-dd5f47dbcb2b.jpeg",
-    "fonte": "Receita Federal"
-   },
-   "itens": [
-    {
-     "fonte": "Receita Federal",
-     "categoria": "oficial",
-     "titulo": "Cidadania Fiscal da Receita Federal participa de painel em evento do Grupo de Trabalho 66 (GT66) do Conselho Nacional de Política Fazendária (Confaz)",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/cidadania-fiscal-da-receita-federal-participa-de-painel-em-evento-do-grupo-de-trabalho-66-gt66-do-conselho-nacional-de-politica-fazendaria-confaz",
-     "data": "2026-11-30T14:31:35-03:00"
-    },
-    {
-     "fonte": "Ministério da Fazenda",
-     "categoria": "oficial",
-     "titulo": "Receita Federal participa de painel em evento do grupo de trabalho sobre educação fiscal do Confaz",
-     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-participa-de-painel-em-evento-do-grupo-de-trabalho-sobre-educacao-fiscal-do-confaz",
-     "data": "2026-11-30T16:53:12-03:00"
-    }
-   ],
-   "resumo_ia": "A Cidadania Fiscal da Receita Federal participou de um painel em evento do Grupo de Trabalho 66 (GT66) do Conselho Nacional de Política Fazendária (Confaz). O encontro celebrou os trinta anos do Programa Nacional de Educação Fiscal (PNEF). Na prática, o evento serviu para reforçar o compromisso com o fortalecimento da educação fiscal e da cidadania no Brasil, ensinando a população sobre a importância dos tributos."
-  }
- ],
- "historico": [
   {
    "id": "953eb01c3c",
    "tipo": "artigo",
@@ -74185,6 +74399,7 @@
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
+    "0492c9de25",
     "f1a2c03340",
     "a6a9282aa3",
     "294c45a657",
@@ -81488,7 +81703,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+780%2F2019",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "4f8ef7f1dc",
     "e8bdb90d05"
