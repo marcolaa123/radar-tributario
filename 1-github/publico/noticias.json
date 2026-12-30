@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T04:52:37.400161+00:00",
+ "gerado_em": "2026-12-30T06:52:47.291201+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -80524,7 +80524,11 @@
    "pautas": [
     "5d64d5018c",
     "d06fd85b72"
-   ]
+   ],
+   "ia": {
+    "simples": "Como não há ementa oficial disponível, as notícias informam que o Supremo Tribunal Federal (STF) definiu no Tema 863 que a multa tributária qualificada por sonegação, fraude ou conluio é limitada a 100% do débito. O efeito prático é que a penalidade só pode alcançar o patamar de 150% nos casos em que for comprovada a reincidência.",
+    "discussao": "As fontes abordam a norma como um novo olhar para as multas tributárias punitivas, ressaltando a necessidade de observar os princípios do não confisco, da razoabilidade e da proporcionalidade. Também é debatida a aplicação desse fundamento pelo Tribunal Regional Federal da 3ª Região (TRF-3) para reduzir cobranças qualificadas por ausência de reincidência."
+   }
   },
   "tema 1266": {
    "chave": "tema 1266",
@@ -80540,7 +80544,11 @@
    "pautas": [
     "20bd3b6945",
     "d22a787f63"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que a decisão do Supremo Tribunal Federal (STF) no Tema 1.266 trata da cobrança do Difal. A medida envolve a aplicação das garantias constitucionais da anterioridade anual e nonagesimal, trazendo reflexões sobre o planejamento tributário.",
+    "discussao": "Os textos discutem a aplicação das garantias de anterioridade anual e noventena sobre a cobrança do Difal. Além disso, é debatida a definição da base de cálculo do ICMS-Difal, tema que gera embates complexos nos tribunais estaduais."
+   }
   },
   "ec 87": {
    "chave": "ec 87",
