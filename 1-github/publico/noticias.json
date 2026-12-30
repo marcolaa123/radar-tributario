@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T20:56:57.063897+00:00",
+ "gerado_em": "2026-12-30T22:57:09.233827+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,29 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "194948152b",
+   "tipo": "video",
+   "titulo": "SIMPLES NACIONAL: novas regras",
+   "resumo": "",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T21:51:15+00:00",
+   "atualizada": "2026-12-30T21:51:15+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Flávia Holanda Gaeta",
+     "categoria": "video",
+     "titulo": "SIMPLES NACIONAL: novas regras",
+     "url": "https://www.youtube.com/shorts/0ivSWuu85dg",
+     "data": "2026-12-30T21:51:15+00:00"
+    }
+   ]
+  },
   {
    "id": "22468b6259",
    "tipo": "video",
@@ -92,6 +115,99 @@
      "data": "2026-12-30T19:22:06+00:00"
     }
    ]
+  },
+  {
+   "id": "2af6f94450",
+   "tipo": "noticia",
+   "titulo": "Pix em 2027: O que a Receita Federal pode fiscalizar e quando há cobrança de imposto",
+   "resumo": "Movimentação financeira não se confunde com renda tributável. Saiba quais informações são repassadas ao Fisco e como a reforma tributária pode afetar os pagamentos via Pix.",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T18:31:00-03:00",
+   "atualizada": "2026-12-30T18:31:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__12__SL__30__SL__cropped_fr1psc5n.wz5.png._PROC_CP75CCH31622400.png?v=20261230154512",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Pix em 2027: O que a Receita Federal pode fiscalizar e quando há cobrança de imposto",
+     "url": "https://www.migalhas.com.br/quentes/471385/pix-em-2027-o-que-a-receita-pode-fiscalizar-e-quando-ha-cobranca",
+     "data": "2026-12-30T18:31:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "5c91669189",
+   "tipo": "noticia",
+   "titulo": "Simples Nacional: mudanças na tributação decorrentes da Reforma Tributária ficam para março de 2027",
+   "resumo": "Medida assegura a continuidade da atual sistemática de tributação nos meses de janeiro e fevereiro de 2027 e esclarece quais mudanças permanecem previstas para o início do ano.",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T16:19:00-03:00",
+   "atualizada": "2026-12-30T18:02:48-03:00",
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027/simples-site.png/@@images/0346b50c-8e74-4faa-b391-fb48f567bad1.png",
+    "fonte": "Receita Federal"
+   },
+   "itens": [
+    {
+     "fonte": "Receita Federal",
+     "categoria": "oficial",
+     "titulo": "Simples Nacional: mudanças na tributação decorrentes da Reforma Tributária ficam para março de 2027",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027",
+     "data": "2026-12-30T16:19:00-03:00"
+    },
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Mudanças na tributação do Simples Nacional são adiadas para março de 2027",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/mudancas-na-tributacao-do-simples-nacional-sao-adiadas-para-marco-de-2027",
+     "data": "2026-12-30T18:02:48-03:00"
+    }
+   ]
+  },
+  {
+   "id": "11c40bee7f",
+   "tipo": "noticia",
+   "titulo": "Comunicado Conjunto RFB/CGIBS",
+   "resumo": "Receita Federal e Comitê Gestor do IBS anunciam implementação gradual do split payment a partir de 2027.",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T16:08:11-03:00",
+   "atualizada": "2026-12-30T17:56:11-03:00",
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-rfb-cgibs/reforma-tributaria-do-consumo-site.jpg/@@images/606785e3-5973-417d-81f3-ef96a717907b.jpeg",
+    "fonte": "Receita Federal"
+   },
+   "itens": [
+    {
+     "fonte": "Receita Federal",
+     "categoria": "oficial",
+     "titulo": "Comunicado Conjunto RFB/CGIBS",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-rfb-cgibs",
+     "data": "2026-12-30T16:08:11-03:00"
+    },
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Receita Federal e Comitê Gestor do IBS anunciam implementação gradual do split payment a partir de 2027",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-anunciam-implementacao-gradual-do-split-payment-a-partir-de-2027",
+     "data": "2026-12-30T17:56:11-03:00"
+    }
+   ],
+   "resumo_ia": "A Receita Federal (RFB) e o Comitê Gestor do IBS (CGIBS) anunciaram a implementação gradual do split payment a partir de 2027. Na prática, a medida garante uma transição segura sem alterar os prazos de cobrança dos novos tributos. Esse cronograma também preserva o direito ao aproveitamento de créditos."
   },
   {
    "id": "d34100619c",
@@ -253,58 +369,6 @@
      "titulo": "Orçamento de 2027 limita espaço para prioridades do novo governo",
      "url": "https://www.camara.leg.br/noticias/1332327-orcamento-de-2027-limita-espaco-para-prioridades-do-novo-governo",
      "data": "2026-12-30T16:27:00-03:00"
-    }
-   ]
-  },
-  {
-   "id": "5c91669189",
-   "tipo": "noticia",
-   "titulo": "Simples Nacional: mudanças na tributação decorrentes da Reforma Tributária ficam para março de 2027",
-   "resumo": "Medida assegura a continuidade da atual sistemática de tributação nos meses de janeiro e fevereiro de 2027 e esclarece quais mudanças permanecem previstas para o início do ano.",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-30T16:19:00-03:00",
-   "atualizada": "2026-12-30T16:19:00-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027/simples-site.png/@@images/0346b50c-8e74-4faa-b391-fb48f567bad1.png",
-    "fonte": "Receita Federal"
-   },
-   "itens": [
-    {
-     "fonte": "Receita Federal",
-     "categoria": "oficial",
-     "titulo": "Simples Nacional: mudanças na tributação decorrentes da Reforma Tributária ficam para março de 2027",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027",
-     "data": "2026-12-30T16:19:00-03:00"
-    }
-   ]
-  },
-  {
-   "id": "11c40bee7f",
-   "tipo": "noticia",
-   "titulo": "Comunicado Conjunto RFB/CGIBS",
-   "resumo": "Receita Federal e Comitê Gestor do IBS anunciam implementação gradual do split payment a partir de 2027.",
-   "editoria": "Normas e Fisco",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-30T16:08:11-03:00",
-   "atualizada": "2026-12-30T16:08:11-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-rfb-cgibs/reforma-tributaria-do-consumo-site.jpg/@@images/606785e3-5973-417d-81f3-ef96a717907b.jpeg",
-    "fonte": "Receita Federal"
-   },
-   "itens": [
-    {
-     "fonte": "Receita Federal",
-     "categoria": "oficial",
-     "titulo": "Comunicado Conjunto RFB/CGIBS",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-rfb-cgibs",
-     "data": "2026-12-30T16:08:11-03:00"
     }
    ]
   },
@@ -986,6 +1050,29 @@
      "categoria": "oficial",
      "titulo": "Copa Feminina de 2027 terá isenções de tributos federais",
      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/30/copa-feminina-de-2027-tera-isencoes-de-tributos-federais",
+     "data": "2026-12-30T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "06fdcf6166",
+   "tipo": "noticia",
+   "titulo": "Inclusão de sócio na execução fiscal: limites",
+   "resumo": "Não raras vezes nos deparamos com a inclusão de pessoa física que compõe o quadro societário como réu em ação de execução fiscal",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T12:00:00+00:00",
+   "atualizada": "2026-12-30T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Inclusão de sócio na execução fiscal: limites",
+     "url": "https://conjur.com.br/2026-dez-30/inclusao-de-socio-na-execucao-fiscal-limites/",
      "data": "2026-12-30T12:00:00+00:00"
     }
    ]
@@ -81615,7 +81702,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PLP+267%2F2023",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "0c2d362b77",
     "10f67be925"
