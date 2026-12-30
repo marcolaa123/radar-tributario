@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T02:53:44.349847+00:00",
+ "gerado_em": "2026-12-30T04:52:37.400161+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -80504,7 +80504,11 @@
    "pautas": [
     "48567fcf0c",
     "fd378d0f81"
-   ]
+   ],
+   "ia": {
+    "simples": "A ementa oficial informa que a norma foi revogada pela Lei Complementar 134, de 2010. Paralelamente, as notícias relatam que o Projeto de Lei Complementar 68 (PLP 68) detalha a reforma tributária sobre o consumo instituída pela Emenda Constitucional 132/2023 (EC 132). O objetivo prático é simplificar o sistema tributário brasileiro por meio da criação do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços.",
+    "discussao": "As notícias debatem os avanços na regulamentação da reforma tributária e a apresentação de relevantes emendas ao PLP 68 a serem analisadas. Também são discutidas a transação multiente como elo de simplificação e a aprovação do Projeto de Lei Complementar 108/2024 (PLP 108) pela Câmara dos Deputados."
+   }
   },
   "tema 863": {
    "chave": "tema 863",
