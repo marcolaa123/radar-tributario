@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T10:52:01.698467+00:00",
+ "gerado_em": "2026-12-30T12:00:14.469971+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -34,6 +34,29 @@
      "categoria": "imprensa",
      "titulo": "O tributo que sobreviveu à própria extinção",
      "url": "https://conjur.com.br/2026-dez-30/o-tributo-que-sobreviveu-a-propria-extincao/",
+     "data": "2026-12-30T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b41a0029ee",
+   "tipo": "noticia",
+   "titulo": "Judiciário precisa correr para organizar o contencioso da reforma tributária",
+   "resumo": "A poucas semanas do início da reforma, adiada para março, a organização do contencioso precisa se tornar uma prioridade",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T12:00:00+00:00",
+   "atualizada": "2026-12-30T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Judiciário precisa correr para organizar o contencioso da reforma tributária",
+     "url": "https://conjur.com.br/2026-dez-30/judiciario-precisa-correr-para-organizar-o-contencioso-da-reforma-tributaria/",
      "data": "2026-12-30T12:00:00+00:00"
     }
    ]
@@ -76653,7 +76676,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+2488%2F2022",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "b67922d1f4",
     "f79927c6ae",
