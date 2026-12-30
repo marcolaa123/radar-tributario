@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T12:53:40.034547+00:00",
+ "gerado_em": "2026-12-30T14:54:56.644471+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,32 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "67410df29a",
+   "tipo": "noticia",
+   "titulo": "BC espera normatizar distribuição de produtos de captação no 1º semestre de 2027",
+   "resumo": "Texto proposto pelo resultado está em consulta pública, aberta para contribuições até 24 de janeiro",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T13:00:00+00:00",
+   "atualizada": "2026-12-30T13:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2026/01/53288184340-8426535d30-k-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "BC espera normatizar distribuição de produtos de captação no 1º semestre de 2027",
+     "url": "https://www.jota.info/tributos-e-empresas/mercado/bc-espera-normatizar-distribuicao-de-produtos-de-captacao-no-1o-semestre-de-2027",
+     "data": "2026-12-30T13:00:00+00:00"
+    }
+   ]
+  },
   {
    "id": "485db5c48f",
    "tipo": "noticia",
@@ -130,6 +156,58 @@
      "titulo": "Judiciário precisa correr para organizar o contencioso da reforma tributária",
      "url": "https://conjur.com.br/2026-dez-30/judiciario-precisa-correr-para-organizar-o-contencioso-da-reforma-tributaria/",
      "data": "2026-12-30T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1708f61820",
+   "tipo": "noticia",
+   "titulo": "Isenção de IPVA para pessoas com doenças raras e síndrome de Down tem lei publicada",
+   "resumo": "Norma proposta na Assembleia vale também para veículo registrado em nome de representante legal do beneficiário.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T11:47:00-03:00",
+   "atualizada": "2026-12-30T11:47:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://mediaserver.almg.gov.br/acervo/289/142/1289142.jpg",
+    "fonte": "ALMG"
+   },
+   "itens": [
+    {
+     "fonte": "ALMG",
+     "categoria": "oficial",
+     "titulo": "Isenção de IPVA para pessoas com doenças raras e síndrome de Down tem lei publicada",
+     "url": "https://www.almg.gov.br/comunicacao/noticias/arquivos/Isencao-de-IPVA-para-pessoas-com-doencas-raras-e-sindrome-de-Down-tem-lei-publicada/",
+     "data": "2026-12-30T11:47:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "de460259ec",
+   "tipo": "noticia",
+   "titulo": "Lei estende direitos previstos para pessoas com deficiência a pessoas com TDAH",
+   "resumo": "A aprovação da nova regra garante isenções e benefícios fiscais.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T11:25:00-03:00",
+   "atualizada": "2026-12-30T11:25:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://mediaserver.almg.gov.br/acervo/698/66/2698066.jpg",
+    "fonte": "ALMG"
+   },
+   "itens": [
+    {
+     "fonte": "ALMG",
+     "categoria": "oficial",
+     "titulo": "Lei estende direitos previstos para pessoas com deficiência a pessoas com TDAH",
+     "url": "https://www.almg.gov.br/comunicacao/noticias/arquivos/Lei-estende-direitos-previstos-para-pessoas-com-deficiencia-a-pessoas-com-TDAH/",
+     "data": "2026-12-30T11:25:00-03:00"
     }
    ]
   },
@@ -15608,46 +15686,14 @@
      "data": "2026-11-30T15:40:34-03:00"
     }
    ]
-  },
-  {
-   "id": "16c8c7741f",
-   "tipo": "noticia",
-   "titulo": "Receita Federal abre consulta pública sobre regulamentação da tributação mínima das altas rendas e da tributação dos lucros e dividendos distribuídos",
-   "resumo": "As contribuições poderão ser enviadas até 9 de dezembro de 2026",
-   "editoria": "Normas e Fisco",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-27T20:18:00-03:00",
-   "atualizada": "2026-11-30T14:37:00-03:00",
-   "n_fontes": 2,
-   "imagem": {
-    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-abre-consulta-publica-sobre-regulamentacao-da-tributacao-minima-das-altas-rendas-e-da-tributacao-dos-lucros-e-dividendos-distribuidos/banner-noticia-consulta-publica.png/@@images/e02c3056-a439-4d78-b71e-7c41cc1975ac.png",
-    "fonte": "Receita Federal"
-   },
-   "itens": [
-    {
-     "fonte": "Receita Federal",
-     "categoria": "oficial",
-     "titulo": "Receita Federal abre consulta pública sobre regulamentação da tributação mínima das altas rendas e da tributação dos lucros e dividendos distribuídos",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-abre-consulta-publica-sobre-regulamentacao-da-tributacao-minima-das-altas-rendas-e-da-tributacao-dos-lucros-e-dividendos-distribuidos",
-     "data": "2026-11-27T20:18:00-03:00"
-    },
-    {
-     "fonte": "Ministério da Fazenda",
-     "categoria": "oficial",
-     "titulo": "Receita abre consulta pública sobre regulamentação da tributação de altas rendas e de lucros e dividendos",
-     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-abre-consulta-publica-sobre-regulamentacao-da-tributacao-de-altas-rendas-e-de-lucros-e-dividendos",
-     "data": "2026-11-30T14:37:00-03:00"
-    }
-   ],
-   "resumo_ia": "A Secretaria Especial da Receita Federal do Brasil (RFB) abriu uma consulta pública para receber opiniões sobre as regras de cobrança de impostos para quem ganha muito e sobre a distribuição de lucros e dividendos. Na prática, a população e os especialistas podem enviar sugestões para ajudar o governo a definir como essas novas taxas vão funcionar no dia a dia. As fontes divergem sobre o dia da semana do prazo final, pois o Ministério da Fazenda informou que o envio vai até uma quarta-feira, enquanto a Receita Federal mencionou apenas a data de 9 de dezembro de 2026."
-  },
+  }
+ ],
+ "historico": [
   {
    "id": "ec69cc2e95",
    "tipo": "artigo",
    "titulo": "LC 236/26: Retroatividade benigna e limites da sanção tributária",
-   "resumo": "No perene e delicado embate entre o poder sancionador do Estado e as garantias fundamentais do contribuinte, a alteração promovida pela LC 236/26 no art. 71, § 11, inciso I, do Código Tributário Estadual suscita relevante reflexão acerca dos limites temporais de aplicação da legislação tributária sancionatória. Mais do que uma simples modificação dos percentuais de multa, a inovação legislativa projeta consequências jurídicas distintas, cuja adequada compreensão reclama a conjugação dos princípios da legalidade, da segurança jurídica e da irretroatividade da norma punitiva mais gravosa.",
+   "resumo": "No perene e delicado embate entre o poder sancionador do Estado e as garantias fundamentais do contribuinte, a alteração promovida pela LC 236/26 no art. 71, § 11, inciso I, do Código Tributário Estadual suscita relevante reflexão acerca dos limites temporais de aplicação da legislação tributária sancionatória.",
    "editoria": "Mercado e setores",
    "reforma": false,
    "citacoes": [
@@ -15673,86 +15719,6 @@
     }
    ]
   },
-  {
-   "id": "d4e03e17cb",
-   "tipo": "artigo",
-   "titulo": "A recuperação de tributos e os haveres do ex-sócio",
-   "resumo": "Imagine que uma empresa recupere R$ 1 milhão em tributos recolhidos antes da saída de um sócio. Os haveres já foram pagos. O ex-sócio detinha 30% do capital, com quotas integralizadas, e pede mais R$ 300 mil. Para saber se há diferença a pagar, é preciso voltar à pergunta que orientou o acerto inicial. Quanto valia a participação desse sócio na data em que o vínculo se desfez?",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-30T14:05:46-03:00",
-   "atualizada": "2026-11-30T14:05:46-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC468905AT1AP11.jpg?v=20261130135337",
-    "fonte": "Migalhas de Peso"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas de Peso",
-     "categoria": "analise",
-     "titulo": "A recuperação de tributos e os haveres do ex-sócio",
-     "url": "https://www.migalhas.com.br/depeso/468905/a-recuperacao-de-tributos-e-os-haveres-do-ex-socio",
-     "data": "2026-11-30T14:05:46-03:00"
-    }
-   ]
-  },
-  {
-   "id": "d61d7ba885",
-   "tipo": "artigo",
-   "titulo": "O PARR não redireciona automaticamente a execução fiscal",
-   "resumo": "Um administrador procura um escritório de advocacia porque não consegue certidão negativa de débitos federais. Descobriu, ao tentar emiti-la, que carrega no CPF uma dívida federal de alguns milhões e que seu nome foi levado a protesto. A sociedade que dirigiu encerrou as atividades seis anos antes, sem distrato e sem baixa na Junta Comercial. A execução fiscal contra a pessoa jurídica tramita desde então, e ele jamais foi citado naqueles autos.",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-30T14:02:14-03:00",
-   "atualizada": "2026-11-30T14:02:14-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC468903AT1AP11.jpg?v=20261130135148",
-    "fonte": "Migalhas de Peso"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas de Peso",
-     "categoria": "analise",
-     "titulo": "O PARR não redireciona automaticamente a execução fiscal",
-     "url": "https://www.migalhas.com.br/depeso/468903/o-parr-nao-redireciona-automaticamente-a-execucao-fiscal",
-     "data": "2026-11-30T14:02:14-03:00"
-    }
-   ]
-  },
-  {
-   "id": "4d26f89a86",
-   "tipo": "noticia",
-   "titulo": "STF vai analisar proposta de Gilmar para barrar ‘pautas bomba’ do Congresso",
-   "resumo": "Fachin marcou o julgamento para o dia 11 de dezembro. Proposta busca impedir medidas com impacto fiscal sem compensação",
-   "editoria": "STF",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-30T13:44:48+00:00",
-   "atualizada": "2026-11-30T13:44:48+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2022/07/deputados-senadores-sessao-conjunta.jpeg",
-    "fonte": "Conjur"
-   },
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "STF vai analisar proposta de Gilmar para barrar ‘pautas bomba’ do Congresso",
-     "url": "https://conjur.com.br/2026-nov-30/stf-vai-analisar-proposta-de-gilmar-para-barrar-pautas-bomba-do-congresso/",
-     "data": "2026-11-30T13:44:48+00:00"
-    }
-   ]
-  }
- ],
- "historico": [
   {
    "id": "f905a4dd89",
    "tipo": "noticia",
