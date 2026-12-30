@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T19:37:13.507174+00:00",
+ "gerado_em": "2026-12-30T20:56:57.063897+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,55 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "22468b6259",
+   "tipo": "video",
+   "titulo": "Conheça Meu Curso sobre a REFORMA TRIBUTÁRIA na Hotmart! O melhor Curso!",
+   "resumo": "Link para o Curso: https://hotmart.com/pt-br/marketplace/produtos/hagsxd-reforma-tributaria-descomplicada-1y5hr/S108679531G",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T20:40:31+00:00",
+   "atualizada": "2026-12-30T20:40:31+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Aprendendo Contabilidade",
+     "categoria": "video",
+     "titulo": "Conheça Meu Curso sobre a REFORMA TRIBUTÁRIA na Hotmart! O melhor Curso!",
+     "url": "https://www.youtube.com/watch?v=AwQ9UXc4GyQ",
+     "data": "2026-12-30T20:40:31+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9d9278c005",
+   "tipo": "noticia",
+   "titulo": "Brasil tem o pior novembro para geração de empregos desde 2020, diz Caged",
+   "resumo": "País fechou 12.751 novos postos de trabalho formais; número é o resultado de 1.909.758 admissões e 1.922.509 desligamentos",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T20:19:32+00:00",
+   "atualizada": "2026-12-30T20:19:32+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://portal.jota.info/wp-content/uploads/2026/12/55707893422-8f6b67924f-o-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Brasil tem o pior novembro para geração de empregos desde 2020, diz Caged",
+     "url": "https://www.jota.info/tributos-e-empresas/mercado/brasil-tem-o-pior-novembro-para-geracao-de-empregos-desde-2020-diz-caged",
+     "data": "2026-12-30T20:19:32+00:00"
+    }
+   ]
+  },
   {
    "id": "92ce011f69",
    "tipo": "video",
@@ -45,6 +94,32 @@
    ]
   },
   {
+   "id": "d34100619c",
+   "tipo": "noticia",
+   "titulo": "Reforma tributária: Comitê suspende mudanças no Simples Nacional até março",
+   "resumo": "Norma adequa o regime simplificado ao novo calendário da reforma tributária, mas mantém mudanças que independem da cobrança do IBS e da CBS.",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T17:01:00-03:00",
+   "atualizada": "2026-12-30T17:01:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__12__SL__30__SL__cropped_vrcv1cmh.avx.png._PROC_CP75CCH31622400.png?v=20261230150925",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Reforma tributária: Comitê suspende mudanças no Simples Nacional até março",
+     "url": "https://www.migalhas.com.br/quentes/471363/reforma-tributaria-comite-suspende-mudancas-no-simples-ate-marco",
+     "data": "2026-12-30T17:01:00-03:00"
+    }
+   ]
+  },
+  {
    "id": "53db742a46",
    "tipo": "noticia",
    "titulo": "Interesse da classe C por ações e fundos cresce três vezes em dez anos",
@@ -67,6 +142,65 @@
      "titulo": "Interesse da classe C por ações e fundos cresce três vezes em dez anos",
      "url": "https://www.jota.info/tributos-e-empresas/mercado/interesse-da-classe-c-por-acoes-e-fundos-cresce-tres-vezes-em-dez-anos",
      "data": "2026-12-30T16:50:23+00:00"
+    }
+   ]
+  },
+  {
+   "id": "63cc8b84c9",
+   "tipo": "noticia",
+   "titulo": "Receita confirma implantação gradual do split payment até 2028",
+   "resumo": "Mecanismo de recolhimento de tributos será inicialmente facultativo e restrito às operações entre empresas, sem afetar consumidores finais.",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T16:47:00-03:00",
+   "atualizada": "2026-12-30T16:47:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__12__SL__30__SL__cropped_ic4505bn.jzx.png._PROC_CP75CCH31622400.png?v=20261230165245",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Receita confirma implantação gradual do split payment até 2028",
+     "url": "https://www.migalhas.com.br/quentes/471387/receita-confirma-implantacao-gradual-do-split-payment-ate-2028",
+     "data": "2026-12-30T16:47:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "7dcffb9a73",
+   "tipo": "noticia",
+   "titulo": "Receita Federal e Comitê Gestor do IBS prorrogam programa que protege e orienta contribuintes na adaptação à Reforma Tributária",
+   "resumo": "Programa Nacional de Conformidade Tributária segue até 28 de fevereiro de 2027, assegurando oportunidades de correção de inconsistências, preservação de garantias legais e acompanhamento dos contribuintes durante a transição para o novo sistema tributário.",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T15:34:03-03:00",
+   "atualizada": "2026-12-30T16:45:26-03:00",
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-programa-que-protege-e-orienta-contribuintes-na-adaptacao-a-reforma-tributaria/reforma-tributaria-do-consumo-site.jpg/@@images/c175ad19-e640-4d66-b7e8-b5dda595b22a.jpeg",
+    "fonte": "Receita Federal"
+   },
+   "itens": [
+    {
+     "fonte": "Receita Federal",
+     "categoria": "oficial",
+     "titulo": "Receita Federal e Comitê Gestor do IBS prorrogam programa que protege e orienta contribuintes na adaptação à Reforma Tributária",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-programa-que-protege-e-orienta-contribuintes-na-adaptacao-a-reforma-tributaria",
+     "data": "2026-12-30T15:34:03-03:00"
+    },
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Receita Federal e Comitê Gestor do IBS prorrogam programa que protege e orienta contribuintes na adaptação à Reforma Tributária",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-programa-que-protege-e-orienta-contribuintes-na-adaptacao-a-reforma-tributaria",
+     "data": "2026-12-30T16:45:26-03:00"
     }
    ]
   },
@@ -123,6 +257,32 @@
    ]
   },
   {
+   "id": "5c91669189",
+   "tipo": "noticia",
+   "titulo": "Simples Nacional: mudanças na tributação decorrentes da Reforma Tributária ficam para março de 2027",
+   "resumo": "Medida assegura a continuidade da atual sistemática de tributação nos meses de janeiro e fevereiro de 2027 e esclarece quais mudanças permanecem previstas para o início do ano.",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T16:19:00-03:00",
+   "atualizada": "2026-12-30T16:19:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027/simples-site.png/@@images/0346b50c-8e74-4faa-b391-fb48f567bad1.png",
+    "fonte": "Receita Federal"
+   },
+   "itens": [
+    {
+     "fonte": "Receita Federal",
+     "categoria": "oficial",
+     "titulo": "Simples Nacional: mudanças na tributação decorrentes da Reforma Tributária ficam para março de 2027",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027",
+     "data": "2026-12-30T16:19:00-03:00"
+    }
+   ]
+  },
+  {
    "id": "11c40bee7f",
    "tipo": "noticia",
    "titulo": "Comunicado Conjunto RFB/CGIBS",
@@ -171,32 +331,6 @@
      "titulo": "Reforma tributária em 2027: O que muda para quem possui, aluga ou vende imóveis?",
      "url": "https://www.migalhas.com.br/depeso/471342/reforma-tributaria-em-2027-o-que-muda-para-quem-possui-imoveis",
      "data": "2026-12-30T15:35:18-03:00"
-    }
-   ]
-  },
-  {
-   "id": "7dcffb9a73",
-   "tipo": "noticia",
-   "titulo": "Receita Federal e Comitê Gestor do IBS prorrogam programa que protege e orienta contribuintes na adaptação à Reforma Tributária",
-   "resumo": "Programa Nacional de Conformidade Tributária segue até 28 de fevereiro de 2027, assegurando oportunidades de correção de inconsistências, preservação de garantias legais e acompanhamento dos contribuintes durante a transição para o novo sistema tributário.",
-   "editoria": "Normas e Fisco",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-30T15:34:03-03:00",
-   "atualizada": "2026-12-30T15:34:03-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-programa-que-protege-e-orienta-contribuintes-na-adaptacao-a-reforma-tributaria/reforma-tributaria-do-consumo-site.jpg/@@images/c175ad19-e640-4d66-b7e8-b5dda595b22a.jpeg",
-    "fonte": "Receita Federal"
-   },
-   "itens": [
-    {
-     "fonte": "Receita Federal",
-     "categoria": "oficial",
-     "titulo": "Receita Federal e Comitê Gestor do IBS prorrogam programa que protege e orienta contribuintes na adaptação à Reforma Tributária",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-programa-que-protege-e-orienta-contribuintes-na-adaptacao-a-reforma-tributaria",
-     "data": "2026-12-30T15:34:03-03:00"
     }
    ]
   },
@@ -822,6 +956,36 @@
      "categoria": "oficial",
      "titulo": "Nota Fiscal Mineira vai distribuir quase R$ 700 mil em prêmios em janeiro de 2027 Wed Dec 30 11:00:00 BRT 2026",
      "url": "https://www.fazenda.mg.gov.br/noticias/2026/2026.12.30_NFM_janeiro/index.html",
+     "data": "2026-12-30T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "608472943d",
+   "tipo": "noticia",
+   "titulo": "Copa Feminina de 2027 terá isenções de tributos federais",
+   "resumo": "Já está em vigor a Lei 15.621, de 2026 , que concede benefícios tributários para a realização da Copa do Mundo Feminina de Futebol de 2027, que acontecerá no Brasil.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "Lei 15.621"
+   ],
+   "chaves": [
+    "lei 15621"
+   ],
+   "data": "2026-12-30T12:00:00+00:00",
+   "atualizada": "2026-12-30T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://www12.senado.leg.br/noticias/materias/2026/12/30/copa-feminina-de-2027-tera-isencoes-de-tributos-federais/selecao_feminina_futebol_01.jpg",
+    "fonte": "Agência Senado"
+   },
+   "itens": [
+    {
+     "fonte": "Agência Senado",
+     "categoria": "oficial",
+     "titulo": "Copa Feminina de 2027 terá isenções de tributos federais",
+     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/30/copa-feminina-de-2027-tera-isencoes-de-tributos-federais",
      "data": "2026-12-30T12:00:00+00:00"
     }
    ]
@@ -6538,22 +6702,36 @@
    ]
   },
   {
-   "id": "fb7bae5ca4",
+   "id": "c55a3e7508",
    "tipo": "noticia",
-   "titulo": "STF forma maioria para manter cobrança de IBS e CBS em 2027",
-   "resumo": "Ações questionam a observância da anterioridade nonagesimal e apontam pendências na regulamentação dos novos tributos.",
+   "titulo": "STF forma maioria para manter o cronograma de implementação da reforma tributária",
+   "resumo": "Seis ministros já acompanharam a decisão de Dias Toffoli que negou pedidos de prorrogação dos prazos para cobrança da CBS e do IBS",
    "editoria": "STF",
    "reforma": true,
    "citacoes": [],
    "chaves": [],
-   "data": "2026-12-18T07:22:00-03:00",
+   "data": "2026-12-17T12:00:00+00:00",
    "atualizada": "2026-12-18T07:22:00-03:00",
-   "n_fontes": 1,
+   "n_fontes": 2,
    "imagem": {
-    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__12__SL__18__SL__cropped_jmplkls2.htv.jpg._PROC_CP75CCH31622400.jpg?v=20261218072505",
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__12__SL__17__SL__cropped_erkagno3.ib3.jpg._PROC_CP75CCH31622400.jpg?v=20261217162923",
     "fonte": "Migalhas"
    },
    "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "STF forma maioria para manter o cronograma de implementação da reforma tributária",
+     "url": "https://conjur.com.br/2026-dez-17/stf-forma-maioria-para-manter-o-cronograma-de-implementacao-da-reforma-tributaria/",
+     "data": "2026-12-17T12:00:00+00:00"
+    },
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "STF: Cinco ministros votam para manter cobrança de IBS e CBS em 2027",
+     "url": "https://www.migalhas.com.br/quentes/470822/stf-cinco-ministros-votam-para-manter-cobranca-de-ibs-e-cbs-em-2027",
+     "data": "2026-12-17T16:23:00-03:00"
+    },
     {
      "fonte": "Migalhas",
      "categoria": "imprensa",
@@ -6561,7 +6739,8 @@
      "url": "https://www.migalhas.com.br/quentes/470841/stf-forma-maioria-para-manter-cobranca-de-ibs-e-cbs-em-2027",
      "data": "2026-12-18T07:22:00-03:00"
     }
-   ]
+   ],
+   "resumo_ia": "O Supremo Tribunal Federal (STF) analisa a manutenção do cronograma da reforma tributária para cobrar a Contribuição sobre Bens e Serviços (CBS) e o Imposto sobre Bens e Serviços (IBS). Na prática, a decisão monocrática de Dias Toffoli impede o adiamento dos prazos desses tributos. As fontes divergem quanto ao placar: uma cita cinco votos favoráveis, enquanto outra relata seis, formando maioria."
   },
   {
    "id": "af690aaadc",
@@ -6718,40 +6897,6 @@
      "data": "2026-12-17T17:52:48+00:00"
     }
    ]
-  },
-  {
-   "id": "c55a3e7508",
-   "tipo": "noticia",
-   "titulo": "STF forma maioria para manter o cronograma de implementação da reforma tributária",
-   "resumo": "Seis ministros já acompanharam a decisão de Dias Toffoli que negou pedidos de prorrogação dos prazos para cobrança da CBS e do IBS",
-   "editoria": "STF",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-17T12:00:00+00:00",
-   "atualizada": "2026-12-17T16:23:00-03:00",
-   "n_fontes": 2,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__12__SL__17__SL__cropped_erkagno3.ib3.jpg._PROC_CP75CCH31622400.jpg?v=20261217162923",
-    "fonte": "Migalhas"
-   },
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "STF forma maioria para manter o cronograma de implementação da reforma tributária",
-     "url": "https://conjur.com.br/2026-dez-17/stf-forma-maioria-para-manter-o-cronograma-de-implementacao-da-reforma-tributaria/",
-     "data": "2026-12-17T12:00:00+00:00"
-    },
-    {
-     "fonte": "Migalhas",
-     "categoria": "imprensa",
-     "titulo": "STF: Cinco ministros votam para manter cobrança de IBS e CBS em 2027",
-     "url": "https://www.migalhas.com.br/quentes/470822/stf-cinco-ministros-votam-para-manter-cobranca-de-ibs-e-cbs-em-2027",
-     "data": "2026-12-17T16:23:00-03:00"
-    }
-   ],
-   "resumo_ia": "O Supremo Tribunal Federal (STF) analisa a manutenção do cronograma da reforma tributária para cobrar a Contribuição sobre Bens e Serviços (CBS) e o Imposto sobre Bens e Serviços (IBS). Na prática, a decisão monocrática de Dias Toffoli impede o adiamento dos prazos desses tributos. As fontes divergem quanto ao placar: uma cita cinco votos favoráveis, enquanto outra relata seis, formando maioria."
   },
   {
    "id": "a4ab981578",
@@ -16001,29 +16146,6 @@
      "titulo": "Home care: por que o IR retido pode superar o imposto devido",
      "url": "https://www.jota.info/opiniao-e-analise/artigos/home-care-por-que-o-ir-retido-pode-superar-o-imposto-devido",
      "data": "2026-12-01T02:32:06-03:00"
-    }
-   ]
-  },
-  {
-   "id": "2d15115943",
-   "tipo": "noticia",
-   "titulo": "Três décadas depois da Súmula 112, fiança bancária suspende crédito tributário",
-   "resumo": "Desde 4 de setembro de 2026, a carta de fiança bancária pode suspender a exigibilidade do crédito tributário",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-30T20:22:41+00:00",
-   "atualizada": "2026-11-30T20:22:41+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Três décadas depois da Súmula 112, fiança bancária suspende crédito tributário",
-     "url": "https://conjur.com.br/2026-nov-30/tres-decadas-depois-da-sumula-112-a-fianca-bancaria-suspende-o-credito-tributario/",
-     "data": "2026-11-30T20:22:41+00:00"
     }
    ]
   }
@@ -81205,7 +81327,11 @@
    "pautas": [
     "4393be3d6f",
     "ec31543b17"
-   ]
+   ],
+   "ia": {
+    "simples": "Sem ementa oficial disponível, as notícias indicam que a Ação Direta de Inconstitucionalidade (ADI) 5.553 questiona a concessão de benefícios fiscais na comercialização de agrotóxicos perante o Supremo Tribunal Federal (STF). O caso envolve diretamente a desoneração tributária aplicada a produtos fitossanitários.",
+    "discussao": "Os textos debatem o dilema entre tributação verde e incentivos fiscais na retomada do julgamento da matéria pelo tribunal. Discute-se se a desoneração de fitossanitários configura uma escolha legítima de política pública voltada ao desenvolvimento nacional."
+   }
   },
   "resp 1340553": {
    "chave": "resp 1340553",
@@ -82453,6 +82579,21 @@
    "pautas": [
     "ed0e09bf33",
     "63e38eeaea"
+   ]
+  },
+  "lei 15621": {
+   "chave": "lei 15621",
+   "rotulo": "Lei 15.621",
+   "sigla": "Lei",
+   "tipo": "Lei",
+   "nome": "Lei nº 15.621",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15621.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "608472943d"
    ]
   },
   "ato conjunto 27": {
