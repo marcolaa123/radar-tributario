@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T18:55:38.709554+00:00",
+ "gerado_em": "2026-12-30T19:37:13.507174+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,35 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "92ce011f69",
+   "tipo": "video",
+   "titulo": "CNPJ TÉCNICO: PESO PARA OS PROFISSIONAIS LIBERAIS",
+   "resumo": "O \"CNPJ técnico\" virou um dos assuntos mais comentados sobre a Reforma Tributária, mas muita gente ainda não sabe que esse é apenas o apelido do CNPJ PFAE (Pessoa Física que exerce Atividade Econômica). Neste vídeo, explico na prática o que é esse cadastro único, quem realmente é obrigado a fazê-lo, como emitir pelo acesso gov.br sem certificado digital e por que ele não transforma a pessoa física em empresa. Analiso também o que preveem a Lei Complementar 214 (art. 59) e o Decreto 12.955 (arts.",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [
+    "Decreto 12.955",
+    "LC 214"
+   ],
+   "chaves": [
+    "decreto 12955",
+    "lc 214"
+   ],
+   "data": "2026-12-30T19:22:06+00:00",
+   "atualizada": "2026-12-30T19:22:06+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Flávia Holanda Gaeta",
+     "categoria": "video",
+     "titulo": "CNPJ TÉCNICO: PESO PARA OS PROFISSIONAIS LIBERAIS",
+     "url": "https://www.youtube.com/watch?v=VNJv95MVBMs",
+     "data": "2026-12-30T19:22:06+00:00"
+    }
+   ]
+  },
   {
    "id": "53db742a46",
    "tipo": "noticia",
@@ -64,6 +93,58 @@
      "titulo": "Cade vê risco de favorecimento da CazéTV na venda do Brasileirão e recomenda arranjo único",
      "url": "https://www.jota.info/tributos-e-empresas/mercado/cade-ve-risco-de-favorecimento-da-cazetv-na-venda-do-brasileirao-e-recomenda-arranjo-unico",
      "data": "2026-12-30T16:41:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1e162bfcfa",
+   "tipo": "noticia",
+   "titulo": "Orçamento de 2027 limita espaço para prioridades do novo governo",
+   "resumo": "Gastos obrigatórios ocupam mais de 90% do limite de despesas federais; investimentos e meta fiscal também entram nas contas",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T16:27:00-03:00",
+   "atualizada": "2026-12-30T16:27:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://www.camara.leg.br/midias/image/2026/12/img20191121164234849-768x512.jpg",
+    "fonte": "Agência Câmara"
+   },
+   "itens": [
+    {
+     "fonte": "Agência Câmara",
+     "categoria": "oficial",
+     "titulo": "Orçamento de 2027 limita espaço para prioridades do novo governo",
+     "url": "https://www.camara.leg.br/noticias/1332327-orcamento-de-2027-limita-espaco-para-prioridades-do-novo-governo",
+     "data": "2026-12-30T16:27:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "11c40bee7f",
+   "tipo": "noticia",
+   "titulo": "Comunicado Conjunto RFB/CGIBS",
+   "resumo": "Receita Federal e Comitê Gestor do IBS anunciam implementação gradual do split payment a partir de 2027.",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T16:08:11-03:00",
+   "atualizada": "2026-12-30T16:08:11-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-rfb-cgibs/reforma-tributaria-do-consumo-site.jpg/@@images/606785e3-5973-417d-81f3-ef96a717907b.jpeg",
+    "fonte": "Receita Federal"
+   },
+   "itens": [
+    {
+     "fonte": "Receita Federal",
+     "categoria": "oficial",
+     "titulo": "Comunicado Conjunto RFB/CGIBS",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-rfb-cgibs",
+     "data": "2026-12-30T16:08:11-03:00"
     }
    ]
   },
@@ -176,7 +257,8 @@
      "url": "https://www.camara.leg.br/noticias/1333303-prorrogada-isencao-de-taxa-de-navegacao-de-carga-no-norte-e-nordeste",
      "data": "2026-12-30T15:19:00-03:00"
     }
-   ]
+   ],
+   "resumo_ia": "Uma lei prorrogou até 31 de dezembro de 2031 a isenção da taxa de navegação para cargas transportadas nas Regiões Norte e Nordeste, após o Congresso derrubar um veto presidencial. Na prática, a medida reduz os custos logísticos e estimula a competitividade da navegação fluvial e de longo curso nessas regiões."
   },
   {
    "id": "5b60d1a593",
@@ -522,7 +604,8 @@
      "url": "https://www.migalhas.com.br/quentes/471347/lei-cria-contrato-de-primeiro-emprego-para-jovens-de-18-a-29-anos",
      "data": "2026-12-30T13:02:00-03:00"
     }
-   ]
+   ],
+   "resumo_ia": "Uma lei promulgada institui o contrato de primeiro emprego voltado a jovens de 18 a 29 anos sem experiência profissional formal. Na prática, a medida busca facilitar a entrada desse público no mercado de trabalho ao incentivar as empresas com a redução das alíquotas da contribuição previdenciária e do Fundo de Garantia do Tempo de Serviço (FGTS)."
   },
   {
    "id": "67410df29a",
@@ -70600,6 +70683,32 @@
    }
   },
   {
+   "chave": "decreto 12955",
+   "rotulo": "Decreto 12.955/2026",
+   "pautas": [
+    "d11fc34503",
+    "f73de18837",
+    "87f5347e69",
+    "fb6b00fb90",
+    "d15b207e10",
+    "3901cc717a",
+    "bb2fddd064",
+    "0d96b30b4e",
+    "a7c07709f0",
+    "3e4c0cfc33",
+    "5932a8f3da",
+    "821bb813e3",
+    "92ce011f69"
+   ],
+   "n_artigos": 0,
+   "ficha": {
+    "nome": "Regulamento da CBS",
+    "o_que_e": "O Decreto nº 12.955/2026 estabelece o regulamento da Contribuição sobre Bens e Serviços (CBS) para estruturar a cobrança do novo tributo federal sobre o consumo. O texto define procedimentos de pagamento imediato, normas para combustíveis e critérios para operações imobiliárias. Na prática, a norma transforma essas regras em rotinas operacionais para as empresas.",
+    "discussao": "Contribuintes apontam dúvidas sobre temas não esclarecidos na norma, como o tratamento de perdas técnicas e a tributação na arrematação de imóveis. Também há questionamentos sobre o bloqueio de ressarcimentos a quem responde a autos de infração ainda sem julgamento definitivo.",
+    "recente": "O Decreto nº 13.194/2026 alterou o regulamento para estabelecer regras de apropriação e rateio de créditos em operações de crédito e antecipação de recebíveis. A nova exigência afeta diretamente os tomadores enquadrados no regime regular."
+   }
+  },
+  {
    "chave": "lc 190",
    "rotulo": "LC 190/2022",
    "pautas": [
@@ -70640,31 +70749,6 @@
     "nome": "Limite para multas tributárias isoladas",
     "o_que_e": "O Supremo Tribunal Federal (STF) fixou limites para as multas aplicadas quando contribuintes descumprem obrigações acessórias. Essas penalidades ocorrem por falhas formais, como atraso, erros ou omissões na entrega de declarações fiscais. Na prática, a medida impede a cobrança de valores desproporcionais ou com efeito de confisco contra empresas que cometem erros burocráticos.",
     "discussao": "A controvérsia envolve o cálculo dessas punições sob a ótica do princípio constitucional do não confisco. Além disso, o Conselho Administrativo de Recursos Fiscais (Carf) discute o alcance dessa tese sobre diferentes infra"
-   }
-  },
-  {
-   "chave": "decreto 12955",
-   "rotulo": "Decreto 12.955/2026",
-   "pautas": [
-    "d11fc34503",
-    "f73de18837",
-    "87f5347e69",
-    "fb6b00fb90",
-    "d15b207e10",
-    "3901cc717a",
-    "bb2fddd064",
-    "0d96b30b4e",
-    "a7c07709f0",
-    "3e4c0cfc33",
-    "5932a8f3da",
-    "821bb813e3"
-   ],
-   "n_artigos": 0,
-   "ficha": {
-    "nome": "Regulamento da CBS",
-    "o_que_e": "O Decreto nº 12.955/2026 estabelece o regulamento da Contribuição sobre Bens e Serviços (CBS) para estruturar a cobrança do novo tributo federal sobre o consumo. O texto define procedimentos de pagamento imediato, normas para combustíveis e critérios para operações imobiliárias. Na prática, a norma transforma essas regras em rotinas operacionais para as empresas.",
-    "discussao": "Contribuintes apontam dúvidas sobre temas não esclarecidos na norma, como o tratamento de perdas técnicas e a tributação na arrematação de imóveis. Também há questionamentos sobre o bloqueio de ressarcimentos a quem responde a autos de infração ainda sem julgamento definitivo.",
-    "recente": "O Decreto nº 13.194/2026 alterou o regulamento para estabelecer regras de apropriação e rateio de créditos em operações de crédito e antecipação de recebíveis. A nova exigência afeta diretamente os tomadores enquadrados no regime regular."
    }
   },
   {
@@ -74399,6 +74483,7 @@
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
+    "92ce011f69",
     "0492c9de25",
     "f1a2c03340",
     "a6a9282aa3",
@@ -74720,8 +74805,8 @@
     "eabd53b3d4"
    ],
    "ia": {
-    "simples": "A Lei Complementar (LC) nº 214/2025 integra a reforma tributária e estabelece que as informações em documentos fiscais eletrônicos possuem caráter declaratório e confessam o valor devido. Na prática, a norma também disciplina hipóteses de suspensão do Imposto Seletivo na importação e regras de tributação sobre o uso de imóveis da empresa por sócios ou familiares.",
-    "discussao": "As notícias debatem restrições à redução de alíquotas para segurança cibernética, a ausência de créditos de depreciação na transição do lucro presumido e disputas judiciais sobre bases de cálculo. Além disso, apontam indefinições sobre datas e prazos de transição que permaneceram em aberto após a"
+    "simples": "Como não há ementa oficial disponível, as notícias informam que a Lei Complementar (LC) nº 214/2025 trata de regras da reforma tributária, prevendo a suspensão parcial do Imposto Seletivo na admissão temporária para utilização econômica. Na prática, o texto legal estabelece anexo com códigos que afetam alíquotas de serviços de segurança cibernética e disciplina operações do setor imobiliário.",
+    "discussao": "As notícias discutem se os códigos previstos no anexo da norma podem limitar indevidamente a redução de alíquotas para os serviços de segurança cibernética. Também são debatidos a obrigatoriedade do cadastro de Pessoa Física que exerce Atividade Econômica (PFAE) para profissionais liberais e a operacionalização do Recolhimento pelo Adquirente (RAD)."
    }
   },
   "lc 224": {
@@ -76319,6 +76404,7 @@
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
+    "92ce011f69",
     "821bb813e3",
     "5932a8f3da",
     "3e4c0cfc33",
@@ -81099,7 +81185,11 @@
    "pautas": [
     "d55f9e9507",
     "93d0f8cb6a"
-   ]
+   ],
+   "ia": {
+    "simples": "A Lei Complementar (LC) nº 124/2025 representa um marco da reforma tributária no Brasil ao reorganizar a tributação sobre bens e serviços por meio do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS). Na prática, a norma busca a positivação do princípio da neutralidade como instrumento para evitar distorções no sistema.",
+    "discussao": "As notícias tratam dos desafios do Simples Nacional com a reforma tributária e discutem os vetos aplicados à norma."
+   }
   },
   "adi 5553": {
    "chave": "adi 5553",
@@ -81703,7 +81793,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+780%2F2019",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "4f8ef7f1dc",
     "e8bdb90d05"
