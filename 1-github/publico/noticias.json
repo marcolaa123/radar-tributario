@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T08:55:12.418655+00:00",
+ "gerado_em": "2026-12-30T10:52:01.698467+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,134 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "02e40090d8",
+   "tipo": "noticia",
+   "titulo": "O tributo que sobreviveu à própria extinção",
+   "resumo": "Em 1º de janeiro de 2027, o PIS e a Cofins deveriam deixar de existir. A Constituição o determinou duas vezes",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T12:00:00+00:00",
+   "atualizada": "2026-12-30T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "O tributo que sobreviveu à própria extinção",
+     "url": "https://conjur.com.br/2026-dez-30/o-tributo-que-sobreviveu-a-propria-extincao/",
+     "data": "2026-12-30T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6cf84e4d49",
+   "tipo": "noticia",
+   "titulo": "Appy faz sugestões para reforma tributária corporativa, mas vê dificuldade política",
+   "resumo": "Ao JOTA, economista e ex-secretário da reforma tributária cita quatro eixos que precisam de novas regras",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T10:30:09+00:00",
+   "atualizada": "2026-12-30T10:30:09+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2026/05/whatsapp-image-2026-05-07-at-18-27-17-150x150.jpeg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Appy faz sugestões para reforma tributária corporativa, mas vê dificuldade política",
+     "url": "https://www.jota.info/tributos/appy-faz-sugestoes-para-reforma-tributaria-corporativa-mas-ve-dificuldade-politica",
+     "data": "2026-12-30T10:30:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d7e5503e9f",
+   "tipo": "noticia",
+   "titulo": "Carf nega alíquota zero de PIS/Cofins sobre venda de cosméticos por farmacêutica",
+   "resumo": "Veto à alíquota zero para industriais e importadores também vale para as vendas de produtos que eles não industrializam ou importam",
+   "editoria": "Contencioso administrativo",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T09:34:47+00:00",
+   "atualizada": "2026-12-30T09:34:47+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2026/06/cosmetico-industria-farmaceutica-carf-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Carf nega alíquota zero de PIS/Cofins sobre venda de cosméticos por farmacêutica",
+     "url": "https://www.jota.info/tributos/carf-nega-aliquota-zero-de-pis-cofins-sobre-venda-de-cosmeticos-por-farmaceutica",
+     "data": "2026-12-30T09:34:47+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f1a2c03340",
+   "tipo": "video",
+   "titulo": "Redutor de ajuste: 31 de dezembro ou 28 de fevereiro?",
+   "resumo": "A cobrança da CBS foi adiada para 1º de março, mas a fotografia do imóvel para o redutor de ajuste continua marcada para 31 de dezembro. A data deveria mudar para 28 de fevereiro? O redutor de ajuste é uma fotografia do valor do imóvel no último dia antes da nova tributação, para que o imposto pegue só o que vier depois. A LC 214/2025 fixou 31/12/2026 porque a nova tributação começaria em 1º/01/2027. Com a decisão do STF, a cobrança começa em 1º/03/2027.",
+   "editoria": "STF",
+   "reforma": true,
+   "citacoes": [
+    "LC 214/2025"
+   ],
+   "chaves": [
+    "lc 214"
+   ],
+   "data": "2026-12-30T09:00:05+00:00",
+   "atualizada": "2026-12-30T09:00:05+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Auditor Jefferson Valentin",
+     "categoria": "video",
+     "titulo": "Redutor de ajuste: 31 de dezembro ou 28 de fevereiro?",
+     "url": "https://www.youtube.com/shorts/E8OWdpyHp8k",
+     "data": "2026-12-30T09:00:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b690a3dca8",
+   "tipo": "artigo",
+   "titulo": "JCP ou dividendos? A conta da holding em razão da reforma tributária do consumo",
+   "resumo": "Por Gerson Stocco de Siqueira, Vitor Silva de Lima. Mudanças na tributação sobre o consumo podem tornar a distribuição de juros sobre capital próprio mais eficiente para holdings e seus sócios.",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-30T07:28:53-03:00",
+   "atualizada": "2026-12-30T07:28:53-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC471300AT1AP11.jpg?v=20261229144850",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "JCP ou dividendos? A conta da holding em razão da reforma tributária do consumo",
+     "url": "https://www.migalhas.com.br/depeso/471300/jcp-ou-dividendos-a-conta-da-holding-em-razao-da-reforma-tributaria",
+     "data": "2026-12-30T07:28:53-03:00"
+    }
+   ]
+  },
   {
    "id": "2bf3417a75",
    "tipo": "video",
@@ -15499,29 +15627,6 @@
      "titulo": "STF vai analisar proposta de Gilmar para barrar ‘pautas bomba’ do Congresso",
      "url": "https://conjur.com.br/2026-nov-30/stf-vai-analisar-proposta-de-gilmar-para-barrar-pautas-bomba-do-congresso/",
      "data": "2026-11-30T13:44:48+00:00"
-    }
-   ]
-  },
-  {
-   "id": "ba3bf20c1d",
-   "tipo": "noticia",
-   "titulo": "Tributos gêmeos, competências distintas: necessária colaboração dos TJs",
-   "resumo": "O artigo 149-B da CF impõe ao IBS e à CBS os mesmos fatos geradores, bases de cálculo, sujeitos passivos, imunidades e regimes",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-30T09:30:12+00:00",
-   "atualizada": "2026-11-30T09:30:12+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Tributos gêmeos, competências distintas: necessária colaboração dos TJs",
-     "url": "https://conjur.com.br/2026-nov-30/tributos-gemeos-competencias-distintas-necessaria-colaboracao-dos-tjs/",
-     "data": "2026-11-30T09:30:12+00:00"
     }
    ]
   }
@@ -73890,6 +73995,7 @@
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
+    "f1a2c03340",
     "a6a9282aa3",
     "294c45a657",
     "245113da6a",
@@ -76547,7 +76653,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+2488%2F2022",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "b67922d1f4",
     "f79927c6ae",
