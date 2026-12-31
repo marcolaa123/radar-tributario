@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T18:00:33.027492+00:00",
+ "gerado_em": "2026-12-31T18:58:54.771530+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -82,7 +82,8 @@
      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-instala-comite-para-unificar-a-interpretacao-dos-novos-tributos",
      "data": "2026-12-31T12:22:00-03:00"
     }
-   ]
+   ],
+   "resumo_ia": "O Brasil instalou um comitê que reúne a Receita Federal e as administrações tributárias dos estados e municípios para unificar a interpretação dos novos tributos. Na prática, a medida busca garantir regras mais claras e uniformes em todo o país, aumentando a segurança jurídica e prevenindo conflitos tributários. Não há divergências entre as fontes consultadas sobre o assunto."
   },
   {
    "id": "44ccb0d7eb",
@@ -16083,40 +16084,6 @@
      "data": "2026-12-01T19:05:17+00:00"
     }
    ]
-  },
-  {
-   "id": "d698ba53ba",
-   "tipo": "noticia",
-   "titulo": "Receita Federal abre consulta pública sobre produtos da Zona Franca de Manaus e alíquotas do IPI a partir de 2027",
-   "resumo": "As contribuições poderão ser enviadas no período de 1º/12/2026 a 9/12/2026.",
-   "editoria": "Normas e Fisco",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-01T17:44:00-03:00",
-   "atualizada": "2026-12-01T18:48:00-03:00",
-   "n_fontes": 2,
-   "imagem": {
-    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-publica-sobre-produtos-da-zona-franca-de-manaus-e-aliquotas-do-ipi-a-partir-de-2027/banner-noticia-consulta-publica.png/@@images/8c8696b1-529a-487e-8a05-e0de17fb46d8.png",
-    "fonte": "Receita Federal"
-   },
-   "itens": [
-    {
-     "fonte": "Receita Federal",
-     "categoria": "oficial",
-     "titulo": "Receita Federal abre consulta pública sobre produtos da Zona Franca de Manaus e alíquotas do IPI a partir de 2027",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-publica-sobre-produtos-da-zona-franca-de-manaus-e-aliquotas-do-ipi-a-partir-de-2027",
-     "data": "2026-12-01T17:44:00-03:00"
-    },
-    {
-     "fonte": "Ministério da Fazenda",
-     "categoria": "oficial",
-     "titulo": "Receita abre consulta pública sobre produtos da Zona Franca e alíquotas do IPI a partir de 2027",
-     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-abre-consulta-publica-sobre-produtos-da-zona-franca-e-aliquotas-do-ipi-a-partir-de-2027",
-     "data": "2026-12-01T18:48:00-03:00"
-    }
-   ],
-   "resumo_ia": "A Secretaria Especial da Receita Federal do Brasil (Receita Federal) abriu uma consulta pública sobre os produtos da Zona Franca de Manaus e as alíquotas do Imposto sobre Produtos Industrializados (IPI) que valerão a partir de 2027. Na prática, isso permite que a sociedade envie opiniões e sugestões sobre essas regras de impostos. As fontes divergem apenas sobre o dia da semana em que o prazo começou: uma indica o período de 1º de dezembro, e a outra menciona que a entrega das contribuições começa nesta terça-feira, 1º de dezembro."
   }
  ],
  "historico": [
@@ -70909,7 +70876,13 @@
     "dc8e093e67",
     "39c42a0329"
    ],
-   "n_artigos": 0
+   "n_artigos": 0,
+   "ficha": {
+    "nome": "Benefícios fiscais para o agronegócio",
+    "o_que_e": "A norma concede alíquota zero e créditos do Programa de Integração Social (PIS) e da Contribuição para o Financiamento da Seguridade Social (Cofins). Na prática, o mecanismo reduz o valor dos tributos pagos pelas empresas na compra de insumos e na venda de mercadorias.",
+    "discussao": "O Conselho Administrativo de Recursos Fiscais (Carf) e a Justiça debatem os critérios para uso do benefício em insumos como fertilizantes, animais vivos e cana-de-açúcar, além do impacto do Imposto sobre Circulação de Mercadorias e Serviços (ICMS).",
+    "recente": "O Superior Tribunal de Justiça ("
+   }
   },
   {
    "chave": "tema 1113",
@@ -76630,8 +76603,8 @@
     "c9c7161485"
    ],
    "ia": {
-    "simples": "Como a ementa oficial não está disponível, as notícias indicam que a norma concede benefícios fiscais de alíquota zero e crédito presumido do Programa de Integração Social (PIS) e da Contribuição para o Financiamento da Seguridade Social (Cofins) para o agronegócio e outros setores. Seu efeito prático engloba a desoneração na receita de venda de insumos para fertilizantes, na importação de aeronaves e no incentivo a segmentos como o de laticínios.",
-    "discussao": "Os artigos analisam o direito ao crédito presumido na cadeia da cana-de-açúcar e do café, além de julgamentos do Superior Tribunal de Justiça (STJ) e do Conselho Administrativo de Recursos Fiscais (CARF) sobre a aplicação da alíquota zero. Também são debatidos os impactos e requisitos de regularidade fiscal introduzidos na legislação para o Programa Mais Leite Saudável."
+    "simples": "Como a ementa oficial não está disponível, as notícias indicam que a Lei nº 10.925/2004 concede benefícios tributários como crédito presumido e alíquota zero do Programa de Integração Social (PIS) e da Contribuição para o Financiamento da Seguridade Social (COFINS). Na prática, a norma garante um regime favorecido para pessoas jurídicas e cooperativas em cadeias como o agronegócio, o setor de laticínios e a importação de aeronaves.",
+    "discussao": "Os textos debatem o alcance do crédito presumido na aquisição de insumos como a cana-de-açúcar, a aplicação da alíquota zero para aeronaves segundo o Superior Tribunal de Justiça (STJ) e para fertilizantes conforme o Conselho Administrativo de Recursos Fiscais (CARF). Além disso, questiona-se a exigência de regularidade fiscal para a habilitação definitiva de laticínios no Programa Mais Leite Saudável."
    }
   },
   "lei 7713": {
@@ -81628,7 +81601,11 @@
    "pautas": [
     "ac3bf56650",
     "88a0c45bdb"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que a Solução de Consulta (SC) Cosit 75/2025, emitida pela Receita Federal, examina o alcance da Lei 14.754/2023 em situações envolvendo trust irrevogável e discricionário no exterior. Além disso, o acervo de notícias menciona o entendimento sobre pagamentos realizados pela concessão de licença de direito de uso de softwares.",
+    "discussao": "As matérias criticam as conclusões da Receita Federal quanto aos limites da transparência fiscal em trusts discricionários no exterior. Discute-se também a atribuição da natureza jurídica de royalties a pagamentos relativos a licenças de software."
+   }
   },
   "resp 1348640": {
    "chave": "resp 1348640",
@@ -81644,7 +81621,11 @@
    "pautas": [
     "feedc5148e",
     "3ecc7a6439"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que em 2014 o Superior Tribunal de Justiça (STJ) fixou a tese do Tema 677/STJ no Recurso Especial (REsp) nº 1.348.640/RS, julgado sob o rito dos recursos repetitivos. A decisão previa que o depósito judicial do montante integral ou parcial da condenação extinguia a obrigação do devedor nos limites da quantia depositada. O julgamento enfrentou a controvérsia sobre a possibilidade de o depósito judicial cessar a responsabilidade do devedor.",
+    "discussao": "As notícias discutem a evolução jurisprudencial e o panorama geral da revisão da tese firmada no Tema 677/STJ. Os textos abordam a inaplicabilidade desse entendimento ao Direito Tributário e às execuções fiscais de crédito tributário."
+   }
   },
   "lei 6938": {
    "chave": "lei 6938",
@@ -81660,7 +81641,11 @@
    "pautas": [
     "366a905c14",
     "7f25027795"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que a Lei nº 6.938/1981 instituiu a Taxa de Controle e Fiscalização Ambiental (TCFA). A norma tem por objetivo garantir recursos para o exercício do poder de polícia do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama).",
+    "discussao": "As notícias abordam a cobrança indevida da TCFA sobre incorporadoras e loteadoras em casos de supressão de vegetação. Também tratam da intenção da Advocacia-Geral da União (AGU) de majorar a taxa de fiscalização sem alteração legislativa, lembrando a invalidação da Taxa de Fiscalização Ambiental (TFA) pelo Supremo Tribunal Federal (STF)."
+   }
   },
   "plp 267": {
    "chave": "plp 267",
@@ -81676,7 +81661,11 @@
    "pautas": [
     "0c2d362b77",
     "10f67be925"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que o Projeto de Lei Complementar (PLP) nº 267/2023, apresentado pela senadora Professora Dorinha Seabra, altera a Lei Complementar 116/2003. A proposta insere a previsão expressa de não incidência do Imposto sobre Serviços de Qualquer Natureza (ISS) sobre honorários, incluindo os de sucumbência. Como efeito prático, o imposto deixará de ser cobrado sobre esses honorários caso o projeto seja aprovado e entre em vigor.",
+    "discussao": "As notícias tratam da tramitação do projeto no Senado e destacam que a advocacia deve apoiar a proposta que veda a incidência do imposto sobre os honorários."
+   }
   },
   "mp 899": {
    "chave": "mp 899",
@@ -81692,7 +81681,11 @@
    "pautas": [
     "447fb51009",
     "9aee6ba7d9"
-   ]
+   ],
+   "ia": {
+    "simples": "A Medida Provisória (MP) nº 899/2019 regulamentou a transação tributária no Brasil com base no artigo 171 do Código Tributário Nacional (CTN), objetivando viabilizar a celebração de acordos entre devedores e a Fazenda. A norma regulamentou o instituto 54 anos após sua previsão original de 1966 e foi posteriormente convertida na Lei nº 13.988/2020.",
+    "discussao": "As notícias debatem a constitucionalidade do parágrafo 4º do artigo 4º da Lei nº 13.988/2020 e os limites impostos à transação tributária. Além disso, discutem a regulamentação tardia do instituto pelo legislador ordinário e sua aplicação para as empresas."
+   }
   },
   "plp 164": {
    "chave": "plp 164",
@@ -81708,7 +81701,11 @@
    "pautas": [
     "cea265c3b5",
     "194e05b699"
-   ]
+   ],
+   "ia": {
+    "simples": "O Projeto de Lei Complementar (PLP) 164/2022 regulamenta a figura do devedor contumaz e foi aprovado na Comissão de Constituição e Justiça (CCJ) do Senado. Após essa etapa, a matéria segue para a Comissão de Assuntos Econômicos.",
+    "discussao": "As notícias abordam critérios subjetivos e indefinições no projeto que ampliam a tensão entre o Fisco e os contribuintes. Além disso, menciona-se que outra proposta sobre o tema aguarda inclusão na pauta do plenário."
+   }
   },
   "plp 1087": {
    "chave": "plp 1087",
@@ -81724,7 +81721,11 @@
    "pautas": [
     "415d930409",
     "2b4457b409"
-   ]
+   ],
+   "ia": {
+    "simples": "O Projeto de Lei Complementar (PLP) nº 1.087/2025 é uma proposta enviada pelo governo federal que altera a tributação da renda no Brasil. O texto amplia a faixa de isenção do Imposto de Renda das Pessoas Físicas (IRPF) para quem ganha até R$ 5 mil por mês e cria normas financeiras compensatórias decorrentes dessa redução de arrecadação.",
+    "discussao": "As notícias apontam que a tributação sobre lucros e dividendos trazida pelo projeto representa um desafio para o investimento no Brasil. Além disso, é debatida a ocorrência de tributação disfarçada de dividendos e distribuição disfarçada de lucros no contexto das alterações propostas."
+   }
   },
   "tema 1220": {
    "chave": "tema 1220",
@@ -81740,7 +81741,11 @@
    "pautas": [
     "5387bf5368",
     "9eb5c8be70"
-   ]
+   ],
+   "ia": {
+    "simples": "Diante da ausência de ementa oficial, as notícias informam que a norma trata da preferência entre honorários e crédito tributário. A maioria do Supremo Tribunal Federal (STF) entendeu que o honorário tem preferência sobre o crédito tributário. Na prática, a natureza alimentar dos honorários justifica a sua prioridade em relação aos tributos.",
+    "discussao": "As notícias discutem a fundamentação da doutrina do direito tributário de que a preferência do crédito tributário sobre outros créditos se baseia no princípio da superioridade do interesse público. Também é debatido o entendimento do relator, ministro Dias Toffoli, de que a natureza alimentar dos honorários justifica a prioridade sobre os tributos."
+   }
   },
   "re 882461": {
    "chave": "re 882461",
@@ -83533,7 +83538,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PEC+1",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "4c256b3ffd"
    ]
