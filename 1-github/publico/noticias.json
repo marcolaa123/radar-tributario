@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T14:53:39.628933+00:00",
+ "gerado_em": "2026-12-31T16:54:57.958979+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,139 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "294c45a657",
+   "tipo": "video",
+   "titulo": "Reforma Tributária nos imóveis: o resumo depois do adiamento (CBS e IBS)",
+   "resumo": "Como ficou a Reforma Tributária para o setor imobiliário depois do adiamento, em 6 pontos: calendário (CBS e IBS a partir de 1º/03/2027), venda (redução de 50%, redutores de ajuste e social), contratos, aluguel (redução de 70%, redutor social de R$ 600 por mês), corretagem e administração, e notas fiscais (Ato Conjunto 27 e NF-e ABI). No fim, o que ainda está em aberto: a data de referência do redutor de ajuste e o referendo do Plenário do STF. Fontes: Lei Complementar 214/2025; Ato Conjunto RFB/CGIBS 27/2026. #shorts #reformatributaria #cbs #ibs #imoveis #aluguel",
+   "editoria": "STF",
+   "reforma": true,
+   "citacoes": [
+    "Ato Conjunto 27",
+    "LC 214"
+   ],
+   "chaves": [
+    "ato conjunto 27",
+    "lc 214"
+   ],
+   "data": "2026-12-29T09:00:03+00:00",
+   "atualizada": "2026-12-31T16:48:03+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Auditor Jefferson Valentin",
+     "categoria": "video",
+     "titulo": "Reforma Tributária nos imóveis: o resumo depois do adiamento (CBS e IBS)",
+     "url": "https://www.youtube.com/shorts/JlnA10uLPPs",
+     "data": "2026-12-29T09:00:03+00:00"
+    },
+    {
+     "fonte": "Auditor Jefferson Valentin",
+     "categoria": "video",
+     "titulo": "Laudo do redutor de ajuste ganhou 2 meses: Ato 30 RFB/CGIBS",
+     "url": "https://www.youtube.com/shorts/v3IewaH4zKg",
+     "data": "2026-12-31T16:48:03+00:00"
+    }
+   ]
+  },
+  {
+   "id": "39bc438888",
+   "tipo": "noticia",
+   "titulo": "Reforma Tributária: Brasil instala comitê que vai unificar a interpretação dos novos tributos em todo o país",
+   "resumo": "Nova instância reúne Receita Federal a as administrações tributárias dos Estados e dos Municípios para garantir regras mais claras e uniformes, ampliar a segurança jurídica e prevenir conflitos tributários",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-31T09:07:55-03:00",
+   "atualizada": "2026-12-31T12:22:00-03:00",
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-brasil-instala-comite-que-vai-unificar-a-interpretacao-dos-novos-tributos-em-todo-o-pais/rtv-banner-site.png/@@images/64b3322f-d9a5-437a-83ca-3edc2fccab22.png",
+    "fonte": "Receita Federal"
+   },
+   "itens": [
+    {
+     "fonte": "Receita Federal",
+     "categoria": "oficial",
+     "titulo": "Reforma Tributária: Brasil instala comitê que vai unificar a interpretação dos novos tributos em todo o país",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-brasil-instala-comite-que-vai-unificar-a-interpretacao-dos-novos-tributos-em-todo-o-pais",
+     "data": "2026-12-31T09:07:55-03:00"
+    },
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Reforma Tributária instala comitê para unificar a interpretação dos novos tributos",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-instala-comite-para-unificar-a-interpretacao-dos-novos-tributos",
+     "data": "2026-12-31T12:22:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "44ccb0d7eb",
+   "tipo": "noticia",
+   "titulo": "Receita Federal divulga novo Perguntas e Respostas sobre a Reforma Tributária",
+   "resumo": "Material esclarece dúvidas sobre a transição para a CBS, aproveitamento de créditos tributários, Simples Nacional e outros temas relevantes para empresas e profissionais da contabilidade.",
+   "editoria": "Normas e Fisco",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-31T08:56:16-03:00",
+   "atualizada": "2026-12-31T12:13:00-03:00",
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria/reforma-tributaria-do-consumo-site.jpg/@@images/91975577-caf4-4747-9d17-01eac5334a87.jpeg",
+    "fonte": "Receita Federal"
+   },
+   "itens": [
+    {
+     "fonte": "Receita Federal",
+     "categoria": "oficial",
+     "titulo": "Receita Federal divulga novo Perguntas e Respostas sobre a Reforma Tributária",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria",
+     "data": "2026-12-31T08:56:16-03:00"
+    },
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Receita Federal e CFC disponibilizam Perguntas e Respostas sobre a Reforma Tributária com apoio de inteligência artificial",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-cfc-disponibilizam-perguntas-e-respostas-sobre-a-reforma-tributaria-com-apoio-de-inteligencia-artificial",
+     "data": "2026-12-31T12:08:00-03:00"
+    },
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Receita Federal divulga novo Perguntas e Respostas sobre a Reforma Tributária",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria",
+     "data": "2026-12-31T12:13:00-03:00"
+    }
+   ],
+   "resumo_ia": "A Receita Federal disponibilizou um documento de perguntas e respostas para esclarecer dúvidas de empresas e contadores sobre a Reforma Tributária. Na prática, o material orienta esses profissionais sobre a transição fiscal, o aproveitamento de créditos tributários e outras mudanças. As fontes apresentam divergência, pois uma das matérias cita o uso de inteligência artificial e a parceria com outra instituição."
+  },
+  {
+   "id": "16c07afe82",
+   "tipo": "noticia",
+   "titulo": "Desoneração da gasolina será prorrogada até 31 de janeiro, com novo valor",
+   "resumo": "Desconto nos tributos federais passa a ser R$ 0,79 por litro; etanol segue com desoneração total",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-31T12:03:42-03:00",
+   "atualizada": "2026-12-31T12:03:42-03:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Desoneração da gasolina será prorrogada até 31 de janeiro, com novo valor",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/desoneracao-da-gasolina-sera-prorrogada-ate-31-de-janeiro-com-novo-valor",
+     "data": "2026-12-31T12:03:42-03:00"
+    }
+   ]
+  },
   {
    "id": "35e9a451bd",
    "tipo": "noticia",
@@ -117,32 +250,6 @@
    ]
   },
   {
-   "id": "39bc438888",
-   "tipo": "noticia",
-   "titulo": "Reforma Tributária: Brasil instala comitê que vai unificar a interpretação dos novos tributos em todo o país",
-   "resumo": "Nova instância reúne Receita Federal a as administrações tributárias dos Estados e dos Municípios para garantir regras mais claras e uniformes, ampliar a segurança jurídica e prevenir conflitos tributários",
-   "editoria": "Normas e Fisco",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-31T09:07:55-03:00",
-   "atualizada": "2026-12-31T09:07:55-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-brasil-instala-comite-que-vai-unificar-a-interpretacao-dos-novos-tributos-em-todo-o-pais/rtv-banner-site.png/@@images/64b3322f-d9a5-437a-83ca-3edc2fccab22.png",
-    "fonte": "Receita Federal"
-   },
-   "itens": [
-    {
-     "fonte": "Receita Federal",
-     "categoria": "oficial",
-     "titulo": "Reforma Tributária: Brasil instala comitê que vai unificar a interpretação dos novos tributos em todo o país",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-brasil-instala-comite-que-vai-unificar-a-interpretacao-dos-novos-tributos-em-todo-o-pais",
-     "data": "2026-12-31T09:07:55-03:00"
-    }
-   ]
-  },
-  {
    "id": "d18996f28d",
    "tipo": "noticia",
    "titulo": "Carf afasta contribuição previdenciária sobre abono por adesão a plano de carreira",
@@ -192,32 +299,6 @@
      "titulo": "Holding na venda de imóvel vale a pena? A conta com a Reforma",
      "url": "https://www.youtube.com/shorts/eLLRdyOtp-E",
      "data": "2026-12-31T09:00:09+00:00"
-    }
-   ]
-  },
-  {
-   "id": "44ccb0d7eb",
-   "tipo": "noticia",
-   "titulo": "Receita Federal divulga novo Perguntas e Respostas sobre a Reforma Tributária",
-   "resumo": "Material esclarece dúvidas sobre a transição para a CBS, aproveitamento de créditos tributários, Simples Nacional e outros temas relevantes para empresas e profissionais da contabilidade.",
-   "editoria": "Normas e Fisco",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-31T08:56:16-03:00",
-   "atualizada": "2026-12-31T08:56:16-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria/reforma-tributaria-do-consumo-site.jpg/@@images/91975577-caf4-4747-9d17-01eac5334a87.jpeg",
-    "fonte": "Receita Federal"
-   },
-   "itens": [
-    {
-     "fonte": "Receita Federal",
-     "categoria": "oficial",
-     "titulo": "Receita Federal divulga novo Perguntas e Respostas sobre a Reforma Tributária",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria",
-     "data": "2026-12-31T08:56:16-03:00"
     }
    ]
   },
@@ -2178,35 +2259,6 @@
      "titulo": "Adiamento da reforma tributária e segurança jurídica",
      "url": "https://www.jota.info/coberturas-especiais/jurisprudente/adiamento-da-reforma-tributaria-e-seguranca-juridica",
      "data": "2026-12-29T10:00:40+00:00"
-    }
-   ]
-  },
-  {
-   "id": "294c45a657",
-   "tipo": "video",
-   "titulo": "Reforma Tributária nos imóveis: o resumo depois do adiamento (CBS e IBS)",
-   "resumo": "Como ficou a Reforma Tributária para o setor imobiliário depois do adiamento, em 6 pontos: calendário (CBS e IBS a partir de 1º/03/2027), venda (redução de 50%, redutores de ajuste e social), contratos, aluguel (redução de 70%, redutor social de R$ 600 por mês), corretagem e administração, e notas fiscais (Ato Conjunto 27 e NF-e ABI). No fim, o que ainda está em aberto: a data de referência do redutor de ajuste e o referendo do Plenário do STF. Fontes: Lei Complementar 214/2025; Ato Conjunto RFB/CGIBS 27/2026. #shorts #reformatributaria #cbs #ibs #imoveis #aluguel",
-   "editoria": "STF",
-   "reforma": true,
-   "citacoes": [
-    "Ato Conjunto 27",
-    "LC 214/2025"
-   ],
-   "chaves": [
-    "ato conjunto 27",
-    "lc 214"
-   ],
-   "data": "2026-12-29T09:00:03+00:00",
-   "atualizada": "2026-12-29T09:00:03+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Auditor Jefferson Valentin",
-     "categoria": "video",
-     "titulo": "Reforma Tributária nos imóveis: o resumo depois do adiamento (CBS e IBS)",
-     "url": "https://www.youtube.com/shorts/JlnA10uLPPs",
-     "data": "2026-12-29T09:00:03+00:00"
     }
    ]
   },
@@ -16062,78 +16114,6 @@
      "titulo": "Com ‘clima de alívio’ em almoço de banqueiros, Trabuco mostra seu perfil de articulador político",
      "url": "https://www.jota.info/tributos-e-empresas/mercado/com-clima-de-alivio-em-almoco-de-banqueiros-trabuco-mostra-seu-perfil-de-articulador-politico",
      "data": "2026-12-01T17:01:21-03:00"
-    }
-   ]
-  },
-  {
-   "id": "0a4c9ca44a",
-   "tipo": "noticia",
-   "titulo": "Insumos da construção civil não são dedutíveis da base de cálculo do ISS",
-   "resumo": "STJ manteve execuções fiscais contra uma empresa de construção civil pela diferença no recolhimento do ISSQN",
-   "editoria": "STJ",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-01T16:48:23+00:00",
-   "atualizada": "2026-12-01T16:48:23+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2026/05/construction-silhouette-300x200-1.jpg",
-    "fonte": "Conjur"
-   },
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Insumos da construção civil não são dedutíveis da base de cálculo do ISS",
-     "url": "https://conjur.com.br/2026-dez-01/insumos-da-construcao-civil-nao-sao-dedutiveis-da-base-de-calculo-do-iss/",
-     "data": "2026-12-01T16:48:23+00:00"
-    }
-   ]
-  },
-  {
-   "id": "d4b7863186",
-   "tipo": "video",
-   "titulo": "Fundamentos do Direito Tributário Brasileiro - AGETCAST - ESPECIAL FINAL DE ANO",
-   "resumo": "Fundamentos do Direito Tributário Brasileiro - Entrevistado: Sérgio André Rocha - Professor Titular de Direito Financeiro e Tributário da UERJ.",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-01T16:39:28+00:00",
-   "atualizada": "2026-12-01T16:39:28+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "AGET Goiás",
-     "categoria": "video",
-     "titulo": "Fundamentos do Direito Tributário Brasileiro - AGETCAST - ESPECIAL FINAL DE ANO",
-     "url": "https://www.youtube.com/watch?v=TbnGDnzcWkc",
-     "data": "2026-12-01T16:39:28+00:00"
-    }
-   ]
-  },
-  {
-   "id": "468f5bd3ef",
-   "tipo": "noticia",
-   "titulo": "Receita Federal disponibiliza funcionalidades para Pessoas Físicas com Atividade Econômica (PFAE) e expansão do atendimento ao Produtor Rural (PRPF)",
-   "resumo": "As equipes de atendimento, cadastro e demais áreas da Receita Federal deverão orientar os usuários sobre as novas funcionalidades",
-   "editoria": "Normas e Fisco",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-01T16:20:01-03:00",
-   "atualizada": "2026-12-01T16:20:01-03:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Ministério da Fazenda",
-     "categoria": "oficial",
-     "titulo": "Receita Federal disponibiliza funcionalidades para Pessoas Físicas com Atividade Econômica (PFAE) e expansão do atendimento ao Produtor Rural (PRPF)",
-     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf",
-     "data": "2026-12-01T16:20:01-03:00"
     }
    ]
   }
@@ -74621,12 +74601,12 @@
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
+    "294c45a657",
     "6309e798b3",
     "92ce011f69",
     "0492c9de25",
     "f1a2c03340",
     "a6a9282aa3",
-    "294c45a657",
     "245113da6a",
     "821bb813e3",
     "3e21bbef80",
@@ -81585,7 +81565,11 @@
    "pautas": [
     "e2245a6cdf",
     "96d82e7164"
-   ]
+   ],
+   "ia": {
+    "simples": "Diante da ausência de ementa oficial, as notícias informam que o Tema 1.247 é um processo afetado no Superior Tribunal de Justiça (STJ) para julgamento pelo rito dos repetitivos. A norma visa estabelecer a abrangência do benefício fiscal previsto no artigo 11 da Lei 9.779/99. Como efeito prático, a decisão definirá a possibilidade de creditamento de Imposto sobre Produtos Industrializados (IPI) para produtos finais não tributados.",
+    "discussao": "As fontes discutem a controvérsia sobre o alcance do benefício fiscal em relação à Súmula 20 do Conselho Administrativo de Recursos Fiscais (CARF). Além disso, abordam a afetação unânime dos Recursos Especiais 1.976.618 e 1.995.220, sob relatoria do ministro Mauro Campbell Marques, para a consolidação da tese."
+   }
   },
   "tema 1153": {
    "chave": "tema 1153",
@@ -81601,7 +81585,11 @@
    "pautas": [
     "2c63107387",
     "98aac5161b"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que a análise do Supremo Tribunal Federal (STF) trata da definição do sujeito passivo do Imposto sobre a Propriedade de Veículos Automotores (IPVA) para veículos adquiridos em alienação fiduciária em garantia no Recurso Extraordinário (RE) número 1.355.870. O tema afeta brasileiros que financiam veículos e o equilíbrio da arrecadação tributária dos Estados.",
+    "discussao": "As notícias discutem se a responsabilidade pelo pagamento do imposto deve recair sobre o possuidor do veículo e não sobre o proprietário registral. Além disso, debatem se é legítimo considerar o credor fiduciário como sujeito passivo da cobrança do imposto."
+   }
   },
   "re 1522312": {
    "chave": "re 1522312",
@@ -81617,7 +81605,11 @@
    "pautas": [
     "aecdcccdea",
     "9315567776"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa não está disponível, as notícias informam que o Recurso Extraordinário (RE) nº 1.522.312 teve repercussão geral reconhecida pelo Supremo Tribunal Federal (STF) no Tema 1.391. A norma trata da incidência do Imposto de Renda da Pessoa Física (IRPF) sobre o ganho de capital auferido por doadores em transferências gratuitas de bens e direitos a herdeiros. Na prática, ela afeta a tributação de doações realizadas a título de adiantamento de herança legítima.",
+    "discussao": "As notícias discutem se a incidência do Imposto de Renda (IR) sobre o ganho financeiro na doação em antecipação de herança legítima é constitucional. O ponto central é a decisão tomada pelo Plenário Virtual da corte ao reconhecer a repercussão geral dessa matéria."
+   }
   },
   "solução de consulta 75": {
    "chave": "solução de consulta 75",
@@ -82643,21 +82635,6 @@
     "63e38eeaea"
    ]
   },
-  "lei 15621": {
-   "chave": "lei 15621",
-   "rotulo": "Lei 15.621",
-   "sigla": "Lei",
-   "tipo": "Lei",
-   "nome": "Lei nº 15.621",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15621.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "608472943d"
-   ]
-  },
   "ato conjunto 27": {
    "chave": "ato conjunto 27",
    "rotulo": "Ato Conjunto 27",
@@ -82671,6 +82648,21 @@
    "tipo_link": "busca",
    "pautas": [
     "294c45a657"
+   ]
+  },
+  "lei 15621": {
+   "chave": "lei 15621",
+   "rotulo": "Lei 15.621",
+   "sigla": "Lei",
+   "tipo": "Lei",
+   "nome": "Lei nº 15.621",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15621.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "608472943d"
    ]
   },
   "ato conjunto 25": {
