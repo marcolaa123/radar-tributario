@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T00:53:48.283472+00:00",
+ "gerado_em": "2026-12-31T01:09:10.218893+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -1074,6 +1074,33 @@
      "categoria": "imprensa",
      "titulo": "Inclusão de sócio na execução fiscal: limites",
      "url": "https://conjur.com.br/2026-dez-30/inclusao-de-socio-na-execucao-fiscal-limites/",
+     "data": "2026-12-30T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2308c74ad0",
+   "tipo": "noticia",
+   "titulo": "ITCMD sobre quotas depois da LC 227/2026: a base a valor de mercado já vale nos estados?",
+   "resumo": "Pela primeira vez, o Imposto sobre Transmissão Causa Mortis e Doação (ITCMD) ganhou normas gerais nacionais, como exige o artigo 146, III, \"a\", da Constituição, com regras próprias para a base de cálculo de quotas e ações.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "LC 227/2026"
+   ],
+   "chaves": [
+    "lc 227"
+   ],
+   "data": "2026-12-30T12:00:00+00:00",
+   "atualizada": "2026-12-30T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "ITCMD sobre quotas depois da LC 227/2026: a base a valor de mercado já vale nos estados?",
+     "url": "https://conjur.com.br/2026-dez-30/itcmd-sobre-quotas-depois-da-lc-227-2026-a-base-a-valor-de-mercado-ja-vale-nos-estados/",
      "data": "2026-12-30T12:00:00+00:00"
     }
    ]
@@ -69734,6 +69761,97 @@
    }
   },
   {
+   "chave": "lc 227",
+   "rotulo": "LC 227/2026",
+   "pautas": [
+    "59e6b39742",
+    "1212091d68",
+    "d8ce04d3d5",
+    "61adfd55a8",
+    "439cafb787",
+    "0b9c8a0c72",
+    "16b41002c6",
+    "6504773bab",
+    "9234ff03a5",
+    "d76b242373",
+    "8a6c195002",
+    "0a9b6497bc",
+    "52ce578f1d",
+    "a14f553eeb",
+    "9ca3ba06ce",
+    "d6af071774",
+    "63de7f7596",
+    "1a529e51d8",
+    "e874a1b75a",
+    "bde0e6b1ff",
+    "301e9443f3",
+    "ff3e486b0f",
+    "18f9be2afe",
+    "492b705e40",
+    "49c43ba46b",
+    "d8aa8fdd06",
+    "128b5b8c19",
+    "523c098525",
+    "65cc6896d3",
+    "ac4b13fd9d",
+    "1d0f980a51",
+    "9614343222",
+    "3b4c5537c7",
+    "d11fc34503",
+    "ad11aa4775",
+    "2640a660fc",
+    "50bfb49645",
+    "a38eb14315",
+    "197d124896",
+    "0fda21b07b",
+    "76fd7040c1",
+    "18410cb8c2",
+    "8341ff0ed0",
+    "ec34ebb684",
+    "904fe46d7a",
+    "35c3d24229",
+    "70e55224e1",
+    "bed484fc8c",
+    "5012a53640",
+    "9658b8a7e7",
+    "b407eef5dd",
+    "3be6c8508b",
+    "bb2fddd064",
+    "1ee8171d99",
+    "e1e743afa3",
+    "d7c450e302",
+    "74496a7555",
+    "8069c255ee",
+    "d5606e15a5",
+    "ba1eaf8851",
+    "0e612e2545",
+    "105e178fe9",
+    "65a0d7014d",
+    "2d45cf6ba0",
+    "339e859aa0",
+    "60da4bdbcb",
+    "bbb9a896b3",
+    "7062338360",
+    "3616f0e087",
+    "8c2196f361",
+    "a59022e30e",
+    "cf04e26fed",
+    "577b413071",
+    "a6a9282aa3",
+    "9176e9448e",
+    "f38ece3ab3",
+    "b8fdbdfcf4",
+    "2308c74ad0"
+   ],
+   "n_artigos": 8,
+   "ficha": {
+    "nome": "Regulamentação da reforma tributária",
+    "o_que_e": "A Lei Complementar (LC) nº 227/2026 disciplina regras de controle, processos administrativos e critérios de cálculo para diversos tributos decorrentes da reforma tributária. Na prática, a norma modifica a avaliação de bens para a cobrança do Imposto sobre a Transmissão de Bens Imóveis (ITBI) e de impostos sobre doações, além de determinar o envio de dados de usuários por plataformas digitais à fiscalização.",
+    "discussao": "Os municípios e os contribuintes divergem na Justiça sobre a definição da base do ITBI e a validade de decisões anteriores do Superior Tribunal de Justiça (STJ). Além disso, existem incertezas sobre a atuação das procuradorias municipais nas cobranças e sobre a avaliação de empresas transferidas em doações.",
+    "recente": "Os estados dependem da aprovação de leis locais para fixar o valor mínimo de tributação na doação de quotas sem cotação, regra que admite prova em contrário pelo contribuinte."
+   }
+  },
+  {
    "chave": "plp 68",
    "rotulo": "PLP 68/2024",
    "pautas": [
@@ -69821,96 +69939,6 @@
     "o_que_e": "O Projeto de Lei Complementar (PLP) nº 68/2024 foi apresentado pelo Poder Executivo para regulamentar a Emenda Constitucional (EC) nº 132/2023 da reforma tributária. O texto prevê a instituição do Imposto sobre Bens e Serviços (IBS), da Contribuição sobre Bens e Serviços (CBS) e do Imposto Seletivo (IS). O efeito prático é fixar as regras de cobrança desses tributos sobre o fornecimento de bens e serviços no país.",
     "discussao": "O debate reúne controvérsias sobre a tributação de fundos de investimento, a incidência sobre locações por pessoas físicas e os impactos da alíquota de referência de 26,5%.",
     "recente": "O presidente Lula sancionou com vetos a Lei Complementar (LC) nº 214/2025, originada da proposta, instituindo o IBS e a CBS no ordenamento nacional."
-   }
-  },
-  {
-   "chave": "lc 227",
-   "rotulo": "LC 227/2026",
-   "pautas": [
-    "59e6b39742",
-    "1212091d68",
-    "d8ce04d3d5",
-    "61adfd55a8",
-    "439cafb787",
-    "0b9c8a0c72",
-    "16b41002c6",
-    "6504773bab",
-    "9234ff03a5",
-    "d76b242373",
-    "8a6c195002",
-    "0a9b6497bc",
-    "52ce578f1d",
-    "a14f553eeb",
-    "9ca3ba06ce",
-    "d6af071774",
-    "63de7f7596",
-    "1a529e51d8",
-    "e874a1b75a",
-    "bde0e6b1ff",
-    "301e9443f3",
-    "ff3e486b0f",
-    "18f9be2afe",
-    "492b705e40",
-    "49c43ba46b",
-    "d8aa8fdd06",
-    "128b5b8c19",
-    "523c098525",
-    "65cc6896d3",
-    "ac4b13fd9d",
-    "1d0f980a51",
-    "9614343222",
-    "3b4c5537c7",
-    "d11fc34503",
-    "ad11aa4775",
-    "2640a660fc",
-    "50bfb49645",
-    "a38eb14315",
-    "197d124896",
-    "0fda21b07b",
-    "76fd7040c1",
-    "18410cb8c2",
-    "8341ff0ed0",
-    "ec34ebb684",
-    "904fe46d7a",
-    "35c3d24229",
-    "70e55224e1",
-    "bed484fc8c",
-    "5012a53640",
-    "9658b8a7e7",
-    "b407eef5dd",
-    "3be6c8508b",
-    "bb2fddd064",
-    "1ee8171d99",
-    "e1e743afa3",
-    "d7c450e302",
-    "74496a7555",
-    "8069c255ee",
-    "d5606e15a5",
-    "ba1eaf8851",
-    "0e612e2545",
-    "105e178fe9",
-    "65a0d7014d",
-    "2d45cf6ba0",
-    "339e859aa0",
-    "60da4bdbcb",
-    "bbb9a896b3",
-    "7062338360",
-    "3616f0e087",
-    "8c2196f361",
-    "a59022e30e",
-    "cf04e26fed",
-    "577b413071",
-    "a6a9282aa3",
-    "9176e9448e",
-    "f38ece3ab3",
-    "b8fdbdfcf4"
-   ],
-   "n_artigos": 8,
-   "ficha": {
-    "nome": "Regulamentação da reforma tributária",
-    "o_que_e": "A Lei Complementar (LC) nº 227/2026 disciplina regras de controle, processos administrativos e critérios de cálculo para diversos tributos decorrentes da reforma tributária. Na prática, a norma modifica a avaliação de bens para a cobrança do Imposto sobre a Transmissão de Bens Imóveis (ITBI) e de impostos sobre doações, além de determinar o envio de dados de usuários por plataformas digitais à fiscalização.",
-    "discussao": "Os municípios e os contribuintes divergem na Justiça sobre a definição da base do ITBI e a validade de decisões anteriores do Superior Tribunal de Justiça (STJ). Além disso, existem incertezas sobre a atuação das procuradorias municipais nas cobranças e sobre a avaliação de empresas transferidas em doações.",
-    "recente": "Os estados dependem da aprovação de leis locais para fixar o valor mínimo de tributação na doação de quotas sem cotação, regra que admite prova em contrário pelo contribuinte."
    }
   },
   {
@@ -75232,6 +75260,7 @@
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
+    "2308c74ad0",
     "a6a9282aa3",
     "b8fdbdfcf4",
     "f38ece3ab3",
@@ -81435,7 +81464,11 @@
    "pautas": [
     "483c1633f4",
     "f40da573c6"
-   ]
+   ],
+   "ia": {
+    "simples": "O Recurso Especial (REsp) nº 1.340.553 foi julgado em 2018 pelo Superior Tribunal de Justiça (STJ) sob a sistemática dos recursos repetitivos. A norma firmou cinco teses destinadas a disciplinar a prescrição intercorrente nas execuções fiscais. À época, acreditou-se que as principais controvérsias estariam superadas.",
+    "discussao": "As notícias relatam que o julgamento do STJ criou insegurança e que muitas dúvidas ainda restavam sobre as teses fixadas. Além disso, discute-se a prescrição intercorrente na visão do Supremo Tribunal Federal (STF)."
+   }
   },
   "lei 15042": {
    "chave": "lei 15042",
@@ -81451,7 +81484,11 @@
    "pautas": [
     "342d340588",
     "e82f54dd01"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que a legislação regulamenta o mercado de créditos de carbono e institui o Sistema Brasileiro de Comércio de Emissões (SBCE). Seu efeito prático é incentivar a promoção de tecnologias voltadas à sustentabilidade e impulsionar a transição das empresas para uma economia de baixo carbono.",
+    "discussao": "As matérias abordam como é e como deve ser realizada a tributação dos créditos de carbono, além das mudanças ocorridas na legislação tributária brasileira."
+   }
   },
   "lei 17843": {
    "chave": "lei 17843",
@@ -81467,7 +81504,11 @@
    "pautas": [
     "8fcefa6474",
     "0fc16cbbd3"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que a norma estabeleceu a transação tributária no estado de São Paulo (SP), denominada \"Acordo Paulista\". O texto atua como um mecanismo para a solução de litígios e estímulo à regularização fiscal, permitindo que os contribuintes negociem.",
+    "discussao": "As notícias tratam das expectativas e preocupações quanto à regulamentação da lei por meio da Procuradoria Geral do Estado (PGE) de São Paulo. Além disso, debate-se a questão da taxa judiciária em execuções fiscais extintas por meio do uso da transação tributária."
+   }
   },
   "ec 33": {
    "chave": "ec 33",
@@ -81483,7 +81524,11 @@
    "pautas": [
     "5cacc43697",
     "3e774d0f0e"
-   ]
+   ],
+   "ia": {
+    "simples": "A Emenda Constitucional nº 33/2001 introduziu na Constituição a possibilidade de incidência única do Imposto sobre Circulação de Mercadorias e Serviços (ICMS) sobre combustíveis. A medida foi criada com o objetivo de simplificar e uniformizar o modelo tributário. O efeito prático é a concentração da incidência do imposto em uma única etapa.",
+    "discussao": "As notícias abordam conflitos jurídicos sobre seletividade, essencialidade e legalidade no imposto sobre combustíveis, além da decisão em que o Plenário do Supremo Tribunal Federal (STF) rejeitou o pedido da Assembleia Legislativa do Rio de Janeiro (Alerj) para cobrar o tributo sobre a extração de petróleo."
+   }
   },
   "tema 456": {
    "chave": "tema 456",
@@ -81499,7 +81544,11 @@
    "pautas": [
     "c8108de165",
     "04de88609e"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias explicam que o Tema 456 do Supremo Tribunal Federal (STF) aborda a exigência da antecipação do recolhimento do Imposto sobre Circulação de Mercadorias e Serviços (ICMS) e do ICMS por Substituição Tributária (ICMS-ST). O efeito prático atinge os contribuintes paulistas diante da cobrança antecipada dessa exação fiscal.",
+    "discussao": "As matérias tratam dos debates sobre a inconstitucionalidade da cobrança antecipada desse tributo no estado de São Paulo. Além disso, abordam a aplicação da tese pela jurisprudência do Tribunal de Impostos e Taxas de São Paulo (TIT-SP) com base no Regulamento do Imposto sobre Circulação de Mercadorias e Serviços de São Paulo (RICMS/SP)."
+   }
   },
   "plp 182": {
    "chave": "plp 182",
