@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T20:58:13.924155+00:00",
+ "gerado_em": "2026-12-31T22:51:30.486578+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -411,6 +411,32 @@
      "categoria": "imprensa",
      "titulo": "Crédito presumido na compra de produtor rural: qual regra vale em janeiro e fevereiro de 2027?",
      "url": "https://conjur.com.br/2026-dez-31/credito-presumido-na-compra-de-produtor-rural-qual-regra-vale-em-janeiro-e-fevereiro-de-2027/",
+     "data": "2026-12-31T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "514d22bb88",
+   "tipo": "noticia",
+   "titulo": "Dúvidas sobre contencioso preocupam idealizadores da reforma tributária",
+   "resumo": "Procuradores da Fazenda que ajudaram a elaborar lei preveem dificuldades para interpretar normas e definir competências para julgar os casos",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-31T12:00:00+00:00",
+   "atualizada": "2026-12-31T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://conjur.com.br/wp-content/uploads/2026/12/PGFN.jpg",
+    "fonte": "Conjur"
+   },
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Dúvidas sobre contencioso preocupam idealizadores da reforma tributária",
+     "url": "https://conjur.com.br/2026-dez-31/duvidas-sobre-contencioso-preocupam-idealizadores-da-reforma-tributaria/",
      "data": "2026-12-31T12:00:00+00:00"
     }
    ]
@@ -15964,59 +15990,6 @@
      "titulo": "Transmissão ao vivo de IBET",
      "url": "https://www.youtube.com/watch?v=3s5gjVtmsJc",
      "data": "2026-12-01T23:12:38+00:00"
-    }
-   ]
-  },
-  {
-   "id": "b82971597b",
-   "tipo": "video",
-   "titulo": "APP do CNPJ Técnico já está no ar",
-   "resumo": "",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-01T09:46:17+00:00",
-   "atualizada": "2026-12-01T21:36:19+00:00",
-   "n_fontes": 2,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Auditor Jefferson Valentin",
-     "categoria": "video",
-     "titulo": "APP do CNPJ Técnico já está no ar",
-     "url": "https://www.youtube.com/shorts/4W38okNA9Xo",
-     "data": "2026-12-01T09:46:17+00:00"
-    },
-    {
-     "fonte": "Flávia Holanda Gaeta",
-     "categoria": "video",
-     "titulo": "CNPJ TÉCNICO",
-     "url": "https://www.youtube.com/shorts/jMEaGv8PS2U",
-     "data": "2026-12-01T21:36:19+00:00"
-    }
-   ]
-  },
-  {
-   "id": "1c3d15c317",
-   "tipo": "noticia",
-   "titulo": "Redutor de ajuste e futuro das holdings imobiliárias diante da reforma tributária",
-   "resumo": "Reforma representa profunda transformação na tributação das operações imobiliárias, exigindo uma revisão das estratégias jurídicas",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-01T21:17:18+00:00",
-   "atualizada": "2026-12-01T21:17:18+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Redutor de ajuste e futuro das holdings imobiliárias diante da reforma tributária",
-     "url": "https://conjur.com.br/2026-dez-01/redutor-de-ajuste-e-futuro-das-holdings-imobiliarias-diante-da-reforma-tributaria/",
-     "data": "2026-12-01T21:17:18+00:00"
     }
    ]
   }
@@ -84048,7 +84021,7 @@
    "ementa": "",
    "link": "https://www.lexml.gov.br/busca/search?keyword=11",
    "fonte_link": "LexML",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "4189187e1f"
    ]
@@ -84981,7 +84954,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+5473%2F2025",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "164b077dcc"
    ]
