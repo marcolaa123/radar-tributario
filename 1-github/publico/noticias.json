@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T12:52:21.574586+00:00",
+ "gerado_em": "2026-12-31T14:53:39.628933+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -61,6 +61,32 @@
      "titulo": "REDUTOR DE AJUSTE ADIADO!",
      "url": "https://www.youtube.com/shorts/5h2OPR4yD8Y",
      "data": "2026-12-31T10:53:27+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c2dbbb86c8",
+   "tipo": "noticia",
+   "titulo": "Receita Federal extingue fator de ajuste para regularização de obras de construção civil",
+   "resumo": "Benefício criado para estimular a formalização de trabalhadores na construção civil vinha sendo utilizado em desacordo com sua finalidade original; medida busca reforçar a conformidade tributária e trabalhista.",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-31T10:31:03-03:00",
+   "atualizada": "2026-12-31T10:31:03-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-extingue-fator-de-ajuste-para-regularizacao-de-obras-de-construcao-civil/obras-nova-site.jpg/@@images/68bb9521-0853-4e9d-af6e-15df760a1a9a.jpeg",
+    "fonte": "Receita Federal"
+   },
+   "itens": [
+    {
+     "fonte": "Receita Federal",
+     "categoria": "oficial",
+     "titulo": "Receita Federal extingue fator de ajuste para regularização de obras de construção civil",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-extingue-fator-de-ajuste-para-regularizacao-de-obras-de-construcao-civil",
+     "data": "2026-12-31T10:31:03-03:00"
     }
    ]
   },
@@ -16108,107 +16134,6 @@
      "titulo": "Receita Federal disponibiliza funcionalidades para Pessoas Físicas com Atividade Econômica (PFAE) e expansão do atendimento ao Produtor Rural (PRPF)",
      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf",
      "data": "2026-12-01T16:20:01-03:00"
-    }
-   ]
-  },
-  {
-   "id": "3de38584e0",
-   "tipo": "noticia",
-   "titulo": "PGFN apresenta em seminário iniciativas para promover equidade de gênero e raça",
-   "resumo": "Anelize Almeida, procuradora-geral, participou do V Congresso Internacional de Tributação e Gênero",
-   "editoria": "Legislativo",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-01T14:34:02-03:00",
-   "atualizada": "2026-12-01T14:34:02-03:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Ministério da Fazenda",
-     "categoria": "oficial",
-     "titulo": "PGFN apresenta em seminário iniciativas para promover equidade de gênero e raça",
-     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/pgfn-apresenta-em-seminario-iniciativas-para-promover-equidade-de-genero-e-raca",
-     "data": "2026-12-01T14:34:02-03:00"
-    }
-   ]
-  },
-  {
-   "id": "98f7d328b4",
-   "tipo": "noticia",
-   "titulo": "Cargas fracionadas: CBS ou PIS/Cofins-Importação?",
-   "resumo": "Incidem PIS/Cofins-Importação, cujo fato gerador é a 'entrada', ou a CBS-Importação, cujo fato gerador é a 'liberação'?",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-01T14:24:31+00:00",
-   "atualizada": "2026-12-01T14:24:31+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2026/05/leonardo-branco-tarja1-2.jpeg",
-    "fonte": "Conjur"
-   },
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Cargas fracionadas: CBS ou PIS/Cofins-Importação?",
-     "url": "https://conjur.com.br/2026-dez-01/importacao-de-cargas-fracionadas-cbs-ou-pis-cofins-importacao/",
-     "data": "2026-12-01T14:24:31+00:00"
-    }
-   ]
-  },
-  {
-   "id": "f7c5989ee0",
-   "tipo": "noticia",
-   "titulo": "Receita Federal encontra R$ 5 milhões em mercadorias ocultas em ônibus de turismo",
-   "resumo": "Veículo tinha estrutura escondida em tanque de combustível.",
-   "editoria": "Normas e Fisco",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-01T13:49:30-03:00",
-   "atualizada": "2026-12-01T13:49:30-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-encontra-r-5-milhoes-em-mercadorias-ocultas-em-onibus-de-turismo/apreensao-generico_prancheta.jpg/@@images/3eaef4b0-83ef-452c-b1a9-a5289bb14ecb.jpeg",
-    "fonte": "Receita Federal"
-   },
-   "itens": [
-    {
-     "fonte": "Receita Federal",
-     "categoria": "oficial",
-     "titulo": "Receita Federal encontra R$ 5 milhões em mercadorias ocultas em ônibus de turismo",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-encontra-r-5-milhoes-em-mercadorias-ocultas-em-onibus-de-turismo",
-     "data": "2026-12-01T13:49:30-03:00"
-    }
-   ]
-  },
-  {
-   "id": "3b4a381b93",
-   "tipo": "noticia",
-   "titulo": "Reforma tributária pode trazer prejuízo bilionário à indústria nacional de defensivos agrícolas",
-   "resumo": "Lei complementar reduz em 60% o IBS e a CBS sobre o produto pronto, mas deixou de fora o ingrediente ativo usado pela indústria nacional",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-01T13:23:32-03:00",
-   "atualizada": "2026-12-01T13:23:32-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2026/12/mexendo-nos-defletores-foto-acervo-croplife-brasil-scaled.jpg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "Reforma tributária pode trazer prejuízo bilionário à indústria nacional de defensivos agrícolas",
-     "url": "https://www.jota.info/coberturas-especiais/reforma-tributaria-pode-trazer-prejuizo-bilionario-a-industria-nacional-de-defensivos-agricolas",
-     "data": "2026-12-01T13:23:32-03:00"
     }
    ]
   }
