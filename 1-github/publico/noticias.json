@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T22:57:09.233827+00:00",
+ "gerado_em": "2026-12-31T00:53:48.283472+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -318,7 +318,8 @@
      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-programa-que-protege-e-orienta-contribuintes-na-adaptacao-a-reforma-tributaria",
      "data": "2026-12-30T16:45:26-03:00"
     }
-   ]
+   ],
+   "resumo_ia": "A Receita Federal e o Comitê Gestor do Imposto sobre Bens e Serviços (IBS) prorrogaram o Programa Nacional de Conformidade Tributária até 28 de fevereiro de 2027. Na prática, essa decisão permite que os contribuintes recebam orientação e corrijam eventuais erros sem perder garantias legais durante a transição para o novo sistema tributário."
   },
   {
    "id": "9de342cd9c",
@@ -6827,7 +6828,7 @@
      "data": "2026-12-18T07:22:00-03:00"
     }
    ],
-   "resumo_ia": "O Supremo Tribunal Federal (STF) analisa a manutenção do cronograma da reforma tributária para cobrar a Contribuição sobre Bens e Serviços (CBS) e o Imposto sobre Bens e Serviços (IBS). Na prática, a decisão monocrática de Dias Toffoli impede o adiamento dos prazos desses tributos. As fontes divergem quanto ao placar: uma cita cinco votos favoráveis, enquanto outra relata seis, formando maioria."
+   "resumo_ia": "O Supremo Tribunal Federal (STF) formou maioria para manter o cronograma da reforma tributária, garantindo que a cobrança da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS) comece em 2027. Na prática, a decisão de Dias Toffoli nega o adiamento do início desses tributos. As fontes divergem quanto aos votos em 17 de dezembro, indicando cinco ou seis ministros."
   },
   {
    "id": "af690aaadc",
@@ -81702,7 +81703,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PLP+267%2F2023",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "0c2d362b77",
     "10f67be925"
