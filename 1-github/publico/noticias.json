@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T08:56:00.057440+00:00",
+ "gerado_em": "2026-12-31T09:30:16.658282+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,85 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "d18996f28d",
+   "tipo": "noticia",
+   "titulo": "Carf afasta contribuição previdenciária sobre abono por adesão a plano de carreira",
+   "resumo": "Em decisão favorável à Petrobras, conselho conclui que pagamento foi não habitual e sem vinculação ao salário",
+   "editoria": "Contencioso administrativo",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-31T09:02:32+00:00",
+   "atualizada": "2026-12-31T09:02:32+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2023/11/petrobras-rmnrn-vitoria-stf-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Carf afasta contribuição previdenciária sobre abono por adesão a plano de carreira",
+     "url": "https://www.jota.info/tributos/carf-afasta-contribuicao-previdenciaria-sobre-abono-por-adesao-a-plano-de-carreira",
+     "data": "2026-12-31T09:02:32+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6309e798b3",
+   "tipo": "video",
+   "titulo": "Holding na venda de imóvel vale a pena? A conta com a Reforma",
+   "resumo": "Holding pode ser sinônimo de economia na venda de imóvel com a Reforma Tributária? Pode, mas não para todo mundo. A pessoa física só vira contribuinte de IBS e CBS se, no ano anterior, vendeu mais de 3 imóveis que tinha há menos de 5 anos, ou mais de 1 imóvel construído por ela (LC 214/2025, art. 251). Quem vende de vez em quando segue no imposto de renda sobre o ganho de capital. Exemplo: imóvel comprado por R$ 600 mil e vendido por R$ 1 milhão. IBS e CBS são os mesmos para a pessoa física contribuinte e para a empresa.",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [
+    "LC 214/2025"
+   ],
+   "chaves": [
+    "lc 214"
+   ],
+   "data": "2026-12-31T09:00:09+00:00",
+   "atualizada": "2026-12-31T09:00:09+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Auditor Jefferson Valentin",
+     "categoria": "video",
+     "titulo": "Holding na venda de imóvel vale a pena? A conta com a Reforma",
+     "url": "https://www.youtube.com/shorts/eLLRdyOtp-E",
+     "data": "2026-12-31T09:00:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9bdbf3f2cb",
+   "tipo": "noticia",
+   "titulo": "Retrospectiva tributária: veja o que STF e STJ decidiram em 2026",
+   "resumo": "Julgamentos marcaram a jurisprudência tributária em meio à transição para o novo sistema de tributação do consumo.",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-31T06:01:00-03:00",
+   "atualizada": "2026-12-31T06:01:00-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__12__SL__28__SL__cropped_ngg2l30c.t1u.png._PROC_CP75CCH31622400.png?v=20261230155313",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "Retrospectiva tributária: veja o que STF e STJ decidiram em 2026",
+     "url": "https://www.migalhas.com.br/quentes/471265/retrospectiva-tributaria-veja-o-que-stf-e-stj-decidiram-em-2026",
+     "data": "2026-12-31T06:01:00-03:00"
+    }
+   ]
+  },
   {
    "id": "194948152b",
    "tipo": "video",
@@ -16104,29 +16183,6 @@
      "titulo": "Na apuração assistida, quem confessa o erro do Fisco?",
      "url": "https://conjur.com.br/2026-dez-01/na-apuracao-assistida-quem-confessa-o-erro-do-fisco/",
      "data": "2026-12-01T10:02:56+00:00"
-    }
-   ]
-  },
-  {
-   "id": "ed41abd519",
-   "tipo": "noticia",
-   "titulo": "Crédito de CBS sobre estoques monofásicos: o canal de compra importa?",
-   "resumo": "Na transição para a CBS, o custo suportado sob a legislação anterior será levado para uma operação tributada pelo novo regime",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-01T09:00:21+00:00",
-   "atualizada": "2026-12-01T09:00:21+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Crédito de CBS sobre estoques monofásicos: o canal de compra importa?",
-     "url": "https://conjur.com.br/2026-dez-01/credito-de-cbs-sobre-estoques-monofasicos-o-canal-de-compra-importa/",
-     "data": "2026-12-01T09:00:21+00:00"
     }
    ]
   }
@@ -74614,6 +74670,7 @@
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
+    "6309e798b3",
     "92ce011f69",
     "0492c9de25",
     "f1a2c03340",
@@ -81517,7 +81574,11 @@
    "pautas": [
     "7a30547884",
     "9340c1154c"
-   ]
+   ],
+   "ia": {
+    "simples": "Diante da ausência de ementa oficial, as notícias informam que a Ação Direta de Inconstitucionalidade (ADI) nº 7.839 questiona o Decreto Legislativo (DL) nº 179/225, ato que sustava o aumento de alíquotas do Imposto sobre Operações Financeiras (IOF) e criava novas regras para esse tributo. Na prática, a ação contesta a derrubada do decreto do imposto realizada pelo Congresso.",
+    "discussao": "As notícias debatem a constitucionalidade da derrubada promovida pelo Congresso por meio do decreto legislativo. Discute-se a alegação de que a iniciativa parlamentar é inconstitucional porque cabe ao Executivo regulamentar a alíquota do tributo."
+   }
   },
   "lei 12741": {
    "chave": "lei 12741",
@@ -81533,7 +81594,11 @@
    "pautas": [
     "9905ceff7a",
     "68e7508733"
-   ]
+   ],
+   "ia": {
+    "simples": "Conhecida como lei da transparência fiscal, a Lei nº 12.741/2012 determina a indicação de tributos nas notas fiscais ou documentos equivalentes durante as vendas ao consumidor. Como efeito prático, deve constar o valor ou percentual aproximado dos tributos federais, estaduais e municipais cobrados que incidiram na formação dos preços.",
+    "discussao": "Os textos apontam a norma como um marco da cidadania fiscal alcançado pela mobilização da sociedade civil em prol da transparência tributária. Também se discute uma situação em que o consumidor ficou de fora da chamada “tese do século”."
+   }
   },
   "lei 7689": {
    "chave": "lei 7689",
@@ -81549,7 +81614,11 @@
    "pautas": [
     "8767953423",
     "99110be684"
-   ]
+   ],
+   "ia": {
+    "simples": "Como não há ementa oficial disponível, as notícias informam que a norma determina a incidência do Imposto sobre a Renda das Pessoas Jurídicas (IRPJ) e da Contribuição Social sobre o Lucro Líquido (CSLL) sobre o lucro das pessoas jurídicas. O efeito prático indicado é a tributação sobre o resultado dessas entidades domiciliadas.",
+    "discussao": "Os textos discutem quais tributos podem ser excluídos do custo de aquisição e a incidência sobre o lucro empresarial. Também é abordada uma ação no Supremo Tribunal Federal (STF) em que partidos pedem a validação da imunidade tributária de entidades religiosas garantida em leis federais."
+   }
   },
   "tema 1247": {
    "chave": "tema 1247",
