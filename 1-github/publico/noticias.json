@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T22:51:30.486578+00:00",
+ "gerado_em": "2026-12-31T23:45:50.865245+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15967,29 +15967,6 @@
      "titulo": "Reforma Tributária e preços regulados",
      "url": "https://www.jota.info/opiniao-e-analise/artigos/reforma-tributaria-e-precos-regulados",
      "data": "2026-12-02T04:45:03-03:00"
-    }
-   ]
-  },
-  {
-   "id": "d39b47dcdf",
-   "tipo": "video",
-   "titulo": "Transmissão ao vivo de IBET",
-   "resumo": "",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-01T23:12:38+00:00",
-   "atualizada": "2026-12-01T23:12:38+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "IBET",
-     "categoria": "video",
-     "titulo": "Transmissão ao vivo de IBET",
-     "url": "https://www.youtube.com/watch?v=3s5gjVtmsJc",
-     "data": "2026-12-01T23:12:38+00:00"
     }
    ]
   }
@@ -81625,7 +81602,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PLP+1087%2F2025",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "415d930409",
     "2b4457b409"
@@ -81801,7 +81778,11 @@
    "pautas": [
     "045e2fc9cb",
     "d9ff46feb0"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que o Tema 117 da Repercussão Geral (RG) do Supremo Tribunal Federal (STF) fixou a constitucionalidade da limitação do direito de compensação de prejuízos fiscais do IRPJ e da base de cálculo negativa da CSL. Na prática, a tese possui observância obrigatória e valida as restrições impostas a essa compensação tributária.",
+    "discussao": "As notícias tratam da necessidade de diferenciação do Tema 117 para hipóteses de pessoas jurídicas extintas. Elas abordam a decisão da 2ª Turma do STF no Recurso Extraordinário (RE) n° 1.357.308/RS, que definiu a constitucionalidade da limitação de 30% na compensação desses prejuízos em casos de extinção da empresa."
+   }
   },
   "lei 14183": {
    "chave": "lei 14183",
@@ -81817,7 +81798,11 @@
    "pautas": [
     "d53de10ca6",
     "be67e41af0"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que a lei é fruto da conversão da Medida Provisória (MP) nº 1.034/2021 e tratava originalmente de matérias tributárias. A norma alterou a situação anterior ao trazer um dispositivo em seu artigo 8º relativo à atuação industrial na Zona Franca de Manaus (ZFM).",
+    "discussao": "As notícias discutem o julgamento no Supremo Tribunal Federal (STF) sobre a constitucionalidade de excluir operações com petróleo e derivados na ZFM da isenção do Imposto de Importação (II) e do Imposto sobre Produtos Industrializados (IPI)."
+   }
   },
   "re 603497": {
    "chave": "re 603497",
@@ -81833,7 +81818,11 @@
    "pautas": [
     "b03f280489",
     "80f996157f"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias explicam que o Recurso Extraordinário (RE) nº 603.497 diz respeito ao Tema de Repercussão Geral nº 247 no Supremo Tribunal Federal (STF). O julgamento de 2010 reconheceu a constitucionalidade da dedução dos materiais empregados na construção civil da base de cálculo do Imposto Sobre Serviços (ISS). O efeito prático é a permissão para abater o valor dos materiais no cálculo do tributo incidente sobre esses serviços.",
+    "discussao": "As notícias discutem a constitucionalidade da norma que prevê a dedução do valor dos materiais utilizados na construção civil da base do imposto. Elas apontam que essa controvérsia não é recente e classificam a definição da base de cálculo do tributo em relação a esses materiais como uma questão indefinida."
+   }
   },
   "portaria conjunta 7": {
    "chave": "portaria conjunta 7",
@@ -81849,7 +81838,11 @@
    "pautas": [
     "1a1851c022",
     "a76063627a"
-   ]
+   ],
+   "ia": {
+    "simples": "Diante da ausência de ementa oficial, as notícias informam que a Portaria Conjunta nº 7/2023 estabelece procedimentos, iniciativas e estratégias para dar celeridade e melhorar a tramitação das execuções fiscais. Como efeito prático, a norma resultou na extinção de cerca de 322 mil ações de execução fiscal na Justiça Federal em apenas um ano.",
+    "discussao": "As notícias abordam a assinatura da norma mediante a união entre o Conselho da Justiça Federal (CJF), o Conselho Nacional de Justiça (CNJ), a Advocacia-Geral da União (AGU), a Procuradoria-Geral da Fazenda Nacional (PGFN) e seis Tribunais Regionais Federais (TRFs). Discute-se também o impacto direto das estratégias da portaria no encerramento expressivo de processos judiciais de cobrança."
+   }
   },
   "tema 1240": {
    "chave": "tema 1240",
@@ -84819,7 +84812,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PLP+508%2F2024",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "76505ef91a"
    ]
@@ -84984,7 +84977,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+1078%2F2025",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "75bff6d900"
    ]
