@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T16:54:57.958979+00:00",
+ "gerado_em": "2026-12-31T18:00:33.027492+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -170,6 +170,33 @@
      "categoria": "imprensa",
      "titulo": "Ainda é relevante uma Ciência do Direito Tributário?",
      "url": "https://conjur.com.br/2026-dez-31/2009682/",
+     "data": "2026-12-31T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "39c42a0329",
+   "tipo": "noticia",
+   "titulo": "Crédito presumido na compra de produtor rural: qual regra vale em janeiro e fevereiro de 2027?",
+   "resumo": "Crédito presumido antigo está no artigo 8º da Lei 10.925. Ele beneficia a pessoa jurídica, inclusive cooperativa",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "Lei 10.925"
+   ],
+   "chaves": [
+    "lei 10925"
+   ],
+   "data": "2026-12-31T12:00:00+00:00",
+   "atualizada": "2026-12-31T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Crédito presumido na compra de produtor rural: qual regra vale em janeiro e fevereiro de 2027?",
+     "url": "https://conjur.com.br/2026-dez-31/credito-presumido-na-compra-de-produtor-rural-qual-regra-vale-em-janeiro-e-fevereiro-de-2027/",
      "data": "2026-12-31T12:00:00+00:00"
     }
    ]
@@ -16090,32 +16117,6 @@
     }
    ],
    "resumo_ia": "A Secretaria Especial da Receita Federal do Brasil (Receita Federal) abriu uma consulta pública sobre os produtos da Zona Franca de Manaus e as alíquotas do Imposto sobre Produtos Industrializados (IPI) que valerão a partir de 2027. Na prática, isso permite que a sociedade envie opiniões e sugestões sobre essas regras de impostos. As fontes divergem apenas sobre o dia da semana em que o prazo começou: uma indica o período de 1º de dezembro, e a outra menciona que a entrega das contribuições começa nesta terça-feira, 1º de dezembro."
-  },
-  {
-   "id": "7f03b299c3",
-   "tipo": "noticia",
-   "titulo": "Com ‘clima de alívio’ em almoço de banqueiros, Trabuco mostra seu perfil de articulador político",
-   "resumo": "Trabuco subiu ao palco no almoço dos diretores de banco da Febraban de mão dada com o atual ministro, Dario Durigan, em um gesto simbólico.",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-01T17:01:21-03:00",
-   "atualizada": "2026-12-01T17:01:21-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2026/12/whatsapp-image-2026-12-01-at-16-08-02-1.jpeg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "Com ‘clima de alívio’ em almoço de banqueiros, Trabuco mostra seu perfil de articulador político",
-     "url": "https://www.jota.info/tributos-e-empresas/mercado/com-clima-de-alivio-em-almoco-de-banqueiros-trabuco-mostra-seu-perfil-de-articulador-politico",
-     "data": "2026-12-01T17:01:21-03:00"
-    }
-   ]
   }
  ],
  "historico": [
@@ -70893,6 +70894,24 @@
    }
   },
   {
+   "chave": "lei 10925",
+   "rotulo": "Lei 10.925/2004",
+   "pautas": [
+    "c9c7161485",
+    "e7d5e6b8a1",
+    "49e767d7f5",
+    "9f65e4f8bc",
+    "6e3ef5d573",
+    "bfdfcecf98",
+    "651d80b110",
+    "3d25d0a7f4",
+    "c77c212d4b",
+    "dc8e093e67",
+    "39c42a0329"
+   ],
+   "n_artigos": 0
+  },
+  {
    "chave": "tema 1113",
    "rotulo": "Tema 1.113",
    "pautas": [
@@ -71036,23 +71055,6 @@
     "4003923080",
     "c650bee694",
     "10462d47d0"
-   ],
-   "n_artigos": 0
-  },
-  {
-   "chave": "lei 10925",
-   "rotulo": "Lei 10.925/2004",
-   "pautas": [
-    "c9c7161485",
-    "e7d5e6b8a1",
-    "49e767d7f5",
-    "9f65e4f8bc",
-    "6e3ef5d573",
-    "bfdfcecf98",
-    "651d80b110",
-    "3d25d0a7f4",
-    "c77c212d4b",
-    "dc8e093e67"
    ],
    "n_artigos": 0
   },
@@ -76603,6 +76605,35 @@
     "discussao": "Os textos tratam da decisão do Superior Tribunal de Justiça (STJ) de permitir a cobrança antes da norma com base na Lei Kandir e do entendimento do Supremo Tribunal Federal (STF) sobre a anterioridade nonagesimal. Discute-se também a necessidade de os estados e o Distrito Federal editarem leis locais após a promulgação da lei complementar para validar a exigência."
    }
   },
+  "lei 10925": {
+   "chave": "lei 10925",
+   "rotulo": "Lei 10.925/2004",
+   "sigla": "Lei",
+   "tipo": "Lei",
+   "nome": "Lei nº 10.925/2004",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10925.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "39c42a0329",
+    "dc8e093e67",
+    "c77c212d4b",
+    "3d25d0a7f4",
+    "651d80b110",
+    "bfdfcecf98",
+    "6e3ef5d573",
+    "9f65e4f8bc",
+    "49e767d7f5",
+    "e7d5e6b8a1",
+    "c9c7161485"
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias indicam que a norma concede benefícios fiscais de alíquota zero e crédito presumido do Programa de Integração Social (PIS) e da Contribuição para o Financiamento da Seguridade Social (Cofins) para o agronegócio e outros setores. Seu efeito prático engloba a desoneração na receita de venda de insumos para fertilizantes, na importação de aeronaves e no incentivo a segmentos como o de laticínios.",
+    "discussao": "Os artigos analisam o direito ao crédito presumido na cadeia da cana-de-açúcar e do café, além de julgamentos do Superior Tribunal de Justiça (STJ) e do Conselho Administrativo de Recursos Fiscais (CARF) sobre a aplicação da alíquota zero. Também são debatidos os impactos e requisitos de regularidade fiscal introduzidos na legislação para o Programa Mais Leite Saudável."
+   }
+  },
   "lei 7713": {
    "chave": "lei 7713",
    "rotulo": "Lei 7.713/1988",
@@ -76826,34 +76857,6 @@
    "ia": {
     "simples": "O Projeto de Lei Complementar (PLP) nº 124/2022 altera o Código Tributário Nacional (CTN) para dispor sobre normas gerais para solução de controvérsias, consensualidade e processo administrativo em matéria tributária e aduaneira. Na prática, a medida estabelece novas regras para a resolução de conflitos entre o Fisco e os contribuintes e para a condução dos processos administrativos fiscais.",
     "discussao": "As notícias abordam a sanção da Lei Complementar (LC) nº 236/2026 e destacam avanços na consensualidade, arbitragem tributária e denúncia espontânea no Imposto sobre Bens e Serviços (IBS) e na Contribuição sobre Bens e Serviços (CBS). Também se discutem pontos controversos, como a falta de definição legal para a reincidência tributária e críticas de que as novas regras de suspensão e garantias promovem um barateamento seletivo do litígio."
-   }
-  },
-  "lei 10925": {
-   "chave": "lei 10925",
-   "rotulo": "Lei 10.925/2004",
-   "sigla": "Lei",
-   "tipo": "Lei",
-   "nome": "Lei nº 10.925/2004",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10925.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "dc8e093e67",
-    "c77c212d4b",
-    "3d25d0a7f4",
-    "651d80b110",
-    "bfdfcecf98",
-    "6e3ef5d573",
-    "9f65e4f8bc",
-    "49e767d7f5",
-    "e7d5e6b8a1",
-    "c9c7161485"
-   ],
-   "ia": {
-    "simples": "Como a ementa oficial não está disponível, as notícias indicam que a norma concede benefícios fiscais de alíquota zero e crédito presumido do Programa de Integração Social (PIS) e da Contribuição para o Financiamento da Seguridade Social (Cofins) para o agronegócio e outros setores. Seu efeito prático engloba a desoneração na receita de venda de insumos para fertilizantes, na importação de aeronaves e no incentivo a segmentos como o de laticínios.",
-    "discussao": "Os artigos analisam o direito ao crédito presumido na cadeia da cana-de-açúcar e do café, além de julgamentos do Superior Tribunal de Justiça (STJ) e do Conselho Administrativo de Recursos Fiscais (CARF) sobre a aplicação da alíquota zero. Também são debatidos os impactos e requisitos de regularidade fiscal introduzidos na legislação para o Programa Mais Leite Saudável."
    }
   },
   "lc 116": {
@@ -83530,7 +83533,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PEC+1",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "4c256b3ffd"
    ]
