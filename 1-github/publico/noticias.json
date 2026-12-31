@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T06:52:06.505510+00:00",
+ "gerado_em": "2026-12-31T08:56:00.057440+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -173,7 +173,8 @@
      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/mudancas-na-tributacao-do-simples-nacional-sao-adiadas-para-marco-de-2027",
      "data": "2026-12-30T18:02:48-03:00"
     }
-   ]
+   ],
+   "resumo_ia": "As mudanças na tributação do Simples Nacional decorrentes da Reforma Tributária foram adiadas para março de 2027. Na prática, a medida assegura que a forma atual de cobrança continue sendo aplicada durante janeiro e fevereiro de 2027. A decisão também esclarece quais alterações permanecem previstas para o início daquele ano."
   },
   {
    "id": "11c40bee7f",
@@ -16126,88 +16127,6 @@
      "titulo": "Crédito de CBS sobre estoques monofásicos: o canal de compra importa?",
      "url": "https://conjur.com.br/2026-dez-01/credito-de-cbs-sobre-estoques-monofasicos-o-canal-de-compra-importa/",
      "data": "2026-12-01T09:00:21+00:00"
-    }
-   ]
-  },
-  {
-   "id": "8200c6c59d",
-   "tipo": "artigo",
-   "titulo": "Defesa do meio ambiente como álibi arrecadatório: O imposto seletivo",
-   "resumo": "A EC 132/23 colocou a defesa do meio ambiente entre os princípios do Sistema Tributário Nacional (art. 145, §3º da CF/88) e criou o IS - Imposto Seletivo para onerar bens e serviços “prejudiciais à saúde ou ao meio ambiente” (art. 153, VIII). Na tributação dos bens minerais, porém, o chamado “imposto do pecado” tomou um rumo difícil de conciliar com o nobre discurso que o justificou.",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [
-    "EC 132/2023"
-   ],
-   "chaves": [
-    "ec 132"
-   ],
-   "data": "2026-12-01T07:55:19-03:00",
-   "atualizada": "2026-12-01T07:55:19-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC469504AT1AP11.jpg?v=20261130154731",
-    "fonte": "Migalhas de Peso"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas de Peso",
-     "categoria": "analise",
-     "titulo": "Defesa do meio ambiente como álibi arrecadatório: O imposto seletivo",
-     "url": "https://www.migalhas.com.br/depeso/469504/defesa-do-meio-ambiente-como-alibi-arrecadatorio-o-imposto-seletivo",
-     "data": "2026-12-01T07:55:19-03:00"
-    }
-   ]
-  },
-  {
-   "id": "e8f78e30d6",
-   "tipo": "artigo",
-   "titulo": "Responsabilidade tributária de terceiros: Retrocesso por trás do veto",
-   "resumo": "Por Teresa Raquel Figueredo, Beatriz Frisina Carpi. A supressão do § 4º do art. 142 do CTN contraria a jurisprudência dos tribunais superiores e enfraquece as garantias do contribuinte.",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-01T07:40:00-03:00",
-   "atualizada": "2026-12-01T07:40:00-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC469506AT1AP11.jpg?v=20261130155200",
-    "fonte": "Migalhas de Peso"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas de Peso",
-     "categoria": "analise",
-     "titulo": "Responsabilidade tributária de terceiros: Retrocesso por trás do veto",
-     "url": "https://www.migalhas.com.br/depeso/469506/responsabilidade-tributaria-de-terceiros-retrocesso-por-tras-do-veto",
-     "data": "2026-12-01T07:40:00-03:00"
-    }
-   ]
-  },
-  {
-   "id": "813e85ac47",
-   "tipo": "noticia",
-   "titulo": "STJ vai definir se gorjetas para funcionários integram base do Simples",
-   "resumo": "Discussão envolve a natureza jurídica das gorjetas e sua inclusão no conceito de receita bruta previsto em lei",
-   "editoria": "STJ",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-01T06:56:39-03:00",
-   "atualizada": "2026-12-01T06:56:39-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2026/11/pagamento-gorjeta.jpg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "STJ vai definir se gorjetas para funcionários integram base do Simples",
-     "url": "https://www.jota.info/tributos/stj-vai-definir-se-gorjetas-repassadas-a-funcionarios-integram-base-do-simples",
-     "data": "2026-12-01T06:56:39-03:00"
     }
    ]
   }
@@ -81558,7 +81477,11 @@
    "pautas": [
     "79914c31f9",
     "63e0692178"
-   ]
+   ],
+   "ia": {
+    "simples": "Segundo as notícias, a norma instituiu o regime aduaneiro especial de drawback voltado ao incentivo à exportação, gerido pela Secretaria de Comércio Exterior (SECEX) juntamente com a Receita Federal. O efeito prático do texto legal é possibilitar a suspensão, isenção ou restituição de tributos sobre insumos importados e matérias-primas nacionais. Além disso, a regra apresenta em seu artigo 107 um rol de infrações aduaneiras.",
+    "discussao": "Os textos debatem a concessão dos benefícios tributários proporcionados pelo drawback e examinam a continuidade infracional diante dos ilícitos aduaneiros previstos na legislação. Discute-se também a profundidade desse tema no âmbito doutrinário em contraposição ao que ocorre na jurisprudência."
+   }
   },
   "lei 10705": {
    "chave": "lei 10705",
@@ -81574,7 +81497,11 @@
    "pautas": [
     "7e594d4512",
     "290f23728c"
-   ]
+   ],
+   "ia": {
+    "simples": "Conforme informado nas notícias, a Lei nº 10.705/2000 estabelece a incidência do Imposto sobre Transmissão Causa Mortis e Doação (ITCMD) no Estado de São Paulo sob uma alíquota única de 4%. Na prática, a norma disciplina a tributação sobre a transmissão de bens a sucessores, alcançando inclusive operações de doação com reserva de usufruto em que o doador mantém o direito de uso e fruição.",
+    "discussao": "As notícias discutem a tramitação de uma proposta no Legislativo paulista que visa substituir a alíquota única da lei por um regime progressivo para obter menor alíquota e maior arrecadação. Além disso, aborda-se a aplicação da legislação paulista sobre as doações com reserva de usufruto no âmbito do planejamento sucessório."
+   }
   },
   "adi 7839": {
    "chave": "adi 7839",
