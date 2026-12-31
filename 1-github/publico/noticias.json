@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T18:58:54.771530+00:00",
+ "gerado_em": "2026-12-31T20:58:13.924155+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,219 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "a6a9282aa3",
+   "tipo": "artigo",
+   "titulo": "Imposto Seletivo e MP 1.399/26: limites da reserva legal",
+   "resumo": "A medida provisória 1.399, de 4 de novembro de 2026, estabeleceu as alíquotas e normas complementares aplicáveis ao Imposto Seletivo para 2027, sob o denominado Regime de Implementação Gradual. A disciplina procura compatibilizar a entrada em funcionamento do novo tributo com as alterações estruturais da reforma da tributação sobre o consumo.",
+   "editoria": "Contencioso administrativo",
+   "reforma": true,
+   "citacoes": [
+    "Decreto 70.235/1972",
+    "EC 132/2023",
+    "LC 214/2025",
+    "LC 227/2026",
+    "MP 1.399/2026"
+   ],
+   "chaves": [
+    "decreto 70235",
+    "ec 132",
+    "lc 214",
+    "lc 227",
+    "mp 1399"
+   ],
+   "data": "2026-11-30T10:00:17+00:00",
+   "atualizada": "2026-12-31T20:00:11+00:00",
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC470212AT1AP11.jpg?v=20261222102318",
+    "fonte": "Migalhas de Peso"
+   },
+   "itens": [
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "O Imposto Seletivo na Reforma Tributária: incidência e fato gerador (parte 3)",
+     "url": "https://www.youtube.com/watch?v=iC_w6HHAbAc",
+     "data": "2026-11-30T10:00:17+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: só incide sobre o que a Lei Complementar 214/2025 lista",
+     "url": "https://www.youtube.com/shorts/g6wOmla091U",
+     "data": "2026-12-01T20:00:02+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: sobre quais bens e serviços ele incide, segundo a Lei Complementar 214",
+     "url": "https://www.youtube.com/shorts/fK69j4yK-aE",
+     "data": "2026-12-03T20:00:33+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: onde ele não incide (energia, telecomunicações e redução de 60%)",
+     "url": "https://www.youtube.com/shorts/i0x27L6505M",
+     "data": "2026-12-04T20:00:32+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo e os bens com redução de 100%: uma questão em aberto",
+     "url": "https://www.youtube.com/shorts/2RDMYuwYUhM",
+     "data": "2026-12-05T20:00:04+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo e a exportação: venda à comercial exportadora e o limite de 1% na extração",
+     "url": "https://www.youtube.com/shorts/xderIG_gkIA",
+     "data": "2026-12-06T20:00:31+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "O Imposto Seletivo na Reforma Tributária: base de cálculo e alíquotas (parte 4)",
+     "url": "https://www.youtube.com/watch?v=fwTKPtg50h0",
+     "data": "2026-12-07T10:00:25+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: qual é a base de cálculo, segundo a Lei Complementar 214",
+     "url": "https://www.youtube.com/shorts/hg0aZBuuDOY",
+     "data": "2026-12-08T20:00:38+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: o que não entra na base de cálculo (CBS, IBS, descontos, ICMS e ISS)",
+     "url": "https://www.youtube.com/shorts/YQpszEydlqA",
+     "data": "2026-12-10T20:00:32+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: as alíquotas por produto e pela NCM, na Medida Provisória 1.399/2026",
+     "url": "https://www.youtube.com/shorts/GS2DXEZFqBw",
+     "data": "2026-12-11T20:00:12+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: alíquotas de zero a 66,7%, dos refrigerantes aos cigarros",
+     "url": "https://www.youtube.com/shorts/wOT_ksecjEs",
+     "data": "2026-12-12T20:00:08+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: a base de cálculo na LC 214/2025 e as alíquotas na MP 1.399/2026",
+     "url": "https://www.youtube.com/shorts/QyQQ5ztZzpk",
+     "data": "2026-12-13T20:00:13+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "O Imposto Seletivo na Reforma Tributária: contribuintes, responsáveis e apuração (parte 5)",
+     "url": "https://www.youtube.com/watch?v=RmPIQ8zs6FY",
+     "data": "2026-12-14T10:00:39+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: quando o fabricante é contribuinte, segundo a Lei Complementar 214",
+     "url": "https://www.youtube.com/shorts/z1UsWN-Aotc",
+     "data": "2026-12-15T20:00:07+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: transportador e possuidor sem documento fiscal respondem pelo imposto",
+     "url": "https://www.youtube.com/shorts/K7Kn1Viqhxc",
+     "data": "2026-12-18T20:00:16+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: o produto que saiu imune para exportação e ficou no país",
+     "url": "https://www.youtube.com/shorts/ef6dEhogxtM",
+     "data": "2026-12-19T20:00:26+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo: quando o fabricante responde solidariamente pelo imposto",
+     "url": "https://www.youtube.com/shorts/fu84XAEnN8M",
+     "data": "2026-12-20T20:00:21+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "O Imposto Seletivo na Reforma Tributária: a importação (parte 6)",
+     "url": "https://www.youtube.com/watch?v=nz0lQotJxTE",
+     "data": "2026-12-21T10:00:37+00:00"
+    },
+    {
+     "fonte": "Migalhas de Peso",
+     "categoria": "analise",
+     "titulo": "Imposto Seletivo e MP 1.399/26: limites da reserva legal",
+     "url": "https://www.migalhas.com.br/depeso/470212/imposto-seletivo-e-mp-1-399-26-limites-da-reserva-legal",
+     "data": "2026-12-22T10:25:37-03:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo na importação: o fato gerador é a entrada do bem no país",
+     "url": "https://www.youtube.com/shorts/yTZ_qPqtvCY",
+     "data": "2026-12-22T20:00:31+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo na importação: quando não incide e a dúvida da redução de 100%",
+     "url": "https://www.youtube.com/shorts/dE8PTT89I7E",
+     "data": "2026-12-24T20:00:21+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo na importação: quando ocorre o fato gerador",
+     "url": "https://www.youtube.com/shorts/doSXUf_iBAI",
+     "data": "2026-12-25T20:00:03+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo na importação: alíquotas e base de cálculo",
+     "url": "https://www.youtube.com/shorts/hk8WYdNk0KY",
+     "data": "2026-12-26T20:00:08+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "O Imposto Seletivo na Reforma Tributária: quem fiscaliza e quem julga (parte 7)",
+     "url": "https://www.youtube.com/watch?v=8yFGA8gi2Jk",
+     "data": "2026-12-28T10:00:02+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo na Reforma Tributária: quem administra e fiscaliza o novo imposto",
+     "url": "https://www.youtube.com/shorts/8ywmv5zKmEI",
+     "data": "2026-12-29T20:00:07+00:00"
+    },
+    {
+     "fonte": "Ágora Fiscal",
+     "categoria": "video",
+     "titulo": "Imposto Seletivo na Reforma Tributária: quem julga a defesa do contribuinte",
+     "url": "https://www.youtube.com/shorts/ArD58PshTD4",
+     "data": "2026-12-31T20:00:11+00:00"
+    }
+   ]
+  },
   {
    "id": "294c45a657",
    "tipo": "video",
@@ -1723,212 +1936,6 @@
      "titulo": "5 ERROS SOBRE CNPJ TÉCNICO",
      "url": "https://www.youtube.com/shorts/b-eN40Ovark",
      "data": "2026-12-29T20:26:55+00:00"
-    }
-   ]
-  },
-  {
-   "id": "a6a9282aa3",
-   "tipo": "artigo",
-   "titulo": "Imposto Seletivo e MP 1.399/26: limites da reserva legal",
-   "resumo": "A medida provisória 1.399, de 4 de novembro de 2026, estabeleceu as alíquotas e normas complementares aplicáveis ao Imposto Seletivo para 2027, sob o denominado Regime de Implementação Gradual. A disciplina procura compatibilizar a entrada em funcionamento do novo tributo com as alterações estruturais da reforma da tributação sobre o consumo.",
-   "editoria": "Normas e Fisco",
-   "reforma": true,
-   "citacoes": [
-    "Decreto 70.235/1972",
-    "EC 132/2023",
-    "LC 214/2025",
-    "LC 227/2026",
-    "MP 1.399/2026"
-   ],
-   "chaves": [
-    "decreto 70235",
-    "ec 132",
-    "lc 214",
-    "lc 227",
-    "mp 1399"
-   ],
-   "data": "2026-11-30T10:00:17+00:00",
-   "atualizada": "2026-12-29T20:00:07+00:00",
-   "n_fontes": 2,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC470212AT1AP11.jpg?v=20261222102318",
-    "fonte": "Migalhas de Peso"
-   },
-   "itens": [
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "O Imposto Seletivo na Reforma Tributária: incidência e fato gerador (parte 3)",
-     "url": "https://www.youtube.com/watch?v=iC_w6HHAbAc",
-     "data": "2026-11-30T10:00:17+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: só incide sobre o que a Lei Complementar 214/2025 lista",
-     "url": "https://www.youtube.com/shorts/g6wOmla091U",
-     "data": "2026-12-01T20:00:02+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: sobre quais bens e serviços ele incide, segundo a Lei Complementar 214",
-     "url": "https://www.youtube.com/shorts/fK69j4yK-aE",
-     "data": "2026-12-03T20:00:33+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: onde ele não incide (energia, telecomunicações e redução de 60%)",
-     "url": "https://www.youtube.com/shorts/i0x27L6505M",
-     "data": "2026-12-04T20:00:32+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo e os bens com redução de 100%: uma questão em aberto",
-     "url": "https://www.youtube.com/shorts/2RDMYuwYUhM",
-     "data": "2026-12-05T20:00:04+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo e a exportação: venda à comercial exportadora e o limite de 1% na extração",
-     "url": "https://www.youtube.com/shorts/xderIG_gkIA",
-     "data": "2026-12-06T20:00:31+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "O Imposto Seletivo na Reforma Tributária: base de cálculo e alíquotas (parte 4)",
-     "url": "https://www.youtube.com/watch?v=fwTKPtg50h0",
-     "data": "2026-12-07T10:00:25+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: qual é a base de cálculo, segundo a Lei Complementar 214",
-     "url": "https://www.youtube.com/shorts/hg0aZBuuDOY",
-     "data": "2026-12-08T20:00:38+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: o que não entra na base de cálculo (CBS, IBS, descontos, ICMS e ISS)",
-     "url": "https://www.youtube.com/shorts/YQpszEydlqA",
-     "data": "2026-12-10T20:00:32+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: as alíquotas por produto e pela NCM, na Medida Provisória 1.399/2026",
-     "url": "https://www.youtube.com/shorts/GS2DXEZFqBw",
-     "data": "2026-12-11T20:00:12+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: alíquotas de zero a 66,7%, dos refrigerantes aos cigarros",
-     "url": "https://www.youtube.com/shorts/wOT_ksecjEs",
-     "data": "2026-12-12T20:00:08+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: a base de cálculo na LC 214/2025 e as alíquotas na MP 1.399/2026",
-     "url": "https://www.youtube.com/shorts/QyQQ5ztZzpk",
-     "data": "2026-12-13T20:00:13+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "O Imposto Seletivo na Reforma Tributária: contribuintes, responsáveis e apuração (parte 5)",
-     "url": "https://www.youtube.com/watch?v=RmPIQ8zs6FY",
-     "data": "2026-12-14T10:00:39+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: quando o fabricante é contribuinte, segundo a Lei Complementar 214",
-     "url": "https://www.youtube.com/shorts/z1UsWN-Aotc",
-     "data": "2026-12-15T20:00:07+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: transportador e possuidor sem documento fiscal respondem pelo imposto",
-     "url": "https://www.youtube.com/shorts/K7Kn1Viqhxc",
-     "data": "2026-12-18T20:00:16+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: o produto que saiu imune para exportação e ficou no país",
-     "url": "https://www.youtube.com/shorts/ef6dEhogxtM",
-     "data": "2026-12-19T20:00:26+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo: quando o fabricante responde solidariamente pelo imposto",
-     "url": "https://www.youtube.com/shorts/fu84XAEnN8M",
-     "data": "2026-12-20T20:00:21+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "O Imposto Seletivo na Reforma Tributária: a importação (parte 6)",
-     "url": "https://www.youtube.com/watch?v=nz0lQotJxTE",
-     "data": "2026-12-21T10:00:37+00:00"
-    },
-    {
-     "fonte": "Migalhas de Peso",
-     "categoria": "analise",
-     "titulo": "Imposto Seletivo e MP 1.399/26: limites da reserva legal",
-     "url": "https://www.migalhas.com.br/depeso/470212/imposto-seletivo-e-mp-1-399-26-limites-da-reserva-legal",
-     "data": "2026-12-22T10:25:37-03:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo na importação: o fato gerador é a entrada do bem no país",
-     "url": "https://www.youtube.com/shorts/yTZ_qPqtvCY",
-     "data": "2026-12-22T20:00:31+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo na importação: quando não incide e a dúvida da redução de 100%",
-     "url": "https://www.youtube.com/shorts/dE8PTT89I7E",
-     "data": "2026-12-24T20:00:21+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo na importação: quando ocorre o fato gerador",
-     "url": "https://www.youtube.com/shorts/doSXUf_iBAI",
-     "data": "2026-12-25T20:00:03+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo na importação: alíquotas e base de cálculo",
-     "url": "https://www.youtube.com/shorts/hk8WYdNk0KY",
-     "data": "2026-12-26T20:00:08+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "O Imposto Seletivo na Reforma Tributária: quem fiscaliza e quem julga (parte 7)",
-     "url": "https://www.youtube.com/watch?v=8yFGA8gi2Jk",
-     "data": "2026-12-28T10:00:02+00:00"
-    },
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Imposto Seletivo na Reforma Tributária: quem administra e fiscaliza o novo imposto",
-     "url": "https://www.youtube.com/shorts/8ywmv5zKmEI",
-     "data": "2026-12-29T20:00:07+00:00"
     }
    ]
   },
@@ -16010,78 +16017,6 @@
      "titulo": "Redutor de ajuste e futuro das holdings imobiliárias diante da reforma tributária",
      "url": "https://conjur.com.br/2026-dez-01/redutor-de-ajuste-e-futuro-das-holdings-imobiliarias-diante-da-reforma-tributaria/",
      "data": "2026-12-01T21:17:18+00:00"
-    }
-   ]
-  },
-  {
-   "id": "d31b2f0b77",
-   "tipo": "noticia",
-   "titulo": "Anape questiona no STF lei de Sergipe que escalona honorários de procuradores em renegociação de ITCMD",
-   "resumo": "Entidade pede suspensão de percentuais de 5% a 10% previstos em lei estadual para adesão ao programa Recuperar",
-   "editoria": "STF",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-01T19:45:55-03:00",
-   "atualizada": "2026-12-01T19:45:55-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2026/12/55604367875-16c34c2d7b-k.jpg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "Anape questiona no STF lei de Sergipe que escalona honorários de procuradores em renegociação de ITCMD",
-     "url": "https://www.jota.info/stf/do-supremo/anape-questiona-no-stf-lei-de-sergipe-que-escalona-honorarios-de-procuradores-em-renegociacao-de-itcmd",
-     "data": "2026-12-01T19:45:55-03:00"
-    }
-   ]
-  },
-  {
-   "id": "152b9aeef0",
-   "tipo": "noticia",
-   "titulo": "IBS, CBS e ICMS: Justiça decide, Fazenda reage e Congresso debate",
-   "resumo": "Controvérsia envolvendo a inclusão do IBS e da CBS na base de cálculo do ICMS já começa a colocar à prova objetivos da reforma",
-   "editoria": "Legislativo",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-01T19:15:51+00:00",
-   "atualizada": "2026-12-01T19:15:51+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "IBS, CBS e ICMS: Justiça decide, Fazenda reage e Congresso debate",
-     "url": "https://conjur.com.br/2026-dez-01/ibs-e-cbs-na-base-do-icms-o-judiciario-decide-a-fazenda-reage-e-o-congresso-debate/",
-     "data": "2026-12-01T19:15:51+00:00"
-    }
-   ]
-  },
-  {
-   "id": "30c12c86db",
-   "tipo": "video",
-   "titulo": "Haverá multa para os erros cometidos na transição da Reforma Tributária?",
-   "resumo": "",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-01T19:05:17+00:00",
-   "atualizada": "2026-12-01T19:05:17+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Auditor Jefferson Valentin",
-     "categoria": "video",
-     "titulo": "Haverá multa para os erros cometidos na transição da Reforma Tributária?",
-     "url": "https://www.youtube.com/shorts/_bgJmfUxmp0",
-     "data": "2026-12-01T19:05:17+00:00"
     }
    ]
   }
@@ -74576,12 +74511,12 @@
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
+    "a6a9282aa3",
     "294c45a657",
     "6309e798b3",
     "92ce011f69",
     "0492c9de25",
     "f1a2c03340",
-    "a6a9282aa3",
     "245113da6a",
     "821bb813e3",
     "3e21bbef80",
@@ -75116,8 +75051,8 @@
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
-    "2308c74ad0",
     "a6a9282aa3",
+    "2308c74ad0",
     "b8fdbdfcf4",
     "f38ece3ab3",
     "9176e9448e",
@@ -81761,7 +81696,11 @@
    "pautas": [
     "b633c9d2b1",
     "0bdf316cb2"
-   ]
+   ],
+   "ia": {
+    "simples": "O Supremo Tribunal Federal (STF) decidiu no Recurso Extraordinário (RE) 882.461 que não incide o Imposto Sobre Serviços (ISS) sobre a industrialização por encomenda realizada na cadeia produtiva. Essa decisão garante que o tributo não seja cobrado quando os bens beneficiados são destinados à industrialização ou comercialização.",
+    "discussao": "As matérias analisam os reflexos do Tema 816 na tributação da renda da agroindústria e destacam o julgamento favorável ao contribuinte pelo placar de dez a um com modulação."
+   }
   },
   "decreto 12340": {
    "chave": "decreto 12340",
@@ -81777,7 +81716,11 @@
    "pautas": [
     "134b3fcc3d",
     "cbd9b92a69"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que o Decreto nº 12.340, de 23 de dezembro de 2024, possui potencial transformador na dinâmica de julgamentos do Carf. A publicação associa a norma a medidas voltadas para a redução do acervo e da temporalidade processual.",
+    "discussao": "Os textos discutem o impacto do decreto na dinâmica de julgamentos do Carf e a sua relação com os desafios de redução do acervo e do tempo de tramitação dos processos."
+   }
   },
   "lei 13105": {
    "chave": "lei 13105",
@@ -81793,7 +81736,11 @@
    "pautas": [
     "81ea21b03b",
     "c23fd8c6fd"
-   ]
+   ],
+   "ia": {
+    "simples": "A Lei nº 13.105/2015 criou o Código de Processo Civil (CPC) e trouxe inovações como o incidente de desconsideração da personalidade jurídica (IDPJ), regrado nos artigos 133 a 137, com o objetivo de permitir o contraditório no redirecionamento. A norma também estabeleceu a improcedência liminar do pedido para efetivar a rápida prestação jurisdicional e diminuir a quantidade de processos no Poder Judiciário.",
+    "discussao": "As notícias tratam da desnecessidade do IDPJ em casos de expropriação e grupo econômico de fato. Além disso, abordam a aplicação da improcedência liminar do pedido no âmbito do processo administrativo tributário."
+   }
   },
   "lei 4506": {
    "chave": "lei 4506",
@@ -81809,7 +81756,11 @@
    "pautas": [
     "5a1d2328c3",
     "32cc749f0d"
-   ]
+   ],
+   "ia": {
+    "simples": "Na ausência de ementa oficial, as notícias indicam que a Lei nº 4.506/1964 é a norma que rege a dedutibilidade de despesas na apuração do Imposto sobre a Renda das Pessoas Jurídicas (IRPJ) e da Contribuição Social sobre o Lucro Líquido (CSLL). O artigo 71 do texto legal estabelece regras para a dedutibilidade de gastos com royalties. Na prática, a legislação impacta a definição de quais despesas das empresas podem ser deduzidas do cálculo tributário.",
+    "discussao": "As matérias debatem o que são consideradas despesas necessárias, normais ou usuais, além de questionar a quem cabe constatar esses atributos. Também se discutem os precedentes do Conselho Administrativo de Recursos Fiscais (CARF) sobre a dedutibilidade das despesas com royalties pagos a sócios pessoas jurídicas."
+   }
   },
   "lei 12428": {
    "chave": "lei 12428",
@@ -81825,7 +81776,11 @@
    "pautas": [
     "27061b61f6",
     "95c39e13d1"
-   ]
+   ],
+   "ia": {
+    "simples": "A Lei nº 12.428, de 17 de junho de 2011, confere ao Município de Holambra, no Estado de São Paulo, o título de Capital Nacional das Flores. O efeito prático da norma é a concessão oficial deste título ao referido município.",
+    "discussao": "As notícias tratam da instituição da Contribuição Especial de Grãos (CEG) no estado do Maranhão com embasamento no Ato das Disposições Constitucionais Transitórias (ADCT). Questiona-se a conformidade e as razões de inconstitucionalidade da exação fiscal, discutindo se ela representa uma tributação disfarçada sobre exportações."
+   }
   },
   "tema 1231": {
    "chave": "tema 1231",
@@ -84093,7 +84048,7 @@
    "ementa": "",
    "link": "https://www.lexml.gov.br/busca/search?keyword=11",
    "fonte_link": "LexML",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "4189187e1f"
    ]
@@ -85026,7 +84981,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+5473%2F2025",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "164b077dcc"
    ]
