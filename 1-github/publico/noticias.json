@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T04:55:49.137766+00:00",
+ "gerado_em": "2026-12-31T06:52:06.505510+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -16210,7 +16210,9 @@
      "data": "2026-12-01T06:56:39-03:00"
     }
    ]
-  },
+  }
+ ],
+ "historico": [
   {
    "id": "6a8d6947a3",
    "tipo": "artigo",
@@ -16237,9 +16239,7 @@
      "data": "2026-12-01T06:00:05-03:00"
     }
    ]
-  }
- ],
- "historico": [
+  },
   {
    "id": "5e1d532f3a",
    "tipo": "artigo",
@@ -79877,7 +79877,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PEC+132%2F2023",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "3837742862",
     "f1fc3c115c",
