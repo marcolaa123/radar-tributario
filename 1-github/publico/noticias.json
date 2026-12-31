@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T02:57:29.889152+00:00",
+ "gerado_em": "2026-12-31T04:55:49.137766+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -79877,7 +79877,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PEC+132%2F2023",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "3837742862",
     "f1fc3c115c",
@@ -81538,7 +81538,11 @@
    "pautas": [
     "47dd8dde59",
     "2d33153c9b"
-   ]
+   ],
+   "ia": {
+    "simples": "O Projeto de Lei Complementar (PLP) nº 182/2025 prevê a redução linear de incentivos e benefícios fiscais federais de natureza tributária. Na prática, a proposta também determina a responsabilidade solidária de terceiros pelo recolhimento dos tributos devidos na exploração de apostas de quota fixa.",
+    "discussao": "As reportagens destacam que quase metade da receita gerada pela proposta decorre da taxação de empresas enquadradas no lucro presumido, cujos incentivos estão entre os atingidos. Além disso, aborda-se que a redução linear prevista possui uma estimativa total de R$ 19,8 bi."
+   }
   },
   "lei 37": {
    "chave": "lei 37",
