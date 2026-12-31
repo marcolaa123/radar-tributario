@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T09:30:16.658282+00:00",
+ "gerado_em": "2026-12-31T10:53:10.328357+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,32 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "75951e7ec5",
+   "tipo": "artigo",
+   "titulo": "O apocalipse tributário",
+   "resumo": "O que os acontecimentos de dezembro de 2026 revelam sobre o futuro do sistema tributário brasileiro",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-31T10:00:18+00:00",
+   "atualizada": "2026-12-31T10:00:18+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2026/07/gettyimages-1224258152-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "O apocalipse tributário",
+     "url": "https://www.jota.info/opiniao-e-analise/colunas/radar-reforma-tributaria/o-apocalipse-tributario",
+     "data": "2026-12-31T10:00:18+00:00"
+    }
+   ]
+  },
   {
    "id": "d18996f28d",
    "tipo": "noticia",
@@ -65,6 +91,32 @@
      "titulo": "Holding na venda de imóvel vale a pena? A conta com a Reforma",
      "url": "https://www.youtube.com/shorts/eLLRdyOtp-E",
      "data": "2026-12-31T09:00:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3056184c43",
+   "tipo": "noticia",
+   "titulo": "STF em 2026: relembre 15 julgamentos que marcaram as sessões presenciais",
+   "resumo": "Da igualdade salarial à reforma tributária, confira as principais controvérsias analisadas pelo Supremo ao longo do ano.",
+   "editoria": "STF",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2026-12-31T06:30:02-03:00",
+   "atualizada": "2026-12-31T06:30:02-03:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__12__SL__30__SL__cropped_1kdtlouc.0fv.png._PROC_CP75CCH31622400.png?v=20261230125225",
+    "fonte": "Migalhas"
+   },
+   "itens": [
+    {
+     "fonte": "Migalhas",
+     "categoria": "imprensa",
+     "titulo": "STF em 2026: relembre 15 julgamentos que marcaram as sessões presenciais",
+     "url": "https://www.migalhas.com.br/quentes/471354/stf-em-2026-relembre-15-julgados-que-marcaram-as-sessoes-presenciais",
+     "data": "2026-12-31T06:30:02-03:00"
     }
    ]
   },
@@ -16157,32 +16209,6 @@
      "titulo": "Alíquota da CBS: relator prevê recálculo e aprovação até 9 de dezembro",
      "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/aliquota-da-cbs-relator-no-senado-preve-recalculo-e-aprovacao-ate-9-de-dezembro",
      "data": "2026-12-01T11:45:44-03:00"
-    }
-   ]
-  },
-  {
-   "id": "996fbd91c7",
-   "tipo": "noticia",
-   "titulo": "Na apuração assistida, quem confessa o erro do Fisco?",
-   "resumo": "LC permite que a Receita e o Comitê Gestor apresentem ao contribuinte o saldo de cada período. Os regulamentos foram além",
-   "editoria": "Normas e Fisco",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-01T10:02:56+00:00",
-   "atualizada": "2026-12-01T10:02:56+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2026/11/close-up-raw-fish-showcase-scaled.jpg",
-    "fonte": "Conjur"
-   },
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Na apuração assistida, quem confessa o erro do Fisco?",
-     "url": "https://conjur.com.br/2026-dez-01/na-apuracao-assistida-quem-confessa-o-erro-do-fisco/",
-     "data": "2026-12-01T10:02:56+00:00"
     }
    ]
   }
