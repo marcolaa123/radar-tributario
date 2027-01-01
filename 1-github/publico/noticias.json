@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-01T14:50:49.544900+00:00",
+ "gerado_em": "2027-01-01T16:53:40.040491+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -42,6 +42,29 @@
      "titulo": "TJSC suspende processos de créditos de ICMS sobre produtos intermediários",
      "url": "https://www.jota.info/coberturas-especiais/jurisprudente/tjsc-suspende-processos-de-creditos-de-icms-sobre-produtos-intermediarios",
      "data": "2027-01-01T13:10:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1ae4d6b40e",
+   "tipo": "noticia",
+   "titulo": "A Constituição não previu cláusula de prorrogação: o acordo que adiou a reforma tributária",
+   "resumo": "Ministro Dias Toffoli registrou, nas ADIs 8.053 e 8.071, a “impossibilidade de extensão do período de testes por decisão da Suprema Corte”",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2027-01-01T12:00:00+00:00",
+   "atualizada": "2027-01-01T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "A Constituição não previu cláusula de prorrogação: o acordo que adiou a reforma tributária",
+     "url": "https://conjur.com.br/2027-jan-01/a-constituicao-nao-previu-clausula-de-prorrogacao-o-acordo-que-adiou-a-reforma-tributaria/",
+     "data": "2027-01-01T12:00:00+00:00"
     }
    ]
   },
@@ -15686,58 +15709,6 @@
      "titulo": "Comissão aprova fim de adicional da CSLL ligado às regras globais de tributação",
      "url": "https://www.camara.leg.br/noticias/1325115-comissao-aprova-fim-de-adicional-da-csll-ligado-as-regras-globais-de-tributacao",
      "data": "2026-12-02T17:20:00-03:00"
-    }
-   ]
-  },
-  {
-   "id": "089491011c",
-   "tipo": "artigo",
-   "titulo": "Imposto de renda para autistas e PcD: dedução da escola e restituição",
-   "resumo": "Todos os anos, milhares de famílias de pessoas autistas e com deficiência entregam a declaração do imposto de renda e, sem saber, pagam mais imposto do que deveriam. O motivo é simples: a mensalidade escolar do filho com TEA ou com outra deficiência costuma ser lançada como \"despesa com instrução\", sujeita ao teto anual de R$ 3.561,50 por pessoa, quando pode ser deduzida integralmente como despesa médica, sem limite de valor.",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-02T15:30:53-03:00",
-   "atualizada": "2026-12-02T15:30:53-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC469073AT1AP11.jpg?v=20261202152721",
-    "fonte": "Migalhas de Peso"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas de Peso",
-     "categoria": "analise",
-     "titulo": "Imposto de renda para autistas e PcD: dedução da escola e restituição",
-     "url": "https://www.migalhas.com.br/depeso/469073/imposto-de-renda-para-autistas-e-pcd-deducao-da-escola-e-restituicao",
-     "data": "2026-12-02T15:30:53-03:00"
-    }
-   ]
-  },
-  {
-   "id": "647f550113",
-   "tipo": "noticia",
-   "titulo": "Brasil Salomão participa de congresso do IBET sobre reforma tributária",
-   "resumo": "Como as novas regras tributárias podem influenciar a formação de preços nos serviços? Quais são os pontos controversos da base de cálculo do IBS e da CBS no agronegócio? Esses são os temas que os profissionais do Brasil Salomão e Matthes Advocacia Rodrigo Forcenette e Fábio Pallaretti Calcini , respectivamente, levarão ao \"XXIII Congresso Nacional de Estudos Tributários\". Promovido pelo IBET - Instituto Brasileiro de Estudos Tributários, o encontro ocorre de 2 a 4/12, no Renaissance São Paulo Hotel, na capital paulista.",
-   "editoria": "Legislativo",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-02T15:15:00-03:00",
-   "atualizada": "2026-12-02T15:15:00-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__12__SL__02__SL__cropped_4heqrevr.0fu.png._PROC_CP75CCH31622400.png?v=20261202152012",
-    "fonte": "Migalhas"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas",
-     "categoria": "imprensa",
-     "titulo": "Brasil Salomão participa de congresso do IBET sobre reforma tributária",
-     "url": "https://www.migalhas.com.br/quentes/469703/brasil-salomao-participa-de-congresso-do-ibet-sobre-reforma-tributaria",
-     "data": "2026-12-02T15:15:00-03:00"
     }
    ]
   }
@@ -81803,7 +81774,11 @@
    "pautas": [
     "535e13249d",
     "d601f801d8"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que o Tema 1.244 trata de três recursos especiais afetados pela 1ª Seção do Superior Tribunal de Justiça (STJ), sob relatoria do ministro Mauro Campbell Marques, para julgamento sob o rito dos repetitivos. O julgamento definirá a possibilidade de cobrança das contribuições ao PIS-importação e à Cofins-importação sobre mercadorias e bens de países signatários do Gatt destinados à Zona Franca de Manaus.",
+    "discussao": "As notícias discutem a afetação dessa questão pelo tribunal e a impossibilidade de exigência dessas contribuições na Zona Franca de Manaus com base no Gatt."
+   }
   },
   "in 2110": {
    "chave": "in 2110",
@@ -81819,7 +81794,11 @@
    "pautas": [
     "a01f07da76",
     "a4b6e82dd2"
-   ]
+   ],
+   "ia": {
+    "simples": "A Instrução Normativa da Receita Federal (IN RFB) nº 2.110/2022 substituiu norma anterior e autoriza a escrituração de parcelas remuneratórias complementares na competência do mês corrente. Além disso, o texto disciplina regras relativas à tributação das contribuições previdenciárias aplicadas ao setor do agronegócio.",
+    "discussao": "As publicações tratam da controvérsia gerada no tratamento adequado da tributação previdenciária para o agronegócio diante de alterações normativas, discutindo a classificação da hipótese de beneficiamento entre atividade rural ou agroindustrial."
+   }
   },
   "pl 2481": {
    "chave": "pl 2481",
@@ -81835,7 +81814,11 @@
    "pautas": [
     "138d276ce5",
     "5b475dbff3"
-   ]
+   ],
+   "ia": {
+    "simples": "Sem ementa oficial disponível, as notícias informam que o Projeto de Lei (PL) nº 2.481/2022 é uma proposição em trâmite no Senado com o objetivo de repensar a relação entre Fisco e contribuinte. Seu efeito prático baseia-se na aplicação de importantes propostas apresentadas nos últimos anos para esse relacionamento no contexto da reforma tributária.",
+    "discussao": "Os textos debatem a necessidade de observar as medidas do projeto no cenário pós-reforma tributária, relacionando-o ao controle de atos da administração tributária e à advocacia pública."
+   }
   },
   "resp 1138695": {
    "chave": "resp 1138695",
@@ -81851,7 +81834,11 @@
    "pautas": [
     "530cc55f08",
     "a286a4ec7e"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que o Recurso Especial (REsp) nº 1.138.695 foi examinado em 2013 pela 1ª Seção do Superior Tribunal de Justiça (STJ). O julgamento tratou da incidência do Imposto sobre a Renda das Pessoas Jurídicas (IRPJ) e da Contribuição Social sobre o Lucro Líquido (CSLL) sobre a taxa Selic recebida em devoluções de depósitos judiciais e repetições de indébito tributário.",
+    "discussao": "Os textos discutem as controvérsias nos tribunais superiores sobre a tributação da taxa Selic nesses dois cenários de repetição"
+   }
   },
   "lei 6950": {
    "chave": "lei 6950",
