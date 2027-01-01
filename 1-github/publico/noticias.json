@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-01T06:51:58.782104+00:00",
+ "gerado_em": "2027-01-01T07:00:40.311039+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -71278,10 +71278,10 @@
    ],
    "n_artigos": 1,
    "ficha": {
-    "nome": "Imposto mínimo sobre empresas multinacionais",
-    "o_que_e": "A Lei nº 15.079/2024 instituiu o adicional da Contribuição Social sobre o Lucro Líquido (CSLL) para alinhar o Brasil às regras da Organização para a Cooperação e Desenvolvimento Econômico (OCDE). Na prática, a medida garante uma cobrança tributária mínima efetiva de 15% sobre o lucro de multinacionais.",
-    "discussao": "A controvérsia envolve a tributação de créditos presumidos e a manutenção de incentivos vinculados à Superintendência do Desenvolvimento da Amazônia (Sudam) e à Superintendência do Desenvolvimento do Nordeste (Sudene). Discute-se também a transparência fiscal referente a fundos de investimento e a alteração nas regras de tributação em bases universais.",
-    "recente": "A Receita Federal publicou uma versão atualizada do material de Perguntas e Respostas sobre o Adicional da CSLL. A nova edição traz esclarecimentos adicionais sobre a aplicação da lei e da Instrução Normativa da Receita Federal do Brasil (IN RFB) nº 2.228/2024."
+    "nome": "Tributação mínima sobre grupos multinacionais",
+    "o_que_e": "A Lei nº 15.079/2024 instituiu o adicional da Contribuição Social sobre o Lucro Líquido (CSLL) vinculado a regras da Organização para a Cooperação e Desenvolvimento Econômico (OCDE). A norma tem a finalidade de alcançar uma tributação mínima efetiva de 15% sobre os lucros de determinados grupos multinacionais. Na prática, as empresas atingidas devem recolher uma cobrança extra sempre que o cálculo dos tributos ficar abaixo desse percentual mínimo.",
+    "discussao": "Contribuintes questionam a validade da incidência sobre créditos presumidos e debatem os reflexos da cobrança em incentivos fiscais.",
+    "recente": "A Receita Federal atualizou a publicação de perguntas e respostas para apresentar novos esclarecimentos sobre a aplicação da lei."
    }
   },
   {
@@ -81714,7 +81714,11 @@
    "pautas": [
     "eb73ff31c7",
     "1d90709dce"
-   ]
+   ],
+   "ia": {
+    "simples": "Diante da indisponibilidade da ementa oficial, as notícias informam que o Tema 1.231 foi aplicado pela 1ª Seção do Superior Tribunal de Justiça (STJ) para negar o creditamento de Programa de Integração Social (PIS) e Contribuição para o Financiamento da Seguridade Social (Cofins) sobre reembolso de Imposto sobre Circulação de Mercadorias e Serviços com Substituição Tributária (ICMS-ST). A decisão acompanhou o entendimento do relator, ministro Francisco Falcão. Na prática, a aplicação do tema impede o aproveitamento de créditos desses tributos sobre os referidos reembolsos.",
+    "discussao": "As publicações tratam da afetação de recursos especiais e embargos de divergência pela 1ª Seção para julgamento sob o rito dos repetitivos, com a suspensão dos processos sobre o tema relatado pelo ministro Mauro Campbell Marques. Além disso, discute-se o desfecho do julgamento em que o colegiado negou o direito ao creditamento com base no voto do ministro Francisco Falcão."
+   }
   },
   "tema 1237": {
    "chave": "tema 1237",
@@ -81730,7 +81734,11 @@
    "pautas": [
     "d80379b9fc",
     "f5e404365a"
-   ]
+   ],
+   "ia": {
+    "simples": "...",
+    "discussao": "...\""
+   }
   },
   "tema 117": {
    "chave": "tema 117",
@@ -81826,7 +81834,11 @@
    "pautas": [
     "a1b99ad3d9",
     "dcd5636ce2"
-   ]
+   ],
+   "ia": {
+    "simples": "Diante da ausência de ementa oficial, as notícias informam que a norma do Superior Tribunal de Justiça (STJ) busca definir se o Imposto sobre Serviços (ISS) compõe a base de cálculo do Imposto de Renda Pessoa Jurídica (IRPJ) e da Contribuição Social sobre o Lucro Líquido (CSLL) no lucro presumido. Na prática, a Primeira Seção sedimentou o entendimento de que o ISS integra a base de cálculo do IRPJ nesse regime.",
+    "discussao": "As notícias tratam da afetação dos Recursos Especiais 2.089.298 e 2.089.356 para julgamento sob o rito dos recursos repetitivos no STJ"
+   }
   },
   "mp 1271": {
    "chave": "mp 1271",
@@ -88704,7 +88716,7 @@
    "ementa": "",
    "link": "https://www.lexml.gov.br/busca/search?keyword=400",
    "fonte_link": "LexML",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "a144e739b2"
    ]
