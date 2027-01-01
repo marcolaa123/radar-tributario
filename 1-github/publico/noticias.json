@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-01T23:04:46.695905+00:00",
+ "gerado_em": "2027-01-01T23:43:35.006814+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -70335,12 +70335,7 @@
     "92ce011f69"
    ],
    "n_artigos": 0,
-   "ficha": {
-    "nome": "Regulamento da CBS",
-    "o_que_e": "O Decreto nº 12.955/2026 estabelece o regulamento da Contribuição sobre Bens e Serviços (CBS) para estruturar a cobrança do novo tributo federal sobre o consumo. O texto define procedimentos de pagamento imediato, normas para combustíveis e critérios para operações imobiliárias. Na prática, a norma transforma essas regras em rotinas operacionais para as empresas.",
-    "discussao": "Contribuintes apontam dúvidas sobre temas não esclarecidos na norma, como o tratamento de perdas técnicas e a tributação na arrematação de imóveis. Também há questionamentos sobre o bloqueio de ressarcimentos a quem responde a autos de infração ainda sem julgamento definitivo.",
-    "recente": "O Decreto nº 13.194/2026 alterou o regulamento para estabelecer regras de apropriação e rateio de créditos em operações de crédito e antecipação de recebíveis. A nova exigência afeta diretamente os tomadores enquadrados no regime regular."
-   }
+   "ficha": {}
   },
   {
    "chave": "lc 190",
@@ -82014,7 +82009,11 @@
    "pautas": [
     "da5696f440",
     "e6c86f6e5d"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que o Recurso Extraordinário (RE) nº 796.376 trata da imunidade tributária do Imposto sobre Transmissão de Bens Imóveis (ITBI) na integralização de capital social com bens imóveis. O Plenário do Supremo Tribunal Federal (STF) reconheceu a repercussão geral do Tema 796 e fixou uma tese sobre o assunto.",
+    "discussao": "As notícias discutem a tese dos contribuintes sobre o julgado e o entendimento de que ela caiu por terra após decisão do STF no Agravo Regimental na Reclamação 57.836-SP. Além disso, aborda-se o pleito para a repetição de valores pagos a título desse imposto."
+   }
   },
   "tema 536": {
    "chave": "tema 536",
@@ -82030,7 +82029,11 @@
    "pautas": [
     "39f5bd3718",
     "cf032ce645"
-   ]
+   ],
+   "ia": {
+    "simples": "Segundo as notícias, o Tema 536 do Supremo Tribunal Federal (STF) trata da possibilidade de uma lei dispor sobre a incidência do Programa de Integração Social e da Contribuição para o Financiamento da Seguridade Social (PIS/Cofins) sobre cooperativas de crédito. Na prática, a matéria gera o sobrestamento de processos, e o Conselho Administrativo de Recursos Fiscais (CARF) tem mantido a cobrança das contribuições sobre essas entidades.",
+    "discussao": "Os textos discutem a decisão da Câmara Superior de Recursos Fiscais (CSRF) de manter a tributação das cooperativas em desacordo com um entendimento vinculante do Superior Tribunal de Justiça (STJ). A fundamentação utilizada foi a afetação da matéria no STF pelo Tema 536 e o fato de o próprio STJ estar sobrestando os casos."
+   }
   },
   "pl 1245": {
    "chave": "pl 1245",
