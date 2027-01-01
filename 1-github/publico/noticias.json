@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-01T17:00:23.976077+00:00",
+ "gerado_em": "2027-01-01T18:55:16.152113+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15626,89 +15626,6 @@
      "titulo": "Formação de preço: o produto que mais vende é o que mais deixa resultado?",
      "url": "https://www.youtube.com/shorts/qHo0l2_OTYI",
      "data": "2026-12-02T20:00:08+00:00"
-    }
-   ]
-  },
-  {
-   "id": "16f97df5e0",
-   "tipo": "noticia",
-   "titulo": "MF e CGIBS aperfeiçoam regulamento da CBS e do IBS para ampliar segurança jurídica e facilitar implementação da reforma tributária",
-   "resumo": "Alterações trazem mais segurança jurídica, esclarecem regras operacionais e preparam sistemas para a implementação do novo modelo tributário.",
-   "editoria": "Normas e Fisco",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-02T17:32:29-03:00",
-   "atualizada": "2026-12-02T18:24:00-03:00",
-   "n_fontes": 2,
-   "imagem": {
-    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria/rtv-banner-site.png/@@images/72b2ee4e-aede-455e-af87-e25f432e4e63.png",
-    "fonte": "Receita Federal"
-   },
-   "itens": [
-    {
-     "fonte": "Receita Federal",
-     "categoria": "oficial",
-     "titulo": "MF e CGIBS aperfeiçoam regulamento da CBS e do IBS para ampliar segurança jurídica e facilitar implementação da reforma tributária",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria",
-     "data": "2026-12-02T17:32:29-03:00"
-    },
-    {
-     "fonte": "Ministério da Fazenda",
-     "categoria": "oficial",
-     "titulo": "Fazenda e CGIBS aperfeiçoam regulamento da CBS e do IBS para facilitar implementação da Reforma Tributária",
-     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/fazenda-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-facilitar-implementacao-da-reforma-tributaria",
-     "data": "2026-12-02T18:24:00-03:00"
-    }
-   ],
-   "resumo_ia": "O Ministério da Fazenda e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) atualizaram as regras da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS). A medida busca dar mais segurança jurídica, explicar o funcionamento prático e preparar os sistemas computacionais para a chegada do novo modelo tributário. Na prática, as mudanças servem para deixar as leis mais claras e facilitar a adaptação das empresas e do governo às novas cobranças."
-  },
-  {
-   "id": "3694fdc6c0",
-   "tipo": "video",
-   "titulo": "SAIU O REGULAMENTO CBS 2.0",
-   "resumo": "Regulamento 2.0 CBS (Diário Oficial) https://lousaeduca.com.br/material-2-02-12-2026 Regulamento 2.0 CBS https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm",
-   "editoria": "Normas e Fisco",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-02T17:39:00+00:00",
-   "atualizada": "2026-12-02T17:39:00+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Flávia Holanda Gaeta",
-     "categoria": "video",
-     "titulo": "SAIU O REGULAMENTO CBS 2.0",
-     "url": "https://www.youtube.com/shorts/4JZy5UyNj7U",
-     "data": "2026-12-02T17:39:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "0dcde73c97",
-   "tipo": "noticia",
-   "titulo": "Comissão aprova fim de adicional da CSLL ligado às regras globais de tributação",
-   "resumo": "Proposta também amplia até 2030 o uso de créditos sobre lucros de controladas no exterior",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-02T17:20:00-03:00",
-   "atualizada": "2026-12-02T17:20:00-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://www.camara.leg.br/midias/image/2026/12/img20261111121752906-768x473.jpg",
-    "fonte": "Agência Câmara"
-   },
-   "itens": [
-    {
-     "fonte": "Agência Câmara",
-     "categoria": "oficial",
-     "titulo": "Comissão aprova fim de adicional da CSLL ligado às regras globais de tributação",
-     "url": "https://www.camara.leg.br/noticias/1325115-comissao-aprova-fim-de-adicional-da-csll-ligado-as-regras-globais-de-tributacao",
-     "data": "2026-12-02T17:20:00-03:00"
     }
    ]
   }
@@ -79739,7 +79656,11 @@
    "pautas": [
     "7983757f43",
     "f1b560d453"
-   ]
+   ],
+   "ia": {
+    "simples": "Na ausência de ementa oficial, as notícias indicam que a norma é um Recurso Extraordinário (RE) com repercussão geral a ser julgado pelo Plenário do Supremo Tribunal Federal (STF). O caso envolve o direito a créditos de Imposto sobre Circulação de Mercadorias e Serviços (ICMS) na aquisição de produtos intermediários do ciclo de fabricação. Como efeito prático, o tribunal catarinense optou por suspender os processos sobre o assunto até a decisão final da Corte.",
+    "discussao": "Os relatos discutem se o creditamento do ICMS sobre produtos intermediários depende da comprovação de seu uso direto no processo produtivo e de sua integração física ao produto final."
+   }
   },
   "lei 10931": {
    "chave": "lei 10931",
@@ -81774,11 +81695,7 @@
    "pautas": [
     "535e13249d",
     "d601f801d8"
-   ],
-   "ia": {
-    "simples": "Como a ementa oficial não está disponível, as notícias informam que o Tema 1.244 trata de três recursos especiais afetados pela 1ª Seção do Superior Tribunal de Justiça (STJ), sob relatoria do ministro Mauro Campbell Marques, para julgamento sob o rito dos repetitivos. O julgamento definirá a possibilidade de cobrança das contribuições ao PIS-importação e à Cofins-importação sobre mercadorias e bens de países signatários do Gatt destinados à Zona Franca de Manaus.",
-    "discussao": "As notícias discutem a afetação dessa questão pelo tribunal e a impossibilidade de exigência dessas contribuições na Zona Franca de Manaus com base no Gatt."
-   }
+   ]
   },
   "in 2110": {
    "chave": "in 2110",
@@ -81794,11 +81711,7 @@
    "pautas": [
     "a01f07da76",
     "a4b6e82dd2"
-   ],
-   "ia": {
-    "simples": "A Instrução Normativa da Receita Federal (IN RFB) nº 2.110/2022 substituiu norma anterior e autoriza a escrituração de parcelas remuneratórias complementares na competência do mês corrente. Além disso, o texto disciplina regras relativas à tributação das contribuições previdenciárias aplicadas ao setor do agronegócio.",
-    "discussao": "As publicações tratam da controvérsia gerada no tratamento adequado da tributação previdenciária para o agronegócio diante de alterações normativas, discutindo a classificação da hipótese de beneficiamento entre atividade rural ou agroindustrial."
-   }
+   ]
   },
   "pl 2481": {
    "chave": "pl 2481",
@@ -81814,11 +81727,7 @@
    "pautas": [
     "138d276ce5",
     "5b475dbff3"
-   ],
-   "ia": {
-    "simples": "Sem ementa oficial disponível, as notícias informam que o Projeto de Lei (PL) nº 2.481/2022 é uma proposição em trâmite no Senado com o objetivo de repensar a relação entre Fisco e contribuinte. Seu efeito prático baseia-se na aplicação de importantes propostas apresentadas nos últimos anos para esse relacionamento no contexto da reforma tributária.",
-    "discussao": "Os textos debatem a necessidade de observar as medidas do projeto no cenário pós-reforma tributária, relacionando-o ao controle de atos da administração tributária e à advocacia pública."
-   }
+   ]
   },
   "resp 1138695": {
    "chave": "resp 1138695",
@@ -81834,11 +81743,7 @@
    "pautas": [
     "530cc55f08",
     "a286a4ec7e"
-   ],
-   "ia": {
-    "simples": "Como a ementa oficial não está disponível, as notícias informam que o Recurso Especial (REsp) nº 1.138.695 foi examinado em 2013 pela 1ª Seção do Superior Tribunal de Justiça (STJ). O julgamento tratou da incidência do Imposto sobre a Renda das Pessoas Jurídicas (IRPJ) e da Contribuição Social sobre o Lucro Líquido (CSLL) sobre a taxa Selic recebida em devoluções de depósitos judiciais e repetições de indébito tributário.",
-    "discussao": "Os textos discutem as controvérsias nos tribunais superiores sobre a tributação da taxa Selic nesses dois cenários de repetição"
-   }
+   ]
   },
   "lei 6950": {
    "chave": "lei 6950",
