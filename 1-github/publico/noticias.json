@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-01T02:52:33.488294+00:00",
+ "gerado_em": "2027-01-01T04:52:08.760789+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15944,29 +15944,6 @@
      "titulo": "Carf mantém PIS/Cofins sobre variação cambial em cessão de uso de marca",
      "url": "https://www.jota.info/tributos/carf-mantem-pis-cofins-sobre-variacao-cambial-em-cessao-de-uso-de-marca",
      "data": "2026-12-02T06:20:19-03:00"
-    }
-   ]
-  },
-  {
-   "id": "df406ad62d",
-   "tipo": "artigo",
-   "titulo": "Reforma Tributária e preços regulados",
-   "resumo": "Quem captura os ganhos tributários quando o preço não é livre?",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-02T04:45:03-03:00",
-   "atualizada": "2026-12-02T04:45:03-03:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "analise",
-     "titulo": "Reforma Tributária e preços regulados",
-     "url": "https://www.jota.info/opiniao-e-analise/artigos/reforma-tributaria-e-precos-regulados",
-     "data": "2026-12-02T04:45:03-03:00"
     }
    ]
   }
@@ -84624,7 +84601,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PLP+14",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "19515831de"
    ]
@@ -86727,7 +86704,7 @@
    "tipo": "Lei",
    "nome": "Lei nº 14.130/2021",
    "data": "",
-   "ementa": "",
+   "ementa": "8.668, de 25 de junho de 1993, para instituir os Fundos de Investimento",
    "link": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14130.htm",
    "fonte_link": "Planalto",
    "tipo_link": "direto",
