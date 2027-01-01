@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-01T07:00:40.311039+00:00",
+ "gerado_em": "2027-01-01T08:55:31.510953+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,32 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "f2d1fc7871",
+   "tipo": "artigo",
+   "titulo": "O mercado de carbono entre a política climática e a reforma tributária",
+   "resumo": "Os caminhos para desoneração dos créditos de carbono",
+   "editoria": "Mercado e setores",
+   "reforma": true,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2027-01-01T08:20:11+00:00",
+   "atualizada": "2027-01-01T08:20:11+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2025/12/coins-stacked-dirt-with-plants-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "analise",
+     "titulo": "O mercado de carbono entre a política climática e a reforma tributária",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/o-mercado-de-carbono-entre-a-politica-climatica-e-a-reforma-tributaria",
+     "data": "2027-01-01T08:20:11+00:00"
+    }
+   ]
+  },
   {
    "id": "a6a9282aa3",
    "tipo": "artigo",
@@ -15887,39 +15913,6 @@
      "data": "2026-12-02T10:37:24-03:00"
     }
    ]
-  },
-  {
-   "id": "f53e42b256",
-   "tipo": "noticia",
-   "titulo": "Receita Federal, PF e MPF deflagram operação contra esquema de compensações fraudulentas que alcançou 22 estados e o DF",
-   "resumo": "Operação Mirage apura fraude tributária que causou prejuízo superior a R$ 282 milhões e envolveu 664 clientes distribuídos por 184 municípios brasileiros.",
-   "editoria": "Normas e Fisco",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-01T07:46:00-03:00",
-   "atualizada": "2026-12-02T08:08:00-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-pf-e-mpf-deflagram-operacao-contra-esquema-de-compensacoes-fraudulentas-que-alcancou-22-estados-e-o-df/op-mirage.jpg/@@images/b39a48e8-ebfc-4f7e-b64c-90855f90d872.jpeg",
-    "fonte": "Receita Federal"
-   },
-   "itens": [
-    {
-     "fonte": "Receita Federal",
-     "categoria": "oficial",
-     "titulo": "Receita Federal, PF e MPF deflagram operação contra esquema de compensações fraudulentas que alcançou 22 estados e o DF",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-pf-e-mpf-deflagram-operacao-contra-esquema-de-compensacoes-fraudulentas-que-alcancou-22-estados-e-o-df",
-     "data": "2026-12-01T07:46:00-03:00"
-    },
-    {
-     "fonte": "Receita Federal",
-     "categoria": "oficial",
-     "titulo": "Receita Federal, PF e MPF deflagram operação contra esquema que causou prejuízo superior a R$ 1,2 bilhão",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-pf-e-mpf-deflagram-operacao-contra-esquema-que-causou-prejuizo-superior-a-r-1-2-bilhao",
-     "data": "2026-12-02T08:08:00-03:00"
-    }
-   ]
   }
  ],
  "historico": [
@@ -20789,10 +20782,10 @@
    ]
   },
   {
-   "id": "8c745999f0",
+   "id": "50dfd2d946",
    "tipo": "noticia",
-   "titulo": "Justiça Federal do DF dá liminar para suspender imposto sobre exportação de petróleo",
-   "resumo": "A decisão derruba a resolução do Comitê Executivo de Gestão da Câmara de Comércio Exterior (Gecex), que manteve o imposto de 12%",
+   "titulo": "Justiça Federal suspende imposto de exportação de 12% sobre petróleo",
+   "resumo": "A 17ª Vara Federal de Brasília suspendeu, nesta quinta-feira (27/8), em decisão liminar, a cobrança de alíquota de 12% do imposto de exportação incidente sobre a venda de óleos brutos de petróleo e de minerais betuminosos (rochas e substâncias ricas em hidrocarbonetos).",
    "editoria": "Normas e Fisco",
    "reforma": false,
    "citacoes": [
@@ -20801,21 +20794,11 @@
    "chaves": [
     "mp 1340"
    ],
-   "data": "2026-08-27T17:34:47-03:00",
+   "data": "2026-08-28T19:45:38+00:00",
    "atualizada": "2026-09-01T16:02:38+00:00",
-   "n_fontes": 2,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2023/03/john-cameron-tm9rt6btmys-unsplash-e1678376417712.jpg",
-    "fonte": "JOTA"
-   },
+   "n_fontes": 1,
+   "imagem": null,
    "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "Justiça Federal do DF dá liminar para suspender imposto sobre exportação de petróleo",
-     "url": "https://www.jota.info/tributos/justica-federal-do-df-da-liminar-para-suspender-imposto-sobre-exportacao-de-petroleo",
-     "data": "2026-08-27T17:34:47-03:00"
-    },
     {
      "fonte": "Conjur",
      "categoria": "imprensa",
@@ -22451,6 +22434,43 @@
    ]
   },
   {
+   "id": "a054291821",
+   "tipo": "noticia",
+   "titulo": "Receita Federal publica novos atos declaratórios e amplia lista de devedores contumazes",
+   "resumo": "A Receita Federal publicou, no Diário Oficial da União (DOU), 17 novos Atos Declaratórios Executivos (ADEs) que reconhecem a condição de devedor contumaz de contribuintes enquadrados nos critérios previstos na Lei Complementar nº 225/2026.",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [
+    "LC 225/2026"
+   ],
+   "chaves": [
+    "lc 225"
+   ],
+   "data": "2026-07-28T16:31:46-03:00",
+   "atualizada": "2026-07-29T12:35:02-03:00",
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/julho/receita-federal-publica-novos-atos-declaratorios-e-amplia-lista-de-devedores-contumazes/banner-defeso-eleitoral-site-1.jpg/@@images/1d7ee92a-94f8-4f56-8534-7a746726d565.jpeg",
+    "fonte": "Receita Federal"
+   },
+   "itens": [
+    {
+     "fonte": "Receita Federal",
+     "categoria": "oficial",
+     "titulo": "Receita Federal publica novos atos declaratórios e amplia lista de devedores contumazes",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/julho/receita-federal-publica-novos-atos-declaratorios-e-amplia-lista-de-devedores-contumazes",
+     "data": "2026-07-28T16:31:46-03:00"
+    },
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Receita Federal publica novos atos declaratórios e amplia lista de devedores contumazes",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/julho/receita-federal-publica-novos-atos-declaratorios-e-amplia-lista-de-devedores-contumazes",
+     "data": "2026-07-29T12:35:02-03:00"
+    }
+   ]
+  },
+  {
    "id": "a48bfd2a1a",
    "tipo": "noticia",
    "titulo": "STF começa a julgar exclusão do Refis por ‘parcelas ínfimas ou impagáveis’ na próxima semana",
@@ -22477,36 +22497,6 @@
      "titulo": "STF começa a julgar exclusão do Refis por ‘parcelas ínfimas ou impagáveis’ na próxima semana",
      "url": "https://www.jota.info/tributos/stf-comeca-a-julgar-exclusao-do-refis-por-parcelas-infimas-ou-impagaveis-na-proxima-semana",
      "data": "2026-07-29T06:46:03-03:00"
-    }
-   ]
-  },
-  {
-   "id": "a054291821",
-   "tipo": "noticia",
-   "titulo": "Receita Federal publica novos atos declaratórios e amplia lista de devedores contumazes",
-   "resumo": "A Receita Federal publicou, no Diário Oficial da União (DOU), 17 novos Atos Declaratórios Executivos (ADEs) que reconhecem a condição de devedor contumaz de contribuintes enquadrados nos critérios previstos na Lei Complementar nº 225/2026.",
-   "editoria": "Normas e Fisco",
-   "reforma": false,
-   "citacoes": [
-    "LC 225/2026"
-   ],
-   "chaves": [
-    "lc 225"
-   ],
-   "data": "2026-07-28T16:31:46-03:00",
-   "atualizada": "2026-07-28T16:31:46-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/julho/receita-federal-publica-novos-atos-declaratorios-e-amplia-lista-de-devedores-contumazes/banner-defeso-eleitoral-site-1.jpg/@@images/1d7ee92a-94f8-4f56-8534-7a746726d565.jpeg",
-    "fonte": "Receita Federal"
-   },
-   "itens": [
-    {
-     "fonte": "Receita Federal",
-     "categoria": "oficial",
-     "titulo": "Receita Federal publica novos atos declaratórios e amplia lista de devedores contumazes",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/julho/receita-federal-publica-novos-atos-declaratorios-e-amplia-lista-de-devedores-contumazes",
-     "data": "2026-07-28T16:31:46-03:00"
     }
    ]
   },
@@ -23274,6 +23264,33 @@
      "titulo": "Devedor contumaz: o que a LC 225/26 alcança e o que deixa escapar",
      "url": "https://www.jota.info/opiniao-e-analise/artigos/devedor-contumaz-o-que-a-lc-225-26-alcanca-e-o-que-deixa-escapar",
      "data": "2026-07-08T05:30:20-03:00"
+    }
+   ]
+  },
+  {
+   "id": "b46bf873b9",
+   "tipo": "noticia",
+   "titulo": "Workshop debate Governança dos Gastos Tributários",
+   "resumo": "Evento reuniu representantes de ministérios, órgãos de controle, academia e sociedade civil para discutir contribuições à regulamentação da Lei Complementar nº 224/2025 e ao fortalecimento da governança dos gastos tributários",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "LC 224/2025"
+   ],
+   "chaves": [
+    "lc 224"
+   ],
+   "data": "2026-07-07T17:54:24-03:00",
+   "atualizada": "2026-07-07T17:54:24-03:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Workshop debate Governança dos Gastos Tributários",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/julho/workshop-debate-governanca-dos-gastos-tributarios",
+     "data": "2026-07-07T17:54:24-03:00"
     }
    ]
   },
@@ -51270,10 +51287,10 @@
    ]
   },
   {
-   "id": "4eb9433c4d",
+   "id": "3bfe36077b",
    "tipo": "noticia",
-   "titulo": "A medida provisória da tragédia tributária para o agronegócio",
-   "resumo": "A Medida Provisória nº 1.227, de 4 de junho de 2024, instituiu condições para a fruição de benefícios fiscais, delegou competência para os municípios e Distrito Federal fiscalizarem, lançarem, cobrarem, instruírem e julgarem os processos administrativos de Imposto sobre a Propriedade Territorial Rural (ITR), proibiu a…",
+   "titulo": "MP 1227: contribuintes deverão informar benefícios fiscais até 20 de julho",
+   "resumo": "Declaração é obrigatória para uma lista de 16 incentivos usufruídos a partir de janeiro de 2024",
    "editoria": "Contencioso administrativo",
    "reforma": true,
    "citacoes": [
@@ -51284,11 +51301,21 @@
     "lei 11250",
     "mp 1227"
    ],
-   "data": "2024-06-23T12:22:34+00:00",
+   "data": "2024-06-21T07:48:13-03:00",
    "atualizada": "2024-06-26T22:39:16+00:00",
-   "n_fontes": 1,
-   "imagem": null,
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2024/06/beneficios-fiscais.jpg",
+    "fonte": "JOTA"
+   },
    "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "MP 1227: contribuintes deverão informar benefícios fiscais até 20 de julho",
+     "url": "https://www.jota.info/tributos/mp-1227-contribuintes-deverao-informar-beneficios-fiscais-ate-20-de-julho",
+     "data": "2024-06-21T07:48:13-03:00"
+    },
     {
      "fonte": "Conjur",
      "categoria": "imprensa",
@@ -51302,6 +51329,13 @@
      "titulo": "ITR municipalizado: entre boa intenção e insegurança jurídica da MP 1.227",
      "url": "https://conjur.com.br/2024-jun-24/itr-municipalizado-entre-a-boa-intencao-e-a-inseguranca-juridica-da-mp-1-227/",
      "data": "2024-06-24T09:09:36+00:00"
+    },
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Irregularidades da recente declaração de renúncias e benefícios",
+     "url": "https://conjur.com.br/2024-jun-25/irregularidades-da-recente-declaracao-de-beneficios-dirbi-e-suas-irregularidades/",
+     "data": "2024-06-25T20:18:34+00:00"
     },
     {
      "fonte": "Conjur",
@@ -51369,43 +51403,6 @@
      "titulo": "Lei 14.754/23 e tributação de rendimentos de fundos fechados",
      "url": "https://www.jota.info/opiniao-e-analise/artigos/lei-14-754-23-e-tributacao-de-rendimentos-de-fundos-fechados-vicio-ou-virtude",
      "data": "2024-06-26T05:10:32-03:00"
-    }
-   ]
-  },
-  {
-   "id": "3bfe36077b",
-   "tipo": "noticia",
-   "titulo": "MP 1227: contribuintes deverão informar benefícios fiscais até 20 de julho",
-   "resumo": "Declaração é obrigatória para uma lista de 16 incentivos usufruídos a partir de janeiro de 2024",
-   "editoria": "Legislativo",
-   "reforma": false,
-   "citacoes": [
-    "MP 1.227/2024"
-   ],
-   "chaves": [
-    "mp 1227"
-   ],
-   "data": "2024-06-21T07:48:13-03:00",
-   "atualizada": "2024-06-25T20:18:34+00:00",
-   "n_fontes": 2,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2024/06/beneficios-fiscais.jpg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "MP 1227: contribuintes deverão informar benefícios fiscais até 20 de julho",
-     "url": "https://www.jota.info/tributos/mp-1227-contribuintes-deverao-informar-beneficios-fiscais-ate-20-de-julho",
-     "data": "2024-06-21T07:48:13-03:00"
-    },
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Irregularidades da recente declaração de renúncias e benefícios",
-     "url": "https://conjur.com.br/2024-jun-25/irregularidades-da-recente-declaracao-de-beneficios-dirbi-e-suas-irregularidades/",
-     "data": "2024-06-25T20:18:34+00:00"
     }
    ]
   },
@@ -58882,10 +58879,10 @@
    ]
   },
   {
-   "id": "081de0bc4f",
+   "id": "38d20c60f4",
    "tipo": "noticia",
-   "titulo": "Relatório da reforma tributária é aprovado na CCJ do Senado e segue para plenário",
-   "resumo": "Entre as alterações no texto está a inclusão de empreendimentos sobre hidrogênio verde na lista dos que terão regime diferenciado",
+   "titulo": "A reforma da tributação do consumo e o contencioso tributário",
+   "resumo": "Em julho de 2023, a Câmara dos Deputados aprovou a Proposta de Emenda à Constituição (PEC) nº 45/2019, que altera o sistema tributário nacional. Encaminhado ao Senado, em outubro de 2023 o relator, senador Eduardo Braga, apresentou texto substitutivo, que aguarda apreciação da Comissão de Constituição e Justiça para…",
    "editoria": "Legislativo",
    "reforma": true,
    "citacoes": [
@@ -58894,7 +58891,7 @@
    "chaves": [
     "pec 45"
    ],
-   "data": "2023-11-07T16:08:26-03:00",
+   "data": "2023-11-05T11:00:00+00:00",
    "atualizada": "2023-11-08T22:20:00+00:00",
    "n_fontes": 3,
    "imagem": {
@@ -58902,6 +58899,13 @@
     "fonte": "JOTA"
    },
    "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "A reforma da tributação do consumo e o contencioso tributário",
+     "url": "https://conjur.com.br/2023-nov-05/processo-tributario-reforma-tributacao-consumo-contencioso-tributario/",
+     "data": "2023-11-05T11:00:00+00:00"
+    },
     {
      "fonte": "JOTA",
      "categoria": "imprensa",
@@ -69336,6 +69340,7 @@
     "ac269f5a59",
     "c437330e11",
     "c04150d05c",
+    "b46bf873b9",
     "06f671a97d",
     "83fef4b23e",
     "bc8de610d2",
@@ -69420,8 +69425,8 @@
     "6ef30f4d5e",
     "9d5f1e2de3",
     "2f748d927a",
+    "38d20c60f4",
     "09e8c6df76",
-    "081de0bc4f",
     "52b910d774",
     "965460840e",
     "5ef381f65d",
@@ -71131,21 +71136,6 @@
    "n_artigos": 0
   },
   {
-   "chave": "mp 1227",
-   "rotulo": "MP 1.227/2024",
-   "pautas": [
-    "e6739f851d",
-    "3bfe36077b",
-    "4eb9433c4d",
-    "ed7791da7d",
-    "1bc7fe7e66",
-    "01f037857a",
-    "a3b9afd5f7",
-    "3e89f50bff"
-   ],
-   "n_artigos": 0
-  },
-  {
    "chave": "tema 1309",
    "rotulo": "Tema 1.309",
    "pautas": [
@@ -71247,6 +71237,20 @@
     "8a322e0660",
     "6c8ad39da6",
     "1b72615736"
+   ],
+   "n_artigos": 0
+  },
+  {
+   "chave": "mp 1227",
+   "rotulo": "MP 1.227/2024",
+   "pautas": [
+    "e6739f851d",
+    "3bfe36077b",
+    "ed7791da7d",
+    "1bc7fe7e66",
+    "01f037857a",
+    "a3b9afd5f7",
+    "3e89f50bff"
    ],
    "n_artigos": 0
   },
@@ -71663,7 +71667,7 @@
     "643ef0576c",
     "1911d4a9b9",
     "f9237854ee",
-    "8c745999f0"
+    "50dfd2d946"
    ],
    "n_artigos": 0
   },
@@ -74792,6 +74796,7 @@
     "bc8de610d2",
     "83fef4b23e",
     "06f671a97d",
+    "b46bf873b9",
     "c04150d05c",
     "c437330e11",
     "ac269f5a59",
@@ -74902,7 +74907,7 @@
     "850109d9d3",
     "965460840e",
     "52b910d774",
-    "081de0bc4f",
+    "38d20c60f4",
     "09e8c6df76",
     "2f748d927a",
     "6ef30f4d5e",
@@ -77135,32 +77140,6 @@
     "discussao": "As matérias analisam as controvérsias jurídicas e a aplicabilidade concreta do dispositivo no Conselho Administrativo de Recursos Fiscais (Carf). Também é debatida a atuação das autoridades fiscais ao aplicarem a norma em casos da esfera criminal envolvendo propina, investigações, condenações e acordos de leniência."
    }
   },
-  "mp 1227": {
-   "chave": "mp 1227",
-   "rotulo": "MP 1.227/2024",
-   "sigla": "MP",
-   "tipo": "Medida Provisória",
-   "nome": "Medida Provisória nº 1.227/2024",
-   "data": "",
-   "ementa": "",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/mpv/mpv1227.htm",
-   "fonte_link": "Planalto",
-   "tipo_link": "direto",
-   "pautas": [
-    "3e89f50bff",
-    "a3b9afd5f7",
-    "01f037857a",
-    "1bc7fe7e66",
-    "4eb9433c4d",
-    "3bfe36077b",
-    "ed7791da7d",
-    "e6739f851d"
-   ],
-   "ia": {
-    "simples": "A Medida Provisória (MP) nº 1.227/2024 instituiu a Declaração de Incentivos, Renúncias, Benefícios e Imunidades de Natureza Tributária (Dirbi), exigindo que os contribuintes declarem os incentivos fiscais usufruídos com o objetivo de recompor a receita da União. A norma também estabeleceu condições para a fruição de benefícios e delegou a fiscalização e o julgamento do Imposto sobre a Propriedade Territorial Rural (ITR) aos municípios e ao Distrito Federal.",
-    "discussao": "As notícias apontam que a medida causou forte insatisfação no setor produtivo e no agronegócio, sendo criticada como uma privatização desproporcional da administração tributária. Além disso, os textos tratam da postergação do prazo de multas para a entrega da declaração e da análise de dados coletados sobre o alcance de incentivos fiscais e desonerações."
-   }
-  },
   "re 949297": {
    "chave": "re 949297",
    "rotulo": "RE 949.297",
@@ -77360,6 +77339,31 @@
    "ia": {
     "simples": "Diante da ausência de ementa oficial, as notícias informam que a Lei nº 14.596/2023 promoveu uma profunda reformulação nas regras de preços de transferência no Brasil, encerrando o modelo de margens fixas e aderindo ao padrão da Organização para a Cooperação e Desenvolvimento Econômico (OCDE). Na prática, a legislação introduziu o mecanismo de advanced pricing agreements (APA), alterou os limites à dedutibilidade de royalties e ampliou o rol de pessoas submetidas ao controle de operações artificiais para fins tributários.",
     "discussao": "Os artigos discutem os desafios práticos de adaptação enfrentados pelo setor de commodities, os impactos nas estruturas de thin capitalization e a elevação da carga tributária sobre grupos multinacionais. Também são debatidos o risco tributário gerado após o vencimento do prazo para adequação das estruturas empresariais e as dificuldades diante da iminente implementação dos acordos de precificação antecipada."
+   }
+  },
+  "mp 1227": {
+   "chave": "mp 1227",
+   "rotulo": "MP 1.227/2024",
+   "sigla": "MP",
+   "tipo": "Medida Provisória",
+   "nome": "Medida Provisória nº 1.227/2024",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/mpv/mpv1227.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "3e89f50bff",
+    "a3b9afd5f7",
+    "01f037857a",
+    "1bc7fe7e66",
+    "3bfe36077b",
+    "ed7791da7d",
+    "e6739f851d"
+   ],
+   "ia": {
+    "simples": "A Medida Provisória (MP) nº 1.227/2024 instituiu a Declaração de Incentivos, Renúncias, Benefícios e Imunidades de Natureza Tributária (Dirbi), exigindo que os contribuintes declarem os incentivos fiscais usufruídos com o objetivo de recompor a receita da União. A norma também estabeleceu condições para a fruição de benefícios e delegou a fiscalização e o julgamento do Imposto sobre a Propriedade Territorial Rural (ITR) aos municípios e ao Distrito Federal.",
+    "discussao": "As notícias apontam que a medida causou forte insatisfação no setor produtivo e no agronegócio, sendo criticada como uma privatização desproporcional da administração tributária. Além disso, os textos tratam da postergação do prazo de multas para a entrega da declaração e da análise de dados coletados sobre o alcance de incentivos fiscais e desonerações."
    }
   },
   "pl 15": {
@@ -77777,7 +77781,7 @@
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
-    "8c745999f0",
+    "50dfd2d946",
     "f9237854ee",
     "1911d4a9b9",
     "643ef0576c",
@@ -81854,7 +81858,11 @@
    "pautas": [
     "96c0bd46f3",
     "4be6334386"
-   ]
+   ],
+   "ia": {
+    "simples": "A Medida Provisória (MP) nº 1.271/2024 estabelece alíquota zero do Imposto de Importação até 31 de março de 2025 para medicamentos importados por pessoas físicas no Regime de Tributação Simplificada (RTS), limitados a US$ 10.000,00. Além disso, a norma define que plataformas devem prestar informações de operações de comércio eletrônico antecipadamente.",
+    "discussao": "As notícias tratam da garantia de alíquota zero na importação de medicamentos por remessas internacionais para pessoas físicas e da obrigação de plataformas informarem operações comerciais prévias."
+   }
   },
   "lei 288": {
    "chave": "lei 288",
@@ -81898,7 +81906,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+2483%2F2022",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "43311102a4",
     "5b475dbff3"
@@ -81946,7 +81954,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+2481%2F2022",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "138d276ce5",
     "5b475dbff3"
@@ -85812,7 +85820,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PLP+116",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "fc49dd6778"
    ]
@@ -87713,7 +87721,7 @@
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
-    "4eb9433c4d"
+    "3bfe36077b"
    ]
   },
   "pl 2238": {
@@ -87876,7 +87884,7 @@
    "ementa": "",
    "link": "https://www.lexml.gov.br/busca/search?keyword=1963",
    "fonte_link": "LexML",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "e902b01bd8"
    ]
@@ -88026,7 +88034,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+2484%2F2022",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "5b475dbff3"
    ]
@@ -89439,7 +89447,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PEC+46",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "e6fa1d415a"
    ]
