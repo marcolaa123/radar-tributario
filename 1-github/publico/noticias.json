@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-01T08:55:31.510953+00:00",
+ "gerado_em": "2027-01-01T10:58:36.090392+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,55 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "8617f4dc7a",
+   "tipo": "noticia",
+   "titulo": "Carf derruba contribuições previdenciárias sobre cessão de jovem aprendiz",
+   "resumo": "Caso envolve receitas decorrentes de cessão de mão de obra por entidade beneficente de assistência social",
+   "editoria": "Contencioso administrativo",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2027-01-01T10:11:29+00:00",
+   "atualizada": "2027-01-01T10:11:29+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2026/08/jovens-aprendizes-magnific-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Carf derruba contribuições previdenciárias sobre cessão de jovem aprendiz",
+     "url": "https://www.jota.info/tributos/carf-derruba-contribuicoes-previdenciarias-sobre-cessao-de-jovem-aprendiz",
+     "data": "2027-01-01T10:11:29+00:00"
+    }
+   ]
+  },
+  {
+   "id": "82bef7ab33",
+   "tipo": "video",
+   "titulo": "Por que tanta gente de alta renda quer virar PJ? A conta do CLT x PJ",
+   "resumo": "Por que tanta gente de alta renda quer virar PJ? A conta explica. CLT: 68,17% de encargos sobre o salário bruto. PJ no Simples ou no lucro presumido: de 9% a 21% do faturamento. Estudo da FGV, encomendado pela OAB-SP e entregue ao presidente do STF: para quem ganha mais de dois tetos do INSS (R$ 16.951 por mês), são 415 mil celetistas e 310 mil que já atuam como PJ. Se todos os celetistas dessa faixa migrassem, a perda estimada seria de R$ 111,5 bi por ano (R$ 38 bi só na Previdência). No cenário mais amplo, até R$ 200 bi por ano. São projeções do estudo.",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2027-01-01T09:00:02+00:00",
+   "atualizada": "2027-01-01T09:00:02+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Auditor Jefferson Valentin",
+     "categoria": "video",
+     "titulo": "Por que tanta gente de alta renda quer virar PJ? A conta do CLT x PJ",
+     "url": "https://www.youtube.com/shorts/ZdPdFom2Z8I",
+     "data": "2027-01-01T09:00:02+00:00"
+    }
+   ]
+  },
   {
    "id": "f2d1fc7871",
    "tipo": "artigo",
@@ -15883,36 +15932,6 @@
      "data": "2026-12-02T11:00:07+00:00"
     }
    ]
-  },
-  {
-   "id": "8fad3c26c2",
-   "tipo": "noticia",
-   "titulo": "Reforma tributária e regulamentação de tributos são tema de livro",
-   "resumo": "Coordenada Janssen Murayama e Adilson Rodrigues Pires, a obra reúne análises da LC 214/25 artigo por artigo, com contribuições de membros da Comissão de Direito Tributário e Financeiro do IAB.",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [
-    "LC 214/2025"
-   ],
-   "chaves": [
-    "lc 214"
-   ],
-   "data": "2026-12-02T10:37:24-03:00",
-   "atualizada": "2026-12-02T10:37:24-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__12__SL__02__SL__cropped_bl0xbqme.dei.png._PROC_CP75CCH31622400.png?v=20261202125353",
-    "fonte": "Migalhas"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas",
-     "categoria": "imprensa",
-     "titulo": "Reforma tributária e regulamentação de tributos são tema de livro",
-     "url": "https://www.migalhas.com.br/quentes/469699/reforma-tributaria-e-regulamentacao-de-tributos-sao-tema-de-livro",
-     "data": "2026-12-02T10:37:24-03:00"
-    }
-   ]
   }
  ],
  "historico": [
@@ -20782,10 +20801,10 @@
    ]
   },
   {
-   "id": "50dfd2d946",
+   "id": "8c745999f0",
    "tipo": "noticia",
-   "titulo": "Justiça Federal suspende imposto de exportação de 12% sobre petróleo",
-   "resumo": "A 17ª Vara Federal de Brasília suspendeu, nesta quinta-feira (27/8), em decisão liminar, a cobrança de alíquota de 12% do imposto de exportação incidente sobre a venda de óleos brutos de petróleo e de minerais betuminosos (rochas e substâncias ricas em hidrocarbonetos).",
+   "titulo": "Justiça Federal do DF dá liminar para suspender imposto sobre exportação de petróleo",
+   "resumo": "A decisão derruba a resolução do Comitê Executivo de Gestão da Câmara de Comércio Exterior (Gecex), que manteve o imposto de 12%",
    "editoria": "Normas e Fisco",
    "reforma": false,
    "citacoes": [
@@ -20794,11 +20813,21 @@
    "chaves": [
     "mp 1340"
    ],
-   "data": "2026-08-28T19:45:38+00:00",
+   "data": "2026-08-27T17:34:47-03:00",
    "atualizada": "2026-09-01T16:02:38+00:00",
-   "n_fontes": 1,
-   "imagem": null,
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2023/03/john-cameron-tm9rt6btmys-unsplash-e1678376417712.jpg",
+    "fonte": "JOTA"
+   },
    "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Justiça Federal do DF dá liminar para suspender imposto sobre exportação de petróleo",
+     "url": "https://www.jota.info/tributos/justica-federal-do-df-da-liminar-para-suspender-imposto-sobre-exportacao-de-petroleo",
+     "data": "2026-08-27T17:34:47-03:00"
+    },
     {
      "fonte": "Conjur",
      "categoria": "imprensa",
@@ -71667,7 +71696,7 @@
     "643ef0576c",
     "1911d4a9b9",
     "f9237854ee",
-    "50dfd2d946"
+    "8c745999f0"
    ],
    "n_artigos": 0
   },
@@ -74861,8 +74890,8 @@
     "feeaffefc3"
    ],
    "ia": {
-    "simples": "Publicada em 26 de dezembro de 2025, a Lei Complementar (LC) nº 224/2025 promoveu uma redução linear de incentivos e benefícios tributários, além de reonerar operações e elevar a tributação sobre o lucro presumido. Na prática, a norma preserva da redução de incentivos os projetos voltados à cultura, ao audiovisual e ao esporte.",
-    "discussao": "As notícias debatem se o lucro presumido é um benefício fiscal ou um método de apuração, o que motivou ações na Justiça sobre o aumento da tributação de clínicas. Além disso, questionam-se os impactos da reoneração de operações sobre o direito ao crédito e os limites da não cumulatividade."
+    "simples": "A Lei Complementar (LC) nº 224/2025 estabelece critérios para a concessão, o monitoramento e a avaliação de benefícios tributários federais, além de prever a redução desses incentivos. Na prática, o texto orienta a governança de gastos tributários da União e exige a publicação de um decreto do governo para regulamentar seus dispositivos.",
+    "discussao": "As notícias debatem a exclusão dos setores de cultura, audiovisual e esporte da redução de incentivos, além dos impactos da nova legislação na tributação de clínicas e nas regras de equiparação hospitalar. Discute-se também a contradição entre a reoneração de operações e a vedação ao direito de crédito no Programa de Integração Social ("
    }
   },
   "pec 45": {
@@ -77781,7 +77810,7 @@
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
-    "50dfd2d946",
+    "8c745999f0",
     "f9237854ee",
     "1911d4a9b9",
     "643ef0576c",
@@ -81878,7 +81907,11 @@
    "pautas": [
     "08f64e5280",
     "b016efdddf"
-   ]
+   ],
+   "ia": {
+    "simples": "Conforme as notícias, a norma estabeleceu a Zona Franca de Manaus (ZFM) por meio de um regime especial de incentivos fiscais destinado ao desenvolvimento de um centro industrial, comercial e agropecuário na região amazônica. Essa iniciativa representa um marco no planejamento fiscal e no desenvolvimento econômico brasileiro. Em termos práticos, a medida viabilizou o surgimento de um parque industrial sofisticado e moderno com diversas empresas.",
+    "discussao": "As publicações tratam da incidência tributária sobre importações realizadas na ZFM. Além disso, discute-se quais são os impactos fiscais decorrentes do desinternamento de mercadorias voltadas ao consumo interno."
+   }
   },
   "pl 780": {
    "chave": "pl 780",
@@ -81894,7 +81927,11 @@
    "pautas": [
     "4f8ef7f1dc",
     "e8bdb90d05"
-   ]
+   ],
+   "ia": {
+    "simples": "Diante da indisponibilidade da ementa oficial, as notícias informam que o Projeto de Lei (PL) nº 780/2019 deu origem a uma legislação que amplia o incentivo fiscal ao esporte em Minas Gerais. Na prática, a medida triplica o limite percentual da receita do Imposto sobre Circulação de Mercadorias e Serviços (ICMS) voltada ao benefício de projetos esportivos estaduais.",
+    "discussao": "Os textos tratam da aprovação da proposta pelos deputados da Assembleia Legislativa de Minas Gerais e da subsequente sanção da lei que amplia o incentivo ao setor esportivo."
+   }
   },
   "pl 2483": {
    "chave": "pl 2483",
@@ -85820,7 +85857,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PLP+116",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "fc49dd6778"
    ]
@@ -88049,7 +88086,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+2485%2F2022",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "5b475dbff3"
    ]
@@ -88064,7 +88101,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+2489%2F2022",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "5b475dbff3"
    ]
@@ -88274,7 +88311,7 @@
    "ementa": "",
    "link": "https://www.lexml.gov.br/busca/search?keyword=960",
    "fonte_link": "LexML",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "08e65b5192"
    ]
