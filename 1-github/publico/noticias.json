@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-01T10:58:36.090392+00:00",
+ "gerado_em": "2027-01-01T12:55:16.109756+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15827,111 +15827,6 @@
     }
    ],
    "resumo_ia": "A Receita Federal inaugurou as novas instalações da Aduana da Ponte Internacional Tancredo Neves, situada na fronteira entre o Brasil e a Argentina. Na prática, a medida serve para melhorar e modernizar os procedimentos aduaneiros no local. Como as duas fontes fornecidas apresentam exatamente o mesmo conteúdo, não há divergências entre elas."
-  },
-  {
-   "id": "417e7b80b0",
-   "tipo": "noticia",
-   "titulo": "Balanço 2023-2026: Receita Estadual garante R$ 17,4 bilhões de arrecadação com combate à sonegação fiscal em Minas Gerais Tue Dec 01 14:00:00 BRT 2026",
-   "resumo": "Secretaria de Estado da Fazenda - Site oficial da Secretaria de Estado da Fazenda de Minas Gerais",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-02T12:00:00+00:00",
-   "atualizada": "2026-12-02T12:00:00+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "SEF/MG",
-     "categoria": "oficial",
-     "titulo": "Balanço 2023-2026: Receita Estadual garante R$ 17,4 bilhões de arrecadação com combate à sonegação fiscal em Minas Gerais Tue Dec 01 14:00:00 BRT 2026",
-     "url": "https://www.fazenda.mg.gov.br/noticias/2026/2026.12.02_Balanco_Operacoes/index.html",
-     "data": "2026-12-02T12:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "dbb0ec3b79",
-   "tipo": "noticia",
-   "titulo": "Sinprofaz realiza congresso sobre segurança jurídica e reforma tributária",
-   "resumo": "Programação de congresso da Sinprofaz prevê painéis sobre transação tributária, inteligência fiscal, coisa julgada e combate à sonegação",
-   "editoria": "Legislativo",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-11-27T15:21:37-03:00",
-   "atualizada": "2026-12-02T11:51:11-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2026/12/valeria-gomes-jota.jpeg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "Sinprofaz realiza congresso sobre segurança jurídica e reforma tributária",
-     "url": "https://www.jota.info/tributos/sinprofaz-promove-congresso-sobre-seguranca-juridica-e-reforma-tributaria",
-     "data": "2026-11-27T15:21:37-03:00"
-    },
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "Reforma deve ampliar atribuições e exigir fortalecimento da PGFN, diz Sinprofaz",
-     "url": "https://www.jota.info/tributos/reforma-deve-ampliar-atribuicoes-e-exigir-fortalecimento-da-pgfn-diz-sinprofaz",
-     "data": "2026-12-02T11:51:11-03:00"
-    }
-   ]
-  },
-  {
-   "id": "68efd8ac49",
-   "tipo": "video",
-   "titulo": "Atenção ao Programa Nacional de Conformidade Tributária. Saiu Hoje!",
-   "resumo": "",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-02T11:49:52+00:00",
-   "atualizada": "2026-12-02T11:49:52+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Auditor Jefferson Valentin",
-     "categoria": "video",
-     "titulo": "Atenção ao Programa Nacional de Conformidade Tributária. Saiu Hoje!",
-     "url": "https://www.youtube.com/shorts/eXcw6atfK_Q",
-     "data": "2026-12-02T11:49:52+00:00"
-    }
-   ]
-  },
-  {
-   "id": "6628693bdf",
-   "tipo": "noticia",
-   "titulo": "Cide-Royalties, Tema/STF 914, Súmula Carf 253 e rendimentos do titular da obra",
-   "resumo": "Relatou-se também que o STF iniciara o julgamento, havendo divergência quanto à incidência da Cide sobre a remuneração de direitos autorais",
-   "editoria": "STF",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-02T11:00:07+00:00",
-   "atualizada": "2026-12-02T11:00:07+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2020/09/caricatura-thais-laurentiis1.png",
-    "fonte": "Conjur"
-   },
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Cide-Royalties, Tema/STF 914, Súmula Carf 253 e rendimentos do titular da obra",
-     "url": "https://conjur.com.br/2026-dez-02/cide-royalties-tema-stf-914-sumula-carf-253-e-os-rendimentos-do-titular-da-obra/",
-     "data": "2026-12-02T11:00:07+00:00"
-    }
-   ]
   }
  ],
  "historico": [
@@ -26356,6 +26251,43 @@
    ]
   },
   {
+   "id": "0d322f4c54",
+   "tipo": "noticia",
+   "titulo": "Receita Federal realiza oitava live do IRPF com o tema \"Tributação de Altas Rendas - Lei 15.270/2025\"",
+   "resumo": "Lives ocorrerão todas as quartas-feiras, com temas variados para orientar contribuintes sobre o IRPF 2026.",
+   "editoria": "Normas e Fisco",
+   "reforma": false,
+   "citacoes": [
+    "Lei 15.270/2025"
+   ],
+   "chaves": [
+    "lei 15270"
+   ],
+   "data": "2026-05-04T07:40:16-03:00",
+   "atualizada": "2026-05-04T11:42:37-03:00",
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/maio/receita-federal-realiza-oitava-live-do-irpf-com-o-tema-tributacao-de-altas-rendas/ir-26-banner.png/@@images/57542823-650f-4f4b-be72-8a7a2c287e89.png",
+    "fonte": "Receita Federal"
+   },
+   "itens": [
+    {
+     "fonte": "Receita Federal",
+     "categoria": "oficial",
+     "titulo": "Receita Federal realiza oitava live do IRPF com o tema \"Tributação de Altas Rendas - Lei 15.270/2025\"",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/maio/receita-federal-realiza-oitava-live-do-irpf-com-o-tema-tributacao-de-altas-rendas",
+     "data": "2026-05-04T07:40:16-03:00"
+    },
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Receita Federal realiza oitava live do IRPF com o tema Tributação de Altas Rendas - Lei 15.270/2025",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/maio/receita-federal-realiza-oitava-live-do-irpf-com-o-tema-tributacao-de-altas-rendas-lei-15-270-2025",
+     "data": "2026-05-04T11:42:37-03:00"
+    }
+   ]
+  },
+  {
    "id": "b0f5f6bd8c",
    "tipo": "noticia",
    "titulo": "Dedutibilidade dos juros de mora sobre IRPJ e CSLL e a autonomia das despesas financeiras",
@@ -26379,36 +26311,6 @@
      "titulo": "Dedutibilidade dos juros de mora sobre IRPJ e CSLL e a autonomia das despesas financeiras",
      "url": "https://conjur.com.br/2026-mai-04/dedutibilidade-dos-juros-de-mora-sobre-irpj-e-csll-e-a-autonomia-das-despesas-financeiras-2/",
      "data": "2026-05-04T11:00:50+00:00"
-    }
-   ]
-  },
-  {
-   "id": "0d322f4c54",
-   "tipo": "noticia",
-   "titulo": "Receita Federal realiza oitava live do IRPF com o tema \"Tributação de Altas Rendas - Lei 15.270/2025\"",
-   "resumo": "Lives ocorrerão todas as quartas-feiras, com temas variados para orientar contribuintes sobre o IRPF 2026.",
-   "editoria": "Normas e Fisco",
-   "reforma": false,
-   "citacoes": [
-    "Lei 15.270/2025"
-   ],
-   "chaves": [
-    "lei 15270"
-   ],
-   "data": "2026-05-04T07:40:16-03:00",
-   "atualizada": "2026-05-04T07:40:16-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/maio/receita-federal-realiza-oitava-live-do-irpf-com-o-tema-tributacao-de-altas-rendas/ir-26-banner.png/@@images/57542823-650f-4f4b-be72-8a7a2c287e89.png",
-    "fonte": "Receita Federal"
-   },
-   "itens": [
-    {
-     "fonte": "Receita Federal",
-     "categoria": "oficial",
-     "titulo": "Receita Federal realiza oitava live do IRPF com o tema \"Tributação de Altas Rendas - Lei 15.270/2025\"",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/maio/receita-federal-realiza-oitava-live-do-irpf-com-o-tema-tributacao-de-altas-rendas",
-     "data": "2026-05-04T07:40:16-03:00"
     }
    ]
   },
@@ -69398,9 +69300,9 @@
    "n_artigos": 2,
    "ficha": {
     "nome": "Redução de benefícios tributários federais",
-    "o_que_e": "A Lei Complementar (LC) nº 224/2025 promoveu a redução linear de incentivos e benefícios tributários federais. A norma altera regras de créditos de impostos e eleva a tributação no regime do lucro presumido. Na prática, a medida aumenta a quantidade de tributos pagos pelas empresas atingidas.",
-    "discussao": "Empresas e tribunais discutem se o lucro presumido é benefício fiscal ou método de apuração. Também há disputas sobre os limites do direito ao crédito e a reoneração de operações.",
-    "recente": "Uma lei foi sancionada para retirar incentivos fiscais à cultura, ao audiovisual e ao esporte da redução prevista na LC 224/2025. A nova regra também livra esses projetos do Imposto de Renda da Pessoa Jurídica (IRPJ) e da Contribuição Social sobre o Lucro Líquido (CSLL) a partir de 2027."
+    "o_que_e": "A Lei Complementar (LC) nº 224/2025 determinou o corte linear de incentivos fiscais federais e fixou critérios para a concessão e o controle dessas desonerações. Na prática, a mudança aumenta a cobrança tributária de empresas optantes pelo lucro presumido, com impacto no cálculo do Imposto de Renda da Pessoa Jurídica (IRPJ) e da Contribuição Social sobre o Lucro Líquido (CSLL).",
+    "discussao": "Contribuintes e o Poder Judiciário debatem se o lucro presumido pode ser classificado como benefício fiscal ou mero método de apuração, resultando em decisões que afastam o aumento da tributação. Há também disputas sobre as restrições ao aproveitamento de créditos fiscais e regras de não cumulatividade.",
+    "recente": "O governo federal deve publicar um decreto para regulamentar o monitoramento e a governança dos incentivos fiscais criados pela norma. Paralelamente, uma nova legislação sancionada retirou os incentivos à cultura, ao audiovisual e ao esporte da redução geral de benefícios."
    }
   },
   {
@@ -81583,7 +81485,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PLP+164%2F2022",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "cea265c3b5",
     "194e05b699"
@@ -82644,7 +82546,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PLP+342%2F2026",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "42a209cc34"
    ]
@@ -88566,7 +88468,7 @@
    "ementa": "",
    "link": "https://www.lexml.gov.br/busca/search?keyword=1175",
    "fonte_link": "LexML",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "ddda54357e"
    ]
@@ -88761,7 +88663,7 @@
    "ementa": "",
    "link": "https://www.lexml.gov.br/busca/search?keyword=400",
    "fonte_link": "LexML",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "a144e739b2"
    ]
@@ -89484,7 +89386,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PEC+46",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "e6fa1d415a"
    ]
