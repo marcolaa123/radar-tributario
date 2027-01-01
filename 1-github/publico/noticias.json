@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-01T18:55:16.152113+00:00",
+ "gerado_em": "2027-01-01T20:54:49.679886+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15554,78 +15554,6 @@
      "titulo": "Tributação da renda na era digital: do nexo físico ao labirinto dos Dois Pilares",
      "url": "https://www.jota.info/opiniao-e-analise/artigos/tributacao-da-renda-na-era-digital-do-nexo-fisico-ao-labirinto-dos-dois-pilares",
      "data": "2026-12-03T00:28:29-03:00"
-    }
-   ]
-  },
-  {
-   "id": "03abf5fec7",
-   "tipo": "video",
-   "titulo": "PROGRAMA DE CONFORMIDADE TRIBUTÁRIA SABOR GENEROSIDADE",
-   "resumo": "",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-02T20:17:38+00:00",
-   "atualizada": "2026-12-02T20:17:38+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Flávia Holanda Gaeta",
-     "categoria": "video",
-     "titulo": "PROGRAMA DE CONFORMIDADE TRIBUTÁRIA SABOR GENEROSIDADE",
-     "url": "https://www.youtube.com/shorts/oawSNE7_v90",
-     "data": "2026-12-02T20:17:38+00:00"
-    }
-   ]
-  },
-  {
-   "id": "5465f780f0",
-   "tipo": "noticia",
-   "titulo": "Congresso instala comissão para analisar regras do Imposto Seletivo para 2027",
-   "resumo": "Medida provisória define alíquotas para o primeiro ano de cobrança; relator é o deputado Reginaldo Lopes",
-   "editoria": "Legislativo",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-02T20:07:00-03:00",
-   "atualizada": "2026-12-02T20:07:00-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://www.camara.leg.br/midias/image/2026/12/55686873615-9f84e32807-o-1-768x512.jpg",
-    "fonte": "Agência Câmara"
-   },
-   "itens": [
-    {
-     "fonte": "Agência Câmara",
-     "categoria": "oficial",
-     "titulo": "Congresso instala comissão para analisar regras do Imposto Seletivo para 2027",
-     "url": "https://www.camara.leg.br/noticias/1325213-congresso-instala-comissao-para-analisar-regras-do-imposto-seletivo-para-2027",
-     "data": "2026-12-02T20:07:00-03:00"
-    }
-   ]
-  },
-  {
-   "id": "ba40b0b182",
-   "tipo": "video",
-   "titulo": "Formação de preço: o produto que mais vende é o que mais deixa resultado?",
-   "resumo": "Trecho da conversa entre Augusto Mansur e Nikolas Belfort no curso Gestão, Tributos e Resultado. O Nikolas começa pela formação do preço: o produto que mais vende nem sempre é o que mais contribui, e a pergunta é se o preço foi montado para vender ou para deixar resultado. Não basta comparar quanto se paga e quanto se cobra sem ver como o tributo pesa em cada produto. O Augusto fecha: o tributo fica no meio da conta, entre o preço e a margem. Curso Gestão, Tributos e Resultado (12 aulas em vídeo, com e-book em PDF): https://agorafiscal.com.br/curso-gestao-tributos-e-resultado/?utm_source=youtu",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-02T20:00:08+00:00",
-   "atualizada": "2026-12-02T20:00:08+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Ágora Fiscal",
-     "categoria": "video",
-     "titulo": "Formação de preço: o produto que mais vende é o que mais deixa resultado?",
-     "url": "https://www.youtube.com/shorts/qHo0l2_OTYI",
-     "data": "2026-12-02T20:00:08+00:00"
     }
    ]
   }
@@ -32396,26 +32324,35 @@
    ]
   },
   {
-   "id": "4a409c0c13",
+   "id": "d1ed1d7b29",
    "tipo": "noticia",
-   "titulo": "Lei Complementar nº 225/2026 coloca o Brasil no mesmo patamar das administrações tributárias mais modernas do mundo",
-   "resumo": "Novo marco legal moderniza a Administração Tributária, fortalece a segurança jurídica e institui tratamento diferenciado ao bom contribuinte e ao devedor contumaz.",
+   "titulo": "Lei 225/2026 coloca o país no patamar das administrações tributárias mais modernas do mundo",
+   "resumo": "O novo marco legal, sancionado pelo presidente Lula, reforça a eficiência do sistema, amplia a segurança jurídica e estabelece relação mais equilibrada, transparente e previsível entre o Estado e os contribuintes",
    "editoria": "Mercado e setores",
    "reforma": false,
    "citacoes": [
-    "LC 225/2026"
+    "LC 225/2026",
+    "Lei 225/2026"
    ],
    "chaves": [
-    "lc 225"
+    "lc 225",
+    "lei 225"
    ],
-   "data": "2026-01-09T17:26:52-03:00",
+   "data": "2026-01-09T17:11:48-03:00",
    "atualizada": "2026-01-09T17:26:52-03:00",
-   "n_fontes": 1,
+   "n_fontes": 2,
    "imagem": {
     "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/janeiro/lei-complementar-no-225-2026-coloca-o-brasil-no-mesmo-patamar-das-administracoes-tributarias-mais-modernas-do-mundo/recuperacao-tributaria.png/@@images/374f4aff-d76f-42c0-82ef-27245c64c27a.png",
     "fonte": "Receita Federal"
    },
    "itens": [
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Lei 225/2026 coloca o país no patamar das administrações tributárias mais modernas do mundo",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/janeiro/lei-225-2026-coloca-o-pais-no-patamar-das-administracoes-tributarias-mais-modernas-do-mundo",
+     "data": "2026-01-09T17:11:48-03:00"
+    },
     {
      "fonte": "Receita Federal",
      "categoria": "oficial",
@@ -41495,13 +41432,6 @@
     {
      "fonte": "Conjur",
      "categoria": "imprensa",
-     "titulo": "Tributação das altas rendas e miscelânea metódica no cálculo do redutor previsto pelo PL 1.087",
-     "url": "https://conjur.com.br/2025-mai-12/tributacao-das-altas-rendas-e-miscelanea-metodica-no-calculo-do-redutor-previsto-pelo-pl-1-087/",
-     "data": "2025-05-12T10:02:29+00:00"
-    },
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
      "titulo": "Alterações necessárias na reforma do imposto de renda",
      "url": "https://conjur.com.br/2025-mai-13/pl-1-087-2025-alteracoes-necessarias/",
      "data": "2025-05-13T09:34:42+00:00"
@@ -41562,6 +41492,33 @@
      "titulo": "Preços de transferência no Brasil: novo marco legal e desafios na prática tributária",
      "url": "https://conjur.com.br/2025-mai-12/precos-de-transferencia-no-brasil-novo-marco-legal-e-os-desafios-na-pratica-tributaria/",
      "data": "2025-05-12T21:27:29+00:00"
+    }
+   ]
+  },
+  {
+   "id": "cb08866a87",
+   "tipo": "noticia",
+   "titulo": "Tributação das altas rendas e miscelânea metódica no cálculo do redutor previsto pelo PL 1.087",
+   "resumo": "O Brasil tem um sistema tributário regressivo e que, portanto, termina por onerar proporcionalmente mais quem tem menos capacidade contributiva. Isso decorre de muitos fatores distintos, mas, fundamentalmente, em razão de termos um sistema majoritariamente baseado na tributação sobre o consumo (que é ínsita e…",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [
+    "PL 1.087"
+   ],
+   "chaves": [
+    "pl 1087"
+   ],
+   "data": "2025-05-12T10:02:29+00:00",
+   "atualizada": "2025-05-12T10:02:29+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Tributação das altas rendas e miscelânea metódica no cálculo do redutor previsto pelo PL 1.087",
+     "url": "https://conjur.com.br/2025-mai-12/tributacao-das-altas-rendas-e-miscelanea-metodica-no-calculo-do-redutor-previsto-pelo-pl-1-087/",
+     "data": "2025-05-12T10:02:29+00:00"
     }
    ]
   },
@@ -69450,7 +69407,7 @@
    "rotulo": "LC 225/2026",
    "pautas": [
     "8a069717c4",
-    "4a409c0c13",
+    "d1ed1d7b29",
     "1a5fe0c8e9",
     "57b810e9a6",
     "c8a7090d4e",
@@ -69670,6 +69627,53 @@
    }
   },
   {
+   "chave": "pl 1087",
+   "rotulo": "PL 1.087/2025",
+   "pautas": [
+    "e41290ca40",
+    "78a926d8b5",
+    "78c4292a9e",
+    "50060b9bc0",
+    "0710822e2d",
+    "ae9b7d02be",
+    "f160a24203",
+    "539d1b3528",
+    "c66f52a41a",
+    "13db5d6f1c",
+    "cb08866a87",
+    "1316d9dba2",
+    "e95bb38cb7",
+    "073d54a0fd",
+    "7b20caa0f8",
+    "385474688d",
+    "3cff9a0239",
+    "e35ab7dd87",
+    "2606da6b56",
+    "4aa0b3e2d4",
+    "0cc2e67a61",
+    "eaa9f1f653",
+    "2e898c2a1f",
+    "0c2ebaa255",
+    "d6c3ebb287",
+    "4bcbd33b68",
+    "01fc5a24bd",
+    "9a15ae9e01",
+    "42d0f7f0e2",
+    "75bff6d900",
+    "9d7a1c94c8",
+    "1bd6cfe0e6",
+    "ff21926af4",
+    "6e8a75ffe3"
+   ],
+   "n_artigos": 2,
+   "ficha": {
+    "nome": "Alterações no Imposto de Renda",
+    "o_que_e": "O Projeto de Lei (PL) nº 1.087/2025 eleva a faixa de isenção do Imposto de Renda das Pessoas Físicas (IRPF) para quem ganha até cinco mil reais mensais. A norma também passa a tributar lucros e dividendos e institui a cobrança mínima sobre altas rendas. Na prática, os trabalhadores de menor renda deixam de pagar o imposto, enquanto empresários e investidores passam a ter seus ganhos de empresas tributados.",
+    "discussao": "Advogados, contadores e investidores questionam a insegurança jurídica nas regras de transição de lucros e os impactos em investidores estrangeiros. A discussão envolve ainda a redação do cálculo da alíquota efetiva e propostas de tributação sobre apostas.",
+    "recente": "O projeto foi aprovado e transformou-se na Lei nº 15.270/2025. Com a instituição da tributação mínima para altas rendas, famílias empresárias reavaliam o uso de estruturas como holdings para reorganizar seus gastos."
+   }
+  },
+  {
    "chave": "lei 14689",
    "rotulo": "Lei 14.689/2023",
    "pautas": [
@@ -69713,52 +69717,6 @@
     "o_que_e": "A Lei nº 14.689/2023 restabelece o voto de qualidade para desempate de julgamentos no Conselho Administrativo de Recursos Fiscais (Carf). Na prática, a norma dá o voto decisivo ao presidente em caso de empate, mas garante contrapartidas ao contribuinte derrotado, como a exclusão de multas.",
     "discussao": "Tributaristas e o próprio governo discutem quais multas devem ser excluídas e como aplicar as regras do benefício fiscal.",
     "recente": "A 1ª Turma do Superior Tribunal de Justiça (STJ) vai decidir se os benefícios da lei são aplicáveis quando o voto de qualidade no Carf é usado apenas para definir a decadência."
-   }
-  },
-  {
-   "chave": "pl 1087",
-   "rotulo": "PL 1.087/2025",
-   "pautas": [
-    "e41290ca40",
-    "78a926d8b5",
-    "78c4292a9e",
-    "50060b9bc0",
-    "0710822e2d",
-    "ae9b7d02be",
-    "f160a24203",
-    "539d1b3528",
-    "c66f52a41a",
-    "13db5d6f1c",
-    "1316d9dba2",
-    "e95bb38cb7",
-    "073d54a0fd",
-    "7b20caa0f8",
-    "385474688d",
-    "3cff9a0239",
-    "e35ab7dd87",
-    "2606da6b56",
-    "4aa0b3e2d4",
-    "0cc2e67a61",
-    "eaa9f1f653",
-    "2e898c2a1f",
-    "0c2ebaa255",
-    "d6c3ebb287",
-    "4bcbd33b68",
-    "01fc5a24bd",
-    "9a15ae9e01",
-    "42d0f7f0e2",
-    "75bff6d900",
-    "9d7a1c94c8",
-    "1bd6cfe0e6",
-    "ff21926af4",
-    "6e8a75ffe3"
-   ],
-   "n_artigos": 2,
-   "ficha": {
-    "nome": "Alterações no Imposto de Renda",
-    "o_que_e": "O Projeto de Lei (PL) nº 1.087/2025 eleva a faixa de isenção do Imposto de Renda das Pessoas Físicas (IRPF) para quem ganha até cinco mil reais mensais. A norma também passa a tributar lucros e dividendos e institui a cobrança mínima sobre altas rendas. Na prática, os trabalhadores de menor renda deixam de pagar o imposto, enquanto empresários e investidores passam a ter seus ganhos de empresas tributados.",
-    "discussao": "Advogados, contadores e investidores questionam a insegurança jurídica nas regras de transição de lucros e os impactos em investidores estrangeiros. A discussão envolve ainda a redação do cálculo da alíquota efetiva e propostas de tributação sobre apostas.",
-    "recente": "O projeto foi aprovado e transformou-se na Lei nº 15.270/2025. Com a instituição da tributação mínima para altas rendas, famílias empresárias reavaliam o uso de estruturas como holdings para reorganizar seus gastos."
    }
   },
   {
@@ -75022,7 +74980,7 @@
     "c8a7090d4e",
     "57b810e9a6",
     "1a5fe0c8e9",
-    "4a409c0c13",
+    "d1ed1d7b29",
     "8a069717c4"
    ],
    "ia": {
@@ -75207,6 +75165,58 @@
     "discussao": "As notícias tratam do pagamento único de honorários advocatícios na desistência de ação judicial e da interpretação do prazo de dois anos de impedimento para novos acordos após rescisão. Também são debatidos o rito do contencioso administrativo aplicável ao devedor contumaz e os critérios de apuração da capacidade de pagamento."
    }
   },
+  "pl 1087": {
+   "chave": "pl 1087",
+   "rotulo": "PL 1.087/2025",
+   "sigla": "PL",
+   "tipo": "Projeto de Lei",
+   "nome": "Projeto de Lei nº 1.087/2025",
+   "data": "",
+   "ementa": "Altera a legislação do imposto sobre a renda para instituir a redução do imposto devido nas bases de cálculo mensal e anual e a tributação mínima para as pessoas físicas que auferem altas rendas, e dá outras providências.",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2487436",
+   "fonte_link": "Câmara dos Deputados",
+   "tipo_link": "direto",
+   "pautas": [
+    "6e8a75ffe3",
+    "ff21926af4",
+    "1bd6cfe0e6",
+    "9d7a1c94c8",
+    "75bff6d900",
+    "9a15ae9e01",
+    "42d0f7f0e2",
+    "01fc5a24bd",
+    "4bcbd33b68",
+    "d6c3ebb287",
+    "0c2ebaa255",
+    "2e898c2a1f",
+    "eaa9f1f653",
+    "0cc2e67a61",
+    "4aa0b3e2d4",
+    "2606da6b56",
+    "e35ab7dd87",
+    "3cff9a0239",
+    "385474688d",
+    "7b20caa0f8",
+    "073d54a0fd",
+    "e95bb38cb7",
+    "1316d9dba2",
+    "13db5d6f1c",
+    "cb08866a87",
+    "c66f52a41a",
+    "539d1b3528",
+    "f160a24203",
+    "ae9b7d02be",
+    "0710822e2d",
+    "50060b9bc0",
+    "78a926d8b5",
+    "78c4292a9e",
+    "e41290ca40"
+   ],
+   "ia": {
+    "simples": "O Projeto de Lei nº 1.087/2025 altera a legislação do imposto sobre a renda para instituir uma tributação mínima para pessoas físicas que recebem altas rendas. Com efeito prático nas apurações dos contribuintes, a medida também estabelece a redução do tributo devido nas bases de cálculo mensal e anual.",
+    "discussao": "Os textos debatem a instituição da tributação de lucros e dividendos, com foco nas incertezas das regras de transição sobre estoques de lucros e na necessidade de revisar estruturas empresariais. Também abordam como o projeto, aliado a decisões judiciais, torna o pagamento de juros sobre o capital próprio (JCP) um mecanismo mais atrativo para empresas e investidores."
+   }
+  },
   "lei 14689": {
    "chave": "lei 14689",
    "rotulo": "Lei 14.689/2023",
@@ -75256,57 +75266,6 @@
    "ia": {
     "simples": "A Lei nº 14.689/2023 restabeleceu o voto de qualidade como critério de desempate em julgamentos no Conselho Administrativo de Recursos Fiscais (Carf). A legislação introduziu novas consequências e benefícios fiscais para essas situações, tais como a exclusão de multas e a dispensa de garantias.",
     "discussao": "O Superior Tribunal de Justiça (STJ) analisa se os benefícios da lei se aplicam quando o voto de qualidade decide sobre a decadência da cobrança. Também são debatidas divergências sobre a definição de quais multas são excluídas e a aplicação retroativa da dispensa de garantias."
-   }
-  },
-  "pl 1087": {
-   "chave": "pl 1087",
-   "rotulo": "PL 1.087/2025",
-   "sigla": "PL",
-   "tipo": "Projeto de Lei",
-   "nome": "Projeto de Lei nº 1.087/2025",
-   "data": "",
-   "ementa": "Altera a legislação do imposto sobre a renda para instituir a redução do imposto devido nas bases de cálculo mensal e anual e a tributação mínima para as pessoas físicas que auferem altas rendas, e dá outras providências.",
-   "link": "https://www.camara.leg.br/propostas-legislativas/2487436",
-   "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
-   "pautas": [
-    "6e8a75ffe3",
-    "ff21926af4",
-    "1bd6cfe0e6",
-    "9d7a1c94c8",
-    "75bff6d900",
-    "9a15ae9e01",
-    "42d0f7f0e2",
-    "01fc5a24bd",
-    "4bcbd33b68",
-    "d6c3ebb287",
-    "0c2ebaa255",
-    "2e898c2a1f",
-    "eaa9f1f653",
-    "0cc2e67a61",
-    "4aa0b3e2d4",
-    "2606da6b56",
-    "e35ab7dd87",
-    "3cff9a0239",
-    "385474688d",
-    "7b20caa0f8",
-    "073d54a0fd",
-    "e95bb38cb7",
-    "1316d9dba2",
-    "13db5d6f1c",
-    "c66f52a41a",
-    "539d1b3528",
-    "f160a24203",
-    "ae9b7d02be",
-    "0710822e2d",
-    "50060b9bc0",
-    "78a926d8b5",
-    "78c4292a9e",
-    "e41290ca40"
-   ],
-   "ia": {
-    "simples": "O Projeto de Lei nº 1.087/2025 altera a legislação do imposto sobre a renda para instituir uma tributação mínima para pessoas físicas que recebem altas rendas. Com efeito prático nas apurações dos contribuintes, a medida também estabelece a redução do tributo devido nas bases de cálculo mensal e anual.",
-    "discussao": "Os textos debatem a instituição da tributação de lucros e dividendos, com foco nas incertezas das regras de transição sobre estoques de lucros e na necessidade de revisar estruturas empresariais. Também abordam como o projeto, aliado a decisões judiciais, torna o pagamento de juros sobre o capital próprio (JCP) um mecanismo mais atrativo para empresas e investidores."
    }
   },
   "adc 49": {
@@ -84542,6 +84501,21 @@
    "tipo_link": "direto",
    "pautas": [
     "717ba6e4eb"
+   ]
+  },
+  "lei 225": {
+   "chave": "lei 225",
+   "rotulo": "Lei 225/2026",
+   "sigla": "Lei",
+   "tipo": "Lei",
+   "nome": "Lei nº 225/2026",
+   "data": "",
+   "ementa": "",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l225.htm",
+   "fonte_link": "Planalto",
+   "tipo_link": "direto",
+   "pautas": [
+    "d1ed1d7b29"
    ]
   },
   "plp 508": {
