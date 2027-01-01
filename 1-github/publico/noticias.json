@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-01T12:55:16.109756+00:00",
+ "gerado_em": "2027-01-01T14:50:49.544900+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,36 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "7983757f43",
+   "tipo": "noticia",
+   "titulo": "TJSC suspende processos de créditos de ICMS sobre produtos intermediários",
+   "resumo": "Tribunal catarinense optou pela suspensão para aguardar a decisão do STF no RE 1.424.015, que discute o assunto",
+   "editoria": "STF",
+   "reforma": false,
+   "citacoes": [
+    "RE 1.424.015"
+   ],
+   "chaves": [
+    "re 1424015"
+   ],
+   "data": "2027-01-01T13:10:00+00:00",
+   "atualizada": "2027-01-01T13:10:00+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://portal.jota.info/wp-content/uploads/2026/12/tjsc-seguranca-juridica-150x150.png",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "TJSC suspende processos de créditos de ICMS sobre produtos intermediários",
+     "url": "https://www.jota.info/coberturas-especiais/jurisprudente/tjsc-suspende-processos-de-creditos-de-icms-sobre-produtos-intermediarios",
+     "data": "2027-01-01T13:10:00+00:00"
+    }
+   ]
+  },
   {
    "id": "8617f4dc7a",
    "tipo": "noticia",
@@ -15710,123 +15740,6 @@
      "data": "2026-12-02T15:15:00-03:00"
     }
    ]
-  },
-  {
-   "id": "063b63eb6f",
-   "tipo": "noticia",
-   "titulo": "PGFN participa do IV Seminário Nacional de Tributação do Agronegócio",
-   "resumo": "Procuradora-geral da Fazenda Nacional destacou desafios do contencioso no setor com a reforma tributária",
-   "editoria": "Normas e Fisco",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-02T14:40:06-03:00",
-   "atualizada": "2026-12-02T14:40:06-03:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Ministério da Fazenda",
-     "categoria": "oficial",
-     "titulo": "PGFN participa do IV Seminário Nacional de Tributação do Agronegócio",
-     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/pgfn-participa-do-iv-seminario-nacional-de-tributacao-do-agronegocio",
-     "data": "2026-12-02T14:40:06-03:00"
-    }
-   ]
-  },
-  {
-   "id": "e370587bd7",
-   "tipo": "noticia",
-   "titulo": "Receita Federal coloca Inteligência Artificial Generativa no ar para orientar cidadãos sobre compras internacionais em linguagem simples",
-   "resumo": "Pioneira no atendimento público aduaneiro, a nova IA Compras Internacionais responde livremente a dúvidas, explica cenários e orienta passo a passo com base direta nas normas e manuais oficiais do órgão.",
-   "editoria": "Normas e Fisco",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-02T10:05:00-03:00",
-   "atualizada": "2026-12-02T14:14:00-03:00",
-   "n_fontes": 2,
-   "imagem": {
-    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-coloca-inteligencia-artificial-generativa-no-ar-para-orientar-cidadaos-sobre-compras-internacionais-em-linguagem-simples/inteligencia-artificial-generativa.jpg/@@images/b6062a26-b590-422d-9204-9bcd238c93d1.jpeg",
-    "fonte": "Receita Federal"
-   },
-   "itens": [
-    {
-     "fonte": "Receita Federal",
-     "categoria": "oficial",
-     "titulo": "Receita Federal coloca Inteligência Artificial Generativa no ar para orientar cidadãos sobre compras internacionais em linguagem simples",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-coloca-inteligencia-artificial-generativa-no-ar-para-orientar-cidadaos-sobre-compras-internacionais-em-linguagem-simples",
-     "data": "2026-12-02T10:05:00-03:00"
-    },
-    {
-     "fonte": "Ministério da Fazenda",
-     "categoria": "oficial",
-     "titulo": "Receita Federal apresenta ferramenta de inteligência artificial generativa para orientar cidadãos sobre compras internacionais em linguagem simples",
-     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-apresenta-ferramenta-de-inteligencia-artificial-generativa-para-orientar-cidadaos-sobre-compras-internacionais-em-linguagem-simples",
-     "data": "2026-12-02T14:14:00-03:00"
-    }
-   ],
-   "resumo_ia": "A Receita Federal (RF) lançou uma inteligência artificial generativa chamada IA Compras Internacionais para orientar cidadãos sobre regras de importação. Na prática, a nova ferramenta serve para tirar dúvidas e explicar o passo a passo das compras usando uma linguagem simples baseada nas normas oficiais. Como as fontes fornecidas são idênticas, não há divergências entre elas."
-  },
-  {
-   "id": "898664c339",
-   "tipo": "noticia",
-   "titulo": "\"Absurdo\": Nancy critica tributação de milhas no projeto do novo CC",
-   "resumo": "Durante julgamento sobre a transmissão de milhas aéreas a herdeiros, ministra recebeu o apoio dos colegas Moura Ribeiro e Humberto Martins ao criticar a previsão de incidência de imposto.",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-02T14:02:58-03:00",
-   "atualizada": "2026-12-02T14:02:58-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__MIGA__SL__imagens__SL__2024__SL__10__SL__29__SL__cropped_fc12d4mf.ltq.jpg._PROC_CP75CCH31622400.jpg?v=20261202140253",
-    "fonte": "Migalhas"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas",
-     "categoria": "imprensa",
-     "titulo": "\"Absurdo\": Nancy critica tributação de milhas no projeto do novo CC",
-     "url": "https://www.migalhas.com.br/quentes/469715/absurdo--nancy-critica-tributacao-de-milhas-no-projeto-do-novo-cc",
-     "data": "2026-12-02T14:02:58-03:00"
-    }
-   ]
-  },
-  {
-   "id": "d21f42565f",
-   "tipo": "noticia",
-   "titulo": "Receita Federal inaugura nova Aduana da Ponte Internacional Tancredo Neves",
-   "resumo": "As novas instalações permitirão o aprimoramento e a modernização dos procedimentos aduaneiros na fronteira entre Brasil e Argentina.",
-   "editoria": "Normas e Fisco",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-02T08:33:44-03:00",
-   "atualizada": "2026-12-02T14:02:33-03:00",
-   "n_fontes": 2,
-   "imagem": {
-    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-inaugura-nova-aduana-da-ponte-internacional-tancredo-neves/capa-site-inauguracao.jpg/@@images/61922e38-dfc3-4ebc-a5d0-c50878b5c8a8.jpeg",
-    "fonte": "Receita Federal"
-   },
-   "itens": [
-    {
-     "fonte": "Receita Federal",
-     "categoria": "oficial",
-     "titulo": "Receita Federal inaugura nova Aduana da Ponte Internacional Tancredo Neves",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-inaugura-nova-aduana-da-ponte-internacional-tancredo-neves",
-     "data": "2026-12-02T08:33:44-03:00"
-    },
-    {
-     "fonte": "Ministério da Fazenda",
-     "categoria": "oficial",
-     "titulo": "Receita Federal inaugura nova Aduana da Ponte Internacional Tancredo Neves",
-     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-inaugura-nova-aduana-da-ponte-internacional-tancredo-neves",
-     "data": "2026-12-02T14:02:33-03:00"
-    }
-   ],
-   "resumo_ia": "A Receita Federal inaugurou as novas instalações da Aduana da Ponte Internacional Tancredo Neves, situada na fronteira entre o Brasil e a Argentina. Na prática, a medida serve para melhorar e modernizar os procedimentos aduaneiros no local. Como as duas fontes fornecidas apresentam exatamente o mesmo conteúdo, não há divergências entre elas."
   }
  ],
  "historico": [
@@ -73814,6 +73727,15 @@
    "n_artigos": 0
   },
   {
+   "chave": "re 1424015",
+   "rotulo": "RE 1.424.015",
+   "pautas": [
+    "f1b560d453",
+    "7983757f43"
+   ],
+   "n_artigos": 0
+  },
+  {
    "chave": "tema 310",
    "rotulo": "Tema 310",
    "pautas": [
@@ -79832,6 +79754,22 @@
     "discussao": "As notícias discutem que o equilíbrio das contas públicas deve ir além do ajuste adstrito às despesas primárias, enfrentando a ineficiência e a iniquidade na gestão das receitas. Também se debate a inconstitucionalidade de leis municipais por descumprimento da exigência de impacto financeiro e a intensificação de regras no direito financeiro a partir dessa norma."
    }
   },
+  "re 1424015": {
+   "chave": "re 1424015",
+   "rotulo": "RE 1.424.015",
+   "sigla": "RE",
+   "tipo": "Recurso Extraordinário",
+   "nome": "Recurso Extraordinário nº 1.424.015",
+   "data": "",
+   "ementa": "",
+   "link": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=RE&numeroProcesso=1424015",
+   "fonte_link": "STF",
+   "tipo_link": "direto",
+   "pautas": [
+    "7983757f43",
+    "f1b560d453"
+   ]
+  },
   "lei 10931": {
    "chave": "lei 10931",
    "rotulo": "Lei 10.931/2004",
@@ -81485,7 +81423,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PLP+164%2F2022",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "cea265c3b5",
     "194e05b699"
@@ -82546,7 +82484,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PLP+342%2F2026",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "42a209cc34"
    ]
@@ -83734,21 +83672,6 @@
    "tipo_link": "direto",
    "pautas": [
     "982aaeb0a1"
-   ]
-  },
-  "re 1424015": {
-   "chave": "re 1424015",
-   "rotulo": "RE 1.424.015",
-   "sigla": "RE",
-   "tipo": "Recurso Extraordinário",
-   "nome": "Recurso Extraordinário nº 1.424.015",
-   "data": "",
-   "ementa": "",
-   "link": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=RE&numeroProcesso=1424015",
-   "fonte_link": "STF",
-   "tipo_link": "direto",
-   "pautas": [
-    "f1b560d453"
    ]
   },
   "pl 3204": {
