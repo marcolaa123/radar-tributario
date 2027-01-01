@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-01T04:52:08.760789+00:00",
+ "gerado_em": "2027-01-01T06:51:58.782104+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15920,32 +15920,6 @@
      "data": "2026-12-02T08:08:00-03:00"
     }
    ]
-  },
-  {
-   "id": "8e2632248f",
-   "tipo": "noticia",
-   "titulo": "Carf mantém PIS/Cofins sobre variação cambial em cessão de uso de marca",
-   "resumo": "Carf mantém PIS e Cofins sobre variação cambial de royalties recebidos pela Claro S.A por cessão do uso da marca para PJ no exterior.",
-   "editoria": "Contencioso administrativo",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-02T06:20:19-03:00",
-   "atualizada": "2026-12-02T06:20:19-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2026/04/grafico-variacao-pexels-1.jpg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "Carf mantém PIS/Cofins sobre variação cambial em cessão de uso de marca",
-     "url": "https://www.jota.info/tributos/carf-mantem-pis-cofins-sobre-variacao-cambial-em-cessao-de-uso-de-marca",
-     "data": "2026-12-02T06:20:19-03:00"
-    }
-   ]
   }
  ],
  "historico": [
@@ -20815,10 +20789,10 @@
    ]
   },
   {
-   "id": "50dfd2d946",
+   "id": "8c745999f0",
    "tipo": "noticia",
-   "titulo": "Justiça Federal suspende imposto de exportação de 12% sobre petróleo",
-   "resumo": "A 17ª Vara Federal de Brasília suspendeu, nesta quinta-feira (27/8), em decisão liminar, a cobrança de alíquota de 12% do imposto de exportação incidente sobre a venda de óleos brutos de petróleo e de minerais betuminosos (rochas e substâncias ricas em hidrocarbonetos).",
+   "titulo": "Justiça Federal do DF dá liminar para suspender imposto sobre exportação de petróleo",
+   "resumo": "A decisão derruba a resolução do Comitê Executivo de Gestão da Câmara de Comércio Exterior (Gecex), que manteve o imposto de 12%",
    "editoria": "Normas e Fisco",
    "reforma": false,
    "citacoes": [
@@ -20827,11 +20801,21 @@
    "chaves": [
     "mp 1340"
    ],
-   "data": "2026-08-28T19:45:38+00:00",
+   "data": "2026-08-27T17:34:47-03:00",
    "atualizada": "2026-09-01T16:02:38+00:00",
-   "n_fontes": 1,
-   "imagem": null,
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2023/03/john-cameron-tm9rt6btmys-unsplash-e1678376417712.jpg",
+    "fonte": "JOTA"
+   },
    "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Justiça Federal do DF dá liminar para suspender imposto sobre exportação de petróleo",
+     "url": "https://www.jota.info/tributos/justica-federal-do-df-da-liminar-para-suspender-imposto-sobre-exportacao-de-petroleo",
+     "data": "2026-08-27T17:34:47-03:00"
+    },
     {
      "fonte": "Conjur",
      "categoria": "imprensa",
@@ -71679,7 +71663,7 @@
     "643ef0576c",
     "1911d4a9b9",
     "f9237854ee",
-    "50dfd2d946"
+    "8c745999f0"
    ],
    "n_artigos": 0
   },
@@ -74518,8 +74502,8 @@
     "03a9c9c6a0",
     "d5606e15a5",
     "033577436e",
-    "068fdee69d",
     "c0d075b804",
+    "068fdee69d",
     "210a69b55b",
     "1467761333",
     "b8aaf76c6b",
@@ -77793,7 +77777,7 @@
    "fonte_link": "Planalto",
    "tipo_link": "direto",
    "pautas": [
-    "50dfd2d946",
+    "8c745999f0",
     "f9237854ee",
     "1911d4a9b9",
     "643ef0576c",
@@ -81902,7 +81886,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+2483%2F2022",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "43311102a4",
     "5b475dbff3"
@@ -81950,7 +81934,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+2481%2F2022",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "138d276ce5",
     "5b475dbff3"
@@ -86827,7 +86811,7 @@
    "ementa": "",
    "link": "https://www.lexml.gov.br/busca/search?keyword=540",
    "fonte_link": "LexML",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "c38bded734"
    ]
@@ -87187,7 +87171,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+2110%2F2019",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "a2452e075a"
    ]
@@ -87880,7 +87864,7 @@
    "ementa": "",
    "link": "https://www.lexml.gov.br/busca/search?keyword=1963",
    "fonte_link": "LexML",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "e902b01bd8"
    ]
@@ -88030,7 +88014,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+2484%2F2022",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "5b475dbff3"
    ]
@@ -88045,7 +88029,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+2485%2F2022",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "5b475dbff3"
    ]
@@ -88060,7 +88044,7 @@
    "ementa": "",
    "link": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?q=PL+2489%2F2022",
    "fonte_link": "Câmara dos Deputados",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "5b475dbff3"
    ]
@@ -88270,7 +88254,7 @@
    "ementa": "",
    "link": "https://www.lexml.gov.br/busca/search?keyword=960",
    "fonte_link": "LexML",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "08e65b5192"
    ]
@@ -88525,7 +88509,7 @@
    "ementa": "",
    "link": "https://www.lexml.gov.br/busca/search?keyword=1175",
    "fonte_link": "LexML",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "ddda54357e"
    ]
