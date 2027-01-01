@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-01T20:54:49.679886+00:00",
+ "gerado_em": "2027-01-01T23:04:46.695905+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -69460,8 +69460,8 @@
    "n_artigos": 2,
    "ficha": {
     "nome": "Regras para o devedor contumaz",
-    "o_que_e": "A Lei Complementar (LC) nº 225/2026 institui o Código de Defesa do Contribuinte e disciplina a figura do devedor contumaz. Na prática, a norma garante ao bom pagador o direito de orientação prévia antes de fiscalizações, mas proíbe empresas que atrasam tributos sistematicamente de solicitarem ou continuarem com processos de reorganização de dívidas para evitar falência.",
-    "discussao": "O Conselho Federal da Ordem dos Advogados do Brasil (OAB) ajuizou a Ação Direta de Inconstitucionalidade (ADI) 7.943 no Supremo Tribunal Federal (STF) contra"
+    "o_que_e": "A Lei Complementar (LC) nº 225/2026 instituiu o Código de Defesa do Contribuinte e estabeleceu medidas contra o devedor contumaz. Na prática, a norma assegura a orientação antes da fiscalização, mas proíbe que empresas com inadimplência reiterada peçam recuperação judicial ou continuem em processos desse tipo.",
+    "discussao": "O Conselho Federal da Ordem dos Advogados do Brasil questionou judicialmente a restrição imposta à recuperação de empresas em crise financeira. O debate envolve também os efeitos penais da norma e as regras do contencioso administrativo aplicáveis a esses devedores."
    }
   },
   {
@@ -81638,7 +81638,11 @@
    "pautas": [
     "43311102a4",
     "5b475dbff3"
-   ]
+   ],
+   "ia": {
+    "simples": "Diante da ausência de ementa oficial, as notícias informam que o Projeto de Lei (PL) nº 2.483/2022 é uma proposta em trâmite no Senado com o objetivo de repensar a relação entre Fisco e contribuinte. O texto trata da vinculação do Conselho Administrativo de Recursos Fiscais (CARF) às decisões judiciais e do sobrestamento do processo administrativo tributário.",
+    "discussao": "As notícias discutem o incentivo ao controle dos atos da administração tributária e a alteração na relação fiscal no contexto da reforma tributária. Além disso, aborda-se o sobrestamento do processo administrativo tributário e a vinculação do CARF aos entendimentos do Supremo Tribunal Federal (STF) e do Superior Tribunal de Justiça (STJ)."
+   }
   },
   "tema 1244": {
    "chave": "tema 1244",
@@ -81654,7 +81658,11 @@
    "pautas": [
     "535e13249d",
     "d601f801d8"
-   ]
+   ],
+   "ia": {
+    "simples": "Diante da ausência de ementa oficial, as notícias informam que a 1ª Seção do Superior Tribunal de Justiça (STJ) afetou recursos para julgamento repetitivo no Tema 1.244. A norma avalia a possibilidade de exigir as contribuições ao PIS-importação e à Cofins-importação em mercadorias de países signatários do Gatt. Na prática, a decisão definirá a cobrança desses tributos em bens destinados à Zona Franca de Manaus.",
+    "discussao": "As notícias tratam da controvérsia sobre a exigência do PIS/Cofins-Importação com base no Gatt em operações voltadas ao consumo interno na Zona Franca de Manaus. O julgamento abrange três Recursos Especiais sob relatoria do ministro Mauro Campbell Marques."
+   }
   },
   "in 2110": {
    "chave": "in 2110",
@@ -81686,7 +81694,11 @@
    "pautas": [
     "138d276ce5",
     "5b475dbff3"
-   ]
+   ],
+   "ia": {
+    "simples": "Diante da ausência de ementa oficial, as notícias informam que o Projeto de Lei (PL) 2.481/2022 está em trâmite no Senado para repensar a relação entre Fisco e contribuinte. Trata-se de uma proposição apresentada nos últimos anos que ganha relevância no cenário da reforma tributária.",
+    "discussao": "As publicações debatem a importância de observar essa matéria no contexto pós-reforma tributária, relacionando o tema à advocacia pública e ao controle de atos da administração tributária."
+   }
   },
   "resp 1138695": {
    "chave": "resp 1138695",
@@ -81702,7 +81714,11 @@
    "pautas": [
     "530cc55f08",
     "a286a4ec7e"
-   ]
+   ],
+   "ia": {
+    "simples": "As notícias informam que o Recurso Especial (REsp) número 1.138.695 refere-se à análise realizada pela 1ª Seção do Superior Tribunal de Justiça (STJ) sobre a tributação incidente sobre a taxa Selic. O efeito prático envolve a definição dessa cobrança sobre os valores recebidos em devoluções de depósitos judiciais e em repetições de indébito tributário.",
+    "discussao": "As notícias discutem a controvérsia nos tribunais superiores a respeito da incidência tributária sobre a taxa Selic examinada sob os aspectos de repetição do indébito tributário e devolução de depósitos judiciais."
+   }
   },
   "lei 6950": {
    "chave": "lei 6950",
@@ -81718,7 +81734,11 @@
    "pautas": [
     "25f2ca63d0",
     "5aee64c499"
-   ]
+   ],
+   "ia": {
+    "simples": "Conforme as notícias, a Lei nº 6.950/1981 estabeleceu o limite de 20 salários mínimos para a base de cálculo das contribuições devidas a terceiros. O efeito prático é a manutenção desse teto na apuração dessas contribuições parafiscais, uma vez que alterações trazidas por normas posteriores não se aplicam a elas.",
+    "discussao": "As matérias abordam a insegurança jurídica gerada pelo Superior Tribunal de Justiça (STJ), que submeteu ao rito especial da sistemática repetitiva a definição sobre a aplicabilidade do limite de 20 salários mínimos à base de cálculo das contribuições parafiscais arrecadadas por conta de terceiros."
+   }
   },
   "lei 2318": {
    "chave": "lei 2318",
@@ -81734,7 +81754,11 @@
    "pautas": [
     "e04ecee923",
     "62045ded22"
-   ]
+   ],
+   "ia": {
+    "simples": "Segundo as notícias, o Decreto-Lei 2.318/1986 afastou o teto de 20 salários mínimos da base de cálculo das contribuições previdenciárias. O efeito prático foi retirar esse mesmo limite para as contribuições parafiscais voltadas ao custeio do Sistema S.",
+    "discussao": "As notícias abordam o julgamento na Primeira Seção do Superior Tribunal de Justiça (STJ), que seguiu a proposta da ministra Regina Helena Costa para derrubar o limite das contribuições destinadas ao Sistema S com base na referida norma."
+   }
   },
   "lei 6374": {
    "chave": "lei 6374",
@@ -81750,7 +81774,11 @@
    "pautas": [
     "aa23e4a647",
     "f5c8c2a44d"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que a lei instituiu a Unidade Fiscal do Estado de São Paulo (Ufesp) como fator de correção monetária próprio do estado. O efeito prático é a aplicação desse índice sobre os créditos estaduais de natureza fiscal e tributária.",
+    "discussao": "As publicações discutem a decadência gerada por lançamentos tributários inconstitucionais e analisam as alterações promovidas na norma pela Lei Estadual nº 17.784/2023 no contexto do programa Resolve Já."
+   }
   },
   "ec 45": {
    "chave": "ec 45",
@@ -81766,7 +81794,11 @@
    "pautas": [
     "8f89493a7c",
     "24806e8a3a"
-   ]
+   ],
+   "ia": {
+    "simples": "Como não há ementa oficial disponível, as notícias informam que a norma está vinculada à reforma tributária sancionada no final do ano de 2023. A medida resultou de um processo com longas discussões e alterações na Proposta à Emenda Constitucional (PEC) nº 45/2019.",
+    "discussao": "Os textos abordam as transformações e os desafios relativos à reforma tributária brasileira. Também é discutida a implantação de uma cultura de valorização dos precedentes vinculantes e da repercussão geral na seleção de casos para julgamento pelo Supremo Tribunal Federal (STF)."
+   }
   },
   "pl 334": {
    "chave": "pl 334",
@@ -81782,7 +81814,11 @@
    "pautas": [
     "4437636cfa",
     "e67f9190a1"
-   ]
+   ],
+   "ia": {
+    "simples": "O Projeto de Lei (PL) nº 334/2023 altera legislações federais para prorrogar até 31 de dezembro de 2027 prazos específicos sobre contribuições. Além disso, a proposta altera a Lei nº 8.212, de 24 de julho de 1991, com o efeito prático de reduzir a alíquota da contribuição previdenciária sobre a folha devida por municípios.",
+    "discussao": "As notícias abordam o debate sobre estender a desoneração da folha de pagamentos por quatro anos para impulsionar a geração de empregos e a competitividade das empresas. Elas também destacam a tramitação do texto no Congresso Nacional e a aplicação de veto integral ao projeto pelo Presidente da República."
+   }
   },
   "lei 14063": {
    "chave": "lei 14063",
@@ -81798,7 +81834,11 @@
    "pautas": [
     "5ccd9851e9",
     "505bb0fbba"
-   ]
+   ],
+   "ia": {
+    "simples": "A Lei nº 14.063, de 23 de setembro de 2020, dispõe sobre o uso de assinaturas eletrônicas. Na prática, a norma estabelece determinações que servem de base para o cumprimento de medidas de segurança no acesso a serviços públicos.",
+    "discussao": "As notícias informam que a Receita Federal implementou a segunda e a terceira etapas de medidas de segurança para atender às determinações da legislação. Esse processo envolve a migração de serviços para acesso exclusivo pela conta gov.br, realizada em três etapas até o final de janeiro de 2024."
+   }
   },
   "lei 14651": {
    "chave": "lei 14651",
@@ -81814,7 +81854,11 @@
    "pautas": [
     "76218887f9",
     "64b2a91562"
-   ]
+   ],
+   "ia": {
+    "simples": "A Lei nº 14.651 altera o Decreto-Lei nº 1.455, de 7 de abril de 1976, atuando como marco inaugural do regime recursal na aplicação e no julgamento da pena de perdimento de mercadorias, veículos e moedas. Na prática, a legislação introduz um novo modelo de consensualismo e traz inovações para o contencioso relativo a essa penalidade.",
+    "discussao": "As notícias tratam dos debates sobre uma ciranda de violações trazida pelo novo regime recursal da pena de perdimento. Além disso, os textos abordam as inovações e a aplicação do consensualismo no contencioso dessa penalidade."
+   }
   },
   "lei 1455": {
    "chave": "lei 1455",
@@ -81830,7 +81874,11 @@
    "pautas": [
     "76218887f9",
     "97df3d1ad4"
-   ]
+   ],
+   "ia": {
+    "simples": "Conforme informam as notícias, o Decreto-Lei nº 1.455/1976 dispõe sobre penalidades como a pena de perdimento e tipifica a interposição fraudulenta no comércio de mercadorias. O efeito prático é caracterizar como dano ao erário as infrações em que ocorre a ocultação do sujeito passivo ou do real responsável na importação ou na exportação.",
+    "discussao": "As notícias discutem a aplicação de sanções ao importador ostensivo nos casos de interposição fraudulenta e as inovações no contencioso da pena de perdimento decorrentes de alterações legais recentes. É debatida também a adoção de um novo modelo de consensualismo para a aplicação e o julgamento dessas infrações."
+   }
   },
   "tema 1187": {
    "chave": "tema 1187",
@@ -81846,7 +81894,11 @@
    "pautas": [
     "1419fa2075",
     "70dc18814c"
-   ]
+   ],
+   "ia": {
+    "simples": "O Tema 1.187 do Superior Tribunal de Justiça (STJ) estabelece o momento de aplicação de desconto na quitação de débitos fiscais parcelados. Nos casos de pagamento antecipado parcial ou total, a redução dos juros moratórios deve ocorrer após a consolidação da dívida e incidir sobre o valor original.",
+    "discussao": "As notícias tratam da afetação de três recursos especiais sob relatoria do ministro Herman Benjamin para disciplinar esse benefício sob o rito dos repetitivos pela 1ª Seção. O processo envolveu também a suspensão dos recursos especiais que abordavam essa mesma controvérsia."
+   }
   },
   "adc 84": {
    "chave": "adc 84",
@@ -81862,7 +81914,11 @@
    "pautas": [
     "1df38e6dc4",
     "6e2a8bfefb"
-   ]
+   ],
+   "ia": {
+    "simples": "Como não há ementa oficial disponível, as notícias informam que a Ação Declaratória de Constitucionalidade (ADC) nº 84 trata da revogação de descontos em alíquotas tributárias promovida pelo Decreto nº 11.374/2023. O efeito prático foi a manutenção da suspensão de decisões judiciais sobre tributos incidentes sobre receitas financeiras. Com isso, evita-se um corte estimado de R$ 5,8 bilhões na receita federal.",
+    "discussao": "Os textos discutem a aplicação das regras da anterioridade anual e nonagesimal ao Decreto nº 11.374/2023, além de abordarem os conceitos de superação e distinção no âmbito do processo. Também está em pauta a perda de R$ 5,8 bilhões na arrecadação decorrente das normas do governo anterior."
+   }
   },
   "lei 13756": {
    "chave": "lei 13756",
@@ -81878,7 +81934,11 @@
    "pautas": [
     "2ac35c97f8",
     "a9fdf35f57"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa não está disponível, as notícias informam que a Lei nº 13.756/2018 concedeu o status de modalidade lotérica às apostas de quota fixa, conhecidas como apostas esportivas ou bets. Na prática, o diploma legal passou a enquadrar o funcionamento dessas apostas no país.",
+    "discussao": "As publicações abordam a alteração da norma pela Medida Provisória (MP) nº 1.182/2023, que prevê a taxação das empresas operadoras de bets em 18% sobre a receita descontando o pagamento dos prêmios. Discute-se ainda a recente atualização da regra pela Lei nº 14.790/2023 e o limite de isenção do Imposto sobre a Renda da Pessoa Física (IRPF)."
+   }
   },
   "solução de consulta 253": {
    "chave": "solução de consulta 253",
@@ -81894,7 +81954,11 @@
    "pautas": [
     "f9eb780040",
     "65e02758e3"
-   ]
+   ],
+   "ia": {
+    "simples": "As notícias informam que a Solução de Consulta nº 253/2023 indica que receitas de dois incentivos fiscais do Imposto sobre Circulação de Mercadorias e Serviços (ICMS), como o crédito presumido e a redução da base de cálculo, passarão a ser tributadas a partir de janeiro do próximo ano. Na prática, a orientação impõe a cobrança de tributos sobre esses incentivos.",
+    "discussao": "As publicações discutem a controvérsia do tratamento desses incentivos e destacam que a norma contraria o entendimento do Superior Tribunal de Justiça (STJ) no tema 1182 dos recursos repetitivos. Além disso, critica-se o fato de a Receita Federal legislar a favor do cancelamento de incentivo fiscal."
+   }
   },
   "tema 104": {
    "chave": "tema 104",
@@ -81910,7 +81974,11 @@
    "pautas": [
     "8cdcc756cc",
     "e2c8b4132d"
-   ]
+   ],
+   "ia": {
+    "simples": "O Tema 104 da Repercussão Geral do Supremo Tribunal Federal (STF) trata do alcance da incidência do Imposto sobre Operações Financeiras (IOF). Na prática, a decisão estabeleceu ser constitucional a cobrança desse imposto sobre empréstimos realizados entre pessoas físicas e empresas ou entre pessoas jurídicas que não sejam instituições financeiras.",
+    "discussao": "As notícias informam que o Plenário desproveu o recurso por unanimidade em sessão virtual, debatendo a distinção entre operações de mútuo e conta corrente. Além disso, destacam que esse posicionamento seguiu o entendimento pretérito do tribunal referente ao caso das factorings."
+   }
   },
   "pl 3626": {
    "chave": "pl 3626",
@@ -81926,7 +81994,11 @@
    "pautas": [
     "bca3094f14",
     "01ecd834cc"
-   ]
+   ],
+   "ia": {
+    "simples": "O Projeto de Lei (PL) nº 3.626/2023 dispõe sobre a modalidade lotérica denominada apostas de quota fixa. Como efeito prático, a proposta altera legislações como leis e a Medida Provisória (MP) nº 2.158-35 de 2001, além de revogar dispositivos do Decreto-Lei nº 204 de 1967.",
+    "discussao": "As notícias abordam os avanços na regulamentação e tributação das apostas esportivas por quota fixa, chamadas de bets, que foram aprovadas no Plenário da Câmara dos Deputados e em comissão do Senado. Os textos destacam a normatização desse mercado no Brasil e a previsão de uma nova distribuição de pagamentos."
+   }
   },
   "re 796376": {
    "chave": "re 796376",
