@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-02T00:54:44.454620+00:00",
+ "gerado_em": "2027-01-02T02:52:51.668536+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -82121,7 +82121,11 @@
    "pautas": [
     "c7a2755905",
     "70a1d08e1f"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que o Tema 801 da Repercussão Geral do Supremo Tribunal Federal (STF) reconheceu a constitucionalidade da incidência da contribuição destinada ao Senar sobre a receita bruta da comercialização da produção rural. Na prática, a decisão confirma a validade da cobrança desse encargo sobre o valor das vendas dos produtores rurais.",
+    "discussao": "Os textos discutem a nova questão emergente após o julgamento do STF, que se refere à definição da natureza jurídica da contribuição ao Senar. Questiona-se essa classificação jurídica ressaltando que o debate vai além do viés acadêmico e possui relevância prática."
+   }
   },
   "lc 199": {
    "chave": "lc 199",
@@ -82137,7 +82141,11 @@
    "pautas": [
     "475edefd49",
     "2f6165b99c"
-   ]
+   ],
+   "ia": {
+    "simples": "A Lei Complementar (LC) nº 199/2023 institui o Estatuto Nacional de Simplificação de Obrigações Tributárias. A norma tem como efeito prático o estabelecimento de diretrizes para a simplificação de deveres tributários em âmbito nacional.",
+    "discussao": "As notícias tratam da publicação da norma no Diário Oficial da União (DOU), derivada do Projeto de Lei Complementar (PLP) nº 178/2021 e alinhada à proposta de reforma tributária. Destaca-se que a simplificação de obrigações tributárias acessórias prevê economizar tempo do contribuinte, facilitar sua vida e melhorar o ambiente de negócios no país."
+   }
   },
   "lc 157": {
    "chave": "lc 157",
@@ -82153,7 +82161,11 @@
    "pautas": [
     "657dcd9239",
     "82707a8c30"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa não está disponível, as notícias informam que a norma trata da cobrança do Imposto sobre Serviços (ISS) de determinados serviços no local do tomador. O efeito prático da medida era exigir o recolhimento do imposto no município onde o serviço é recebido.",
+    "discussao": "As notícias tratam do julgamento no Supremo Tribunal Federal (STF) que declarou a inconstitucionalidade dos trechos da lei na Arguição de Descumprimento de Preceito Fundamental (ADPF) nº 499 e nas Ações Diretas de Inconstitucionalidade (ADIs) nº 5835 e 5862. O debate refere-se à invalidade da cobrança do tributo no município tomador do serviço."
+   }
   },
   "lc 175": {
    "chave": "lc 175",
