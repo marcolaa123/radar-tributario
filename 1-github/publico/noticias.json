@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-02T12:56:12.990827+00:00",
+ "gerado_em": "2027-01-02T13:45:01.929457+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,55 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "3ec7ff94da",
+   "tipo": "noticia",
+   "titulo": "TJ-SP anula cobrança de ITBI feita antes do registro de imóvel em cartório",
+   "resumo": "O fato gerador do ITBI ocorre somente com a transferência efetiva da propriedade imobiliária pelo registro em cartório",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2027-01-02T12:00:00+00:00",
+   "atualizada": "2027-01-02T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://conjur.com.br/wp-content/uploads/2026/08/business-man-show-money-bank-note-make-financial-plan-invite-people-sell-buy-house-car-monetary-properties-loan-credit-insurance-concept-300x200-1.jpg",
+    "fonte": "Conjur"
+   },
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "TJ-SP anula cobrança de ITBI feita antes do registro de imóvel em cartório",
+     "url": "https://conjur.com.br/2027-jan-02/tj-sp-anula-cobranca-de-itbi-feita-antes-do-registro-de-imovel-em-cartorio/",
+     "data": "2027-01-02T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2ffff5fc2d",
+   "tipo": "noticia",
+   "titulo": "Arbitragem tributária: afinal, prevenir é o melhor remédio?",
+   "resumo": "Durante muito tempo, falar em arbitragem nos domínios do direito tributário soava incompatível com a própria natureza da relação fiscal.",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2027-01-02T12:00:00+00:00",
+   "atualizada": "2027-01-02T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Arbitragem tributária: afinal, prevenir é o melhor remédio?",
+     "url": "https://conjur.com.br/2027-jan-02/arbitragem-tributaria-afinal-prevenir-e-o-melhor-remedio/",
+     "data": "2027-01-02T12:00:00+00:00"
+    }
+   ]
+  },
   {
    "id": "911fdac9fb",
    "tipo": "noticia",
@@ -85284,7 +85333,7 @@
    "ementa": "",
    "link": "https://www.lexml.gov.br/busca/search?keyword=4505",
    "fonte_link": "LexML",
-   "tipo_link": "direto",
+   "tipo_link": "busca",
    "pautas": [
     "ed480835fd"
    ]
