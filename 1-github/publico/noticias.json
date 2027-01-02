@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-02T14:53:31.212115+00:00",
+ "gerado_em": "2027-01-02T16:58:08.745060+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15355,33 +15355,9 @@
      "data": "2026-12-03T17:06:00-03:00"
     }
    ]
-  },
-  {
-   "id": "957295a051",
-   "tipo": "noticia",
-   "titulo": "Votação em Plenário de isenção para Copa do Mundo Feminina é adiada para terça",
-   "resumo": "Brasil sediará o evento no ano que vem",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-03T15:36:00-03:00",
-   "atualizada": "2026-12-03T15:36:00-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://www.camara.leg.br/midias/image/2026/12/img20261203142049577-768x473.jpg",
-    "fonte": "Agência Câmara"
-   },
-   "itens": [
-    {
-     "fonte": "Agência Câmara",
-     "categoria": "oficial",
-     "titulo": "Votação em Plenário de isenção para Copa do Mundo Feminina é adiada para terça",
-     "url": "https://www.camara.leg.br/noticias/1325701-votacao-em-plenario-de-isencao-para-copa-do-mundo-feminina-e-adiada-para-terca",
-     "data": "2026-12-03T15:36:00-03:00"
-    }
-   ]
-  },
+  }
+ ],
+ "historico": [
   {
    "id": "9176e9448e",
    "tipo": "artigo",
@@ -15411,9 +15387,7 @@
      "data": "2026-12-03T15:20:47-03:00"
     }
    ]
-  }
- ],
- "historico": [
+  },
   {
    "id": "6a8d6947a3",
    "tipo": "artigo",
@@ -82622,7 +82596,11 @@
    "tipo_link": "direto",
    "pautas": [
     "55ca4eed23"
-   ]
+   ],
+   "ia": {
+    "simples": "O Projeto de Lei nº 24/2026 institui o Programa Câmera Cidadã, voltado à concessão de incentivos fiscais para pessoas físicas e jurídicas. Na prática, a medida beneficia quem instalar sistema de monitoramento por imagem com equipamento voltado para a via pública.",
+    "discussao": "O texto divulgado aborda que a Comissão Mista de Orçamento (CMO) elevou em R$ 15,1 bilhões a previsão de receitas primárias da União para 2027, tendo em vista a contribuição sobre plataformas digitais de um projeto de ajuste fiscal."
+   }
   },
   "resp 2241232": {
    "chave": "resp 2241232",
@@ -82637,7 +82615,11 @@
    "tipo_link": "busca",
    "pautas": [
     "6756611b42"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa não está disponível, as notícias informam que a decisão monocrática no Recurso Especial (REsp) nº 2.241.232 determinou que o Imposto sobre Transmissão Causa Mortis e Doação (ITCMD) sobre a doação de participações societárias deve considerar o valor patrimonial real das quotas na data da transmissão. O efeito prático dessa definição é afastar o cálculo do tributo baseado no patrimônio líquido contábil.",
+    "discussao": "A matéria discute quanto vale uma quota que não está à venda para a cobrança do ITCMD na doação de quotas."
+   }
   },
   "adi 8053": {
    "chave": "adi 8053",
@@ -82667,7 +82649,11 @@
    "tipo_link": "direto",
    "pautas": [
     "638004655b"
-   ]
+   ],
+   "ia": {
+    "simples": "O Projeto de Lei Complementar (PLP) nº 337/2026 altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para aperfeiçoar o tratamento do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS). A medida ajusta as regras aplicáveis ao produtor rural, às cooperativas e aos insumos agropecuários. Na prática, a proposta visa aprimorar a tributação e as obrigações acessórias correlatas a esses segmentos.",
+    "discussao": "As notícias destacam que a reforma tributária do consumo ainda não está pronta para o agronegócio a poucos dias do início da cobrança integral da CBS. Nesse contexto, debatem-se as omissões que ainda restam no setor e a relação da proposta com essa transição."
+   }
   },
   "adi 7816": {
    "chave": "adi 7816",
