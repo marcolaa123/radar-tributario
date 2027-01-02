@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-02T11:00:47.134646+00:00",
+ "gerado_em": "2027-01-02T12:56:12.990827+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15360,88 +15360,6 @@
      "titulo": "IVA Dual e os 5 tributos que serão substituídos no Brasil",
      "url": "https://www.youtube.com/shorts/aNjDPkNmx0U",
      "data": "2026-12-03T14:18:30+00:00"
-    }
-   ]
-  },
-  {
-   "id": "183a3165f8",
-   "tipo": "noticia",
-   "titulo": "Plenário pode analisar projeto sobre crédito de ICMS - Assembleia Legislativa de Minas Gerais",
-   "resumo": "Comissão de Fiscalização Financeira aprova parecer favorável ao Projeto de Lei 4.745/25, que acaba com dúvidas sobre uso do crédito presumido desse imposto.",
-   "editoria": "Legislativo",
-   "reforma": false,
-   "citacoes": [
-    "PL 4.745/2025"
-   ],
-   "chaves": [
-    "pl 4745"
-   ],
-   "data": "2026-12-03T12:37:00-03:00",
-   "atualizada": "2026-12-03T12:37:00-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://mediaserver.almg.gov.br/acervo/690/415/2690415.jpg",
-    "fonte": "ALMG"
-   },
-   "itens": [
-    {
-     "fonte": "ALMG",
-     "categoria": "oficial",
-     "titulo": "Plenário pode analisar projeto sobre crédito de ICMS - Assembleia Legislativa de Minas Gerais",
-     "url": "https://www.almg.gov.br/comunicacao/noticias/arquivos/Plenario-pode-analisar-projeto-sobre-credito-de-ICMS/",
-     "data": "2026-12-03T12:37:00-03:00"
-    }
-   ]
-  },
-  {
-   "id": "43b576a17d",
-   "tipo": "noticia",
-   "titulo": "Município recorre à Lei de Gerson para reinstituir adicional de taxa",
-   "resumo": "Da deformação do perfil das taxas, tendente a descolá-las do seu caráter contraprestacional e convertê-las em instrumento arrecadatório",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-03T12:13:35+00:00",
-   "atualizada": "2026-12-03T12:13:35+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2019/01/caricatura-igor-mauler-santiago-janeiro1.png",
-    "fonte": "Conjur"
-   },
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Município recorre à Lei de Gerson para reinstituir adicional de taxa",
-     "url": "https://conjur.com.br/2026-dez-03/municipio-recorre-a-lei-de-gerson-para-reinstituir-adicional-de-taxa/",
-     "data": "2026-12-03T12:13:35+00:00"
-    }
-   ]
-  },
-  {
-   "id": "ef60258e3c",
-   "tipo": "noticia",
-   "titulo": "Que a boa-fé nos proteja na transição da reforma tributária",
-   "resumo": "Insegurança jurídica não se resolve com promessas de tolerância do Fisco",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-03T11:00:47-03:00",
-   "atualizada": "2026-12-03T11:00:47-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2025/12/calculadora-ca-aulucci-jurisprudente.jpg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "Que a boa-fé nos proteja na transição da reforma tributária",
-     "url": "https://www.jota.info/coberturas-especiais/jurisprudente/que-a-boa-fe-nos-proteja-na-transicao-da-reforma-tributaria",
-     "data": "2026-12-03T11:00:47-03:00"
     }
    ]
   }
@@ -82522,7 +82440,11 @@
    "tipo_link": "busca",
    "pautas": [
     "e8f9ccd4f9"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que o Ato Conjunto da Secretaria Especial da Receita Federal do Brasil (RFB) e do Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) determina que a Declaração de Prestação de Serviços (DPS) seja transmitida na data de cada pagamento em locações, cessões onerosas, arrendamentos de imóveis e serviços de administração ou intermediação imobiliária. O efeito prático é a obrigatoriedade de vincular a transmissão da declaração ao próprio dia em que o pagamento é efetuado.",
+    "discussao": "As notícias discutem a controvérsia sobre se a Nota Fiscal de Serviços Eletrônica (NFS-e) do aluguel precisa ser emitida antes ou depois de ocorrido o pagamento. O debate destaca a existência de defensores da emissão prévia em relação à regra que prevê a transmissão na data de cada pagamento."
+   }
   },
   "lei 13485": {
    "chave": "lei 13485",
@@ -82571,7 +82493,11 @@
    "tipo_link": "direto",
    "pautas": [
     "7ff84cfbac"
-   ]
+   ],
+   "ia": {
+    "simples": "O Projeto de Lei nº 5.228/2019 altera a Consolidação das Leis do Trabalho (CLT) para instituir o contrato de primeiro emprego e o contrato de recolocação profissional. Na prática, a proposta estabelece essas novas modalidades contratuais na legislação trabalhista brasileira.",
+    "discussao": "As notícias informam que o Congresso Nacional derrubou o veto integral da Presidência da República para retomar a lei. O debate destaca que as empresas pagarão menos tributos ao contratar jovens de 18 a 29 anos sem experiência prévia de carteira assinada, incentivando o ingresso dessa faixa etária no mercado de trabalho."
+   }
   },
   "lei 14871": {
    "chave": "lei 14871",
@@ -82586,7 +82512,11 @@
    "tipo_link": "direto",
    "pautas": [
     "c0b6b50a05"
-   ]
+   ],
+   "ia": {
+    "simples": "A Lei nº 14.871 trata do incentivo fiscal destinado à renovação e troca de máquinas e equipamentos no setor industrial. A regra determina que o Tribunal de Contas da União (TCU) avalie os resultados do benefício fiscal um ano após o seu encerramento. O efeito prático é garantir a mensuração dos impactos dessa concessão fiscal na indústria.",
+    "discussao": "O debate envolve a derrubada pelo Congresso Nacional do veto presidencial que havia retirado a obrigatoriedade de avaliação dos resultados do benefício. Com a rejeição do veto, foi mantida a exigência legal para que o órgão analise a efetividade do incentivo concedido."
+   }
   },
   "pl 1765": {
    "chave": "pl 1765",
@@ -82601,7 +82531,11 @@
    "tipo_link": "direto",
    "pautas": [
     "9c9108b52b"
-   ]
+   ],
+   "ia": {
+    "simples": "O Projeto de Lei (PL) nº 1.765/2019 altera a Lei nº 11.482, de 31 de maio de 2007. O efeito prático da norma é prorrogar o prazo de vigência da não incidência do Adicional ao Frete para Renovação da Marinha Mercante (AFRMM) previsto na Lei nº 9.432, de 8 de janeiro de 1997.",
+    "discussao": "As notícias informam que o Congresso Nacional derrubou o veto total do Executivo relativo ao projeto. Com a derrubada do veto, passou a valer a restauração da isenção da taxa de navegação para cargas no Norte e no Nordeste até 2031."
+   }
   },
   "decreto 4489": {
    "chave": "decreto 4489",
@@ -82616,7 +82550,11 @@
    "tipo_link": "direto",
    "pautas": [
     "283e1bd939"
-   ]
+   ],
+   "ia": {
+    "simples": "Como não há ementa disponível, as notícias informam que o Decreto nº 4.489/2002 serve de base, junto ao artigo 5º da Lei Complementar (LC) 105/2001, para a e-Financeira instituída pela Instrução Normativa da Receita Federal do Brasil (IN RFB) 1.571/2015. Na prática, a regra abrange fatos ocorridos desde 01/12/2015 e exige o envio de informações por semestre, até o fim de fevereiro e de agosto.",
+    "discussao": "As notícias questionam se o Pagamento Instantâneo (PIX) será tributado em 2027, abordando os fundamentos da e-Financeira, o sistema de pagamento fracionado e o que os bancos informam sobre o tema."
+   }
   },
   "pl 24": {
    "chave": "pl 24",
