@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-01T23:43:35.006814+00:00",
+ "gerado_em": "2027-01-02T00:54:44.454620+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15528,32 +15528,6 @@
      "titulo": "Vale perde processo de R$ 17 bilhões sobre cobrança de IRPJ/CSLL no Carf",
      "url": "https://www.jota.info/tributos/vale-perde-processo-de-r-17-bilhoes-no-carf-mantem-cobranca-de-irpj-csll-de-r-17-bi-contra-a-vale",
      "data": "2026-12-03T06:36:43-03:00"
-    }
-   ]
-  },
-  {
-   "id": "ba60bc9c63",
-   "tipo": "artigo",
-   "titulo": "Tributação da renda na era digital: do nexo físico ao labirinto dos Dois Pilares",
-   "resumo": "Como a crise do estabelecimento permanente impulsiona a reforma da OCDE e redefine a jurisprudência brasileira",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-03T00:28:29-03:00",
-   "atualizada": "2026-12-03T00:28:29-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2021/06/whatsapp-image-2021-06-17-at-12-14-25.jpeg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "analise",
-     "titulo": "Tributação da renda na era digital: do nexo físico ao labirinto dos Dois Pilares",
-     "url": "https://www.jota.info/opiniao-e-analise/artigos/tributacao-da-renda-na-era-digital-do-nexo-fisico-ao-labirinto-dos-dois-pilares",
-     "data": "2026-12-03T00:28:29-03:00"
     }
    ]
   }
@@ -36453,8 +36427,8 @@
     "ec 136"
    ],
    "data": "2025-10-10T10:30:42-03:00",
-   "atualizada": "2025-10-10T10:30:42-03:00",
-   "n_fontes": 1,
+   "atualizada": "2025-10-10T16:16:55-03:00",
+   "n_fontes": 2,
    "imagem": {
     "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2025/outubro/receita-federal-regulamenta-parcelamento-excepcional-de-debitos-previdenciarios-de-municipios-e-consorcios-publicos/parcelamento-site.jpeg/@@images/dfb96333-eb5b-4bdd-b5e9-3b3908ad0b51.jpeg",
     "fonte": "Receita Federal"
@@ -36466,6 +36440,13 @@
      "titulo": "Receita Federal regulamenta parcelamento excepcional de débitos previdenciários de municípios e consórcios públicos",
      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2025/outubro/receita-federal-regulamenta-parcelamento-excepcional-de-debitos-previdenciarios-de-municipios-e-consorcios-publicos",
      "data": "2025-10-10T10:30:42-03:00"
+    },
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Receita Federal regulamenta parcelamento excepcional de débitos previdenciários",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2025/outubro/receita-federal-regulamenta-parcelamento-excepcional-de-debitos-previdenciarios",
+     "data": "2025-10-10T16:16:55-03:00"
     }
    ]
   },
@@ -37108,6 +37089,43 @@
    ]
   },
   {
+   "id": "3477db9d87",
+   "tipo": "noticia",
+   "titulo": "Senado aprova o PLP 108, 2ª fase de regulamentação da reforma tributária",
+   "resumo": "Entre as novidades estão a dispensa de multas e juros quando plataformas digitais recolherem o IBS e a CBS",
+   "editoria": "Legislativo",
+   "reforma": true,
+   "citacoes": [
+    "PLP 108/2024"
+   ],
+   "chaves": [
+    "plp 108"
+   ],
+   "data": "2025-10-01T10:07:39-03:00",
+   "atualizada": "2025-10-01T11:43:42-03:00",
+   "n_fontes": 2,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2025/10/54823033332-cab6e4a8a1-k.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Senado aprova o PLP 108, 2ª fase de regulamentação da reforma tributária",
+     "url": "https://www.jota.info/tributos/senado-aprova-o-plp-108-2a-fase-de-regulamentacao-da-reforma-tributaria",
+     "data": "2025-10-01T10:07:39-03:00"
+    },
+    {
+     "fonte": "Ministério da Fazenda",
+     "categoria": "oficial",
+     "titulo": "Projeto de lei que cria o Comitê Gestor do Imposto sobre Bens e Serviços é aprovado no plenário do Senado",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2025/outubro/projeto-de-lei-que-cria-o-comite-gestor-do-imposto-sobre-bens-e-servicos-e-aprovado-no-plenario-do-senado",
+     "data": "2025-10-01T11:43:42-03:00"
+    }
+   ]
+  },
+  {
    "id": "7c4bc05d56",
    "tipo": "noticia",
    "titulo": "Tributação de lucros no exterior no RE 870.214: questão de (i)legalidade",
@@ -37133,36 +37151,6 @@
      "titulo": "Tributação de lucros no exterior no RE 870.214: questão de (i)legalidade",
      "url": "https://conjur.com.br/2025-out-01/tributacao-de-lucros-no-exterior-no-re-870-214-uma-questao-de-ilegalidade-2/",
      "data": "2025-10-01T11:00:49+00:00"
-    }
-   ]
-  },
-  {
-   "id": "3477db9d87",
-   "tipo": "noticia",
-   "titulo": "Senado aprova o PLP 108, 2ª fase de regulamentação da reforma tributária",
-   "resumo": "Entre as novidades estão a dispensa de multas e juros quando plataformas digitais recolherem o IBS e a CBS",
-   "editoria": "Legislativo",
-   "reforma": true,
-   "citacoes": [
-    "PLP 108"
-   ],
-   "chaves": [
-    "plp 108"
-   ],
-   "data": "2025-10-01T10:07:39-03:00",
-   "atualizada": "2025-10-01T10:07:39-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2025/10/54823033332-cab6e4a8a1-k.jpg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "Senado aprova o PLP 108, 2ª fase de regulamentação da reforma tributária",
-     "url": "https://www.jota.info/tributos/senado-aprova-o-plp-108-2a-fase-de-regulamentacao-da-reforma-tributaria",
-     "data": "2025-10-01T10:07:39-03:00"
     }
    ]
   },
@@ -81673,7 +81661,11 @@
    "pautas": [
     "a01f07da76",
     "a4b6e82dd2"
-   ]
+   ],
+   "ia": {
+    "simples": "Diante da ausência de ementa oficial, as notícias informam que a Instrução Normativa da Receita Federal (IN RFB) nº 2.110/2022 autoriza a escrituração, na competência do mês corrente, de parcelas remuneratórias complementares. Além disso, a norma disciplina regras sobre a tributação das contribuições previdenciárias aplicáveis ao setor do agronegócio.",
+    "discussao": "Os textos discutem a controvérsia gerada no tratamento tributário das contribuições previdenciárias no agronegócio quanto ao beneficiamento ser considerado atividade rural ou agroindustrial. Também é abordada a autorização dada pela norma para a escrituração de parcelas remuneratórias complementares na competência do mês atual."
+   }
   },
   "pl 2481": {
    "chave": "pl 2481",
@@ -82049,7 +82041,11 @@
    "pautas": [
     "9f5365ad36",
     "d615481b7c"
-   ]
+   ],
+   "ia": {
+    "simples": "O Projeto de Lei (PL) nº 1.245/2023 obriga restaurantes, lanchonetes, bares e estabelecimentos congêneres a disponibilizar aos consumidores cardápios impressos em formato físico nos atendimentos presenciais. Dessa forma, o efeito prático da norma é garantir a oferta do menu em papel nesses estabelecimentos.",
+    "discussao": "As notícias tratam da proposta como Transaciona SP, apresentada no Estado de São Paulo (SP) para simplificar a regularização de débitos inscritos na dívida ativa estadual. Os textos discutem a aprovação do PL na Assembleia Legislativa do Estado de São Paulo, destacando seu potencial arrecadatório bilionário e seus impactos no ambiente de negócios e na conformidade tributária."
+   }
   },
   "tema 788": {
    "chave": "tema 788",
@@ -82065,7 +82061,11 @@
    "pautas": [
     "1e72997dc8",
     "22ae73705c"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa não está disponível, as notícias informam que o tema estabelece o marco inicial da prescrição da pretensão executória. Nas condenações ocorridas após 12 de novembro de 2020, a contagem inicia com o trânsito em julgado para ambas as partes, enquanto nas anteriores conta a partir do trânsito em julgado para a acusação. Na prática, esse entendimento serviu de base para uma juíza extinguir a pena por crime tributário.",
+    "discussao": "As notícias debatem a decisão do plenário do Supremo Tribunal Federal (STF) referente à recepção da locução \"para a acusação\" constante do artigo 112, inciso I, do CP. A controvérsia envolve como a corte interpreta essa garantia de prescrição contra o réu."
+   }
   },
   "tema 1262": {
    "chave": "tema 1262",
@@ -82081,7 +82081,11 @@
    "pautas": [
     "469457c986",
     "21778f7f3b"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa não está disponível, as notícias indicam que o Supremo Tribunal Federal (STF) definiu o Tema 1.262 a partir do Recurso Extraordinário (RE) 1.420.691. Ficou decidido por unanimidade que não é admissível a restituição administrativa do indébito reconhecido na via judicial. Na prática, a tese torna indispensável a observância do regime constitucional.",
+    "discussao": "Os textos debatem o julgamento silencioso da norma e suas repercussões para os contribuintes. Afirma-se também que o entendimento que prevaleceu necessita ser aperfeiçoado em razão dos inúmeros fatores que cercam a matéria."
+   }
   },
   "solução de consulta 107": {
    "chave": "solução de consulta 107",
@@ -82097,7 +82101,11 @@
    "pautas": [
     "8817a2c8a8",
     "b4c6079c58"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias indicam que a norma da Coordenação-Geral de Tributação (Cosit) estabelece que o licenciamento ou a cessão do direito de uso de software configura prestação de serviço por envolver esforço humano. Na prática, a posição da Receita Federal enquadra a importação de licença de uso de software como serviço.",
+    "discussao": "As notícias discutem a incidência do Programa de Integração Social (PIS) e da Contribuição para o Financiamento da Seguridade Social (Cofins) sobre a importação com software, além de questionarem a tributação sobre receitas de royalties recebidos do exterior em contratos de licenciamento de tecnologia."
+   }
   },
   "tema 801": {
    "chave": "tema 801",
