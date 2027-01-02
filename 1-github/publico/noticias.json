@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-02T13:45:01.929457+00:00",
+ "gerado_em": "2027-01-02T14:53:31.212115+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -60,6 +60,29 @@
      "categoria": "imprensa",
      "titulo": "Arbitragem tributária: afinal, prevenir é o melhor remédio?",
      "url": "https://conjur.com.br/2027-jan-02/arbitragem-tributaria-afinal-prevenir-e-o-melhor-remedio/",
+     "data": "2027-01-02T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b3a32f69fb",
+   "tipo": "noticia",
+   "titulo": "Benefícios fiscais condicionados e o Fundo de Compensação do ICMS: o risco de novos litígios",
+   "resumo": "No antigo regime, contribuintes detinham benefícios fiscais de ICMS, mas não mais os terão devido à previsão de extinção",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2027-01-02T12:00:00+00:00",
+   "atualizada": "2027-01-02T12:00:00+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Conjur",
+     "categoria": "imprensa",
+     "titulo": "Benefícios fiscais condicionados e o Fundo de Compensação do ICMS: o risco de novos litígios",
+     "url": "https://conjur.com.br/2027-jan-02/beneficios-fiscais-condicionados-e-o-fundo-de-compensacao-do-icms-o-risco-de-novos-litigios/",
      "data": "2027-01-02T12:00:00+00:00"
     }
    ]
@@ -15386,29 +15409,6 @@
      "titulo": "LC 227/26 e a base de cálculo do ITCMD na doação de quotas de holding",
      "url": "https://www.migalhas.com.br/depeso/469812/lc-227-26-e-a-base-de-calculo-do-itcmd-na-doacao-de-quotas-de-holding",
      "data": "2026-12-03T15:20:47-03:00"
-    }
-   ]
-  },
-  {
-   "id": "142b016c56",
-   "tipo": "video",
-   "titulo": "IVA Dual e os 5 tributos que serão substituídos no Brasil",
-   "resumo": "",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-03T14:18:30+00:00",
-   "atualizada": "2026-12-03T14:18:30+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Aprendendo Contabilidade",
-     "categoria": "video",
-     "titulo": "IVA Dual e os 5 tributos que serão substituídos no Brasil",
-     "url": "https://www.youtube.com/shorts/aNjDPkNmx0U",
-     "data": "2026-12-03T14:18:30+00:00"
     }
    ]
   }
@@ -82474,7 +82474,11 @@
    "tipo_link": "busca",
    "pautas": [
     "3e4c0cfc33"
-   ]
+   ],
+   "ia": {
+    "simples": "Na ausência de ementa oficial, as notícias informam que o ato possibilita utilizar o valor de mercado do imóvel em 31/12/2026 como redutor de ajuste na venda. Na prática, para quem já possui o bem nessa data, esse redutor é o valor de aquisição atualizado ou, por opção, o valor de referência do Cadastro Imobiliário Brasil.",
+    "discussao": "As notícias discutem o uso do valor de mercado como redutor de ajuste na venda de imóveis e as opções de cálculo do valor do redutor aplicáveis ao contribuinte."
+   }
   },
   "ato conjunto 12": {
    "chave": "ato conjunto 12",
@@ -85333,7 +85337,7 @@
    "ementa": "",
    "link": "https://www.lexml.gov.br/busca/search?keyword=4505",
    "fonte_link": "LexML",
-   "tipo_link": "busca",
+   "tipo_link": "direto",
    "pautas": [
     "ed480835fd"
    ]
