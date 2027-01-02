@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-02T02:52:51.668536+00:00",
+ "gerado_em": "2027-01-02T04:52:56.640202+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -82181,7 +82181,11 @@
    "pautas": [
     "657dcd9239",
     "82707a8c30"
-   ]
+   ],
+   "ia": {
+    "simples": "De acordo com as notícias, a Lei Complementar nº 175/2020 possui trechos que determinam a cobrança do Imposto sobre Serviços (ISS) de determinados serviços no local do tomador. Na prática, esses dispositivos estabelecem a incidência e exigência da cobrança no município tomador do serviço.",
+    "discussao": "As notícias discutem o julgamento no Plenário do Supremo Tribunal Federal (STF) que formou maioria e declarou a inconstitucionalidade dos trechos que fixavam essa cobrança no local do tomador."
+   }
   },
   "re 796939": {
    "chave": "re 796939",
@@ -82197,7 +82201,11 @@
    "pautas": [
     "4215c1a2cb",
     "d425035718"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa não está disponível, as notícias informam que o Recurso Extraordinário (RE) nº 796.939 refere-se à decisão do Supremo Tribunal Federal (STF) que declarou a inconstitucionalidade do parágrafo 17 do artigo 74 da Lei 9.430/96 e de dispositivo da Instrução Normativa da Receita Federal do Brasil (RFB) 2.055/2021. O efeito prático da norma é invalidar a aplicação de multa por falsidade e de multa agravada em pedidos de compensação.",
+    "discussao": "As notícias discutem o julgamento no STF sobre a (in)constitucionalidade da cobrança de multa isolada no caso de compensação não homologada, referente ao Tema 736 da repercussão geral e à Ação Direta de Inconstitucionalidade (ADI) 4.905/DF."
+   }
   },
   "adi 4905": {
    "chave": "adi 4905",
