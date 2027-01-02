@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-02T06:13:05.945071+00:00",
+ "gerado_em": "2027-01-02T06:52:41.167153+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15502,32 +15502,6 @@
      "titulo": "Fim da recuperação judicial fácil: STF valida trava a devedor contumaz",
      "url": "https://www.migalhas.com.br/depeso/469733/fim-da-recuperacao-judicial-facil-stf-valida-trava-a-devedor-contumaz",
      "data": "2026-12-03T07:36:20-03:00"
-    }
-   ]
-  },
-  {
-   "id": "8ff63b2a59",
-   "tipo": "noticia",
-   "titulo": "Vale perde processo de R$ 17 bilhões sobre cobrança de IRPJ/CSLL no Carf",
-   "resumo": "Carf mantém cobranças de IRPJ e CSLL contra a Vale S.A. por supostas irregularidades na apuração de preço de transferência em exportações de minério de ferro e concentrado de cobre.",
-   "editoria": "Contencioso administrativo",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-03T06:36:43-03:00",
-   "atualizada": "2026-12-03T06:36:43-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2026/11/calculo-dolar-magnific.jpg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "Vale perde processo de R$ 17 bilhões sobre cobrança de IRPJ/CSLL no Carf",
-     "url": "https://www.jota.info/tributos/vale-perde-processo-de-r-17-bilhoes-no-carf-mantem-cobranca-de-irpj-csll-de-r-17-bi-contra-a-vale",
-     "data": "2026-12-03T06:36:43-03:00"
     }
    ]
   }
@@ -73923,6 +73897,7 @@
     "ffef6c91a3",
     "6bd8f24dcb",
     "52b167ad67",
+    "037068e060",
     "8e3f9c3317",
     "996e1ec107",
     "b5418efae4",
@@ -82261,7 +82236,11 @@
    "pautas": [
     "0e67aec56a",
     "7ea8b3feee"
-   ]
+   ],
+   "ia": {
+    "simples": "Sem ementa oficial disponível, as notícias relatam que a Medida Provisória (MP) nº 1.147/2022 objetivou fomentar a retomada econômica das empresas dos setores aéreo e de eventos por meio da redução de impostos federais. Além disso, a norma alterou a legislação da Contribuição para o Programa de Integração Social (PIS) e da Contribuição para o Financiamento da Seguridade Social (Cofins), positivando a exclusão do Imposto sobre Circulação de Mercadorias e Serviços (ICMS) da base de cálculo do crédito dessas contribuições sociais.",
+    "discussao": "As notícias discutem a aprovação da medida pelo Senado e a sua conversão na Lei nº"
+   }
   },
   "pl 511": {
    "chave": "pl 511",
