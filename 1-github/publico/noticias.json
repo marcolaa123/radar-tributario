@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-02T09:05:34.881796+00:00",
+ "gerado_em": "2027-01-02T11:00:47.134646+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15,6 +15,55 @@
   "TJMG"
  ],
  "pautas": [
+  {
+   "id": "911fdac9fb",
+   "tipo": "noticia",
+   "titulo": "Carf mantém tributação de bônus por desempenho de membros da Orquestra Sinfônica",
+   "resumo": "Pagamento por desempenho a músicos da Orquestra Sinfônica Brasileira é tratado como retribuição sujeita a contribuição",
+   "editoria": "Contencioso administrativo",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2027-01-02T10:29:47+00:00",
+   "atualizada": "2027-01-02T10:29:47+00:00",
+   "n_fontes": 1,
+   "imagem": {
+    "src": "https://images.jota.info/wp-content/uploads/2026/06/55267498398-44bfc43685-k-150x150.jpg",
+    "fonte": "JOTA"
+   },
+   "itens": [
+    {
+     "fonte": "JOTA",
+     "categoria": "imprensa",
+     "titulo": "Carf mantém tributação de bônus por desempenho de membros da Orquestra Sinfônica",
+     "url": "https://www.jota.info/tributos/carf-mantem-tributacao-de-bonus-por-desempenho-de-membros-da-orquestra-sinfonica",
+     "data": "2027-01-02T10:29:47+00:00"
+    }
+   ]
+  },
+  {
+   "id": "27886d792c",
+   "tipo": "video",
+   "titulo": "Deixar de pagar imposto compensa? Transação tributária e descontos",
+   "resumo": "A Justiça obrigou São Paulo e Espírito Santo a aceitar nova transação tributária com uma empresa que descumpriu o primeiro acordo. Neste vídeo, a leitura de economista: o que o desconto atinge (multas, juros e encargos), a extinção da punibilidade pelo pagamento, os Refis de 2000 a 2017, a transação permanente e o efeito sobre quem paga em dia e sobre a livre concorrência. A crítica é à política de Refis e transação, não ao Fisco nem aos procuradores que aplicam a lei. #reformatributaria #transacaotributaria #direitotributario #refis",
+   "editoria": "Mercado e setores",
+   "reforma": false,
+   "citacoes": [],
+   "chaves": [],
+   "data": "2027-01-02T09:00:26+00:00",
+   "atualizada": "2027-01-02T09:00:26+00:00",
+   "n_fontes": 1,
+   "imagem": null,
+   "itens": [
+    {
+     "fonte": "Auditor Jefferson Valentin",
+     "categoria": "video",
+     "titulo": "Deixar de pagar imposto compensa? Transação tributária e descontos",
+     "url": "https://www.youtube.com/shorts/GM_Gx8csJPI",
+     "data": "2027-01-02T09:00:26+00:00"
+    }
+   ]
+  },
   {
    "id": "7983757f43",
    "tipo": "noticia",
@@ -15393,59 +15442,6 @@
      "titulo": "Que a boa-fé nos proteja na transição da reforma tributária",
      "url": "https://www.jota.info/coberturas-especiais/jurisprudente/que-a-boa-fe-nos-proteja-na-transicao-da-reforma-tributaria",
      "data": "2026-12-03T11:00:47-03:00"
-    }
-   ]
-  },
-  {
-   "id": "cdab8211ec",
-   "tipo": "noticia",
-   "titulo": "União desafia a lógica para não reparar danos a municípios",
-   "resumo": "Durante anos negou-se a prefeituras o direito de reter e apropriar-se do imposto de renda incidente sobre os pagamentos a seus fornecedores",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-03T10:01:20+00:00",
-   "atualizada": "2026-12-03T10:01:20+00:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://conjur.com.br/wp-content/uploads/2025/05/moeda-ampulheta-divida-scaled-1.jpg",
-    "fonte": "Conjur"
-   },
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "União desafia a lógica para não reparar danos a municípios",
-     "url": "https://conjur.com.br/2026-dez-03/uniao-desafia-a-logica-para-nao-reparar-danos-a-municipios/",
-     "data": "2026-12-03T10:01:20+00:00"
-    }
-   ]
-  },
-  {
-   "id": "92b21facb1",
-   "tipo": "noticia",
-   "titulo": "Avaliação quinquenal dos regimes favorecidos do IBS/CBS: da aferição da igualdade de gênero e étnico-racial",
-   "resumo": "Emenda Constitucional nº 132/2023 submeteu os regimes diferenciados do IBS e da CBS a uma avaliação quinquenal de custo-benefício e determinou",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [
-    "EC 132/2023"
-   ],
-   "chaves": [
-    "ec 132"
-   ],
-   "data": "2026-12-03T09:32:04+00:00",
-   "atualizada": "2026-12-03T09:32:04+00:00",
-   "n_fontes": 1,
-   "imagem": null,
-   "itens": [
-    {
-     "fonte": "Conjur",
-     "categoria": "imprensa",
-     "titulo": "Avaliação quinquenal dos regimes favorecidos do IBS/CBS: da aferição da igualdade de gênero e étnico-racial",
-     "url": "https://conjur.com.br/2026-dez-03/avaliacao-quinquenal-dos-regimes-favorecidos-do-ibs-cbs-lacuna-regulamentar-na-afericao-da-igualdade-de-genero-e-etnico-racial/",
-     "data": "2026-12-03T09:32:04+00:00"
     }
    ]
   }
@@ -82200,7 +82196,11 @@
    "pautas": [
     "160721d6ba",
     "06e017d756"
-   ]
+   ],
+   "ia": {
+    "simples": "O Projeto de Lei (PL) nº 511/2020 proíbe que a Administração Pública funcione em prédios sem sistema regular de esgotamento sanitário. Na prática, a medida impede a atuação de órgãos e serviços públicos em imóveis que não disponham dessa estrutura sanitária regular.",
+    "discussao": "As notícias tratam de proposta na Assembleia Legislativa de São Paulo voltada a reduzir a alíquota do Imposto sobre Transmissão Causa Mortis e Doação (ITCMD), que atualmente é de 4%. Debate-se também se a derrubada do veto ao projeto seria uma decisão acertada diante da perda de arrecadação e em sentido contrário ao de outros estados."
+   }
   },
   "plp 93": {
    "chave": "plp 93",
@@ -82355,7 +82355,11 @@
    "tipo_link": "busca",
    "pautas": [
     "294c45a657"
-   ]
+   ],
+   "ia": {
+    "simples": "Como não há ementa oficial disponível, a notícia informa que o tema aborda o resumo da Reforma Tributária para o setor imobiliário após o adiamento. O efeito prático envolve a organização de seis pontos temáticos e a definição de um calendário com efeitos a partir de 1º de março de 2027 para contratos, corretagem, administração e notas.",
+    "discussao": "A notícia discute os impactos das novas regras para o setor imobiliário, detalhando a previsão de redução de 50% nas vendas com aplicação de redutores de ajuste e social. Também é debatido o regime para aluguel, que contempla redução de 70% e redutor social de R$ 600 por mês."
+   }
   },
   "lei 15621": {
    "chave": "lei 15621",
@@ -82370,7 +82374,11 @@
    "tipo_link": "direto",
    "pautas": [
     "608472943d"
-   ]
+   ],
+   "ia": {
+    "simples": "A Lei nº 15.621, de 2026, já está em vigor e concede benefícios tributários para a realização da Copa do Mundo Feminina de Futebol de 2027 no Brasil. O efeito prático da norma é a aplicação de isenções de tributos federais para viabilizar o evento esportivo no país.",
+    "discussao": "A notícia informa sobre a entrada em vigor da norma e destaca a previsão de isenções fiscais federais destinadas à Copa Feminina de 2027."
+   }
   },
   "ato conjunto 25": {
    "chave": "ato conjunto 25",
@@ -82385,7 +82393,11 @@
    "tipo_link": "busca",
    "pautas": [
     "15253b272d"
-   ]
+   ],
+   "ia": {
+    "simples": "O Ato Conjunto nº 25, de 22 de dezembro de 2026, fixa a base de cálculo da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS) quando o contribuinte cede imóvel de forma gratuita ou abaixo do valor de mercado. Na prática, a regra estabelece uma tabela de aluguel mensal de 0,35% a 0,80% para imóveis residenciais e de 0,45% a 1% para não residenciais.",
+    "discussao": "A notícia destaca que a cessão gratuita de imóvel passa a ter preço e tabela definidos para fins de tributação."
+   }
   },
   "plp 342": {
    "chave": "plp 342",
@@ -82400,7 +82412,11 @@
    "tipo_link": "direto",
    "pautas": [
     "42a209cc34"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, a notícia informa que o Projeto de Lei Complementar (PLP) nº 342/2026 trata do diferimento do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS) nos produtos in natura. Em termos práticos, a medida é apresentada pela publicação como uma exigência de neutralidade tributária para essas operações.",
+    "discussao": "Discute-se que a neutralidade não deve ser avaliada exclusivamente com base no valor da alíquota. O debate enfatiza que ela também é mensurada pelo tempo e pelo custo necessários para recuperar o tributo."
+   }
   },
   "resolução cgibs 23": {
    "chave": "resolução cgibs 23",
@@ -82415,7 +82431,11 @@
    "tipo_link": "",
    "pautas": [
     "5932a8f3da"
-   ]
+   ],
+   "ia": {
+    "simples": "Segundo informam as notícias, a Resolução do Comitê Gestor do IBS (CGIBS) nº 23/2026 replica para o IBS, em termos idênticos, a regra do artigo 291 do Regulamento da CBS dada pelo Decreto 13.194/26. Na prática, a norma disciplina o momento e a medida da apropriação dos créditos de que tratam os artigos 288 a 290.",
+    "discussao": "A notícia em pauta analisa a legalidade e os riscos relativos ao rateio previsto no parágrafo único do artigo 291 da CBS."
+   }
   },
   "adi 8071": {
    "chave": "adi 8071",
@@ -82430,7 +82450,11 @@
    "tipo_link": "direto",
    "pautas": [
     "ce1a4ab469"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias indicam que a Ação Direta de Inconstitucionalidade (ADIn) nº 8.071 envolve a possibilidade de homologação de um acordo perante o Supremo Tribunal Federal (STF). Esse procedimento tem como objetivo garantir a segurança jurídica durante a transição para o novo regime tributário.",
+    "discussao": "Discute-se a viabilidade da homologação de um acordo sobre a Reforma Tributária pelo STF no âmbito desse processo."
+   }
   },
   "lei 15588": {
    "chave": "lei 15588",
@@ -82445,7 +82469,11 @@
    "tipo_link": "direto",
    "pautas": [
     "99fa3f3966"
-   ]
+   ],
+   "ia": {
+    "simples": "Sem ementa oficial disponível, a notícia informa que o artigo 36 da Lei nº 15.588/2026 determina a cobrança de 5% de Imposto de Renda Retido na Fonte (IRRF) sobre rendimentos de títulos a partir de 1º de janeiro de 2027. Como efeito prático, o parágrafo único estabelece que o Fundo de Investimento Imobiliário (FII) e o Fiagro devem pagar 5% na fonte, de maneira definitiva, sobre o que ganharem nesses investimentos.",
+    "discussao": "A notícia discute se o fundo imobiliário realmente passaria a pagar 5% sobre a totalidade de suas operações, confrontando manchetes sobre"
+   }
   },
   "lei 11033": {
    "chave": "lei 11033",
@@ -82460,7 +82488,11 @@
    "tipo_link": "direto",
    "pautas": [
     "99fa3f3966"
-   ]
+   ],
+   "ia": {
+    "simples": "A ementa oficial da Lei nº 11.033/2004 não está disponível e os trechos apresentados não detalham o objetivo ou o efeito prático dessa norma específica. As informações fornecidas mencionam apenas regras da Lei nº 15.588/2026 aplicadas a fundos imobiliários.",
+    "discussao": "A notícia discute alegações de que o fundo imobiliário passaria a pagar 5% sobre tudo com base na Lei nº 15.588/2026. O texto esclarece que haverá cobrança de 5% na fonte de forma definitiva a partir de 1º de janeiro de 2027 sobre os rendimentos de determinados títulos."
+   }
   },
   "ato conjunto 11": {
    "chave": "ato conjunto 11",
@@ -82505,7 +82537,11 @@
    "tipo_link": "direto",
    "pautas": [
     "a4ab981578"
-   ]
+   ],
+   "ia": {
+    "simples": "Diante da ausência de ementa oficial, as notícias informam que a legislação trata do tratamento tributário aplicado ao setor privado. A norma não alterou a natureza das horas extras para as empresas privadas. Dessa forma, o efeito prático é que os valores pagos a esse título seguem sujeitos à incidência da contribuição previdenciária.",
+    "discussao": "As notícias tratam da incidência da contribuição previdenciária sobre as horas extras prestadas no setor privado. O ponto central em debate é que a legislação não modificou a natureza dessas horas, mantendo a cobrança previdenciária sobre elas."
+   }
   },
   "tema 687": {
    "chave": "tema 687",
