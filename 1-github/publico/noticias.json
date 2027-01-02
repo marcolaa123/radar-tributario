@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-02T06:52:41.167153+00:00",
+ "gerado_em": "2027-01-02T09:05:34.881796+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15446,62 +15446,6 @@
      "titulo": "Avaliação quinquenal dos regimes favorecidos do IBS/CBS: da aferição da igualdade de gênero e étnico-racial",
      "url": "https://conjur.com.br/2026-dez-03/avaliacao-quinquenal-dos-regimes-favorecidos-do-ibs-cbs-lacuna-regulamentar-na-afericao-da-igualdade-de-genero-e-etnico-racial/",
      "data": "2026-12-03T09:32:04+00:00"
-    }
-   ]
-  },
-  {
-   "id": "fe0a44dcce",
-   "tipo": "noticia",
-   "titulo": "Comissão debate diferimento de IBS e CBS em operações com produtos agropecuários",
-   "resumo": "Audiência nesta quinta-feira (3) analisa o PLP 300/26, que permite postergar o recolhimento dos tributos e manter créditos do fornecedor",
-   "editoria": "Legislativo",
-   "reforma": true,
-   "citacoes": [
-    "PLP 300/2026"
-   ],
-   "chaves": [
-    "plp 300"
-   ],
-   "data": "2026-12-03T08:13:00-03:00",
-   "atualizada": "2026-12-03T08:13:00-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://www.camara.leg.br/midias/image/2026/12/img20200110120127722-768x425.jpg",
-    "fonte": "Agência Câmara"
-   },
-   "itens": [
-    {
-     "fonte": "Agência Câmara",
-     "categoria": "oficial",
-     "titulo": "Comissão debate diferimento de IBS e CBS em operações com produtos agropecuários",
-     "url": "https://www.camara.leg.br/noticias/1324879-comissao-debate-diferimento-de-ibs-e-cbs-em-operacoes-com-produtos-agropecuarios",
-     "data": "2026-12-03T08:13:00-03:00"
-    }
-   ]
-  },
-  {
-   "id": "ef0cbf28c8",
-   "tipo": "artigo",
-   "titulo": "Fim da recuperação judicial fácil: STF valida trava a devedor contumaz",
-   "resumo": "Por Rodrigo Lopes Ferreira, Alexsandro Alves da Silva. Os novos requisitos de acesso à recuperação judicial em 2026 redefinem a proteção dos credores financeiros e a gestão dos riscos de crédito.",
-   "editoria": "STF",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-03T07:36:20-03:00",
-   "atualizada": "2026-12-03T07:36:20-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://medproc.migalhas.com.br/author.jpg._PROC_AC469733AT1AP11.jpg?v=20261202141048",
-    "fonte": "Migalhas de Peso"
-   },
-   "itens": [
-    {
-     "fonte": "Migalhas de Peso",
-     "categoria": "analise",
-     "titulo": "Fim da recuperação judicial fácil: STF valida trava a devedor contumaz",
-     "url": "https://www.migalhas.com.br/depeso/469733/fim-da-recuperacao-judicial-facil-stf-valida-trava-a-devedor-contumaz",
-     "data": "2026-12-03T07:36:20-03:00"
     }
    ]
   }
@@ -82272,7 +82216,11 @@
    "pautas": [
     "3fda506737",
     "bccad952f1"
-   ]
+   ],
+   "ia": {
+    "simples": "O Projeto de Lei Complementar (PLP) nº 93/2023 institui um regime fiscal sustentável com o objetivo de assegurar a estabilidade macroeconômica do País e gerar condições adequadas ao crescimento socioeconômico. Na prática, a proposta fundamenta-se em dispositivos constitucionais e altera a Lei Complementar nº 101, de 4 de maio de 2000, conhecida como Lei de Responsabilidade Fiscal (LRF).",
+    "discussao": "Os textos abordam a aprovação na Câmara dos Deputados do substitutivo do deputado Cláudio Cajado sobre o novo arcabouço fiscal, apresentado pelo governo federal em substituição ao teto de gastos. Além disso, discute-se que a medida frustra o federalismo fiscal e o custeio de direitos, apontando ainda uma lacuna no texto relativa a precatórios."
+   }
   },
   "portaria 315": {
    "chave": "portaria 315",
@@ -82288,7 +82236,11 @@
    "pautas": [
     "7cbcd5bcc6",
     "ca30e5294b"
-   ]
+   ],
+   "ia": {
+    "simples": "De acordo com as notícias, a Portaria nº 315/2023 da Receita Federal regulamenta a Instrução Normativa nº 2.122/2022 ao tratar da apresentação de fiança bancária e de seguro pelo contribuinte para a garantia de dívidas tributárias. Na prática, a norma estabelece a forma como essas modalidades de garantia devem ser apresentadas para assegurar os débitos tributários.",
+    "discussao": "Os textos debatem a edição da portaria no âmbito do arrolamento de bens e direitos pela autoridade fiscal, aplicável quando os créditos tributários excedem R$ 2 milhões e 30% do patrimônio do sujeito passivo. Além disso, avalia-se a regulamentação trazida pela Receita Federal quanto às regras para o contribuinte oferecer fiança bancária ou seguro para garantir suas dívidas tributárias."
+   }
   },
   "mp 1148": {
    "chave": "mp 1148",
@@ -82304,7 +82256,11 @@
    "pautas": [
     "fb30a3933e",
     "323dd620b2"
-   ]
+   ],
+   "ia": {
+    "simples": "A Medida Provisória (MP) nº 1.148/2022 prorrogou, até o ano-calendário de 2024, a opção pela consolidação dos resultados no exterior. Na prática, a medida estende a possibilidade de a controladora brasileira consolidar a parcela do ajuste do valor do investimento equivalente aos lucros auferidos por controlada, direta ou indireta, domiciliada fora do país.",
+    "discussao": "Os artigos analisam a tributação do lucro estrangeiro recebida por conglomerados multinacionais sediados no Brasil e a questão dos prejuízos fiscais apurados no exterior."
+   }
   },
   "pec 110": {
    "chave": "pec 110",
@@ -82320,7 +82276,11 @@
    "pautas": [
     "3f524dffb8",
     "6b2650d03e"
-   ]
+   ],
+   "ia": {
+    "simples": "Como a ementa oficial não está disponível, as notícias informam que a Proposta de Emenda à Constituição (PEC) nº 110/2019 trata da reforma tributária e tramita no Senado em 2023. A proposição faz parte das mudanças tributárias discutidas no Congresso, sem outros efeitos práticos detalhados pelas fontes.",
+    "discussao": "As notícias debatem o que é a reforma tributária e quais mudanças estão sendo analisadas no Congresso. Também são abordadas as diferenças entre a PEC 45/2019, que tramita na Câmara, e a PEC 110/2019, em tramitação no Senado em 2023."
+   }
   },
   "adc 77": {
    "chave": "adc 77",
@@ -82336,7 +82296,11 @@
    "pautas": [
     "801995e648",
     "a288274bf6"
-   ]
+   ],
+   "ia": {
+    "simples": "Conforme as notícias, a Ação Declaratória de Constitucionalidade (ADC) nº 77 é um processo referente ao Refis original no qual não há ementa disponível. Em decisão cautelar, o relator ministro Ricardo Lewandowski impediu a exclusão de empresas consideradas inadimplentes pela Fazenda devido ao pagamento de parcelas ínfimas. O efeito prático é a manutenção desses contribuintes no programa até a realização do exame de mérito da ação.",
+    "discussao": "As notícias discutem a concessão dessa medida cautelar pelo relator a poucos dias de sua aposentadoria, barrando o desligamento de contribuintes por recolhimento de quantias irrisórias. Também se aborda que o processo foi ajuizado pela Ordem dos"
+   }
   },
   "decreto 11322": {
    "chave": "decreto 11322",
@@ -82352,7 +82316,11 @@
    "pautas": [
     "1efb10ac2b",
     "81cc760504"
-   ]
+   ],
+   "ia": {
+    "simples": "O Decreto nº 11.322/2022 reduziu em 50% as alíquotas das contribuições para o Programa de Integração Social (PIS) e a Contribuição para o Financiamento da Seguridade Social (Cofins) incidentes sobre receitas financeiras. Como efeito prático, a medida editada no último dia útil de 2022 previa o início da produção de seus efeitos para o dia 1º de janeiro de 2023.",
+    "discussao": "Os textos debatem a observância do princípio da anterioridade tributária diante da revogação da medida em 2 de janeiro de 2023 e a fundamentação legal para fixar alíquotas por decreto com base no artigo 27, parágrafo 2º, da Lei nº 10.865/2004."
+   }
   },
   "decreto 11379": {
    "chave": "decreto 11379",
@@ -82368,7 +82336,11 @@
    "pautas": [
     "ed0e09bf33",
     "63e38eeaea"
-   ]
+   ],
+   "ia": {
+    "simples": "De acordo com as notícias, a norma institui o Conselho de Acompanhamento e Monitoramento de Riscos Fiscais Judiciais com a função primordial de propor medidas para aprimorar a governança no acompanhamento desses riscos da União. Em termos práticos, a medida integra um pacote de alterações sobre transação tributária criado pelo novo governo.",
+    "discussao": "Os textos avaliam que o governo federal acertou ao instituir o conselho para o acompanhamento dos riscos fiscais judiciais. Também se discute que o decreto influenciou fortemente a publicação de portaria conjunta ligada ao Programa de Redução de Litigiosidade Fiscal."
+   }
   },
   "ato conjunto 27": {
    "chave": "ato conjunto 27",
