@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-02T04:52:56.640202+00:00",
+ "gerado_em": "2027-01-02T06:13:05.945071+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -82221,7 +82221,11 @@
    "pautas": [
     "4215c1a2cb",
     "d425035718"
-   ]
+   ],
+   "ia": {
+    "simples": "As notícias informam que o Supremo Tribunal Federal (STF), ao julgar a Ação Direta de Inconstitucionalidade (ADI) 4.905, declarou a inconstitucionalidade do parágrafo 17 do artigo 74 da Lei 9.430/96. Como efeito prático, a decisão também resultou na inconstitucionalidade por arrastamento do inciso I do parágrafo 1º do artigo 74 da Instrução Normativa 2.055/2021.",
+    "discussao": "Os textos discutem o julgamento sobre a inconstitucionalidade da multa isolada aplicada em casos de compensação não homologada. Além disso, as publicações abordam a incidência de multa por falsidade e de multa agravada no contexto dos pedidos de compensação."
+   }
   },
   "mp 1163": {
    "chave": "mp 1163",
@@ -82237,7 +82241,11 @@
    "pautas": [
     "1880cf8637",
     "de20be9f91"
-   ]
+   ],
+   "ia": {
+    "simples": "As notícias informam que a Medida Provisória (MP) nº 1.163/2023 cria o Imposto de Exportação (IE) sobre petróleo bruto ou minerais betuminosos com uma alíquota de 9,2%. O efeito prático da norma é a previsão de cobrança desse imposto até o fim do mês de junho.",
+    "discussao": "O Partido Liberal (PL) acionou o Supremo Tribunal Federal (STF) para contestar a alíquota estabelecida pela norma. Além disso, as matérias abordam o fato gerador da cobrança e apontam a medida como um exemplo de legislação equivocada que aumenta o custo Brasil."
+   }
   },
   "mp 1147": {
    "chave": "mp 1147",
