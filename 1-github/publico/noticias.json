@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-02T16:58:08.745060+00:00",
+ "gerado_em": "2027-01-02T18:54:24.855206+00:00",
  "amostra": false,
  "fontes": [
   "ALMG",
@@ -15275,84 +15275,6 @@
      "titulo": "Recebíveis imobiliários na transição tributária para 2027",
      "url": "https://conjur.com.br/2026-dez-03/recebiveis-imobiliarios-na-transicao-tributaria-para-2027/",
      "data": "2026-12-03T22:17:29+00:00"
-    }
-   ]
-  },
-  {
-   "id": "2281980c95",
-   "tipo": "noticia",
-   "titulo": "‘O Brasil está no limite do que suporta de tributação’, diz ministro do Empreendedorismo",
-   "resumo": "Paulo Henrique Pereira afirmou que o Brasil está no “limite do que suporta” de tributos e que o governo pretende corrigir distorções do Simples Nacional.",
-   "editoria": "Mercado e setores",
-   "reforma": false,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-03T18:47:28-03:00",
-   "atualizada": "2026-12-03T18:47:28-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://images.jota.info/wp-content/uploads/2026/12/mr-3251.jpg",
-    "fonte": "JOTA"
-   },
-   "itens": [
-    {
-     "fonte": "JOTA",
-     "categoria": "imprensa",
-     "titulo": "‘O Brasil está no limite do que suporta de tributação’, diz ministro do Empreendedorismo",
-     "url": "https://www.jota.info/coberturas-especiais/forum-jota/o-brasil-esta-no-limite-do-que-suporta-de-tributacao-diz-ministro-do-empreendedorismo",
-     "data": "2026-12-03T18:47:28-03:00"
-    }
-   ]
-  },
-  {
-   "id": "39f29eb923",
-   "tipo": "noticia",
-   "titulo": "Receita Federal e Comitê Gestor do IBS prorrogam até 15 de dezembro prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
-   "resumo": "Prorrogação decorre de decisão judicial e amplia o prazo para que as cooperativas realizem os procedimentos necessários à opção pelo regime tributário aplicável em 2027. Mais de 5 mil opções já foram registradas.",
-   "editoria": "Normas e Fisco",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-03T18:39:13-03:00",
-   "atualizada": "2026-12-03T18:39:13-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs/rtv-banner-site.png/@@images/c8c598d8-9a8b-4ef4-b451-a60b6786b0e5.png",
-    "fonte": "Receita Federal"
-   },
-   "itens": [
-    {
-     "fonte": "Receita Federal",
-     "categoria": "oficial",
-     "titulo": "Receita Federal e Comitê Gestor do IBS prorrogam até 15 de dezembro prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs",
-     "data": "2026-12-03T18:39:13-03:00"
-    }
-   ]
-  },
-  {
-   "id": "fdeff4a709",
-   "tipo": "noticia",
-   "titulo": "Comissão aprova proposta que permite usar créditos do IBS para incentivar a cultura e o esporte",
-   "resumo": "Estados e municípios poderão conceder créditos do imposto a patrocinadores de projetos culturais e esportivos",
-   "editoria": "Mercado e setores",
-   "reforma": true,
-   "citacoes": [],
-   "chaves": [],
-   "data": "2026-12-03T17:06:00-03:00",
-   "atualizada": "2026-12-03T17:06:00-03:00",
-   "n_fontes": 1,
-   "imagem": {
-    "src": "https://www.camara.leg.br/midias/image/2026/12/img20261124194747221-768x473.jpg",
-    "fonte": "Agência Câmara"
-   },
-   "itens": [
-    {
-     "fonte": "Agência Câmara",
-     "categoria": "oficial",
-     "titulo": "Comissão aprova proposta que permite usar créditos do IBS para incentivar a cultura e o esporte",
-     "url": "https://www.camara.leg.br/noticias/1325744-comissao-aprova-proposta-que-permite-usar-creditos-do-ibs-para-incentivar-a-cultura-e-o-esporte",
-     "data": "2026-12-03T17:06:00-03:00"
     }
    ]
   }
@@ -82505,7 +82427,11 @@
    "tipo_link": "direto",
    "pautas": [
     "a4ab981578"
-   ]
+   ],
+   "ia": {
+    "simples": "As notícias informam que o Tema 687 dos Recursos Repetitivos do Superior Tribunal de Justiça (STJ) trata da incidência da contribuição previdenciária sobre as horas extras no setor privado. Na prática, a norma determina que o pagamento dessa verba pelas empresas privadas continua sujeito ao recolhimento previdenciário. Esse efeito ocorre porque a Lei 13.485/2017 não alterou a natureza das horas extras para essas empresas.",
+    "discussao": "A publicação discute se a Lei 13.485/2017 teria modificado a natureza das horas extras para fins de tributação no setor privado. O texto conclui que a legislação não alterou a natureza dessas verbas, que seguem sujeitas à incidência da contribuição previdenciária."
+   }
   },
   "pl 5228": {
    "chave": "pl 5228",
@@ -82634,7 +82560,11 @@
    "tipo_link": "direto",
    "pautas": [
     "638004655b"
-   ]
+   ],
+   "ia": {
+    "simples": "Na ausência da ementa oficial, as notícias informam que a Ação Direta de Inconstitucionalidade (ADI) nº 8.053 atua no contexto da reforma tributária do consumo voltada ao agronegócio. O texto aponta como efeito prático a relação da norma com omissões que persistem no setor a poucos dias do início da cobrança integral tratada na matéria.",
+    "discussao": "As notícias discutem que a reforma tributária do consumo ainda não está pronta para o agronegócio a poucos dias do início da cobrança integral citada. O debate aborda a ADI nº 8.053 no âmbito das omissões que restam nessa transição do sistema tributário."
+   }
   },
   "plp 337": {
    "chave": "plp 337",
@@ -82668,7 +82598,11 @@
    "tipo_link": "direto",
    "pautas": [
     "cb250c53f5"
-   ]
+   ],
+   "ia": {
+    "simples": "A Ação Direta de Inconstitucionalidade (ADI) nº 7.816 refere-se ao entendimento do Supremo Tribunal Federal (STF) que barrou o adicional do Imposto sobre Circulação de Mercadorias e Serviços (ICMS) em Sergipe a partir de 2027. Como efeito prático, a lei estadual que destinava a arrecadação ao Fundo Estadual de Combate e Erradicação da Pobreza deixa de permitir a cobrança desse adicional sobre a telefonia após o fim de 2026.",
+    "discussao": "As notícias questionam a razão pela qual Sergipe pode manter até o fim de 2026 um adicional de ICMS destinado a bens e serviços supérfluos sobre a telefonia, se o setor já é reconhecido por lei como serviço essencial desde 2022."
+   }
   },
   "pec 22": {
    "chave": "pec 22",
@@ -82683,7 +82617,11 @@
    "tipo_link": "direto",
    "pautas": [
     "5e018958fd"
-   ]
+   ],
+   "ia": {
+    "simples": "A Proposta de Emenda à Constituição (PEC) nº 22/2026 altera o Ato das Disposições Constitucionais Transitórias para disciplinar a transição para a cobrança do Imposto Seletivo. Como efeito prático, a norma define as regras que regerão a transição desse tributo.",
+    "discussao": "As notícias apontam que o governo Lula tem até o fim de dezembro para aprovar a proposta e prorrogar a cobrança do Imposto sobre Produtos Industrializados (IPI) sobre bens e serviços prejudiciais à saúde e ao meio ambiente. Essa aprovação é discutida como necessária para evitar uma perda de R$ 6,5 bilhões."
+   }
   },
   "pl 4745": {
    "chave": "pl 4745",
@@ -82698,7 +82636,11 @@
    "tipo_link": "direto",
    "pautas": [
     "183a3165f8"
-   ]
+   ],
+   "ia": {
+    "simples": "O Projeto de Lei nº 4.745/2025 trata da regularização fundiária de ocupações de boa-fé realizadas por produtores rurais em Florestas Públicas Não Destinadas da União. O efeito prático da proposta é normatizar a situação dessas terras com base nos parâmetros definidos pela Lei nº 11.952, de 25 de junho de 2009.",
+    "discussao": "As notícias apontam que a Comissão de Fiscalização Financeira da Assembleia Legislativa de Minas Gerais aprovou parecer favorável ao texto para acabar com dúvidas sobre o uso do crédito presumido do Imposto sobre Circulação de Mercadorias e Serviços (ICMS). Com essa aprovação, a matéria poderá ser analisada pelo Plenário."
+   }
   },
   "plp 300": {
    "chave": "plp 300",
@@ -82713,7 +82655,11 @@
    "tipo_link": "direto",
    "pautas": [
     "fe0a44dcce"
-   ]
+   ],
+   "ia": {
+    "simples": "O Projeto de Lei Complementar (PLP) nº 300/2026 altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para estender o diferimento do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) às operações com produtos agropecuários, aquícolas, pesqueiros, florestais e extrativistas vegetais in natura entre contribuintes do regime regular. Na prática, a proposta visa também assegurar a manutenção dos créditos do fornecedor nas operações com diferimento.",
+    "discussao": "Uma comissão realiza audiência para debater o diferimento do IBS e da CBS em operações com produtos agropecuários. O debate analisa a proposta que permite postergar o recolhimento dos tributos e manter os créditos do fornecedor."
+   }
   },
   "solução de consulta 218": {
    "chave": "solução de consulta 218",
@@ -82758,7 +82704,11 @@
    "tipo_link": "busca",
    "pautas": [
     "da838b808f"
-   ]
+   ],
+   "ia": {
+    "simples": "As notícias informam que a norma trata dos efeitos patrimoniais do mandado de segurança perante o Supremo Tribunal Federal (STF). A questão envolve o reconhecimento do direito à compensação de tributos recolhidos indevidamente por meio dessa medida judicial.",
+    "discussao": "O debate abrange a proposta do ministro Dias Toffoli de afastar a repercussão geral da referida controvérsia."
+   }
   },
   "tema 1418": {
    "chave": "tema 1418",
